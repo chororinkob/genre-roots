@@ -1685,7 +1685,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v160.8</span>
+  <span id="version-info">v160.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3407,7 +3407,41 @@ const NODES = [
       {asin:"4865980873", title:"名曲200でわかるロックの歴史と精神", img:"https://m.media-amazon.com/images/I/81JvRJENzrL._AC_UY218_.jpg", pin:true}
     ],
     instruments:[
-      {inst:"ギター", stories:[
+      {inst:"ギター", basics:[
+        {name:"ストラトキャスター型", search:"ストラトキャスター",
+          text:"フェンダーが1954年に出したエレキギター。体に当たる部分が削られた、持ちやすい形をしている。音を拾う部品（ピックアップ）が3つ付いていて、切り替えで音の色を変えられる。音は明るく、きらきらして歯切れがよい。弦の音程を揺らすレバー（アーム）が付いている。ロック・ブルース・ファンク・ポップスまで幅広く使われる。代表的な使い手は、Jimi Hendrix、Eric Clapton、Ritchie Blackmore。",
+          items:[
+            {asin:"B0BVGRW2S1", title:"Squier Sonic Stratocaster", img:"https://m.media-amazon.com/images/I/61IHKdscPpL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"テレキャスター型", search:"テレキャスター",
+          text:"フェンダーが1950年に出した、胴の中が空洞でない（ソリッドの）エレキギター。1本ピックアップの姉妹機「エスクワイヤー」と並んで、世界で初めて大量に作られて売れたソリッドのエレキギターのひとつ。2本ピックアップの版は、最初は「ブロードキャスター」という名前で、1951年に「テレキャスター」になった。作りが単純で丈夫。音は硬く、はっきりして、よく通る。カントリーで広まり、ロックでもリズムを刻むギターとして使われる。代表的な使い手は、Keith Richards（The Rolling Stones）。",
+          items:[
+            {asin:"B0BVGV7BSB", title:"Squier Sonic Telecaster", img:"https://m.media-amazon.com/images/I/61qHwIQNLVL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"レスポール型", search:"レスポール",
+          text:"ギブソンが1952年に出したエレキギター。ギタリストのLes Paulの名前が付いている。胴が厚く重い。1957年からは、雑音が少なく太い音が出る「ハムバッカー」というピックアップが付いた。音は太く、甘く、音が長く伸びる。ハードロックをはじめ、ブルースやジャズなど幅広く使われる。代表的な使い手は、Jimmy Page（Led Zeppelin）、Slash（Guns N' Roses）。",
+          items:[
+            {asin:"B08GWR3663", title:"Epiphone Les Paul Standard 60s", img:"https://m.media-amazon.com/images/I/51rzRHY7kIL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"SG型", search:"SG ギター",
+          text:"ギブソンが1961年に、レスポールの新しい形として出したエレキギター。胴が薄くて軽く、角のような2本のとがった形が特徴。音は太いが、レスポールより少し荒く、鋭い。代表的な使い手は、Angus Young（AC/DC）、Tony Iommi（Black Sabbath）。",
+          items:[
+            {asin:"B0GK7VTM7K", title:"Epiphone SG Standard", img:"https://m.media-amazon.com/images/I/61FOCJrpznL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"セミアコースティック・ギター（セミアコ）", search:"セミアコ ギター",
+          text:"胴の中が一部だけ空洞になっているエレキギター。代表はギブソンが1958年に出した「ES-335」。空洞のおかげで、温かく、ふくよかな音が出る。ブルースやジャズ、ロックで使われる。代表的な使い手は、B.B. King（はじめES-335を使い、のちに上位機種のES-355を愛用した）。",
+          items:[
+            {asin:"B0HN1T6XD5", title:"Epiphone ES-335", img:"https://m.media-amazon.com/images/I/61Evv0dfnjL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"リッケンバッカー", search:"リッケンバッカー ギター",
+          text:"アメリカのリッケンバッカー社のギター。特に12本の弦を張った12弦ギターは、きらきらと鈴が鳴るような音で知られ、1960年代に、The BeatlesのGeorge Harrisonや、The ByrdsのRoger McGuinnが使って広まった。The WhoのPete Townshendも、主に6弦のリッケンバッカーを使った。",
+          items:[
+          ]},
+        {name:"ピックアップの2つの種類（シングルコイルとハムバッカー）", search:"",
+          text:"エレキギターは、弦の揺れを「ピックアップ」という磁石の部品で電気に変えて音を出す。シングルコイルは、明るく歯切れのよい音だが、ジーという雑音が乗りやすい。ハムバッカーは、2つのコイルを組み合わせて雑音を打ち消したもので、太く力強い音になる。ストラトキャスターやテレキャスターは主にシングルコイル、レスポールやSGは主にハムバッカー。",
+          items:[
+          ]},
+      ], stories:[
         {name:"手作りのギター「レッド・スペシャル」", who:"Brian May（Queen）", search:"レッドスペシャル",
           story:"10代のBrian Mayは、フェンダーやギブソンのギターが高くて買えなかった。そこで父親と2人で、ギターを手作りした。棹（ネック）には、100年ほど前の古い暖炉の枠の木を使った。これが「レッド・スペシャル」で、Queenのアルバムでも、ほとんどこの1本で弾いている。弾くときは、ピックの代わりに、イギリスの6ペンス硬貨を使う。",
           items:[
@@ -3433,24 +3467,31 @@ const NODES = [
           items:[
           ]},
       ]},
-      {inst:"エフェクターとアンプ（ギターの音を変える機械）", stories:[
-        {name:"いびきと一緒に録れたファズの名曲", who:"Keith Richards（The Rolling Stones）", search:"ファズ エフェクター",
-          story:"「Satisfaction」のギターのフレーズは、眠っているあいだに思いつき、カセットの録音機に吹き込んだものだと、Keith Richards本人は語っている。朝にテープを聴くと、フレーズのあとに、40分ほど自分のいびきが入っていたという。録音では、音をわざと割れさせる「マエストロ」のファズを使った。本人は、あとで入れる管楽器の代わりの、仮の音のつもりだった。ところが曲は大ヒットし、このファズは1965年の終わりまでに、店の在庫が売り切れた。",
+      {inst:"ベース", basics:[
+        {name:"プレシジョン・ベース", search:"プレシジョンベース",
+          text:"フェンダーが1951年に出した、世界で初めて大量に作られたエレキベース。それまでの大きなコントラバスに代わって、ギターのように抱えて弾けるようにした。音は太く、力強く、どっしりしている。ロック、ソウル、パンクなど幅広く使われる。",
           items:[
-            {asin:"B09W1Q4MJZ", title:"Maestro Fuzz-Tone FZ-M", img:"https://m.media-amazon.com/images/I/81xXqiIOHNL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"entry"},
           ]},
-        {name:"カミソリで切ったスピーカー", who:"Dave Davies（The Kinks）", search:"ディストーション エフェクター",
-          story:"「You Really Got Me」のざらざらしたギターの音は、「リトル・グリーン」と呼んでいた小さなエルピコ社のアンプのスピーカーを、カミソリで切り裂いて作ったと、Dave Davies本人は語っている。破れたスピーカーの割れた音を、さらに大きなVoxのアンプ「AC30」につないで鳴らした。兄のRay Daviesは「編み針を刺した」と別の話をしていて、Daveは「兄はうそをついている」と言い返している。",
+        {name:"ジャズ・ベース", search:"ジャズベース",
+          text:"フェンダーが1960年に出したエレキベース。棹（ネック）が細めで弾きやすく、ピックアップが2つ付いている。音は、プレシジョン・ベースより輪郭がはっきりして、高い音がよく出る。名前に反して、ロックやファンクなど、いろいろな音楽で使われる。",
           items:[
-            {asin:"B0002KYY14", title:"BOSS Distortion DS-1", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"role"},
+            {asin:"B091BCR2G3", title:"Squier Affinity Jazz Bass", img:"https://m.media-amazon.com/images/I/614G7ZiriBL._AC_UL320_.jpg", kind:"entry"},
           ]},
-        {name:"いつまでも伸びる「インフィニット・ギター」", who:"The Edge（U2）", search:"サステイン エフェクター",
-          story:"「With or Without You」の後ろで、いつまでも伸び続けるギターの音は、「インフィニット・ギター」という仕組みで出したもの。カナダの音楽家Michael Brookが考えた、ギターに回路を組み込んで、音を途切れさせずに伸ばす仕組みだ。The Edgeに頼まれたBrookが、Edge自身のストラトキャスターを改造して、この仕組みを組み込んだ。",
+        {name:"バイオリン・ベース", search:"バイオリンベース",
+          text:"ドイツのヘフナー社のベース「500/1」。1955年に設計され、1956年にドイツの楽器見本市で初めて発表された。バイオリンのような形で、胴の中が空洞。軽くて、棹が短い。音は丸く、やわらかい。The BeatlesのPaul McCartneyが使ったことで「ビートル・ベース」とも呼ばれる。",
           items:[
-            {asin:"B08GLH2S1B", title:"EBOW PLUS（弦の音を伸ばし続ける機械）", img:"https://m.media-amazon.com/images/I/316IfiDxkIL._AC_UL320_.jpg", kind:"role"},
+            {asin:"B08R7W65GD", title:"Hofner Ignition Pro バイオリン・ベース（左利き用）", img:"https://m.media-amazon.com/images/I/71gGvHGrkDL._AC_UL320_.jpg", kind:"type"},
           ]},
-      ]},
-      {inst:"ベース", stories:[
+        {name:"リッケンバッカーのベース（4001など）", search:"リッケンバッカー ベース",
+          text:"リッケンバッカー社のベース。音は硬く、金属的にきらめき、ピックで弾くとよく目立つ。プログレッシブ・ロックやハードロックで使われた。代表的な使い手は、Chris Squire（Yes。1964年製の4001系のモデル）、Lemmy（Motörhead）。",
+          items:[
+          ]},
+        {name:"ベースの弾き方（指・ピック・スラップ）", search:"",
+          text:"ベースは、指で弾くと、やわらかく太い音になる。ピックで弾くと、硬く粒のそろった音になり、ピックを使うベース奏者も多い。親指で弦を叩き、人さし指か中指で弦を引っぱって弾く「スラップ」は、パーカッションのような音になり、ファンクで多く使われる。",
+          items:[
+          ]},
+      ], stories:[
         {name:"左利きでも「まぬけに見えない」ベース", who:"Paul McCartney（The Beatles）", search:"バイオリンベース",
           story:"1961年、Paul McCartneyは、ドイツ・ハンブルクの楽器店で、ヘフナーのバイオリンの形をしたベースを、左利き用で注文した。本人いわく、左右対称の形なので、左利きの自分が持っても「まぬけに見えなかった」から。値段は約30ポンドで、当時のフェンダー（約100ポンド）よりずっと安かった。このベースは「ビートル・ベース」とも呼ばれるようになった。",
           items:[
@@ -3462,7 +3503,31 @@ const NODES = [
             {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
-      {inst:"キーボード（オルガン・ピアノ）", stories:[
+      {inst:"キーボード・シンセサイザー", basics:[
+        {name:"ピアノ（グランドピアノとアップライトピアノ）", search:"",
+          text:"鍵盤を押すと、中のハンマーが弦を叩いて音が出る。グランドピアノは弦を横に張った大きなピアノで、音が豊かで、コンサートや録音で使われる。アップライトピアノは弦を縦に張って小さくしたもので、家庭や練習で使われる。",
+          items:[
+            {asin:"B0C9CP9FRT", title:"YAMAHA 電子ピアノ P-145", img:"https://m.media-amazon.com/images/I/618m+-3GN5L._AC_UL320_.jpg", kind:"practice"},
+          ]},
+        {name:"エレクトリック・ピアノ（ローズとウーリッツァー）", search:"エレクトリックピアノ",
+          text:"電気の部品で音を拾って鳴らすピアノ。フェンダー・ローズは、金属の棒をハンマーで叩く仕組みで、ベルのように丸く、甘い音。ウーリッツァーは、金属の薄い板（リード）を叩く仕組みで、少しざらついた、明るい音。ウーリッツァーは1950〜70年代、ローズは主に1970年代に広まり、ロック、ソウル、ジャズで多く使われた。",
+          items:[
+          ]},
+        {name:"ハモンド・オルガン", search:"ハモンド オルガン",
+          text:"アメリカのハモンド社が1935年に出した電気オルガン。音色を「ドローバー」という引き出し式のつまみで混ぜて作る。回転するスピーカー「レスリー・スピーカー」と組み合わせると、音がうねるように揺れる。ゴスペル、ジャズ、ブルース、ロックで使われる。代表的な使い手は、Jon Lord（Deep Purple）。",
+          items:[
+            {asin:"B0CBRKV74N", title:"HAMMOND XK-4", img:"https://m.media-amazon.com/images/I/71TUbXAVQ1L._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"コンボ・オルガン", search:"コンボオルガン",
+          text:"1960年代に広まった、持ち運べる小さな電気オルガン。イギリスのVox社の「コンチネンタル」や、イタリアのファルフィッサ社のオルガンが有名。音は細く、明るく、少し安っぽい味がある。1960年代のロックやガレージロックで使われた。代表的な使い手は、Ray Manzarek（The Doors）。",
+          items:[
+          ]},
+        {name:"シンセサイザー", search:"シンセサイザー",
+          text:"電気の回路で音を一から作る楽器。1960年代にアメリカのロバート・モーグが作ったモーグ・シンセサイザーが広まり、1970年に持ち運べる「ミニモーグ」が出た。音の高さ・音色・音の立ち上がり方などを、つまみで自由に変えられる。プログレッシブ・ロック、テクノ、ポップスなどで使われる。",
+          items:[
+            {asin:"B07MT9MYS4", title:"KORG minilogue xd", img:"https://m.media-amazon.com/images/I/61v2NE+U5SL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
         {name:"ギター用のアンプで鳴らしたオルガン", who:"Jon Lord（Deep Purple）", search:"ハモンド オルガン",
           story:"Jon Lordは、ハモンド・オルガンを、ギター用のマーシャルのアンプにつないで鳴らした。ギタリストのRitchie Blackmoreの、大きく鋭いギターの音に負けないためだった。こうするとオルガンの音もギターのように割れて太くなる。「Smoke on the Water」でも、ハモンドのオルガンをマーシャルのアンプで歪ませた音が聴ける。",
           items:[
@@ -3482,7 +3547,21 @@ const NODES = [
             {asin:"458841013X", title:"スタインウェイ物語", img:"https://m.media-amazon.com/images/I/716oIf+oRpL._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
-      {inst:"ドラム", stories:[
+      {inst:"ドラム", basics:[
+        {name:"ドラムセットの基本", search:"ドラムセット",
+          text:"ロックのドラムセットは、足で踏んで鳴らす低い音の「バスドラム」、パンと鋭く鳴る「スネアドラム」、2枚のシンバルを足で開け閉めする「ハイハット」、音の高さの違う「タム」、大きく鳴らす「クラッシュシンバル」、リズムを刻む「ライドシンバル」でできている。ロックの基本のリズムは、バスドラムとスネアドラムを交互に鳴らし、ハイハットで細かく刻むもの。",
+          items:[
+            {asin:"B07FP271NM", title:"YAMAHA 電子ドラム DTX402KS", img:"https://m.media-amazon.com/images/I/51uEGi997YL._AC_UL320_.jpg", kind:"practice"},
+          ]},
+        {name:"バスドラムを2つ使う（ツーバス）", search:"ツインペダル",
+          text:"バスドラムを2つ並べるか、1つのバスドラムに2つ目のペダル（ツインペダル）を付けて、左右の足で速く連打できるようにしたもの。今はツインペダルが一般的。ヘヴィメタルやプログレッシブ・ロックで、速く重いリズムを出すために使われる。The WhoのKeith Moonは、ロックで早くから2つのバスドラムを使った一人。",
+          items:[
+          ]},
+        {name:"ドラムの大きさと音", search:"",
+          text:"ドラムは、胴が大きいほど低く太い音になり、小さいほど高く締まった音になる。バスドラムの大きさは22インチ（約56cm）がいちばん多く、ジャズでは18インチなどの小さめ、ロックでは24インチの大きめを使うこともある。",
+          items:[
+          ]},
+      ], stories:[
         {name:"テレビに映ったラディックのロゴ", who:"Ringo Starr（The Beatles）", search:"ラディック ドラム",
           story:"1964年、The Beatlesがアメリカのテレビ番組「エド・サリヴァン・ショー」に出たとき、Ringo Starrのバスドラムには大きな「Ludwig（ラディック）」のロゴが付いていて、見ている人がみんな読めた。放送のあと、ラディックのドラムの注文は作るのが追いつかないほど増え、夜の勤務を増やして作り続けた。",
           items:[
@@ -3491,6 +3570,51 @@ const NODES = [
         {name:"テレビ番組で爆発したバスドラム", who:"Keith Moon（The Who）", search:"ドラムセット",
           story:"1967年、The Whoがアメリカのテレビ番組「スマザーズ・ブラザーズ・ショー」で「My Generation」を演奏したとき、Keith Moonは舞台係にお金を渡して、バスドラムに火薬を仕込ませていた。舞台係は火薬をいつもよりずっと多く詰めていて、演奏の最後に大爆発が起きた。そばにいたPete Townshendは髪を焦がし、耳を痛めたとも言われる。",
           items:[
+          ]},
+      ]},
+      {inst:"その他（アンプ・スピーカー・エフェクター）", basics:[
+        {name:"アンプ", search:"ギターアンプ",
+          text:"エレキギターの小さな電気の信号を、スピーカーで大きな音にする機械。アンプの音量を上げると音が歪み、これがロックのギターの音のもとになった。イギリスのマーシャル社のアンプは、ロックの大音量のギターの音の代名詞になった。",
+          items:[
+            {asin:"B072XKP8TH", title:"BOSS KATANA-MINI（小さな練習用アンプ）", img:"https://m.media-amazon.com/images/I/91bwjO4OHdL._AC_UL320_.jpg", kind:"entry"},
+            {asin:"B079XXXT2J", title:"Marshall MG10（小さな練習用アンプ）", img:"https://m.media-amazon.com/images/I/81tdidX7+1L._AC_UL320_.jpg", kind:"entry"},
+          ]},
+        {name:"スピーカーの箱（キャビネット）", search:"ギター キャビネット",
+          text:"ギターアンプの音を鳴らすスピーカーを入れた箱を「キャビネット」と呼ぶ。12インチのスピーカーを4つ入れた箱を「4×12」と呼び、アンプ本体の下に4×12を2台積んだものが「マーシャル・スタック」。それを何組も並べた「マーシャルの壁」は、ロックの大音量のライブの象徴になった。スピーカーの数や大きさ、箱の作りで、音の太さや広がりが変わる。",
+          items:[
+            {asin:"B06WCZKCQD", title:"VOX BC112 スピーカーキャビネット", img:"https://m.media-amazon.com/images/I/81VI8z3YVpL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"ファズ", search:"ファズ エフェクター",
+          text:"音をわざと大きく割れさせて、ジリジリした、毛羽立ったような音にする機械。1960年代に広まった、いちばん古い種類の歪みの機械のひとつ。The Rolling Stones「(I Can't Get No) Satisfaction」のギターで有名になった。",
+          items:[
+            {asin:"B000T517Y4", title:"Electro-Harmonix Little Big Muff Pi", img:"https://m.media-amazon.com/images/I/81jQnRC2dcL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"オーバードライブとディストーション", search:"",
+          text:"どちらも音を歪ませる機械。一般に、こう区別されることが多い（呼び分けはメーカーや奏者によって違う）。オーバードライブは、アンプの音量を上げきったときのような、自然でやわらかい歪み。ディストーションは、もっと強く、硬く、ザクザクした歪みで、ハードロックやヘヴィメタルでよく使われる。",
+          items:[
+            {asin:"B0013NDBS6", title:"BOSS SD-1（オーバードライブ）", img:"https://m.media-amazon.com/images/I/714EH7lqNRL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"B0002KYY14", title:"BOSS DS-1（ディストーション）", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"ディレイ", search:"",
+          text:"弾いた音を少し遅らせて、こだまのように繰り返す機械。音に広がりが出る。U2のThe Edgeは、ディレイを使って、少ない音で広がりのあるギターの音を作ったことで知られる。",
+          items:[
+            {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+      ], stories:[
+        {name:"いびきと一緒に録れたファズの名曲", who:"Keith Richards（The Rolling Stones）", search:"ファズ エフェクター",
+          story:"「Satisfaction」のギターのフレーズは、眠っているあいだに思いつき、カセットの録音機に吹き込んだものだと、Keith Richards本人は語っている。朝にテープを聴くと、フレーズのあとに、40分ほど自分のいびきが入っていたという。録音では、音をわざと割れさせる「マエストロ」のファズを使った。本人は、あとで入れる管楽器の代わりの、仮の音のつもりだった。ところが曲は大ヒットし、このファズは1965年の終わりまでに、店の在庫が売り切れた。",
+          items:[
+            {asin:"B09W1Q4MJZ", title:"Maestro Fuzz-Tone FZ-M", img:"https://m.media-amazon.com/images/I/81xXqiIOHNL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"カミソリで切ったスピーカー", who:"Dave Davies（The Kinks）", search:"ディストーション エフェクター",
+          story:"「You Really Got Me」のざらざらしたギターの音は、「リトル・グリーン」と呼んでいた小さなエルピコ社のアンプのスピーカーを、カミソリで切り裂いて作ったと、Dave Davies本人は語っている。破れたスピーカーの割れた音を、さらに大きなVoxのアンプ「AC30」につないで鳴らした。兄のRay Daviesは「編み針を刺した」と別の話をしていて、Daveは「兄はうそをついている」と言い返している。",
+          items:[
+            {asin:"B0002KYY14", title:"BOSS Distortion DS-1", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"いつまでも伸びる「インフィニット・ギター」", who:"The Edge（U2）", search:"サステイン エフェクター",
+          story:"「With or Without You」の後ろで、いつまでも伸び続けるギターの音は、「インフィニット・ギター」という仕組みで出したもの。カナダの音楽家Michael Brookが考えた、ギターに回路を組み込んで、音を途切れさせずに伸ばす仕組みだ。The Edgeに頼まれたBrookが、Edge自身のストラトキャスターを改造して、この仕組みを組み込んだ。",
+          items:[
+            {asin:"B08GLH2S1B", title:"EBOW PLUS（弦の音を伸ばし続ける機械）", img:"https://m.media-amazon.com/images/I/316IfiDxkIL._AC_UL320_.jpg", kind:"role"},
           ]},
       ]},
     ],
@@ -27241,7 +27365,7 @@ node.on("click", (e, d) => {
     const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && ((g.stories || []).length || (g.basics || []).length)) : [];
     if (!groups.length) { sec.style.display = 'none'; body.innerHTML = ''; return; }
     sec.style.display = '';
-    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル' };
+    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル', practice: '練習用の電子楽器', mtype: '同じ種類の機械' };
     const tag = 'genreroots-22';
     const 商品 = (x) => {
       const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
