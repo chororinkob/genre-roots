@@ -1655,7 +1655,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v160.5</span>
+  <span id="version-info">v160.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -22676,7 +22676,6 @@ const GLOSSARY = {
   "管弦合奏曲": "複数の楽器が合奏するために書かれた曲。新日本音楽では和楽器中心に洋楽器を加えた合奏を指すこともある。",
   "協奏曲": "独奏楽器と合奏が掛け合う形式の曲。宮城道雄の《祝典箏協奏曲》などが作られた。",
   "分散和音": "和音を一音ずつばらして順に鳴らす奏法。《春の海》では箏がこの形で波の動きを描く。",
-  "唄ごね": "",
   "免許皆伝": "弟子入り先の流派の技をすべて伝授されたことの証し。宮城道雄は11歳でこれを得た。",
   "バッハ": "ドイツの作曲家ヨハン・ゼバスティアン・バッハ。宮城道雄は八十絃の発表会でバッハのプレリュードを弾いた。",
   "新邦楽": "洋楽の影響を受けた新しい邦楽の総称。戦後は新作邦楽全般を指す言葉として広く使われた。",
@@ -27548,6 +27547,14 @@ function grApplyCorrectionDiffsToPanel(fixViews) {
             + '<span class="gr-cat-dot" style="background:' + colorOf(fv.new_value) + '"></span>'
             + 'この色に変わり、' + grEsc(labelOf(fv.new_value)) + 'のまとまりへ移ります。</div>');
         }
+      } else if (fv.field === 'region') {
+        // 【生まれた地域も修正依頼で直す】2026-11-29
+        // データの中は japan などの英語の印なので、凡例の「生まれた地域」と同じ日本語の名前で、前→後を見せる。
+        const rgName = v => {
+          const li = document.querySelector('.legend-item[data-cat="rg:' + v + '"] .legend-label');
+          return li ? li.textContent : (v || 'なし');
+        };
+        el.innerHTML = `<del>${grEsc(rgName(fv.old_value))}</del><span class="gr-cat-arrow">→</span><ins>${grEsc(rgName(fv.new_value))}</ins>`;
       } else if (fv.field === 'aliases' && Array.isArray(fv.old_list) && Array.isArray(fv.new_list)) {
         // 【別名はチップで見せる】2026-09-15
         // 以前はデータの書き方（aliases:["…", "…"]）をそのまま差分にして
