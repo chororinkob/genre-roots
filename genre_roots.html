@@ -1699,7 +1699,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v161.4</span>
+  <span id="version-info">v161.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3421,7 +3421,7 @@ const NODES = [
       {asin:"4865980873", title:"名曲200でわかるロックの歴史と精神", img:"https://m.media-amazon.com/images/I/81JvRJENzrL._AC_UY218_.jpg", pin:true}
     ],
     instruments:[
-      {inst:"ギター", lead:"エレキギターの種類の違いは、おもに「音」と「重さ・持ちやすさ」。名手たちも、出したい音に合わせて種類を使い分けてきた。", note:"（値段は2026年11月時点の目安）",
+      {inst:"ギター", hint:"形が変われば、音も変わる", lead:"エレキギターの種類の違いは、おもに「音」と「重さ・持ちやすさ」。名手たちも、出したい音に合わせて種類を使い分けてきた。", note:"（値段は2026年11月時点の目安）",
        basics:[
         {name:"ストラトキャスター型", search:"ストラトキャスター",
           text:"フェンダーが1954年に出したエレキギター。体に当たる部分が削られた、持ちやすい形をしている。音を拾う部品（ピックアップ）が3つ付いていて、切り替えで音の色を変えられる。音は明るく、きらきらして歯切れがよい。弦の音程を揺らすレバー（アーム）が付いている。ロック・ブルース・ファンク・ポップスまで幅広く使われる。代表的な使い手は、Jimi Hendrix、Eric Clapton、Ritchie Blackmore。",
@@ -3489,7 +3489,7 @@ const NODES = [
           items:[
           ]},
       ]},
-      {inst:"ベース", lead:"ベースの種類の違いは、おもに「音の太さ・輪郭」と「棹（ネック）の太さ・長さ」。", note:"（値段は2026年11月時点の目安）",
+      {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースの種類の違いは、おもに「音の太さ・輪郭」と「棹（ネック）の太さ・長さ」。", note:"（値段は2026年11月時点の目安）",
        basics:[
         {name:"プレシジョン・ベース", search:"プレシジョンベース",
           text:"フェンダーが1951年に出した、世界で初めて大量に作られたエレキベース。それまでの大きなコントラバスに代わって、ギターのように抱えて弾けるようにした。音は太く、力強く、どっしりしている。ロック、ソウル、パンクなど幅広く使われる。",
@@ -3526,7 +3526,7 @@ const NODES = [
             {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
-      {inst:"キーボード・シンセサイザー", lead:"鍵盤の楽器は、どんな仕組みで音を出すかで種類が分かれる。本物の弦を叩くピアノ、電気で鳴らすピアノ、オルガン、そして音を一から作るシンセサイザー。", note:"（値段は2026年11月時点の目安）",
+      {inst:"キーボード・シンセサイザー", hint:"弦を叩くか、電気で鳴らすか、音を作るか", lead:"鍵盤の楽器は、どんな仕組みで音を出すかで種類が分かれる。本物の弦を叩くピアノ、電気で鳴らすピアノ、オルガン、そして音を一から作るシンセサイザー。", note:"（値段は2026年11月時点の目安）",
        basics:[
         {name:"グランドピアノ", search:"グランドピアノ",
           text:"鍵盤を押すと、中のハンマーが弦を叩いて音が出る。グランドピアノは、弦を横に張った大きなピアノで、コンサートホールや録音スタジオで使われる。",
@@ -3591,7 +3591,7 @@ const NODES = [
             {asin:"458841013X", title:"スタインウェイ物語", img:"https://m.media-amazon.com/images/I/716oIf+oRpL._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
-      {inst:"ドラム", lead:"ドラムセットは、いくつもの太鼓とシンバルの組み合わせ。胴の木や金属、大きさ、メーカーで、音が変わる。", note:"（値段は2026年11月時点の目安）",
+      {inst:"ドラム", hint:"木か金属か、大きいか小さいか", lead:"ドラムセットは、いくつもの太鼓とシンバルの組み合わせ。胴の木や金属、大きさ、メーカーで、音が変わる。", note:"（値段は2026年11月時点の目安）",
        basics:[
         {name:"ドラムセットの基本", search:"ドラムセット",
           text:"ロックのドラムセットは、足で踏んで鳴らす低い音の「バスドラム」、パンと鋭く鳴る「スネアドラム」、2枚のシンバルを足で開け閉めする「ハイハット」、音の高さの違う「タム」、大きく鳴らす「クラッシュシンバル」、リズムを刻む「ライドシンバル」でできている。",
@@ -3650,7 +3650,7 @@ const NODES = [
           items:[
           ]},
       ]},
-      {inst:"その他（アンプ・スピーカー・エフェクター）", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年11月時点の目安）",
+      {inst:"その他（アンプ・スピーカー・エフェクター）", hint:"あの歪んだ音が生まれる場所", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年11月時点の目安）",
        basics:[
         {name:"アンプ", search:"ギターアンプ",
           text:"エレキギターの小さな電気の信号を、スピーカーで大きな音にする機械。アンプの音量を上げると音が歪み、これがロックのギターの音のもとになった。イギリスのマーシャル社のアンプは、ロックの大音量のギターの音の代名詞になった。",
@@ -27469,7 +27469,7 @@ node.on("click", (e, d) => {
     const n基礎 = 基礎.reduce((t, g) => t + g.basics.length, 0), n実話 = 実話.reduce((t, g) => t + g.stories.length, 0);
     body.innerHTML =
       (基礎.length ? 箱('sp-inst-top sp-inst-basics', '楽器の基礎知識<span class="sp-inst-n">（' + n基礎 + '項目）</span><span class="sp-inst-hint">楽器の種類と音の違い</span>',
-        基礎.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.basics.length + '）</span><span class="sp-inst-sub2">種類と音の違い</span>',
+        基礎.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.basics.length + '）</span>' + (g.hint ? '<span class="sp-inst-hint">' + grEsc(g.hint) + '</span>' : ''),
           (g.lead ? '<p class="sp-inst-lead">' + grEsc(g.lead) + '</p>' : '')
           + g.basics.map(x => 箱('sp-inst-one', '<span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
             '<p class="sp-inst-story">' + grEsc(x.text || '') + '</p>' + 項目(x.facts) + 商品(x))).join('')
