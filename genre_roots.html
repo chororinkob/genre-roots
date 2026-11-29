@@ -403,14 +403,25 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
    Amazonの商品。楽器ごとにまとめ、1つの楽器に何話でも載せる。データは NODES の instruments。
    商品の札：own=本人モデル／reissue=復刻版／same=同じ型の今のモデル／type=同じ種類の楽器／maker=同じメーカーの今の製品／role=同じ働きの機械／book=この楽器の本
    見出しに代表曲を付けない（その曲で使った楽器だと誤解させるため。曲名は、資料で確かめた話の本文の中にだけ書く） */
-.sp-inst-kindh { font-size: 10.5px; color: #8a92b0; margin: 0 0 5px; }
-.sp-inst-group { margin: 4px 0 14px; }
-.sp-inst-gtitle { font-size: 12px; font-weight: 700; color: #9fb4ff; letter-spacing: .05em; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1px solid rgba(159,180,255,0.18); }
-.sp-inst-card { margin: 0 0 10px; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08); }
-.sp-inst-head { font-size: 13.5px; font-weight: 700; color: #ffd27a; line-height: 1.4; }
-.sp-inst-sub { font-size: 11px; color: #8a92b0; margin: 2px 0 6px; }
-.sp-inst-sub b { color: #cfd6f0; font-weight: 600; }
-.sp-inst-story { font-size: 12.5px; line-height: 1.8; color: #d6d9e6; margin: 0 0 8px; }
+.sp-inst-top, .sp-inst-g, .sp-inst-one { border-radius: 10px; }
+.sp-inst-top { margin: 0 0 8px; background: rgba(159,180,255,0.06); border: 1px solid rgba(159,180,255,0.22); }
+.sp-inst-g { margin: 0 0 6px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); }
+.sp-inst-one { margin: 0 0 6px; background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.07); }
+.sp-inst-top > summary, .sp-inst-g > summary, .sp-inst-one > summary { list-style: none; cursor: pointer; padding: 9px 12px 9px 28px; position: relative; line-height: 1.4; }
+.sp-inst-top > summary::-webkit-details-marker, .sp-inst-g > summary::-webkit-details-marker, .sp-inst-one > summary::-webkit-details-marker { display: none; }
+.sp-inst-top > summary::before, .sp-inst-g > summary::before, .sp-inst-one > summary::before { content: '\25B6'; position: absolute; left: 11px; top: 11px; font-size: 9px; color: #8a92b0; transition: transform .15s; }
+.sp-inst-top[open] > summary::before, .sp-inst-g[open] > summary::before, .sp-inst-one[open] > summary::before { transform: rotate(90deg); }
+.sp-inst-top > summary { font-size: 14px; font-weight: 700; color: #cfdaff; }
+.sp-inst-g > summary { font-size: 13px; font-weight: 700; color: #9fb4ff; }
+.sp-inst-one > summary { font-size: 12.5px; }
+.sp-inst-top > summary:hover, .sp-inst-g > summary:hover, .sp-inst-one > summary:hover { background: rgba(255,255,255,0.04); }
+.sp-inst-in { padding: 0 10px 8px 14px; }
+.sp-inst-n { font-size: 11px; font-weight: 400; color: #8a92b0; margin-left: 2px; }
+.sp-inst-hint { display: block; font-size: 10.5px; font-weight: 400; color: #8a92b0; margin-top: 2px; }
+.sp-inst-who { display: block; font-size: 13px; font-weight: 700; color: #e6e9f5; }
+.sp-inst-head { color: #ffd27a; font-weight: 700; }
+.sp-inst-who + .sp-inst-head { display: block; font-size: 11.5px; font-weight: 400; margin-top: 1px; }
+.sp-inst-story { font-size: 12.5px; line-height: 1.8; color: #d6d9e6; margin: 2px 0 8px; }
 .sp-inst-row { display: flex; gap: 10px; overflow-x: auto; align-items: flex-start; padding-bottom: 4px; scrollbar-width: thin; }
 .sp-inst-row .sp-book-card img { height: 96px; object-fit: contain; background: #fff; }
 .sp-inst-kind { font-size: 9.5px; color: #ffb54d; line-height: 1.2; }
@@ -1674,7 +1685,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v160.7</span>
+  <span id="version-info">v160.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -26652,6 +26663,22 @@ function パネルを畳む(畳む) {
   grip.addEventListener('pointercancel', 離す);
   panel.addEventListener('scroll', 上げきった状態を合わせる, { passive: true });
   window.addEventListener('resize', () => { if (panel.classList.contains('sp-visible')) { 余白を合わせる(); 上げきった状態を合わせる(); } });
+  // 【2026-11-30 チョロさんのiPhoneで、上げきったつまみが見出しの帯（時期・地域の行）に重なっていた】
+  // 余白は「開いた瞬間」と「0.35秒後」の2回しか測っていなかった。そのあとで帯の高さが変わる
+  // （文字の形の読み込み・別名の行・端末の文字の大きさ）と、止まる位置がずれたまま残っていた（実測で38pxずれた例あり）。
+  // 帯とパネルの大きさが変わるたびに測り直す。上げきっていたときは、上げきったままにする。
+  if (window.ResizeObserver) {
+    const 帯 = document.getElementById('sp-header');
+    const ro = new ResizeObserver(() => {
+      if (!isMobile() || !panel.classList.contains('sp-visible')) return;
+      const 上げきっていた = panel.classList.contains('sp-peek');
+      余白を合わせる();
+      if (上げきっていた) panel.scrollTop = panel.scrollHeight;
+      上げきった状態を合わせる();
+    });
+    if (帯) ro.observe(帯, { box: 'border-box' });   // 余白(padding)の変化も拾うため外枠で見る
+    ro.observe(panel);
+  }
 })();
 
 function openPanel() {
@@ -27208,25 +27235,35 @@ node.on("click", (e, d) => {
   (function () {
     const sec = document.getElementById('sp-inst-sec'), body = document.getElementById('sp-inst-body');
     if (!sec || !body) return;
-    const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && Array.isArray(g.stories) && g.stories.length) : [];
+    // 【2026-11-29 第2版】クリックで1段ずつ深く入る作り（チョロさんの指示）。最初から全部は並べない。
+    //   名手と楽器 → ①楽器の基礎知識 ／ ②名手が使った楽器 → 楽器ごと（ギター・ベース…）→ 種類1つ・名手1人
+    //   どの段も最初は閉じている。データは instruments:[{inst, basics:[{name,text,items,search}], stories:[{name,who,story,items,search}]}]
+    const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && ((g.stories || []).length || (g.basics || []).length)) : [];
     if (!groups.length) { sec.style.display = 'none'; body.innerHTML = ''; return; }
     sec.style.display = '';
-    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本' };
+    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル' };
     const tag = 'genreroots-22';
-    body.innerHTML = groups.map(g => '<div class="sp-inst-group"><div class="sp-inst-gtitle">' + grEsc(g.inst || '') + '</div>'
-      + '<div class="sp-inst-kindh">名手の実話</div>'
-      + g.stories.map(x => {
-        const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
-          + '<img src="' + grEsc(b.img) + '" loading="lazy" alt="' + grEsc(b.title) + '">'
-          + (札[b.kind] ? '<span class="sp-inst-kind">' + 札[b.kind] + '</span>' : '')
-          + '<span class="cap">' + grEsc(b.title) + '</span></a>').join('');
-        const search = x.search ? '<a class="sp-inst-search sp-inst-item" target="_blank" rel="noopener" data-g="' + grEsc(d.id) + '" data-t="楽器の検索：' + grEsc(x.search) + '" href="https://www.amazon.co.jp/s?k=' + encodeURIComponent(x.search) + '&tag=' + tag + '">Amazonで<br>「' + grEsc(x.search) + '」を<br>さがす</a>' : '';
-        return '<div class="sp-inst-card"><div class="sp-inst-head">' + grEsc(x.name || '') + '</div>'
-          + '<div class="sp-inst-sub"><b>' + grEsc(x.who || '') + '</b></div>'
-          + '<p class="sp-inst-story">' + grEsc(x.story || '') + '</p>'
-          + ((items || search) ? '<div class="sp-inst-row">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '')
-          + '</div>';
-      }).join('') + '</div>').join('');
+    const 商品 = (x) => {
+      const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
+        + '<img src="' + grEsc(b.img) + '" loading="lazy" alt="' + grEsc(b.title) + '">'
+        + (札[b.kind] ? '<span class="sp-inst-kind">' + 札[b.kind] + '</span>' : '')
+        + '<span class="cap">' + grEsc(b.title) + '</span></a>').join('');
+      const search = x.search ? '<a class="sp-inst-search sp-inst-item" target="_blank" rel="noopener" data-g="' + grEsc(d.id) + '" data-t="楽器の検索：' + grEsc(x.search) + '" href="https://www.amazon.co.jp/s?k=' + encodeURIComponent(x.search) + '&tag=' + tag + '">Amazonで<br>「' + grEsc(x.search) + '」を<br>さがす</a>' : '';
+      return (items || search) ? '<div class="sp-inst-row">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '';
+    };
+    const 箱 = (cls, head, inner) => '<details class="' + cls + '"><summary>' + head + '</summary><div class="sp-inst-in">' + inner + '</div></details>';
+    const 基礎 = groups.filter(g => (g.basics || []).length);
+    const 実話 = groups.filter(g => (g.stories || []).length);
+    const n基礎 = 基礎.reduce((t, g) => t + g.basics.length, 0), n実話 = 実話.reduce((t, g) => t + g.stories.length, 0);
+    body.innerHTML =
+      (基礎.length ? 箱('sp-inst-top sp-inst-basics', '楽器の基礎知識<span class="sp-inst-n">（' + n基礎 + '項目）</span><span class="sp-inst-hint">楽器の種類と、それぞれの音の特徴</span>',
+        基礎.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.basics.length + '）</span>',
+          g.basics.map(x => 箱('sp-inst-one', '<span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
+            '<p class="sp-inst-story">' + grEsc(x.text || '') + '</p>' + 商品(x))).join(''))).join('')) : '')
+      + (実話.length ? 箱('sp-inst-top sp-inst-stories', '名手が使った楽器<span class="sp-inst-n">（' + n実話 + '話）</span><span class="sp-inst-hint">名手の実話。作り話は載せていません</span>',
+        実話.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.stories.length + '話）</span>',
+          g.stories.map(x => 箱('sp-inst-one sp-inst-card', '<span class="sp-inst-who">' + grEsc(x.who || '') + '</span><span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
+            '<p class="sp-inst-story">' + grEsc(x.story || '') + '</p>' + 商品(x))).join(''))).join('')) : '');
   })();
 
   // セクションの見出し（「受けた」「与えた」「相互に」）で方向は
@@ -29686,7 +29723,7 @@ document.querySelectorAll('.legend-item[data-cat]').forEach(item => {
     置く('sp-tracks-sec', '（' + document.querySelectorAll('#sp-tracks .yt-music-link').length + '曲）');
     置く('sp-desc-sec', '（' + 字数(document.getElementById('sp-desc')) + '字）');
     置く('sp-roots-story-sec', '（' + 字数(document.getElementById('sp-roots-story')) + '字）');
-    置く('sp-inst-sec', '（' + document.querySelectorAll('#sp-inst-body .sp-inst-card').length + '話）');
+    置く('sp-inst-sec', (() => { const nb = document.querySelectorAll('#sp-inst-body .sp-inst-basics .sp-inst-one').length, ns = document.querySelectorAll('#sp-inst-body .sp-inst-card').length; return '（' + [nb ? '基礎' + nb : '', ns ? '実話' + ns : ''].filter(Boolean).join('・') + '）'; })());
     ['sp-in', 'sp-out', 'sp-mutual'].forEach(id => {
       const b = document.getElementById(id);
       // カード1枚＝1ジャンル。何も無いときは「なし」の1行だけなので 0
