@@ -399,6 +399,25 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
      （新規アソシエイトは使用不可、と公式ヘルプに明記）
    ③代表曲と同じように手作業で選んだ本のASINを並べる方式にした。
    まだ試作段階（golden_age_hiphop=6冊、vaporwave=1冊の2件だけで確認中）。 */
+/* 【2026-11-29】名手と楽器：代表曲のアーティストが使った楽器の実話（Gensparkで確かめた事実だけ）と、
+   Amazonの商品。楽器ごとにまとめ、1つの楽器に何話でも載せる。データは NODES の instruments。
+   商品の札：own=本人モデル／reissue=復刻版／same=同じ型の今のモデル／type=同じ種類の楽器／maker=同じメーカーの今の製品／role=同じ働きの機械／book=この楽器の本
+   見出しに代表曲を付けない（その曲で使った楽器だと誤解させるため。曲名は、資料で確かめた話の本文の中にだけ書く） */
+.sp-inst-kindh { font-size: 10.5px; color: #8a92b0; margin: 0 0 5px; }
+.sp-inst-group { margin: 4px 0 14px; }
+.sp-inst-gtitle { font-size: 12px; font-weight: 700; color: #9fb4ff; letter-spacing: .05em; margin: 0 0 6px; padding-bottom: 3px; border-bottom: 1px solid rgba(159,180,255,0.18); }
+.sp-inst-card { margin: 0 0 10px; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.08); }
+.sp-inst-head { font-size: 13.5px; font-weight: 700; color: #ffd27a; line-height: 1.4; }
+.sp-inst-sub { font-size: 11px; color: #8a92b0; margin: 2px 0 6px; }
+.sp-inst-sub b { color: #cfd6f0; font-weight: 600; }
+.sp-inst-story { font-size: 12.5px; line-height: 1.8; color: #d6d9e6; margin: 0 0 8px; }
+.sp-inst-row { display: flex; gap: 10px; overflow-x: auto; align-items: flex-start; padding-bottom: 4px; scrollbar-width: thin; }
+.sp-inst-row .sp-book-card img { height: 96px; object-fit: contain; background: #fff; }
+.sp-inst-kind { font-size: 9.5px; color: #ffb54d; line-height: 1.2; }
+.sp-inst-search { flex: 0 0 auto; width: 84px; height: 96px; border-radius: 6px; border: 1px dashed rgba(255,153,0,0.55); color: #ffb54d;
+  font-size: 10.5px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; text-decoration: none; box-sizing: border-box; }
+.sp-inst-search:hover { background: rgba(255,153,0,0.08); }
+.sp-inst-note { font-size: 10px; color: #6f7690; margin-top: 2px; }
 .sp-books-title {
   font-size: 11.5px; color: #8a92b0; margin: 10px 0 6px;
 }
@@ -1655,7 +1674,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v160.6</span>
+  <span id="version-info">v160.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -1836,6 +1855,10 @@ html.gr-arrive #graph{visibility:hidden}</style>
         <div id="sp-books-row" class="sp-books-row"></div>
       </div>
     </div>
+    <div class="sp-section fold" id="sp-inst-sec" style="display:none;">
+      <h4 class="fold-h" tabindex="0"><span class="fold-mark">▶</span><span class="fold-t">名手と楽器<span class="fold-n"></span></span><span class="fold-act"></span></h4>
+      <div id="sp-inst-body"></div>
+    </div>
     <div id="sp-influence-group" class="sp-influence-group">
     <div class="sp-section fold" id="sp-in-sec">
       <h4 class="fold-h" tabindex="0"><span class="fold-mark">▶</span><span class="fold-t">影響を<span class="sp-h4-em in">受けた</span>ジャンル<span class="fold-n"></span></span><span class="fold-act"></span></h4>
@@ -1989,7 +2012,7 @@ const GR_SRC = (function () {
 // 中ボタン（新しいタブで開く）も数える。知らせが届かなくても、リンクはそのまま開く。
 ['click', 'auxclick'].forEach(種類 => document.addEventListener(種類, e => {
   if (e.type === 'auxclick' && e.button !== 1) return;
-  const a = e.target && e.target.closest ? e.target.closest('#sp-spotify-link, #sp-books-row a.sp-book-card') : null;
+  const a = e.target && e.target.closest ? e.target.closest('#sp-spotify-link, #sp-books-row a.sp-book-card, #sp-inst-body a.sp-inst-item') : null;
   if (!a) return;
   grLog({ kind: 'out', to: a.id === 'sp-spotify-link' ? 'spotify' : 'amazon', genre: a.dataset.g || '', title: a.dataset.t || '' });
 }, true));
@@ -3371,6 +3394,94 @@ const NODES = [
     books:[
       {asin:"B00N2EW0JK", title:"ロックの歴史", img:"https://m.media-amazon.com/images/I/81kRekPUVqL._AC_UY218_.jpg", pin:true},
       {asin:"4865980873", title:"名曲200でわかるロックの歴史と精神", img:"https://m.media-amazon.com/images/I/81JvRJENzrL._AC_UY218_.jpg", pin:true}
+    ],
+    instruments:[
+      {inst:"ギター", stories:[
+        {name:"手作りのギター「レッド・スペシャル」", who:"Brian May（Queen）", search:"レッドスペシャル",
+          story:"10代のBrian Mayは、フェンダーやギブソンのギターが高くて買えなかった。そこで父親と2人で、ギターを手作りした。棹（ネック）には、100年ほど前の古い暖炉の枠の木を使った。これが「レッド・スペシャル」で、Queenのアルバムでも、ほとんどこの1本で弾いている。弾くときは、ピックの代わりに、イギリスの6ペンス硬貨を使う。",
+          items:[
+            {asin:"B0FDB24SH1", title:"Brian May Guitars「Brian May Special」", img:"https://m.media-amazon.com/images/I/51aSCR1LxAL._AC_UL320_.jpg", kind:"own"},
+            {asin:"B0F7F35T52", title:"Brian May's Red Special（レッド・スペシャルの本・英語）", img:"https://m.media-amazon.com/images/I/71akrzdDfgL._AC_UL320_.jpg", kind:"book"},
+          ]},
+        {name:"逆さに弾いたストラトキャスター", who:"Jimi Hendrix", search:"ストラトキャスター",
+          story:"左利きのJimi Hendrixは、右利き用のストラトキャスターを上下逆さにして、弦を張り替えて弾いた。1967年6月のモンタレー・ポップ・フェスティバルでは、演奏の最後にストラトキャスターに火をつけて壊した。その場面の写真と映像は、いまも残っている。",
+          items:[
+            {asin:"B0D2LPGRMC", title:"Fender Player II Stratocaster", img:"https://m.media-amazon.com/images/I/51uX1ohTyoL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"6本から1本を組んだ「ブラッキー」", who:"Eric Clapton", search:"ストラトキャスター",
+          story:"1970年、「Layla」を録音した直後に、Eric Claptonはアメリカ・ナッシュビルの楽器店で、1950年代の中古のストラトキャスターを6本まとめて買った。3本はGeorge Harrison、Pete Townshend、Steve Winwoodに贈り、残りの3本の良い部品を組み合わせて1本にした。これが黒いギター「ブラッキー」で、その後のほとんどの録音とライブで使われた。2004年、ブラッキーはオークションで959,500ドルで落札され、そのお金は、Claptonがつくった依存症の治療施設「クロスロード・センター」に寄付された。",
+          items:[
+            {asin:"B0002KZV6G", title:"Fender Eric Clapton Stratocaster Blackie", img:"https://m.media-amazon.com/images/I/41ncua0GAGL._AC_UL320_.jpg", kind:"own"},
+          ]},
+        {name:"天井で折れたリッケンバッカー", who:"Pete Townshend（The Who）", search:"リッケンバッカー ギター",
+          story:"Pete Townshendのギター壊しは、偶然から始まった。1964年、ロンドン近くのハローにある天井の低い会場で、ギターの先を天井にぶつけて折ってしまった。みんな驚くと思ったのに、客は何も反応せず、笑う人までいた。腹を立てた彼は、折れたギターを叩きつけて粉々にし、予備のギターで演奏を続けた。このとき壊れたのは、1964年のリッケンバッカーだった。",
+          items:[
+          ]},
+        {name:"2本の棹を持つダブルネック", who:"Jimmy Page（Led Zeppelin）", search:"ダブルネック ギター",
+          story:"「Stairway to Heaven」は、12弦ギターと6弦ギターの音を使い分ける曲。Jimmy Pageは、ライブで途中で持ち替えずに弾けるように、12弦と6弦の2本の棹が1つの胴に付いた、ギブソンの「EDS-1275」を使った。スタジオの録音では、12弦と6弦の別々のギターを使っていて、このダブルネックは使っていない。",
+          items:[
+          ]},
+      ]},
+      {inst:"エフェクターとアンプ（ギターの音を変える機械）", stories:[
+        {name:"いびきと一緒に録れたファズの名曲", who:"Keith Richards（The Rolling Stones）", search:"ファズ エフェクター",
+          story:"「Satisfaction」のギターのフレーズは、眠っているあいだに思いつき、カセットの録音機に吹き込んだものだと、Keith Richards本人は語っている。朝にテープを聴くと、フレーズのあとに、40分ほど自分のいびきが入っていたという。録音では、音をわざと割れさせる「マエストロ」のファズを使った。本人は、あとで入れる管楽器の代わりの、仮の音のつもりだった。ところが曲は大ヒットし、このファズは1965年の終わりまでに、店の在庫が売り切れた。",
+          items:[
+            {asin:"B09W1Q4MJZ", title:"Maestro Fuzz-Tone FZ-M", img:"https://m.media-amazon.com/images/I/81xXqiIOHNL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"カミソリで切ったスピーカー", who:"Dave Davies（The Kinks）", search:"ディストーション エフェクター",
+          story:"「You Really Got Me」のざらざらしたギターの音は、「リトル・グリーン」と呼んでいた小さなエルピコ社のアンプのスピーカーを、カミソリで切り裂いて作ったと、Dave Davies本人は語っている。破れたスピーカーの割れた音を、さらに大きなVoxのアンプ「AC30」につないで鳴らした。兄のRay Daviesは「編み針を刺した」と別の話をしていて、Daveは「兄はうそをついている」と言い返している。",
+          items:[
+            {asin:"B0002KYY14", title:"BOSS Distortion DS-1", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"いつまでも伸びる「インフィニット・ギター」", who:"The Edge（U2）", search:"サステイン エフェクター",
+          story:"「With or Without You」の後ろで、いつまでも伸び続けるギターの音は、「インフィニット・ギター」という仕組みで出したもの。カナダの音楽家Michael Brookが考えた、ギターに回路を組み込んで、音を途切れさせずに伸ばす仕組みだ。The Edgeに頼まれたBrookが、Edge自身のストラトキャスターを改造して、この仕組みを組み込んだ。",
+          items:[
+            {asin:"B08GLH2S1B", title:"EBOW PLUS（弦の音を伸ばし続ける機械）", img:"https://m.media-amazon.com/images/I/316IfiDxkIL._AC_UL320_.jpg", kind:"role"},
+          ]},
+      ]},
+      {inst:"ベース", stories:[
+        {name:"左利きでも「まぬけに見えない」ベース", who:"Paul McCartney（The Beatles）", search:"バイオリンベース",
+          story:"1961年、Paul McCartneyは、ドイツ・ハンブルクの楽器店で、ヘフナーのバイオリンの形をしたベースを、左利き用で注文した。本人いわく、左右対称の形なので、左利きの自分が持っても「まぬけに見えなかった」から。値段は約30ポンドで、当時のフェンダー（約100ポンド）よりずっと安かった。このベースは「ビートル・ベース」とも呼ばれるようになった。",
+          items:[
+            {asin:"B08R7W65GD", title:"Hofner Ignition Pro バイオリン・ベース（左利き用）", img:"https://m.media-amazon.com/images/I/71gGvHGrkDL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"『London Calling』のジャケットで壊れたベース", who:"Paul Simonon（The Clash）", search:"プレシジョンベース",
+          story:"The Clashのアルバム『London Calling』のジャケットは、1979年9月、ニューヨークのパラディアムでのライブで、Paul Simononがベースを床に叩きつけた瞬間の写真（撮影はPennie Smith）。壊れたのはフェンダーのプレシジョン・ベースで、いまはロンドン博物館で展示されている。",
+          items:[
+            {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
+          ]},
+      ]},
+      {inst:"キーボード（オルガン・ピアノ）", stories:[
+        {name:"ギター用のアンプで鳴らしたオルガン", who:"Jon Lord（Deep Purple）", search:"ハモンド オルガン",
+          story:"Jon Lordは、ハモンド・オルガンを、ギター用のマーシャルのアンプにつないで鳴らした。ギタリストのRitchie Blackmoreの、大きく鋭いギターの音に負けないためだった。こうするとオルガンの音もギターのように割れて太くなる。「Smoke on the Water」でも、ハモンドのオルガンをマーシャルのアンプで歪ませた音が聴ける。",
+          items:[
+            {asin:"B0CBRKV74N", title:"HAMMOND XK-4", img:"https://m.media-amazon.com/images/I/71TUbXAVQ1L._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"右手でオルガン、左手でベース", who:"Ray Manzarek（The Doors）", search:"コンボオルガン",
+          story:"The Doorsには、ベースを弾くメンバーがいなかった。そこでライブでは、Ray Manzarekが、右手でVoxの「コンチネンタル」というオルガンを弾きながら、左手で鍵盤式のベース「フェンダー・ローズ・ピアノ・ベース」を弾いて、ベースの役もこなした。スタジオの録音では、曲によって、ほかのベース奏者を呼んで弾いてもらった。",
+          items:[
+          ]},
+        {name:"名曲を生んだトライデント・スタジオのピアノ", who:"Paul McCartney（The Beatles）", search:"ベヒシュタイン",
+          story:"「Hey Jude」は、8トラックの録音機を使うために、ロンドンのトライデント・スタジオで録音された。そこにあった、100年以上前の手作りのベヒシュタインのグランドピアノは、そのあとElton Johnの「Your Song」や、David Bowieの「Life on Mars?」の録音にも使われた。いくつもの名曲を生んだピアノとして、ギネス世界記録にも記録されている。",
+          items:[
+          ]},
+        {name:"「Imagine」を生んだアップライトピアノ", who:"John Lennon", search:"",
+          story:"John Lennonが「Imagine」を作ったのは、自宅にあった、スタインウェイのアップライトピアノ（縦型のピアノ）だった。いまこのピアノを持っている施設の説明では、録音にもこのピアノが使われた。2000年、このピアノはオークションにかけられ、歌手のGeorge Michaelが145万ポンドで落札した。",
+          items:[
+            {asin:"458841013X", title:"スタインウェイ物語", img:"https://m.media-amazon.com/images/I/716oIf+oRpL._AC_UL320_.jpg", kind:"book"},
+          ]},
+      ]},
+      {inst:"ドラム", stories:[
+        {name:"テレビに映ったラディックのロゴ", who:"Ringo Starr（The Beatles）", search:"ラディック ドラム",
+          story:"1964年、The Beatlesがアメリカのテレビ番組「エド・サリヴァン・ショー」に出たとき、Ringo Starrのバスドラムには大きな「Ludwig（ラディック）」のロゴが付いていて、見ている人がみんな読めた。放送のあと、ラディックのドラムの注文は作るのが追いつかないほど増え、夜の勤務を増やして作り続けた。",
+          items:[
+            {asin:"B0C5HLN955", title:"Ludwig ドラムセット BREAKBEATS", img:"https://m.media-amazon.com/images/I/61CBqLZEgFL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"テレビ番組で爆発したバスドラム", who:"Keith Moon（The Who）", search:"ドラムセット",
+          story:"1967年、The Whoがアメリカのテレビ番組「スマザーズ・ブラザーズ・ショー」で「My Generation」を演奏したとき、Keith Moonは舞台係にお金を渡して、バスドラムに火薬を仕込ませていた。舞台係は火薬をいつもよりずっと多く詰めていて、演奏の最後に大爆発が起きた。そばにいたPete Townshendは髪を焦がし、耳を痛めたとも言われる。",
+          items:[
+          ]},
+      ]},
     ],
     desc:"ロックは、エレクトリック・ギター、ベース、ドラムを基本の編成とし、増幅された音の力で押し出す大衆音楽の総称だ。\n\n主役はギター。真空管アンプを歪ませたディストーションが基本の音色になる。和音には、パワー・コードと呼ばれる、根音と5度だけの和音をよく使う。歪んでも濁らない厚みが出るからだ。この5度の和音は3度を含まない。そのため長調とも短調とも決まらず、その曖昧さが攻撃性と結び付く。ベースは根音を刻んで低音を支える。\n\n拍子はほぼ4分の4だ。ドラムのバスドラムは1拍目と3拍目に、スネアは2拍目と4拍目に置かれる。これがいわゆるバックビートで、ロックのリズムの骨格をなす。2拍目と4拍目を強調するやり方は、ブルース、R&B、ジャズ、カントリーなど、複数の系統に由来するとされる。ベースとドラムの一体感は、いわゆるグルーヴを作る。\n\n歌詞は、反抗、恋愛、社会批判、自己の内面など幅広い。\n\n曲の構成は、ヴァース、コーラス、ブリッジという、歌ものの型が基本だ。間奏にはギター・ソロを置くことが多い。\n\n価値観の面では、パンクなど一部の流れは、技巧より態度を重んじた。だが、プログレなど、技巧を重視する流れも併存する。",
     roots_story:"ロックンロールは、1940年代後半から50年代初頭にかけて、米国で形成された。それが1960年代半ば以降に「ロック」として多様化していく。\n\n土台になったのは、リズム・アンド・ブルースだ。これを中核に、ブギウギ、ゴスペル、ジャンプ・ブルース、カントリーなど複数の要素が、南部・南西部に加えシカゴなど各地で混ざって生まれた。\n\n決定的な役割を果たしたのが、メンフィスのSun Recordsだ。経営者のSam Phillipsは、黒人音楽を白人の歌手に歌わせることを構想したと伝えられる。1954年7月、彼はElvis PresleyのThat's All Rightを録音した。Arthur Crudupの曲だ。これを最初のロックンロールの盤とみなすかどうかには、議論がある。Phillipsが1951年にMemphis Recording Serviceで録音し、Chessから発売されたRocket 88も、有力な候補とされる。Sun設立は1952年である。\n\n同じ時期、Chuck BerryはシカゴのChess Recordsと契約した。1955年5月21日にMaybelleneを録音し、7月に発売する。R&Bにカントリー風のギターを結びつけ、ロックンロールのギター語法を広めた。Bo Diddleyは同じ1955年にChessから先行して3月に出し、Little Richardは1955年後半、Jerry Lee Lewisは1956年末から登場した。そして1950年代後半、ロックンロールは米国の若者文化の中心となった。\n\n1960年代前半には、舞台が英国に移る。英国のバンドは、米国のロックンロールやブルースの影響を受けた。そのうちRolling StonesやAnimalsが、ブルース系の再評価を担った。1964年にBeatlesが米国に到着したことが、侵攻の端緒となった。\n\nThe Beatlesは、1965年12月のRubber Soul、Beach BoysのPet Sounds、Sgt. Pepperという影響関係のなかにいた。1966年のRevolverから1967年のSgt. Pepper's Lonely Hearts Club Bandにかけて、スタジオ主導の制作を押し広げる。ロックは、踊るための音楽から、聴くための芸術へ押し上げられた。\n\n並行して、Bob Dylanは1965年のニューポート・フォーク・フェスティバルで、電気楽器を使った。Pete Seegerは、主に音響の問題である歪みに不満を述べたとされる。観客の反応は、証言が割れている。Newportは、フォークの電化をめぐる論争を代表する出来事だった。歌詞の変化は、『Bringing It All Back Home』（1965年4月）などのアルバムで、先に起きていた。\n\n1969年のウッドストック・フェスティバルは、この音楽が世代的な運動と一体であることを示した頂点と評されることが多い。同年末のオルタモントの無料コンサートでは、観客が刺殺された。この事件も、その理想の終わりを表したと評されることが多い。\n\nその後、1960年代後半から、ハードロック、プログレッシヴ・ロックなどに分岐した。1970年代にはパンクやヘヴィメタルが、1980年代以降にはオルタナティヴが現れる。パンクは主流ロックの肥大化への反動だった。ヘヴィメタルは、ブルース・ロックやサイケデリック・ロックからの発展だった。オルタナティヴは、パンクの系譜を引く。",
@@ -27090,6 +27201,34 @@ node.on("click", (e, d) => {
     }
   }
 
+
+  // 【2026-11-29】名手と楽器（d.instruments）。楽器ごとに見出しを立て、その下に実話のカードを何枚でも並べる。
+  // 商品には「本人モデル」「同じ型の今のモデル」などの札を必ず付ける（本人の物でないのに本人の物と思わせない）。
+  // 商品が無い話は、Amazonの検索の入り口だけを置く。
+  (function () {
+    const sec = document.getElementById('sp-inst-sec'), body = document.getElementById('sp-inst-body');
+    if (!sec || !body) return;
+    const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && Array.isArray(g.stories) && g.stories.length) : [];
+    if (!groups.length) { sec.style.display = 'none'; body.innerHTML = ''; return; }
+    sec.style.display = '';
+    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本' };
+    const tag = 'genreroots-22';
+    body.innerHTML = groups.map(g => '<div class="sp-inst-group"><div class="sp-inst-gtitle">' + grEsc(g.inst || '') + '</div>'
+      + '<div class="sp-inst-kindh">名手の実話</div>'
+      + g.stories.map(x => {
+        const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
+          + '<img src="' + grEsc(b.img) + '" loading="lazy" alt="' + grEsc(b.title) + '">'
+          + (札[b.kind] ? '<span class="sp-inst-kind">' + 札[b.kind] + '</span>' : '')
+          + '<span class="cap">' + grEsc(b.title) + '</span></a>').join('');
+        const search = x.search ? '<a class="sp-inst-search sp-inst-item" target="_blank" rel="noopener" data-g="' + grEsc(d.id) + '" data-t="楽器の検索：' + grEsc(x.search) + '" href="https://www.amazon.co.jp/s?k=' + encodeURIComponent(x.search) + '&tag=' + tag + '">Amazonで<br>「' + grEsc(x.search) + '」を<br>さがす</a>' : '';
+        return '<div class="sp-inst-card"><div class="sp-inst-head">' + grEsc(x.name || '') + '</div>'
+          + '<div class="sp-inst-sub"><b>' + grEsc(x.who || '') + '</b></div>'
+          + '<p class="sp-inst-story">' + grEsc(x.story || '') + '</p>'
+          + ((items || search) ? '<div class="sp-inst-row">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '')
+          + '</div>';
+      }).join('') + '</div>').join('');
+  })();
+
   // セクションの見出し（「受けた」「与えた」「相互に」）で方向は
   // 既に分かるため、カード内では相手ジャンル名だけを表示し、自分
   // (Future Funk等)の名前・矢印は出さない（2026-07-23、指摘を受けて簡略化）。
@@ -29547,6 +29686,7 @@ document.querySelectorAll('.legend-item[data-cat]').forEach(item => {
     置く('sp-tracks-sec', '（' + document.querySelectorAll('#sp-tracks .yt-music-link').length + '曲）');
     置く('sp-desc-sec', '（' + 字数(document.getElementById('sp-desc')) + '字）');
     置く('sp-roots-story-sec', '（' + 字数(document.getElementById('sp-roots-story')) + '字）');
+    置く('sp-inst-sec', '（' + document.querySelectorAll('#sp-inst-body .sp-inst-card').length + '話）');
     ['sp-in', 'sp-out', 'sp-mutual'].forEach(id => {
       const b = document.getElementById(id);
       // カード1枚＝1ジャンル。何も無いときは「なし」の1行だけなので 0
