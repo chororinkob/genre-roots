@@ -415,7 +415,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sp-inst-g > summary { font-size: 13px; font-weight: 700; color: #9fb4ff; }
 .sp-inst-one > summary { font-size: 12.5px; }
 .sp-inst-top > summary:hover, .sp-inst-g > summary:hover, .sp-inst-one > summary:hover { background: rgba(255,255,255,0.04); }
-.sp-inst-in { padding: 0 10px 8px 14px; }
+.sp-inst-in { padding: 0 6px 8px 8px; }
+/* 商品が2つ以下の段は横に送らず、収まらなければ下の行へ回す（右端が切れて見えないように・2026-11-30） */
+.sp-inst-row.fit { flex-wrap: wrap; overflow-x: visible; }
 .sp-inst-n { font-size: 11px; font-weight: 400; color: #8a92b0; margin-left: 2px; }
 .sp-inst-hint { display: block; font-size: 10.5px; font-weight: 400; color: #8a92b0; margin-top: 2px; }
 .sp-inst-who { display: block; font-size: 13px; font-weight: 700; color: #e6e9f5; }
@@ -1685,7 +1687,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v160.9</span>
+  <span id="version-info">v161.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -27373,7 +27375,7 @@ node.on("click", (e, d) => {
         + (札[b.kind] ? '<span class="sp-inst-kind">' + 札[b.kind] + '</span>' : '')
         + '<span class="cap">' + grEsc(b.title) + '</span></a>').join('');
       const search = x.search ? '<a class="sp-inst-search sp-inst-item" target="_blank" rel="noopener" data-g="' + grEsc(d.id) + '" data-t="楽器の検索：' + grEsc(x.search) + '" href="https://www.amazon.co.jp/s?k=' + encodeURIComponent(x.search) + '&tag=' + tag + '">Amazonで<br>「' + grEsc(x.search) + '」を<br>さがす</a>' : '';
-      return (items || search) ? '<div class="sp-inst-row">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '';
+      return (items || search) ? '<div class="sp-inst-row' + ((x.items || []).length + (x.search ? 1 : 0) <= 2 ? ' fit' : '') + '">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '';
     };
     const 箱 = (cls, head, inner) => '<details class="' + cls + '"><summary>' + head + '</summary><div class="sp-inst-in">' + inner + '</div></details>';
     const 基礎 = groups.filter(g => (g.basics || []).length);
@@ -27384,7 +27386,7 @@ node.on("click", (e, d) => {
         基礎.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.basics.length + '）</span>',
           g.basics.map(x => 箱('sp-inst-one', '<span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
             '<p class="sp-inst-story">' + grEsc(x.text || '') + '</p>' + 商品(x))).join(''))).join('')) : '')
-      + (実話.length ? 箱('sp-inst-top sp-inst-stories', '名手が使った楽器<span class="sp-inst-n">（' + n実話 + '話）</span><span class="sp-inst-hint">名手の実話。作り話は載せていません</span>',
+      + (実話.length ? 箱('sp-inst-top sp-inst-stories', '名手が使った楽器<span class="sp-inst-n">（' + n実話 + '話）</span><span class="sp-inst-hint">名曲の裏で、楽器に何が起きていたのか</span>',
         実話.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.stories.length + '話）</span>',
           g.stories.map(x => 箱('sp-inst-one sp-inst-card', '<span class="sp-inst-who">' + grEsc(x.who || '') + '</span><span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
             '<p class="sp-inst-story">' + grEsc(x.story || '') + '</p>' + 商品(x))).join(''))).join('')) : '');
