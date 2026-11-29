@@ -426,6 +426,16 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sp-inst-story { font-size: 12.5px; line-height: 1.8; color: #d6d9e6; margin: 2px 0 8px; }
 .sp-inst-row { display: flex; gap: 10px; overflow-x: auto; align-items: flex-start; padding-bottom: 4px; scrollbar-width: thin; }
 .sp-inst-row .sp-book-card img { height: 96px; object-fit: contain; background: #fff; }
+.sp-inst-guide { border-color: rgba(255,210,122,0.35); background: rgba(255,210,122,0.06); }
+.sp-g-h { font-size: 12px; font-weight: 700; color: #9fb4ff; margin: 12px 0 6px; }
+.sp-g-card { margin: 0 0 7px; padding: 7px 9px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.07); }
+.sp-g-name { font-size: 12.5px; font-weight: 700; color: #ffd27a; margin-bottom: 3px; }
+.sp-g-kv { display: flex; flex-wrap: wrap; column-gap: 8px; margin-bottom: 2px; font-size: 11.5px; line-height: 1.6; color: #d6d9e6; }
+.sp-g-k { flex: 0 0 7.3em; color: #8a92b0; white-space: nowrap; font-size: 11px; }
+.sp-g-v { flex: 1 1 11.5em; min-width: 0; }   /* 幅が足りないとき（パソコンの細い説明欄）は、項目名の下に回る */
+.sp-g-list { margin: 0; padding-left: 1.4em; font-size: 12px; line-height: 1.75; color: #d6d9e6; }
+.sp-g-list li { margin-bottom: 3px; }
+.sp-g-list b { color: #ffd27a; font-weight: 700; }
 .sp-inst-kind { font-size: 9.5px; color: #ffb54d; line-height: 1.2; }
 .sp-inst-search { flex: 0 0 auto; width: 84px; height: 96px; border-radius: 6px; border: 1px dashed rgba(255,153,0,0.55); color: #ffb54d;
   font-size: 10.5px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; text-decoration: none; box-sizing: border-box; }
@@ -1687,7 +1697,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v161.0</span>
+  <span id="version-info">v161.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3409,7 +3419,8 @@ const NODES = [
       {asin:"4865980873", title:"名曲200でわかるロックの歴史と精神", img:"https://m.media-amazon.com/images/I/81JvRJENzrL._AC_UY218_.jpg", pin:true}
     ],
     instruments:[
-      {inst:"ギター", basics:[
+      {inst:"ギター", guide:{"title": "ギターの選び方", "intro": "形の違いは、おもに「音」「重さ・持ちやすさ」「値段」の違い。どれが正解ということはなく、好きな音に近い型を選ぶのがいちばんの近道です。", "rows": [["ストラトキャスター型", [["音", "明るく、歯切れがよい。切り替えで音の色をいろいろ変えられる"], ["持ちやすさ", "胴が体に合うよう削られていて、抱えやすい"], ["向いている音楽", "ロック・ブルース・ファンク・ポップスまで幅広い"], ["手ごろなモデル", "Squier Sonic Stratocaster 約2.6万円"]]], ["テレキャスター型", [["音", "硬く、はっきりして、よく通る"], ["持ちやすさ", "作りが単純で丈夫"], ["向いている音楽", "カントリー、ロックのリズムを刻む役"], ["手ごろなモデル", "Squier Sonic Telecaster 約2.9万円"]]], ["レスポール型", [["音", "太く、甘く、音が長く伸びる"], ["持ちやすさ", "胴が厚く重い"], ["向いている音楽", "ハードロックをはじめ、ブルースやジャズなど"], ["手ごろなモデル", "Epiphone Les Paul Standard 60s 約8.6万円"]]], ["SG型", [["音", "太いが、レスポールより少し荒く、鋭い"], ["持ちやすさ", "胴が薄くて軽い"], ["向いている音楽", "ハードロックなど"], ["手ごろなモデル", "Epiphone SG Standard 約6.9万円"]]], ["セミアコ", [["音", "温かく、ふくよか"], ["持ちやすさ", "胴が大きめ"], ["向いている音楽", "ブルース・ジャズ・ロック"], ["手ごろなモデル", "Epiphone ES-335 約7.3万円"]]], ["リッケンバッカー", [["音", "きらきらと鈴が鳴るような音（とくに12弦）"], ["向いている音楽", "1960年代のロック"], ["手ごろなモデル", "安い入門用のモデルが無く、値段は高め"]]]], "like": [["Jimi Hendrix、Eric Clapton、Ritchie Blackmore", "ストラトキャスター型"], ["Keith Richards（The Rolling Stones）", "テレキャスター型"], ["Jimmy Page（Led Zeppelin）、Slash（Guns N' Roses）", "レスポール型"], ["Angus Young（AC/DC）、Tony Iommi（Black Sabbath）", "SG型"], ["B.B. King", "セミアコ"], ["George Harrison（The Beatles）、Roger McGuinn（The Byrds）のきらきらした12弦の音", "リッケンバッカー"]], "steps": ["好きなギタリストを1人決めて、その人と同じ型を見る（上の「この人の音が好きなら」）。", "音で決める：明るく歯切れのよい音ならシングルコイルの型（ストラトキャスター・テレキャスター）、太く力強い音ならハムバッカーの型（レスポール・SG）。", "体で決める：重いギターは、長く弾くと肩が疲れやすい。迷ったら軽めの型を。お店で持てるなら、実際に抱えてみる。", "予算で決める：フェンダーには「Squier」、ギブソンには「Epiphone」という、同じ形を手ごろな値段で作るブランドがある。"], "kit": ["アンプ（エレキギターは、これが無いと大きな音が出ない。家なら小さな練習用で足りる）", "ケーブル（ギターとアンプをつなぐ線。「シールド」とも呼ぶ）", "チューナー（弦の音の高さを合わせる小さな機械）", "ピック・ストラップ（肩にかけるひも）・替えの弦"], "note": "（値段は2026年11月のAmazonでの目安）"},
+        basics:[
         {name:"ストラトキャスター型", search:"ストラトキャスター",
           text:"フェンダーが1954年に出したエレキギター。体に当たる部分が削られた、持ちやすい形をしている。音を拾う部品（ピックアップ）が3つ付いていて、切り替えで音の色を変えられる。音は明るく、きらきらして歯切れがよい。弦の音程を揺らすレバー（アーム）が付いている。ロック・ブルース・ファンク・ポップスまで幅広く使われる。代表的な使い手は、Jimi Hendrix、Eric Clapton、Ritchie Blackmore。",
           items:[
@@ -3469,7 +3480,8 @@ const NODES = [
           items:[
           ]},
       ]},
-      {inst:"ベース", basics:[
+      {inst:"ベース", guide:{"title": "ベースの選び方", "intro": "ベースの種類の違いは、おもに「音の太さ・輪郭」と「棹（ネック）の太さ・長さ」の違い。好きなベーシストの音と、自分の手に合うかで選びます。", "rows": [["プレシジョン・ベース", [["音", "太く、力強く、どっしり"], ["弾きやすさ", "作りがシンプル"], ["向いている音楽", "ロック・ソウル・パンクなど幅広い"], ["手ごろなモデル", "Squier Sonic Precision Bass 約2.9万円"]]], ["ジャズ・ベース", [["音", "輪郭がはっきりして、高い音がよく出る"], ["弾きやすさ", "棹が細めで弾きやすい"], ["向いている音楽", "ロック・ファンクなど。スラップにも使われる"], ["手ごろなモデル", "Squier Affinity Jazz Bass 約3.9万円"]]], ["バイオリン・ベース", [["音", "丸く、やわらかい"], ["弾きやすさ", "軽くて、棹が短い"], ["向いている音楽", "The Beatlesのころのロック"], ["手ごろなモデル", "Hofner Ignition Pro 約12万円"]]], ["リッケンバッカーのベース", [["音", "硬く、金属的にきらめく。ピックで弾くとよく目立つ"], ["向いている音楽", "プログレッシブ・ロック・ハードロック"], ["手ごろなモデル", "安い入門用のモデルが無く、値段は高め"]]]], "like": [["Paul McCartney（The Beatles）", "バイオリン・ベース"], ["Paul Simonon（The Clash）", "プレシジョン・ベース"], ["Chris Squire（Yes）、Lemmy（Motörhead）", "リッケンバッカーのベース"]], "steps": ["好きなベーシストを1人決めて、その人と同じ種類を見る。", "音で決める：太くどっしり支えたいならプレシジョン・ベース、輪郭のはっきりした音ならジャズ・ベース。", "弾き方で決める：指で弾くか、ピックで弾くか、スラップか。スラップならジャズ・ベースもよく使われる。", "手と体で決める：手が小さい人や軽いベースがいい人は、棹の細いもの・短いものを。"], "kit": ["ベース用のアンプ（低い音を出すためのもの。ギター用とは別）", "ケーブル（シールド）", "チューナー", "ストラップ"], "note": "（値段は2026年11月のAmazonでの目安）"},
+        basics:[
         {name:"プレシジョン・ベース", search:"プレシジョンベース",
           text:"フェンダーが1951年に出した、世界で初めて大量に作られたエレキベース。それまでの大きなコントラバスに代わって、ギターのように抱えて弾けるようにした。音は太く、力強く、どっしりしている。ロック、ソウル、パンクなど幅広く使われる。",
           items:[
@@ -3505,7 +3517,8 @@ const NODES = [
             {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
-      {inst:"キーボード・シンセサイザー", basics:[
+      {inst:"キーボード・シンセサイザー", guide:{"title": "キーボード・シンセサイザーの選び方", "intro": "鍵盤の楽器は、まず「どの音を弾きたいか」（ピアノ・オルガン・シンセサイザー）で種類が決まります。そのうえで、鍵盤の数と重さ、置き場所で選びます。", "rows": [["電子ピアノ", [["音", "ピアノの音を電気で鳴らす"], ["ここがいい", "ヘッドホンで、夜でも練習できる。調律がいらない"], ["向いている人", "ピアノを練習したい人"], ["手ごろなモデル", "YAMAHA P-145 約5.3万円"]]], ["ハモンド・オルガン", [["音", "レスリー・スピーカーと組み合わせると、うねるように揺れる"], ["向いている音楽", "ゴスペル・ジャズ・ブルース・ロック"], ["今のモデル", "HAMMOND XK-4 約23万円"]]], ["シンセサイザー", [["音", "音を一から作れる。つまみで音色を自由に変えられる"], ["向いている音楽", "プログレッシブ・ロック・テクノ・ポップス"], ["手ごろなモデル", "KORG minilogue xd 約7.9万円"]]]], "like": [["Jon Lord（Deep Purple）", "ハモンド・オルガン"], ["Ray Manzarek（The Doors）", "コンボ・オルガン"], ["John Lennon「Imagine」・Paul McCartney「Hey Jude」", "ピアノ"]], "steps": ["弾きたい音で決める：ピアノなら電子ピアノ、うねるオルガンの音ならオルガン、いろいろな音を作りたいならシンセサイザー。", "鍵盤の数で決める：88鍵はピアノと同じ数。持ち運びや置き場所を優先するなら、鍵盤の少ないもの（61鍵など）。", "鍵盤の重さで決める：ピアノを練習するなら、ピアノのように重みのある鍵盤のもの。", "家で弾くなら、ヘッドホンをつなげるかを確かめる。"], "kit": ["ヘッドホン（家で音を出さずに練習できる）", "スタンド（台）と椅子", "ペダル（ピアノの音を伸ばすもの）"], "note": "（値段は2026年11月のAmazonでの目安）"},
+        basics:[
         {name:"ピアノ（グランドピアノとアップライトピアノ）", search:"",
           text:"鍵盤を押すと、中のハンマーが弦を叩いて音が出る。グランドピアノは弦を横に張った大きなピアノで、音が豊かで、コンサートや録音で使われる。アップライトピアノは弦を縦に張って小さくしたもので、家庭や練習で使われる。",
           items:[
@@ -3549,7 +3562,8 @@ const NODES = [
             {asin:"458841013X", title:"スタインウェイ物語", img:"https://m.media-amazon.com/images/I/716oIf+oRpL._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
-      {inst:"ドラム", basics:[
+      {inst:"ドラム", guide:{"title": "ドラムの選び方", "intro": "ドラムは、まず「どこで叩くか」で決まります。家で練習するなら電子ドラム、スタジオやライブなら本物のドラム（生ドラム）です。", "rows": [["電子ドラム", [["音", "パッドを叩くと、機械から音が出る"], ["ここがいい", "ヘッドホンで練習できる。場所をとらない"], ["気をつけたい点", "叩く振動や足で踏む音は、床に響く"], ["手ごろなモデル", "YAMAHA DTX402KS 約5.7万円"]]], ["生ドラム", [["音", "本物の迫力"], ["ここがいい", "ライブやスタジオで叩くのと同じ感覚"], ["気をつけたい点", "音がとても大きく、置き場所と防音が必要"]]]], "like": [["Ringo Starr（The Beatles）", "ラディックのドラム"], ["Keith Moon（The Who）", "バスドラムを2つ使うセット（ツーバス）"]], "steps": ["叩く場所で決める：家なら電子ドラム、スタジオやライブなら生ドラム。", "まずは、スティックと練習用のパッド（叩くゴムの板）から始めることもできる。", "速く重いリズムを叩きたくなったら、ツインペダル（バスドラムを両足で踏むペダル）を足す。"], "kit": ["スティック", "練習用のパッド", "ヘッドホン（電子ドラムのとき）", "椅子"], "note": "（値段は2026年11月のAmazonでの目安）"},
+        basics:[
         {name:"ドラムセットの基本", search:"ドラムセット",
           text:"ロックのドラムセットは、足で踏んで鳴らす低い音の「バスドラム」、パンと鋭く鳴る「スネアドラム」、2枚のシンバルを足で開け閉めする「ハイハット」、音の高さの違う「タム」、大きく鳴らす「クラッシュシンバル」、リズムを刻む「ライドシンバル」でできている。ロックの基本のリズムは、バスドラムとスネアドラムを交互に鳴らし、ハイハットで細かく刻むもの。",
           items:[
@@ -3574,7 +3588,8 @@ const NODES = [
           items:[
           ]},
       ]},
-      {inst:"その他（アンプ・スピーカー・エフェクター）", basics:[
+      {inst:"その他（アンプ・スピーカー・エフェクター）", guide:{"title": "アンプ・エフェクターの選び方", "intro": "エレキギターは、アンプが無いと大きな音が出ません。まずアンプ。そのあと、好きな音に近づけるためにエフェクター（音を変える機械）を1つずつ足していきます。", "rows": [["練習用の小さなアンプ", [["ここがいい", "家で弾くのにちょうどいい大きさ"], ["手ごろなモデル", "BOSS KATANA-MINI 約1.3万円、Marshall MG10 約1.1万円"]]], ["オーバードライブ", [["音", "自然でやわらかい歪み"], ["手ごろなモデル", "BOSS SD-1 約1万円"]]], ["ディストーション", [["音", "強く、硬く、ザクザクした歪み"], ["向いている音楽", "ハードロック・ヘヴィメタル"], ["手ごろなモデル", "BOSS DS-1 約1万円"]]], ["ファズ", [["音", "ジリジリした、毛羽立ったような歪み"], ["向いている音楽", "1960年代のロックの音"], ["手ごろなモデル", "Electro-Harmonix Little Big Muff Pi 約1.2万円"]]], ["ディレイ", [["音", "こだまのように繰り返し、広がりが出る"], ["手ごろなモデル", "BOSS DD-8 約2.2万円"]]]], "like": [["Keith Richards「Satisfaction」のジリジリした音", "ファズ"], ["Dave Davies「You Really Got Me」のざらざらした音", "歪み（オーバードライブ・ディストーション）"], ["The Edge（U2）の広がる音", "ディレイ"], ["Jon Lord（Deep Purple）・ロックの大音量", "マーシャルのアンプ"]], "steps": ["まずアンプを1台。家なら小さな練習用で足りる。", "歪みを1つ選ぶ：自然な歪みならオーバードライブ、強く硬い歪みならディストーション、1960年代のジリジリした音ならファズ。", "慣れてきたら、ディレイなどで音に広がりを足す。", "練習用のアンプには、歪みなどの音が最初から入っているものもある。買う前に確かめると、エフェクターを買わずに済むこともある。"], "kit": ["ケーブル（エフェクターとアンプ・ギターをつなぐ線）", "電源のアダプター（エフェクターを動かす電気）"], "note": "（値段は2026年11月のAmazonでの目安）"},
+        basics:[
         {name:"アンプ", search:"ギターアンプ",
           text:"エレキギターの小さな電気の信号を、スピーカーで大きな音にする機械。アンプの音量を上げると音が歪み、これがロックのギターの音のもとになった。イギリスのマーシャル社のアンプは、ロックの大音量のギターの音の代名詞になった。",
           items:[
@@ -27378,12 +27393,21 @@ node.on("click", (e, d) => {
       return (items || search) ? '<div class="sp-inst-row' + ((x.items || []).length + (x.search ? 1 : 0) <= 2 ? ' fit' : '') + '">' + items + search + '</div><div class="sp-inst-note">Amazonの紹介リンクです</div>' : '';
     };
     const 箱 = (cls, head, inner) => '<details class="' + cls + '"><summary>' + head + '</summary><div class="sp-inst-in">' + inner + '</div></details>';
+    // 【2026-11-30】楽器ごとの「選び方」（価格.comの選び方のように、比べて決められる形）。基礎知識の楽器の見出しのいちばん上に置く
+    const 選び方 = (g) => '<p class="sp-inst-story">' + grEsc(g.intro || '') + '</p>'
+      + ((g.rows || []).length ? '<div class="sp-g-h">種類を比べる</div>' + g.rows.map(r => '<div class="sp-g-card"><div class="sp-g-name">' + grEsc(r[0]) + '</div>'
+          + (r[1] || []).map(kv => '<div class="sp-g-kv"><span class="sp-g-k">' + grEsc(kv[0]) + '</span><span class="sp-g-v">' + grEsc(kv[1]) + '</span></div>').join('') + '</div>').join('') : '')
+      + ((g.like || []).length ? '<div class="sp-g-h">この人の音が好きなら</div><ul class="sp-g-list">' + g.like.map(l => '<li>' + grEsc(l[0]) + ' → <b>' + grEsc(l[1]) + '</b></li>').join('') + '</ul>' : '')
+      + ((g.steps || []).length ? '<div class="sp-g-h">決める順番</div><ol class="sp-g-list">' + g.steps.map(t => '<li>' + grEsc(t) + '</li>').join('') + '</ol>' : '')
+      + ((g.kit || []).length ? '<div class="sp-g-h">いっしょにそろえる物</div><ul class="sp-g-list">' + g.kit.map(t => '<li>' + grEsc(t) + '</li>').join('') + '</ul>' : '')
+      + (g.note ? '<div class="sp-inst-note">' + grEsc(g.note) + '</div>' : '');
     const 基礎 = groups.filter(g => (g.basics || []).length);
     const 実話 = groups.filter(g => (g.stories || []).length);
     const n基礎 = 基礎.reduce((t, g) => t + g.basics.length, 0), n実話 = 実話.reduce((t, g) => t + g.stories.length, 0);
     body.innerHTML =
       (基礎.length ? 箱('sp-inst-top sp-inst-basics', '楽器の基礎知識<span class="sp-inst-n">（' + n基礎 + '項目）</span><span class="sp-inst-hint">楽器の種類と、それぞれの音の特徴</span>',
         基礎.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.basics.length + '）</span>',
+          (g.guide ? 箱('sp-inst-one sp-inst-guide', '<span class="sp-inst-head">' + grEsc(g.guide.title || '選び方') + '</span>', 選び方(g.guide)) : '') +
           g.basics.map(x => 箱('sp-inst-one', '<span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
             '<p class="sp-inst-story">' + grEsc(x.text || '') + '</p>' + 商品(x))).join(''))).join('')) : '')
       + (実話.length ? 箱('sp-inst-top sp-inst-stories', '名手が使った楽器<span class="sp-inst-n">（' + n実話 + '話）</span><span class="sp-inst-hint">名曲の裏で、楽器に何が起きていたのか</span>',
@@ -29849,7 +29873,7 @@ document.querySelectorAll('.legend-item[data-cat]').forEach(item => {
     置く('sp-tracks-sec', '（' + document.querySelectorAll('#sp-tracks .yt-music-link').length + '曲）');
     置く('sp-desc-sec', '（' + 字数(document.getElementById('sp-desc')) + '字）');
     置く('sp-roots-story-sec', '（' + 字数(document.getElementById('sp-roots-story')) + '字）');
-    置く('sp-inst-sec', (() => { const nb = document.querySelectorAll('#sp-inst-body .sp-inst-basics .sp-inst-one').length, ns = document.querySelectorAll('#sp-inst-body .sp-inst-card').length; return '（' + [nb ? '基礎' + nb : '', ns ? '実話' + ns : ''].filter(Boolean).join('・') + '）'; })());
+    置く('sp-inst-sec', (() => { const nb = document.querySelectorAll('#sp-inst-body .sp-inst-basics .sp-inst-one:not(.sp-inst-guide)').length, ns = document.querySelectorAll('#sp-inst-body .sp-inst-card').length; return '（' + [nb ? '基礎' + nb : '', ns ? '実話' + ns : ''].filter(Boolean).join('・') + '）'; })());
     ['sp-in', 'sp-out', 'sp-mutual'].forEach(id => {
       const b = document.getElementById(id);
       // カード1枚＝1ジャンル。何も無いときは「なし」の1行だけなので 0
