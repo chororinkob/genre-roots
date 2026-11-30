@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v162.6</span>
+  <span id="version-info">v162.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3524,6 +3524,8 @@ const NODES = [
           text:"リッケンバッカー社のベース「4001」など。",
           facts:[["代表的な使い手", "Chris Squire（Yes）、Lemmy（Motörhead）"], ["音", "硬く、金属的にきらめく。ピックで弾くとよく目立つ"], ["音の出し方", "ピックアップが2つ"], ["使われる音楽", "プログレッシブ・ロック・ハードロック"], ["回路", "パッシブ"], ["胴の作り", "ソリッド。棹の木が胴の端まで1本で通っている"], ["弦の長さ", "ロングよりわずかに短い（約84cm）"], ["主なメーカー", "リッケンバッカー（アメリカ）"], ["値段の目安", "安い入門用のモデルが無く、値段は高め"]],
           items:[
+            {asin:"B01MQV5M81", title:"ベース・マガジン・アーカイブ「リッケンバッカー」「ヘフナー」", img:"https://m.media-amazon.com/images/I/81kghVUyToL._AC_UL320_.jpg", kind:"book"},
+            {asin:"1495095215", title:"The Rickenbacker Electric Bass（英語の本）", img:"https://m.media-amazon.com/images/I/71Hf0duqZJL._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
         {name:"左利きでも「まぬけに見えない」ベース", who:"Paul McCartney（The Beatles）", search:"バイオリンベース",
@@ -3563,11 +3565,13 @@ const NODES = [
           text:"コンサートホールや録音スタジオで使われる、大きなピアノ。",
           facts:[["代表的な使い手", "Paul McCartney（「Hey Jude」）、Elton John（「Your Song」）"], ["音", "響きが豊かで大きい。表現の幅がいちばん広い"], ["音の出し方", "ハンマーが下から弦を叩く"], ["使われる音楽", "クラシック・ジャズ、ロックの録音"], ["大きさ", "奥行きおよそ1.5m〜2.7m。重さは数百kg"], ["鍵盤", "88鍵。速い連打がしやすい"], ["主なメーカー", "スタインウェイ（アメリカ・ドイツ）、ベーゼンドルファー（オーストリア）、ベヒシュタイン（ドイツ）、ヤマハ・カワイ（日本）"], ["値段の目安", "新品でおよそ150万円から。一流メーカーの大きなモデルは1000万円を超える"]],
           items:[
+            {asin:"4636910664", title:"ピアノ図鑑　歴史、構造、世界の銘器", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
           ]},
         {sec:"代表的な種類", name:"アップライトピアノ", search:"アップライトピアノ",
           text:"弦を縦に張って小さくした、家庭や学校のピアノ。",
           facts:[["代表的な使い手", "John Lennon（「Imagine」を、このピアノで作った）"], ["音", "グランドピアノより響きは控えめ"], ["音の出し方", "ハンマーが横から弦を叩く"], ["使われる音楽", "クラシックから、歌の伴奏や曲作りまで"], ["大きさ", "高さ110〜130cmほど、横幅150cmほど。重さは200kgを超えるものが多い"], ["鍵盤", "88鍵。連打はグランドピアノよりしにくい"], ["主なメーカー", "ヤマハ・カワイ（日本）、スタインウェイ、ベヒシュタインなど"], ["値段の目安", "新品でおよそ50万円から150万円ほど"]],
           items:[
+            {asin:"4636910664", title:"ピアノ図鑑　歴史、構造、世界の銘器", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
           ]},
         {sec:"代表的な種類", name:"家庭用の電子ピアノ", search:"電子ピアノ",
           text:"家に置くための電子ピアノ。家具のような据え置き型と、薄くて持ち運べる型がある。",
@@ -3585,6 +3589,7 @@ const NODES = [
           text:"弦の代わりに金属を叩く、電気のピアノ。「ローズ」と「ウーリッツァー」という2つの機種が有名。",
           facts:[["代表的な使い手", "Ray Charles（ウーリッツァー）、Ray Manzarek（The Doors・ローズの鍵盤ベース）"], ["音", "ローズは、ベルのように丸く甘い音。ウーリッツァーは、少しざらついた明るい音"], ["音の出し方", "金属の棒（ローズ）や薄い板（ウーリッツァー）をハンマーで叩き、電気で拾う"], ["使われる音楽", "ロック・ソウル・ジャズ"], ["大きさ", "ピアノより小さく、バンドで持ち運んで使われた"], ["鍵盤", "ローズは73鍵と88鍵、ウーリッツァーは64鍵が代表的"], ["主なメーカー", "ローズ、ウーリッツァー（どちらもアメリカ）"], ["値段の目安", "本物は昔の楽器で、中古が中心。今は多くのステージピアノに、この音が入っている"]],
           items:[
+            {asin:"B083XTGK65", title:"KORG SV-2（ステージ・ビンテージ・ピアノ）", img:"https://m.media-amazon.com/images/I/71HW5ZjqxqL._AC_UL320_.jpg", kind:"repro"},
           ]},
         {sec:"代表的な種類", name:"ハモンド・オルガン", search:"ハモンド オルガン",
           text:"アメリカのハモンド社が1935年に出した電気オルガン。",
@@ -3596,6 +3601,7 @@ const NODES = [
           text:"1960年代に広まった、持ち運べる小さな電気オルガン。Voxの「コンチネンタル」や、ファルフィッサのオルガンが有名。",
           facts:[["代表的な使い手", "Ray Manzarek（The Doors）"], ["音", "細く、明るく、少し安っぽい味がある"], ["音の出し方", "電子回路"], ["使われる音楽", "1960年代のロック・ガレージロック"], ["大きさ", "持ち運べる小ささ"], ["鍵盤", "軽い鍵盤。1段のものが基本"], ["主なメーカー", "Vox（イギリス）、ファルフィッサ（イタリア）"], ["値段の目安", "本物は1960年代の楽器で、中古が中心"]],
           items:[
+            {asin:"B0DS91DJQP", title:"Nord Organ 3", img:"https://m.media-amazon.com/images/I/61Pup+uHiLL._AC_UL320_.jpg", kind:"repro"},
           ]},
         {sec:"代表的な種類", name:"モーグ・シンセサイザー", search:"シンセサイザー",
           text:"1960年代に、アメリカのロバート・モーグが作った。1970年の持ち運べる「ミニモーグ」で広まった。",
@@ -27490,7 +27496,7 @@ node.on("click", (e, d) => {
     const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && ((g.stories || []).length || (g.basics || []).length)) : [];
     if (!groups.length) { sec.style.display = 'none'; body.innerHTML = ''; return; }
     sec.style.display = '';
-    const 札 = { own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル', practice: '練習用の電子楽器', mtype: '同じ種類の機械' };
+    const 札 = { repro: '音を再現した今の楽器', own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル', practice: '練習用の電子楽器', mtype: '同じ種類の機械' };
     const tag = 'genreroots-22';
     const 商品 = (x) => {
       const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
