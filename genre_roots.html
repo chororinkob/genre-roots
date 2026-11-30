@@ -447,7 +447,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   font-size: 10.5px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6px; text-decoration: none; box-sizing: border-box; }
 .sp-inst-search:hover { background: rgba(255,153,0,0.08); }
 .sp-inst-note { font-size: 10px; color: #6f7690; margin-top: 2px; }
-.sp-inst-note + .sp-g-card { margin-top: 8px; }   /* 写真の段のすぐ下に札が続くとき（2026-11-30 写真を説明のすぐ下へ） */
+.sp-inst-note + .sp-g-card, .sp-inst-note + .sp-inst-after { margin-top: 8px; }   /* 写真の段のすぐ下に札が続くとき（2026-11-30 写真を説明のすぐ下へ） */
 .sp-books-title {
   font-size: 11.5px; color: #8a92b0; margin: 10px 0 6px;
 }
@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v162.7</span>
+  <span id="version-info">v162.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3475,24 +3475,35 @@ const NODES = [
           items:[
             {asin:"B0FDB24SH1", title:"Brian May Guitars「Brian May Special」", img:"https://m.media-amazon.com/images/I/51aSCR1LxAL._AC_UL320_.jpg", kind:"own"},
             {asin:"B0F7F35T52", title:"Brian May's Red Special（レッド・スペシャルの本・英語）", img:"https://m.media-amazon.com/images/I/71akrzdDfgL._AC_UL320_.jpg", kind:"book"},
+            {asin:"4401648293", title:"MUSIC LIFE 特集 ブライアン・メイ／QUEEN", img:"https://m.media-amazon.com/images/I/71bYiFaqy5L._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"逆さに弾いたストラトキャスター", who:"Jimi Hendrix", search:"ストラトキャスター",
           story:"左利きのJimi Hendrixは、右利き用のストラトキャスターを上下逆さにして、弦を張り替えて弾いた。1967年6月のモンタレー・ポップ・フェスティバルでは、演奏の最後にストラトキャスターに火をつけて壊した。その場面の写真と映像は、いまも残っている。",
           items:[
             {asin:"B0D2LPGRMC", title:"Fender Player II Stratocaster", img:"https://m.media-amazon.com/images/I/51uX1ohTyoL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0D6GNS4TL", title:"Fender Jimi Hendrix Stratocaster", img:"https://m.media-amazon.com/images/I/81Aq2h6j1BL._AC_UL320_.jpg", kind:"own"},
+            {asin:"4845636026", title:"Guitar magazine Archives Vol.1 ジミ・ヘンドリックス", img:"https://m.media-amazon.com/images/I/91p57IbNeIL._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"4309979580", title:"ジミ・ヘンドリックス伝説（文藝別冊）", img:"https://m.media-amazon.com/images/I/91vBGVpY6GL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"6本から1本を組んだ「ブラッキー」", who:"Eric Clapton", search:"ストラトキャスター",
           story:"1970年、「Layla」を録音した直後に、Eric Claptonはアメリカ・ナッシュビルの楽器店で、1950年代の中古のストラトキャスターを6本まとめて買った。3本はGeorge Harrison、Pete Townshend、Steve Winwoodに贈り、残りの3本の良い部品を組み合わせて1本にした。これが黒いギター「ブラッキー」で、その後のほとんどの録音とライブで使われた。2004年、ブラッキーはオークションで959,500ドルで落札され、そのお金は、Claptonがつくった依存症の治療施設「クロスロード・センター」に寄付された。",
           items:[
             {asin:"B0002KZV6G", title:"Fender Eric Clapton Stratocaster Blackie", img:"https://m.media-amazon.com/images/I/41ncua0GAGL._AC_UL320_.jpg", kind:"own"},
+            {asin:"4401646657", title:"エリック・クラプトン自叙伝", img:"https://m.media-amazon.com/images/I/61L-FzeBTKL._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"4845636441", title:"Guitar magazine Archives Vol.2 エリック・クラプトン", img:"https://m.media-amazon.com/images/I/91aEXP2bLgS._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"天井で折れたリッケンバッカー", who:"Pete Townshend（The Who）", search:"リッケンバッカー ギター",
           story:"Pete Townshendのギター壊しは、偶然から始まった。1964年、ロンドン近くのハローにある天井の低い会場で、ギターの先を天井にぶつけて折ってしまった。みんな驚くと思ったのに、客は何も反応せず、笑う人までいた。腹を立てた彼は、折れたギターを叩きつけて粉々にし、予備のギターで演奏を続けた。このとき壊れたのは、1964年のリッケンバッカーだった。",
           items:[
+            {asin:"486647243X", title:"リッケンバッカー大名鑑", img:"https://m.media-amazon.com/images/I/81ZoszAOF-L._AC_UL320_.jpg", kind:"book"},
+            {asin:"4309980015", title:"ザ・フー（文藝別冊）", img:"https://m.media-amazon.com/images/I/81BrugSX4LL._AC_UL320_.jpg", kind:"bbook"},
           ]},
         {name:"2本の棹を持つダブルネック", who:"Jimmy Page（Led Zeppelin）", search:"ダブルネック ギター",
           story:"「Stairway to Heaven」は、12弦ギターと6弦ギターの音を使い分ける曲。Jimmy Pageは、ライブで途中で持ち替えずに弾けるように、12弦と6弦の2本の棹が1つの胴に付いた、ギブソンの「EDS-1275」を使った。スタジオの録音では、12弦と6弦の別々のギターを使っていて、このダブルネックは使っていない。",
           items:[
+            {asin:"B0BZP1KCSG", title:"TARIO ダブルネック（12弦と6弦）", img:"https://m.media-amazon.com/images/I/91bb9AGs1YL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4845638401", title:"Guitar magazine Archives Vol.5 ジミー・ペイジ", img:"https://m.media-amazon.com/images/I/91YjEhkxH8L._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"B086V35F6L", title:"ジミー・ペイジの真実", img:"https://m.media-amazon.com/images/I/91g6elbnfmL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年11月時点の目安）",
@@ -3532,11 +3543,13 @@ const NODES = [
           story:"1961年、Paul McCartneyは、ドイツ・ハンブルクの楽器店で、ヘフナーのバイオリンの形をしたベースを、左利き用で注文した。本人いわく、左右対称の形なので、左利きの自分が持っても「まぬけに見えなかった」から。値段は約30ポンドで、当時のフェンダー（約100ポンド）よりずっと安かった。このベースは「ビートル・ベース」とも呼ばれるようになった。",
           items:[
             {asin:"B08R7W65GD", title:"Hofner Ignition Pro バイオリン・ベース（左利き用）", img:"https://m.media-amazon.com/images/I/71gGvHGrkDL._AC_UL320_.jpg", kind:"same"},
+            {asin:"4620328596", title:"ポール・マッカートニー伝", img:"https://m.media-amazon.com/images/I/81WLna+6wBL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"『London Calling』のジャケットで壊れたベース", who:"Paul Simonon（The Clash）", search:"プレシジョンベース",
           story:"The Clashのアルバム『London Calling』のジャケットは、1979年9月、ニューヨークのパラディアムでのライブで、Paul Simononがベースを床に叩きつけた瞬間の写真（撮影はPennie Smith）。壊れたのはフェンダーのプレシジョン・ベースで、いまはロンドン博物館で展示されている。",
           items:[
             {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
+            {asin:"4401657314", title:"ザ・クラッシュと日本", img:"https://m.media-amazon.com/images/I/816t-nEWYUL._AC_UL320_.jpg", kind:"bbook"},
           ]},
       ]},
       {inst:"キーボード・シンセサイザー", hint:"弦を叩くか、電気で鳴らすか、音を作るか", lead:"鍵盤の楽器は、見た目は似ていても、音の出る仕組みがまるで違う。本物の弦を叩くピアノ、電気で鳴らすピアノ、音を伸ばし続けるオルガン、音を一から作るシンセサイザー。", note:"（値段は2026年11月時点の目安）",
@@ -3614,19 +3627,26 @@ const NODES = [
           story:"Jon Lordは、ハモンド・オルガンを、ギター用のマーシャルのアンプにつないで鳴らした。ギタリストのRitchie Blackmoreの、大きく鋭いギターの音に負けないためだった。こうするとオルガンの音もギターのように割れて太くなる。「Smoke on the Water」でも、ハモンドのオルガンをマーシャルのアンプで歪ませた音が聴ける。",
           items:[
             {asin:"B0CBRKV74N", title:"HAMMOND XK-4", img:"https://m.media-amazon.com/images/I/71TUbXAVQ1L._AC_UL320_.jpg", kind:"maker"},
+            {asin:"4401637607", title:"THE DIG ディープ・パープル featuring ジョン・ロード", img:"https://m.media-amazon.com/images/I/71ip5TEOzLL._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"4309978266", title:"ディープ・パープル（文藝別冊）", img:"https://m.media-amazon.com/images/I/91-Oz6fEaYL._AC_UL320_.jpg", kind:"bbook"},
           ]},
         {name:"右手でオルガン、左手でベース", who:"Ray Manzarek（The Doors）", search:"コンボオルガン",
           story:"The Doorsには、ベースを弾くメンバーがいなかった。そこでライブでは、Ray Manzarekが、右手でVoxの「コンチネンタル」というオルガンを弾きながら、左手で鍵盤式のベース「フェンダー・ローズ・ピアノ・ベース」を弾いて、ベースの役もこなした。スタジオの録音では、曲によって、ほかのベース奏者を呼んで弾いてもらった。",
           items:[
+            {asin:"B0DS91DJQP", title:"Nord Organ 3", img:"https://m.media-amazon.com/images/I/61Pup+uHiLL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"4309978525", title:"ドアーズ（文藝別冊）", img:"https://m.media-amazon.com/images/I/815OA9qGwcL._AC_UL320_.jpg", kind:"bbook"},
           ]},
         {name:"名曲を生んだトライデント・スタジオのピアノ", who:"Paul McCartney（The Beatles）", search:"ベヒシュタイン",
           story:"「Hey Jude」は、8トラックの録音機を使うために、ロンドンのトライデント・スタジオで録音された。そこにあった、100年以上前の手作りのベヒシュタインのグランドピアノは、そのあとElton Johnの「Your Song」や、David Bowieの「Life on Mars?」の録音にも使われた。いくつもの名曲を生んだピアノとして、ギネス世界記録にも記録されている。",
           items:[
+            {asin:"4636910664", title:"ピアノ図鑑　歴史、構造、世界の銘器", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
+            {asin:"4620328596", title:"ポール・マッカートニー伝", img:"https://m.media-amazon.com/images/I/81WLna+6wBL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"「Imagine」を生んだアップライトピアノ", who:"John Lennon", search:"",
           story:"John Lennonが「Imagine」を作ったのは、自宅にあった、スタインウェイのアップライトピアノ（縦型のピアノ）だった。いまこのピアノを持っている施設の説明では、録音にもこのピアノが使われた。2000年、このピアノはオークションにかけられ、歌手のGeorge Michaelが145万ポンドで落札した。",
           items:[
             {asin:"458841013X", title:"スタインウェイ物語", img:"https://m.media-amazon.com/images/I/716oIf+oRpL._AC_UL320_.jpg", kind:"book"},
+            {asin:"4401649591", title:"ジョン・レノン＆オノ・ヨーコ プレイボーイ・インタヴュー1980完全版", img:"https://m.media-amazon.com/images/I/81EtmEnFfIL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"ドラム", hint:"太鼓とシンバル、組み合わせで変わる", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。本物の太鼓を叩く生ドラムは、音がとても大きい。", note:"（値段は2026年11月時点の目安）",
@@ -3676,10 +3696,12 @@ const NODES = [
           story:"1964年、The Beatlesがアメリカのテレビ番組「エド・サリヴァン・ショー」に出たとき、Ringo Starrのバスドラムには大きな「Ludwig（ラディック）」のロゴが付いていて、見ている人がみんな読めた。放送のあと、ラディックのドラムの注文は作るのが追いつかないほど増え、夜の勤務を増やして作り続けた。",
           items:[
             {asin:"B0C5HLN955", title:"Ludwig ドラムセット BREAKBEATS", img:"https://m.media-amazon.com/images/I/61CBqLZEgFL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"4401652347", title:"革新の天才ドラマー　リンゴ・スター研究", img:"https://m.media-amazon.com/images/I/91yhGKlwnHL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"テレビ番組で爆発したバスドラム", who:"Keith Moon（The Who）", search:"ドラムセット",
           story:"1967年、The Whoがアメリカのテレビ番組「スマザーズ・ブラザーズ・ショー」で「My Generation」を演奏したとき、Keith Moonは舞台係にお金を渡して、バスドラムに火薬を仕込ませていた。舞台係は火薬をいつもよりずっと多く詰めていて、演奏の最後に大爆発が起きた。そばにいたPete Townshendは髪を焦がし、耳を痛めたとも言われる。",
           items:[
+            {asin:"4309980015", title:"ザ・フー（文藝別冊）", img:"https://m.media-amazon.com/images/I/81BrugSX4LL._AC_UL320_.jpg", kind:"bbook"},
           ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"あの歪んだ音が生まれる場所", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年11月時点の目安）",
@@ -3736,16 +3758,20 @@ const NODES = [
           story:"「Satisfaction」のギターのフレーズは、眠っているあいだに思いつき、カセットの録音機に吹き込んだものだと、Keith Richards本人は語っている。朝にテープを聴くと、フレーズのあとに、40分ほど自分のいびきが入っていたという。録音では、音をわざと割れさせる「マエストロ」のファズを使った。本人は、あとで入れる管楽器の代わりの、仮の音のつもりだった。ところが曲は大ヒットし、このファズは1965年の終わりまでに、店の在庫が売り切れた。",
           items:[
             {asin:"B09W1Q4MJZ", title:"Maestro Fuzz-Tone FZ-M", img:"https://m.media-amazon.com/images/I/81xXqiIOHNL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"440163585X", title:"ロック・ギター・トリビュート 特集 キース・リチャーズの50年", img:"https://m.media-amazon.com/images/I/71SemGg823L._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"4309256937", title:"ローリング・ストーンズ完全版", img:"https://m.media-amazon.com/images/I/81aWIzgoZeL._AC_UL320_.jpg", kind:"bbook"},
           ]},
         {name:"カミソリで切ったスピーカー", who:"Dave Davies（The Kinks）", search:"ディストーション エフェクター",
           story:"「You Really Got Me」のざらざらしたギターの音は、「リトル・グリーン」と呼んでいた小さなエルピコ社のアンプのスピーカーを、カミソリで切り裂いて作ったと、Dave Davies本人は語っている。破れたスピーカーの割れた音を、さらに大きなVoxのアンプ「AC30」につないで鳴らした。兄のRay Daviesは「編み針を刺した」と別の話をしていて、Daveは「兄はうそをついている」と言い返している。",
           items:[
             {asin:"B0002KYY14", title:"BOSS Distortion DS-1", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"role"},
+            {asin:"430929135X", title:"ザ・キンクス　書き割りの英國、遥かなる亜米利加", img:"https://m.media-amazon.com/images/I/91dJY8C2gyL._AC_UL320_.jpg", kind:"bbook"},
           ]},
         {name:"いつまでも伸びる「インフィニット・ギター」", who:"The Edge（U2）", search:"サステイン エフェクター",
           story:"「With or Without You」の後ろで、いつまでも伸び続けるギターの音は、「インフィニット・ギター」という仕組みで出したもの。カナダの音楽家Michael Brookが考えた、ギターに回路を組み込んで、音を途切れさせずに伸ばす仕組みだ。The Edgeに頼まれたBrookが、Edge自身のストラトキャスターを改造して、この仕組みを組み込んだ。",
           items:[
             {asin:"B08GLH2S1B", title:"EBOW PLUS（弦の音を伸ばし続ける機械）", img:"https://m.media-amazon.com/images/I/316IfiDxkIL._AC_UL320_.jpg", kind:"role"},
+            {asin:"4401645502", title:"CROSSBEAT Special Edition U2", img:"https://m.media-amazon.com/images/I/71ZQHqiGXeL._AC_UL320_.jpg", kind:"bbook"},
           ]},
       ]},
     ],
@@ -27496,7 +27522,7 @@ node.on("click", (e, d) => {
     const groups = Array.isArray(d.instruments) ? d.instruments.filter(g => g && ((g.stories || []).length || (g.basics || []).length)) : [];
     if (!groups.length) { sec.style.display = 'none'; body.innerHTML = ''; return; }
     sec.style.display = '';
-    const 札 = { repro: '音を再現した今の楽器', own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル', practice: '練習用の電子楽器', mtype: '同じ種類の機械' };
+    const 札 = { pbook: 'この人の本', bbook: 'このバンドの本', repro: '音を再現した今の楽器', own: '本人モデル', reissue: '復刻版', same: '同じ型の今のモデル', type: '同じ種類の楽器', maker: '同じメーカーの今の製品', role: '同じ働きの機械', book: 'この楽器の本', entry: '手ごろなモデル', practice: '練習用の電子楽器', mtype: '同じ種類の機械' };
     const tag = 'genreroots-22';
     const 商品 = (x) => {
       const items = (x.items || []).map(b => '<a href="https://www.amazon.co.jp/dp/' + grEsc(b.asin) + '?tag=' + tag + '" target="_blank" rel="noopener" class="sp-book-card sp-inst-item" title="' + grEsc(b.title) + '" data-g="' + grEsc(d.id) + '" data-t="楽器：' + grEsc(b.title) + '">'
@@ -27524,7 +27550,7 @@ node.on("click", (e, d) => {
       + (実話.length ? 箱('sp-inst-top sp-inst-stories', '名手が使った楽器<span class="sp-inst-n">（' + n実話 + '話）</span><span class="sp-inst-hint">名曲の裏で、楽器に何が起きていたのか</span>',
         実話.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.stories.length + '話）</span>',
           g.stories.map(x => 箱('sp-inst-one sp-inst-card', '<span class="sp-inst-who">' + grEsc(x.who || '') + '</span><span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
-            '<p class="sp-inst-story">' + grEsc(x.story || '') + '</p>' + 商品(x))).join(''))).join('')) : '');
+            商品(x) + '<p class="sp-inst-story sp-inst-after">' + grEsc(x.story || '') + '</p>')).join(''))).join('')) : '');
   })();
 
   // セクションの見出し（「受けた」「与えた」「相互に」）で方向は
