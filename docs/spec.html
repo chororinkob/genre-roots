@@ -38,11 +38,11 @@
 <h1>音楽ジャンルルーツ辞典 — 仕様書</h1>
 <h2>この仕様書について</h2>
 <p class="note">この文書は <b>spec_dump.py が実物を読み直して自動で書き出したもの</b>です。手で書き足しても次の書き出しで消えます。決めた理由など人が書くことは <code>docs/decisions.md</code> に書いてください。この文書の末尾にそのまま入ります。</p>
-<p class="note">書き出した日時：<b>2026-12-01 01:38</b></p>
+<p class="note">書き出した日時：<b>2026-12-01 03:13</b></p>
 <h2>いまの版</h2>
 <table>
 <tr><th>項目</th><th>内容</th></tr>
-<tr><td>地図（genre_roots.html）</td><td>v163.0</td></tr>
+<tr><td>地図（genre_roots.html）</td><td>v163.1</td></tr>
 <tr><td>サーバー（genre_adder.py）</td><td>v3.28</td></tr>
 <tr><td>ジャンル数</td><td>621</td></tr>
 <tr><td>ジャンル間のつながり</td><td>2,710</td></tr>
@@ -101,7 +101,7 @@
 <tr><td>4 点</td><td>11〜13点</td></tr>
 </table>
 <h2>ジャンルが持っている項目</h2>
-<p class="note">aliases、asin、basics、books、cat、desc、era、facts、hint、id、img、inst、instruments、items、kind、label、lead、name、note、pin、region、rep_tracks、roots_story、search、sec、stories、suno、text、title、yt_mix、yt_tracks</p>
+<p class="note">aliases、asin、basics、books、cat、desc、era、facts、hint、id、img、inst、instruments、items、kind、label、lead、name、note、pin、region、rep_tracks、roots_story、search、sec、stories、story、suno、text、title、who、yt_mix、yt_tracks</p>
 <h2>つながりの採点軸</h2>
 <table>
 <tr><th>記号</th><th>意味</th></tr>
@@ -4758,7 +4758,7 @@
 <h3>名手と楽器（説明パネルの「成り立ち」の下）</h3>
 <p>（担当は地図のジャンルごとのデータ <code>instruments</code> と、その描画。入れる道具は</p>
 <p><code>rep_track_tools/instruments/inst_tool.py</code>、決まりと手順の全文は同じフォルダの <code>手順.md</code>。</p>
-<p>2026-11-29〜12-01 にチョロさんと決めた。入っているのはロックとジャズ（地図 v163.0）。ジャズは「名手の実話」がまだ無い）</p>
+<p>2026-11-29〜12-01 にチョロさんと決めた。入っているのはロック（実話16話）とジャズ（実話7話）。地図 v163.1）</p>
 <p><b>ねらい</b>：ただの辞書ではなく、「へえ、そうなんだ」と読みたくなる話と基礎知識で、Amazonの楽器・本へつなげる。</p>
 <p><b>作り</b>：クリックで1段ずつ開く。どの段も最初は閉じている。</p>
 <p class="num">1. 名手と楽器</p>
@@ -4791,6 +4791,21 @@
 <ul>
 <li>どの話にも、その人の本（札「この人の本」）か、無ければバンドの本（札「このバンドの本」）を付ける。</li>
 </ul>
+<p><b>名手の実話の事実確認の手順</b>（2026-12-01 定型化。道具の命令は <code>fc-make</code>／<code>fc-send</code>／<code>fc-read</code>）</p>
+<p class="num">1. 下書きを元データに書く（楽器ごとの <code>drafts</code>：人・その人の代表曲・題・話）。</p>
+<p class="num">2. <code>fc-make</code>：依頼文を作る（送らない）。代表曲に出てこない人・代表曲に無い曲・敬語・もう載っている人は、ここで止める。</p>
+<p>依頼文の頭（判定は「確か／一部誤り／誤り／資料で確かめられない」の4つ、指摘の重さ、人と曲の結び付き）は、どのジャンルも同じ文。</p>
+<p class="num">3. チョロさんの許可を取る（無料枠を使う前に、毎回）。</p>
+<p class="num">4. <code>fc-send --ok</code>：1回だけ送る。許可の印（--ok）が無いとき、無料枠が0%か読めないとき、同じ依頼文を前に送っているときは、送らない。</p>
+<p>答えが話の数だけそろい、画面が60秒変わらなければ、自動で終わる。</p>
+<p class="num">5. <code>fc-read</code>：答えを話ごとに分け、判定と指摘の数を一覧にする。答えが保存されていなければ、送り直さず、履歴から読む。</p>
+<p class="num">6. 答えどおりに直す。指摘はGensparkの事実のとおりに直し、事実を足さない・断定に変えない。</p>
+<p>話の中心が「誤り」「資料で確かめられない」なら、その話は載せない。</p>
+<p class="num">7. 直した話に、事実確認が済んだ印（<code>checked</code>）を付け、楽器の写真とその人の本を付けて載せる。</p>
+<p>実績：ロック16話（3話が「一部誤り」、ほかに7話に指摘）、ジャズ7話（誤り0・表現の注意17件・1回の送信で約12分・無料枠は減らず）。</p>
+<p><b>楽器の棚（<code>lib.json</code>）</b>：同じ楽器の文を、どのジャンルでも同じにするための置き場（2026-12-01）。</p>
+<p>ジャンルごとには「組み立て表」（棚の項目名を並べ、そのジャンルだけ違うところ＝使い手・使われる音楽などを書いた表）を作り、<code>build</code> で元データにする。</p>
+<p>棚に無い楽器だけ、新しく文を書いて棚に足す。ロックとジャズを棚から作り直して、一字も変わらないことを確かめてある。</p>
 <p><b>商品（写真）</b>：形・部品の数・大きさを写真で見せる役。本人モデル・復刻版 → 無ければ札を付けて「同じ型の今のモデル」など。</p>
 <p>実物が出なくても1回の検索であきらめず、言葉を変え、図鑑（札「この楽器の本」）や「音を再現した今の楽器」まで広げる。1項目に複数載せてよい。</p>
 <p>レッスンのDVD・おもちゃ・部品は載せない。本人の物でないのに本人の物と思わせない。</p>
