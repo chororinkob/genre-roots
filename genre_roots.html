@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v180.9</span>
+  <span id="version-info">v181.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5544,6 +5544,17 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"Noisiaの音をまねして見つけたFM8の唸り", who:"Skrillex", search:"Native Instruments Massive",
+          story:"Skrillexは、iZotopeの取材で、最初は「Noisiaの音、その音の作り方をまねしていた」と語っている。使っていたのは、Native Instruments のソフト・シンセ FM8 で、本人は、いちばん唸る音（growly sounds）を作るのに使っていたものだと言う。そのまねが、やがて自分の音になったと話す。よく使うソフトは FM8 と Massive だと述べた。2012年のMusicRadarの取材では、「Noisiaが FM8 を使っていると知っていた」と話している。制作ソフトは、最初は Fruity Loops、次に Reason、Pro Tools と使い、のちに Ableton Live を使うようになった。",
+          items:[
+            {asin:"B0DXC4MLK5", title:"Native Instruments Massive（話に出てくる音源ソフトの同じ製品）", img:"https://m.media-amazon.com/images/I/71GVtsopXYL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0DFLY7VHB", title:"Ableton Live 12 Standard（話に出てくる制作ソフトの今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"ギターに貼った安いマイクから、4つの音源を重ねる音作りまで", who:"Flux Pavilion", search:"Cubase Pro",
+          story:"Flux Pavilion の Josh Steele は、MusicRadarの取材で、13〜14歳ごろから、音楽制作ソフトの Cubase を使い続けていると話した。初期の録音は、電気ギターに安いパソコン用のマイクを貼り付け、ソフトの Cool Edit Pro で録る形だった。その前に Sound Forge を使ったかもしれない、とも言っている。ドラムは、Doctor P に教わった、ドラムの断片を無料でダウンロードできるソフト HammerHead を使った。音が決まっているときは、Native Instruments の Massive と FM8 を使うという。また、多くの音では、4つほどの音源を重ねて1つの音にする。本人はこれをジグソーパズルのようだと言い、重ねた各音の音量を変えて、高い音を足したり、こもった中くらいの音を減らしたりすると話している。",
+          items:[
+            {asin:"B0HRTMFNK1", title:"Cubase Pro 16（話に出てくる制作ソフトの今の版）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"DJ機材", hint:"重い低音の曲を、続けて鳴らす", lead:"ダブステップは、クラブやフェスで、DJが曲をつないで鳴らす。低音の効いた曲を、次々に重ねていくのに、CDやUSBメモリー、パソコンの曲を流す機械が使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5571,6 +5582,12 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"Traktorから CDJ-3000 へ、友だちが入れてくれた Ableton", who:"Rezz", search:"DJコントローラー Traktor",
+          story:"Rezzは、2024年のDJ LIFEの取材で、人前で初めてDJをしたのは、高校のハロウィンのダンスだったと語っている。最初に使ったDJのプラットフォームは、Native Instruments の Traktor で、ライブには Traktor のコントローラーとノートパソコンを持っていった。いまは、USBメモリーを使い、CDJ-3000 を DJM-900 のミキサーにつないでいる。曲作りでは、制作に興味を持ったあと、友だちが Ableton Live をパソコンに入れてくれたという。2013年に HARD Day of the Dead で deadmau5 を見たのは18歳のときで、帰ってすぐ、数か月前から手がけていたテクノ寄りの曲に取りかかった、と話している。",
+          items:[
+            {asin:"B0FQCDTJCR", title:"AlphaTheta CDJ-3000X（話に出てくる CDJ-3000 と同じシリーズの今のモデル）", img:"https://m.media-amazon.com/images/I/61fEttGaK2L._AC_UL320_.jpg", kind:"same"},
+            {asin:"B07GY8C9JV", title:"Native Instruments TRAKTOR KONTROL S2 MK3（同じ種類のDJコントローラー）", img:"https://m.media-amazon.com/images/I/81HDT3Qzl2L._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで書き込む、曲の設計図", lead:"ダブステップの曲は、パソコンの音楽制作ソフトの中で、ドラムも低音も、1つずつ書き込んで作る。ゆっくりした拍の上に、低音の動きを細かく描いていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5586,6 +5603,11 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"ゲーム機のソフトからFL Studioへ、4つほどのプラグインで作った曲", who:"Skream", search:"FL Studio",
+          story:"Skreamは、2001年ごろ、13歳のころに、プレイステーションのゲーム『Music 2000』で曲を作るようになり、のちに、パソコンの音楽制作ソフト FL Studio（当時の名は Fruity Loops）へ移ったと語っている。代表曲「Midnight Request Line」（発売は2005年）の制作は、本人によると2003〜2004年ごろで、「FL と、たぶん4つのプラグインで作った」と話す。低音は、FL Studio に付いてくる音源 TS404 で作った。本人によると、TS404は当時、アクセントやスライドの付く303のように動いた。ほかのシンセの音は、Synapse Audio のプラグイン Junglist が中心で、Absynth も使ったという。",
+          items:[
+            {asin:"B00WAS1522", title:"Image Line FL Studio シグネチャーエディション（話に出てくる制作ソフトの今の版）", img:"https://m.media-amazon.com/images/I/81nCPCnHGbL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
     ],
     desc:"ダブステップは、低音と余白で聴かせる音楽だ。\n\n中心になるのは低音である。この隙間だらけの土台に、目安として30〜60Hz付近のサブベース（耳で聴くより体で感じる超低音）が長く伸びる。部屋の空気そのものを震わせるほどだ。ベース音は、一部の系統の特徴で、LFO（低周波発振器）でフィルターを揺らして「ワブ」と呼ばれるうねりを作る。旋律よりも質感で語る音楽だ。\n\n和声はマイナー・キーまたはフリジアン・モードが多い。トライトーンなどの不協和音を含むこともある。\n\nBPMは主に約140（132〜142）だ。拍子は4分の4だが、キックとスネアが1小節に2回だけ大きく着地する「ハーフタイム」の骨格を持つ。これが最大の特徴である。実際のテンポは速いのに、体感は70前後のゆっくりした揺れになる。\n\nMCのスタイルはジャマイカのdeejay／toastingに由来し、ライブで重要な役割を担う。\n\n構成は、16小節目または32小節目で一気に低音が落ちる「ドロップ」（山場）が来ることが多い。ただ、初期のスタイルほど、盛り上げより間の緊張を重んじる。\n\nジャングルの高速さとも、ハウスの均等な4つ打ちとも違う。無音の使い方でグルーヴ（ノリ）を作る点が独特だ。大型のサウンドシステムで鳴らして初めて全貌が分かる音楽として設計されている。",
