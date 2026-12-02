@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v180.4</span>
+  <span id="version-info">v180.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -6393,6 +6393,18 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"FruityLoopsで始め、改造したMPCを使うMetro Boomin", who:"Metro Boomin（Offset & Metro Boomin）", search:"FL Studio",
+          story:"Metro Boominは、中学生のころ、クリスマスに母親からノートパソコンを買ってもらい、友達に勧められた音楽制作ソフトのFruityLoops（いまのFL Studio）を入れた。ビートを買うお金がなかったので、自分で作り始めたと語っている。高校のころは、1日に5曲ほどのビートを作っていたという。エンジニアのEthan Stevensによると、アルバム『Heroes & Villains』を作ったころの彼は、サンプラーのAkai MPC 2000XLが機材の中心にあり、MPCを使わないときはFL Studioを主に使っていた。MPCは、Bruce Foratに改造してもらい、背面に出力が8つ付いた。MPCの音をPro Toolsに直接録音しやすくなったという。",
+          items:[
+            {asin:"B0BYP17KS7", title:"Image Line FL STUDIO 21 Producer", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One（今のサンプラー）", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"Guitar Heroから本物のギター、そしてFL Studioへ", who:"Post Malone", search:"FL Studio",
+          story:"Post Maloneは、12歳ごろ、ゲームのGuitar Heroで音楽を始めたと語っている。ゲームの最高難度まで進むと物足りなくなり、母親にクリスマスのギターを頼んだ。もらったのは、WashburnのLyonだった。弾き方は、ウェブサイトの楽譜（ultimate-guitar.com）とYouTubeの動画で独学したと、HuffPostは書いている。最初に覚えた曲は、Metallicaの「Master of Puppets」だったと本人が語っている。そのあと、録音ソフトのAudacityとFL Studioも覚え、お金のなかったころに、最初のミックステープを作った。",
+          items:[
+            {asin:"B0BYP17KS7", title:"Image Line FL STUDIO 21 Producer", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
+            {asin:"B07RVD3PV7", title:"WASHBURN アコースティックギター F5", img:"https://m.media-amazon.com/images/I/61-BRAp9fLL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"声を機械の声に変える、音の高さの補正", lead:"トラップの歌とラップは、声の音の高さを自動でそろえるオートチューンを、強くかけたものが多い。生の声が、そのまま機械の声に生まれ変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -6408,6 +6420,12 @@ const NODES = [
             {asin:"B0F2Z476FR", title:"Antares AutoTune Pro 11（今の製品）", img:"https://m.media-amazon.com/images/I/61Udxmrpe2L._AC_UL320_.jpg", kind:"same"},
           ]},
       ], stories:[
+        {name:"録音のあいだ、いつもオートチューンがかかっているFuture", who:"Future", search:"Antares Auto-Tune",
+          story:"Futureの主任エンジニアだったSeth Firkinsによると、Futureは、録音のとき、いつもオートチューンのかかった自分の声を聞きながらラップする。Futureが「オートチューンをかけて」と頼んだことは一度もなく、Firkinsが毎回かけていたという。Pro Toolsには、声を録る列とは別に、オートチューン、ディレイ、リバーブをつないだ列を作る。録音中は、その効果を録音の列には記録せず、聞こえるだけにしておく。効果を聞くと、Futureは自信が出て、いろいろ試しやすくなるという。オートチューンは、録音のあとのラフミックスで書き出す。声は、Neumann U87 Aiで録り、Neve 1073のマイクプリアンプとTube-Tech CL1Bのコンプレッサーにつなぐ。この組み合わせを、どのスタジオにも求め、無ければ別のスタジオへ行った、と語っている。",
+          items:[
+            {asin:"B0F2Z476FR", title:"Antares AutoTune Pro 11（今の製品）", img:"https://m.media-amazon.com/images/I/61Udxmrpe2L._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0016ZSIP2", title:"Neumann U 87 Ai（今のモデル）", img:"https://m.media-amazon.com/images/I/61OHoRpxzFL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"ラップと歌の声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
