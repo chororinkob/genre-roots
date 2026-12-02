@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.8</span>
+  <span id="version-info">v177.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4977,6 +4977,12 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"手放さなかった Virus C", who:"Noisecontrollers（Noisecontrollers & Bass Modulators）", search:"シンセサイザー",
+          story:"Noisecontrollers（Bas Oskam）は、2021年のADAM Audioのインタビューで、スタジオの機材の中で長年一緒にあるものは何かと聞かれ、機械のシンセサイザー「Access Virus C」と答えている。機材は買ってきたが、パソコンの中の音源（VST）の力が上がったため、一部は手放したという。モニタースピーカーは2016年からADAM Audio製を使い始め、最後に変えたのがそのモニターだと話している。",
+          items:[
+            {asin:"B06Y4FYPNY", title:"Novation PEAK（同じ種類の機械・8音まで同時に鳴らせるデスクトップのシンセサイザー）", img:"https://m.media-amazon.com/images/I/91qFFZV3KIL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"B07CKMM531", title:"ADAM Audio T7V（同じメーカーの今のモニタースピーカー）", img:"https://m.media-amazon.com/images/I/41pe3N4OPBL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"DJ機材", hint:"速い拍の曲を、切れ目なくつなぐ", lead:"ハードスタイルの曲は、フェスやクラブで、DJが曲をつないで鳴らす。いまは、レコードではなく、CDやUSBメモリー、パソコンの曲を流す機械が中心になっている。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5019,6 +5025,16 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"Cubase と、手放した混ぜる卓", who:"Showtek（Showtek & Noisecontrollers）", search:"Cubase",
+          story:"Showtekは、パソコンの音楽制作ソフト「Cubase」を、最初の「SX」版から14年使い続けていると、音楽雑誌Computer Musicの記事で語っている。ほかのソフトに替えるのは不可能だと言うほどだ。曲のシンセサイザーの音の多くは、Access社の機械のシンセサイザー「Virus」（と、同じ会社の「Indigo」）から作る。記事の中では、その前の年に、長年使ったSonyの音を混ぜる卓「DMX R-100」を手放し、混ぜる作業をパソコンの中だけで行う形に移ったと話している。そのかわり、卓を思わせるソフト「Sonnox Oxford」シリーズを、各トラックに挿して使っている。",
+          items:[
+            {asin:"B0HRTMFNK1", title:"Steinberg Cubase Pro 16（同じソフトの今の版）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"キックを自分で描く", who:"Headhunterz", search:"Maschine",
+          story:"Headhunterzは、2016年にオランダの専門サイトHard Newsの連載で、バスドラム（キック）の作り方を語っている。使うのは、キック専用のソフト「Sonic Academy Kick」で、いつもこれだと言う。音を、最初の一瞬の「アタック」、お腹にズンと来る「ボディ」、低い音だけの「テール」の3つに分け、音の高さが下がっていく曲線を自分で描いて作る。サンプルを何枚も重ねる作り方は失敗しやすいとして避け、音を整える処理も少なくし、キックには圧縮（音の大小をそろえる処理）もほとんどかけない。",
+          items:[
+            {asin:"B075FNQ1RN", title:"Native Instruments MASCHINE MK3（同じ働き・ドラムの音を作り並べる機械）", img:"https://m.media-amazon.com/images/I/71d6Y7geLhL._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
     ],
     desc:"ハードスタイルは、歪ませたキックと、そのキックの余韻を音程として使う独特の手法を核とする音楽だ。\n\nテンポは初期の140BPMから年とともに上昇し、150〜160BPMに達した。ハードコアと比べるとテンポは遅い。2000年代半ば以降、キックの音程を低音に合わせる手法が広まった。\n\nこの系統を決定づけているのが、リバース・ベースと呼ばれる仕掛けだ。キックとキックの間の裏拍に、音程を持つ低音を置く。すると、キックと低音が交互に鳴って「ドッ・ウーン」という二段構えの打撃になる。これが延々と反復されることで、独特の跳ねる推進力が生まれる。\n\n上物（メロディーなど上に重ねる音）は、トランス由来の壮大な旋律だ。スーパーソウ（複数の音を重ねた厚い音）のリード（主旋律の音）やピアノ、弦楽器風のパッド（持続する背景の音）が用いられることが多い。和声は、短調の感傷的な旋律が多い一方、ユーフォリックでは長調も多用される。ユーフォリック系は旋律重視だが、ローは歪みが強く旋律が控えめである。\n\nヴォーカルは、男性の力強い歌唱、女性の伸びやかな歌唱、そしてMC（場を盛り上げる司会）の煽りが使い分けられることが多い。歌詞は団結、誇り、逆境の克服といった主題が多く、共同体への帰属意識を強く喚起する。\n\n曲の構成は、導入→ビルドアップ→ドロップ（山場で低音が一気に出る部分）→ブレイクダウン→ビルドアップ→ドロップ、という流れが一般的で、多くの曲で見られる。ブレイクダウンでは打楽器が止まり、歌や旋律が感情を蓄積してから、キックが戻る。屋内の大型イベントと野外音楽祭の両方で、集団的な体験の場が作られた。",
