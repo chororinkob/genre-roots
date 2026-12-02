@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.0</span>
+  <span id="version-info">v177.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5049,6 +5049,12 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"ソフト・シンセの低音を、別のシンセで補う", who:"Camellia", search:"Serum 2 ソフトシンセ",
+          story:"Camellia（かめりあ）は、パソコンの音楽制作ソフトReaperで曲を作る。2017年8月のコミックマーケットに向けた新曲の作り方を解説したインタビューで、ドロップ（曲の山場）の低音は、ほぼ確実にソフト・シンセのXfer Records Serumで作ると語った。ただし、その低音は40Hzほどのかなり低い音で、ヘッドフォンやイヤフォンで聴くと、ドロップの説得力が減る。そこで、Serumのフォルダの外へMIDI信号を送り、Native InstrumentsのソフトシンセMassiveを鳴らして、100〜300Hz、とくに200Hzあたりの中低域だけを足した。Serumを入れたフォルダの中には、Xfer RecordsのOTT、The Sausage Fattener、イコライザーを順に挟んでいる。",
+          items:[
+            {asin:"B0FBL7B74T", title:"Xfer Records Serum 2（この話に出るソフトシンセの今の版）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0DXC4MLK5", title:"Native Instruments Massive（この話に出るソフトシンセ）", img:"https://m.media-amazon.com/images/I/71GVtsopXYL._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"速い拍を、パソコンの中で組み立てる", lead:"J-COREのリズムは、すべてパソコンの中で組み立てられる。1分間に180を超える速い拍に、太く歪んだバスドラムを打ち込み、その上に旋律やサンプルを重ねて、曲を作る。", note:"（値段は2026年12月時点の目安）",
        basics:[
