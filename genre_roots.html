@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.6</span>
+  <span id="version-info">v177.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5641,6 +5641,11 @@ const NODES = [
             {asin:"B0116X2LVU", title:"YAMAHA reface DX", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"カセットに録った「Baby, don't hurt me」", who:"Haddaway", search:"TASCAM DP-008EX",
+          story:"「What Is Love」を作ったTony Hendrikは、2022年に自分の公式サイトで、制作の様子を書いている。それによると、Haddawayの歌は、ドイツ・ヘネフのCoconut Recordsのスタジオで、8トラックのカセットレコーダー（ふつうの小さなカセットテープに録る、簡単な多重録音機）に録った。伴奏は、Hendrikのコンピューターで動かすMIDI機器（演奏の指示を、機械同士で伝える規格でつないだ機械）が鳴らした。Hendrikは、Haddawayに曲名の一節をくり返し歌わせ、すき間に「Baby, don't hurt me」を歌わせた。その中から1つが気に入り、自分の仮録音のために、サンプラーに入れた。のちの大きなスタジオでの録音では、Haddawayはこの出来にならなかった。そのため、カセットに録った「Baby, don't hurt me」のその一節が、世界的なヒットになった版に入ったと、Hendrikは書いている。",
+          items:[
+            {asin:"B00B5N6KXM", title:"TASCAM DP-008EX 8トラック マルチトラックレコーダー（同じ働きの今の機械）", img:"https://m.media-amazon.com/images/I/91m1BFQNqbL._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った音を、鍵盤やボタンで鳴らす", lead:"サンプラーは、録音した音を、鍵盤やボタンで自由に鳴らす機械。ユーロダンスでは、短い声の断片や楽器の一部を録って、曲の合いの手や飾りに使う。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5657,6 +5662,11 @@ const NODES = [
             {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"アカイのサンプラーに詰めた制作", who:"Luca Anzilotti（Snap!）", search:"Akai MPC ONE",
+          story:"Luca Anzilottiは、Snap!の制作者の一人。1994年、英国の音楽機材雑誌『The Mix』の取材で、自分たちの制作のやり方を語った。打ち込みは、家庭用コンピューターのコモドール64で始め、次にアタリのコンピューターで24トラックを使ったが、「面倒だった」と言う。そこでスタインバーグのCubase（演奏の指示を記録して機械に鳴らさせる、シーケンサーというソフト）に替え、以来ずっと使っている。Macは「最初から使っていた」と言い、スタインバーグがMac版の1.0を出したときに移ったとも語る。当時のスタジオには、アカイのサンプラーが何台もあった。シーケンサーで鳴らしたドラムやシンセサイザーの節を録り込み、Recycleというソフトで刻んで組み直した。歌は、ループを繰り返し鳴らしながら歌い手が節と歌詞を考え、その部分をサンプラーに入れた。アルバムは、ゼロから1か月で、1曲に2日もかからなかったという。",
+          items:[
+            {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One G2（同じアカイの今のサンプラー）", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"機械が刻む、踊れる速さの拍", lead:"ユーロダンスの拍は、人ではなく機械が刻む。リズムマシンのドラムの音を、同じ速さで正確に繰り返し、その上に、シンセサイザーの節と、歌やラップを重ねる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5673,6 +5683,11 @@ const NODES = [
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"アタリで作った初期の曲", who:"Gigi D'Agostino", search:"Steinberg Cubase",
+          story:"Gigi D'Agostinoは、イタリアの雑誌Rolling Stone Italiaの取材で、初期の曲をアタリのコンピューターで作ったと語り、今では「先史時代みたいだ」と言う。録音スタジオは高いので、安い練習スタジオ（イタリア語でsale prove）を、夜の空いている時間に借りた。1990年代には、まだ出していない曲をクラブのフロアで流す方法が2つあった。1つは、レコード盤を1枚だけ刻むアセテート盤で、ミラノでは9万リラかかり、本人は借金をして作ったと言う。もう1つは、ミックスしたカセットで、当時の宣伝の手段として最もよく使われた。歌の声は、ヒップホップやファンクが好きで、あるレコードのアカペラ（歌だけの録音）を使って、最初の実験をしたという。",
+          items:[
+            {asin:"B01NCJJBU7", title:"Steinberg Cubase Pro 13（同じ働きの今の制作ソフト）", img:"https://m.media-amazon.com/images/I/41woL57YTXL._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌い手とラッパーの声を、電気に変える", lead:"ユーロダンスは、機械の拍の上に、女性の歌と男性のラップが掛け合う曲が多い。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
