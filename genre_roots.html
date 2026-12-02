@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v178.2</span>
+  <span id="version-info">v178.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4798,6 +4798,11 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"ライブは1台のシンセで", who:"Infected Mushroom", search:"シンセサイザー",
+          story:"Infected Mushroomの Erez Eisen は、2009年11月17日に行われたAudiofanzineのインタビューで、ライブで使うシンセサイザーは、ヤマハの「Motif XS6」だけだと話している。それをEdirolのキーボード「PCR-800」で操作し、音の明るさを変えるつまみ（カットオフ）は、Bossの足で踏むボリュームペダルで動かす。音を混ぜるミキサーはヤマハの「01V96」のバージョン2で、ライブでは、ボタンを押すだけでサウンドチェックの99%が終わると言う。インタビューは、7作目のアルバム『The Legend of the Black Shawarma』の頃に行われた。",
+          items:[
+            {asin:"B0FWJN5SCR", title:"ヤマハ MODX M6（同じメーカーの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/61nMUg7ZvML._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"DJ機材", hint:"曲をつないで、踊りを途切れさせない", lead:"サイケデリック・トランスの曲は、野外のパーティーやフェスで、DJが曲をつないで、夜通し鳴らす。いまは、レコードではなく、USBメモリーやパソコンの曲を流す機械が中心になっている。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4834,6 +4839,16 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"最初のサンプラーと30秒の録音", who:"Shpongle", search:"サンプラー",
+          story:"Shpongleの Simon Posford は、2008年1月のSound On Sound誌に載った、Younger Brother（Posford と Benji Vaughan）の取材で、初めてサンプラー（録音した音を、高さや長さを変えて鳴らす機械）を手にしたときのことを話している。機械はAkaiの「S950」。最初に取り込んだのは、バンドOzric Tentaclesの30秒ほどの録音だった。それを2半音下げて、作っていた曲に入れたら、ぴったり合ったという。同じ取材で、Posfordは、最初のHallucinogenのアルバムから、録音にずっとMackieの音を混ぜる卓（ミキサー）「32:8」を使ってきたと語り、自分ではあまり好きではないと言っている。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じ働きの機械・今のサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"Raindirk の卓と Cubase 2.0", who:"Juno Reactor", search:"Cubase",
+          story:"Juno Reactorの Ben Watkins は、2024年3月9日にMusicRadarに載った取材で、1997年のアルバム『Bible of Dreams』を作った頃のスタジオを語っている。ロンドンのショーディッチのあたりにある、倉庫のようなスタジオだった。そこに Robert Trunz が、大きな音を混ぜる卓「Raindirk Symphony」と、低音用の12インチのスピーカーを片側に9個ずつ積んだモニターを入れた。コンピューターは、Atari STをやめて、初期のMacintoshのタワー型になり、ソフトは「Cubase」の2.0くらいだったと話している。Watkinsは、Cubaseは最初からずっと使っていると言い、アルバムの音を決めたのはこのRaindirkの卓で、バンドのもう1人のメンバーのようだったと話している。",
+          items:[
+            {asin:"B0HRTMFNK1", title:"Steinberg Cubase Pro 16（同じソフトの今の版）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
     ],
     desc:"サイケデリック・トランスは、ゴアトランスを土台に、音の設計をより精密で機械的に洗練させたトランスの系統だ。テンポは125〜150BPM（1分間の拍数）が一般的である。\n\n骨組みは、四つ打ちのキックと、その直後に置かれるオフビート（拍の間）・ベースの組み合わせだ。この二つが極めて厳密に噛み合うよう設計されている点が、重要な特徴の一つになる。キックは短く鋭い減衰を持つ。ベースはキックが鳴り終わった直後に、サイドチェイン（別の音に合わせて音量を自動で下げる処理）で立ち上がる。両者が音の帯域を奪い合わないよう調整される。この結果、低域が途切れなく脈打ち、前へ進む勢いが生まれる。\n\n上物（メロディーなど上に重ねる音）は極めて多層だ。16分音符のアルペジオ（和音を一音ずつ順に弾く奏法）、金属的なリード、変調された効果音、フィルターで動く持続音が、絶えず入れ替わりながら重なる。\n\n音作りには、FM合成（波形で別の波形を揺らして複雑な音を作る方式）、リング変調（二つの音を掛け合わせる処理）、グラニュラー処理（音を細かい粒に刻んで組み直す処理）、そしてオートメーション（変化を自動で記録して再生する機能）による連続的な音の変化が使われることがある。層が頻繁に入れ替わる密度を持つ。\n\n代表的な機材としては、Access VirusやNord Leadといったバーチャル・アナログ・シンセサイザー（アナログ回路をデジタルで再現したシンセ）が、1990年代後半から広く使われた。ベースラインには、Yamaha TX81ZのFM音源による「Lately Bass」プリセット（あらかじめ用意された音色）が使われた例が指摘されている（Astral Projectionなど）。\n\n和声（コードの響き）は、自然短音階、ハーモニックマイナー、フリジアン(・ドミナント)などが多い。\n\n曲の構成は12分に及ぶこともある。明確なサビの代わりに、数分ごとに全体の密度が上下する波が置かれる。ヴォーカルは基本的になく、映画やドキュメンタリーからの語りの断片が挿入される。\n\n枝分かれしたスタイルが非常に多い。重く高速なダークサイケ、高速のハイテック、明るく旋律的なフルオン、ファンキーで漸進的なプログレッシブ・サイケなどに分かれる。",
