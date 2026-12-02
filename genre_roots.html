@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.2</span>
+  <span id="version-info">v177.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -6334,6 +6334,21 @@ const NODES = [
             {asin:"B01M1VMFUA", title:"ニンテンドークラシックミニ ファミリーコンピュータ（ファミコンの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/91p7zGU+fNL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
+        {name:"改造したファミコンの音（2009年）", who:"Anamanaguchi", search:"ファミコン",
+          story:"Anamanaguchiは、ギター、ベース、ドラムの演奏に、改造した任天堂の家庭用ゲーム機NES（日本ではファミコン）の音を重ねるバンドである。2009年8月のCDMの取材では、改造をしたのはベースのJames DeVitoと紹介されている。NESの音源チップ2A03の端子を直接つないで、音を別々の出力に分け、それぞれにボリュームの調整をつけた。3つめの出力は、コナミのVRC6という拡張音源の音で、これは開発用のカートリッジを使って、NESで鳴らしている。曲は、Peter Berkmanらが書き、Berkmanは、スウェーデンの人たちが作ったトラッカー（音符を数字で打ち込む作曲ソフト）のNerdtracker 2を使った。本人は、このソフトを1998年に作られたものと語っている。できた曲のデータは、以前は1曲ごとに専用のメモリーチップに焼いて入れていたが、この取材の時点では、CompactFlashカードに入れて、メニューから選べるカートリッジに移っていた。ここに書いたのは2009年当時の機材で、のちのアルバムでは、ほかの音源やソフトも使っている。",
+          items:[
+            {asin:"B01M1VMFUA", title:"ニンテンドークラシックミニ ファミリーコンピュータ（同じ種類の機械。本人の改造機ではない）", img:"https://m.media-amazon.com/images/I/91p7zGU+fNL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"2台のゲームボーイとLSDj", who:"Chipzel", search:"ゲームボーイ",
+          story:"Chipzelは、初代のゲームボーイから、チップチューンを作り始めた。使うのは、ゲームボーイ用の作曲ソフトLSDj（Little Sound DJ）で、本人は、2015年の取材で、15歳のころから曲を書いていたと語り、LSDjを音楽の日記のように使ったとも語っている。ステージでは、改造したゲームボーイを2台使い、それぞれにLSDjを入れて、同時に鳴らす。2015年の取材で、それまでに出した曲は、すべてゲームボーイで書いたと答えている。ゲーム『Super Hexagon』の音楽について、本人は同じ取材で、すでに書いていた曲を、開発者が使いたいと言ってきたと語っている。この仕事が、その後のゲーム音楽の仕事につながった。",
+          items:[
+            {asin:"B0BN75WBLC", title:"Analogue Pocket（ゲームボーイ用のカートリッジを遊べる、今の携帯機。同じ種類の機械）", img:"https://m.media-amazon.com/images/I/61CmnnB2+gL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"ゲームボーイをMIDIでつなぐ装置", who:"Trash80", search:"Arduino",
+          story:"Trash80（Timothy Lamb）は、ゲームボーイの音を、外の機器とつなぐための工夫を作った人である。ゲームボーイの音を、クリーンなままライン出力で取り出す「ProSound」という改造を、先に広めたとされる。2008年の秋には、Arduinoboyを発表した。Arduino（小さな電子工作用の基板）を使った、手軽に作れる装置で、MIDI（電子楽器をつなぐ決まり）に対応した機器から、ゲームボーイの作曲ソフトLSDjなどを操れるようにする。MIDIキーボードから、ゲームボーイの音を鳴らすこともできる。",
+          items:[
+            {asin:"B008GRTSV6", title:"Arduino Uno Rev3（Arduinoboyの土台と同じ、Arduinoの基板。同じ種類の機械）", img:"https://m.media-amazon.com/images/I/71ok6q+8tEL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンの中で、ゲーム機のような音を作る", lead:"チップチューンには、ゲーム機そのものを使わず、パソコンの音楽制作ソフトで、ゲーム機のような音を作る人もいる。ソフトの中で、矩形波やノイズのような小さな音の部品を並べ、曲を組み立てる。", note:"（値段は2026年12月時点の目安）",
        basics:[
