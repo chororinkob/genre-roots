@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v180.2</span>
+  <span id="version-info">v180.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5107,6 +5107,33 @@ const NODES = [
             {asin:"B0DXC4MLK5", title:"Native Instruments Massive（この話に出るソフトシンセ）", img:"https://m.media-amazon.com/images/I/71GVtsopXYL._AC_UL320_.jpg", kind:"own"},
           ]},
       ]},
+      {inst:"DJ機材", hint:"自分の曲を、イベントでつないで鳴らす", lead:"J-COREの作り手の多くは、曲を作るだけでなく、イベントの舞台でDJもする。自分の曲や仲間の曲を、DJ機材で切れ目なくつなぎ、速い拍のまま会場を盛り上げる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"DJ機材のしくみ", search:"",
+          text:"DJ機材は、曲を切れ目なくつないで、客を踊らせ続けるための機械。使い勝手を決めるものは、おもに次の5つ。",
+          facts:[["曲を流す機械", "かつてはレコードを回すターンテーブルが中心だったが、いまは、CDやUSBメモリー、パソコンの中の曲を流す機械が中心。再生する位置や速さを、手で回す円盤（ジョグホイール）で細かく動かせる。"], ["曲の速さをそろえる", "曲の速さ（テンポ）を、つまみで少しだけ速くしたり遅くしたりして、2曲の拍をそろえる。機械が速さを数字で表示する。自動で速さをそろえる機能（シンク）が付いたものもある。"], ["ミキサー", "2台以上の機械の音を受けて、混ぜたり、切り替えたりする。低い音・中くらいの音・高い音ごとに音量を変えるつまみと、横に動かす棒（クロスフェーダー）で、曲から曲へなめらかに移る。"], ["ヘッドホン", "客に聞かせている音とは別に、次にかける曲を、ヘッドホンで先に聞ける。次の曲の拍を、いまの曲に合わせてから、客に聞かせる側へ切り替える。"], ["画面の波形", "曲の音の大きさの変化を、波の形にして画面に出す。盛り上がる所や静かな所が見えるので、曲をつなぐ場所を決めやすい。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"DJプレーヤー", search:"Pioneer DJ CDJ",
+          text:"CDやUSBメモリーの曲を流す、DJ用の再生機。パイオニアのCDJシリーズが、クラブやフェスの定番になっている。",
+          facts:[["代表的な使い手", "クラブやフェスの舞台で、DJを問わず広く使われる"], ["音", "曲そのままの音。上の円盤を手で止めたり動かしたりすると、レコードのように音が変わる"], ["働き", "曲を流す。再生する位置や速さを、手で細かく動かせる"], ["使われる音楽", "J-CORE・ハードコア・EDMなど、速いダンス音楽のDJ"], ["形", "机に載る箱。上に、回す円盤（ジョグホイール）と、曲の波形を出す画面が付く"], ["主なメーカー", "AlphaTheta（日本・前のパイオニアDJ）"], ["値段の目安", "AlphaTheta CDJ-3000X 約42.9万円"]],
+          items:[
+            {asin:"B0FQCDTJCR", title:"AlphaTheta CDJ-3000X（DJプレーヤーの今のモデル）", img:"https://m.media-amazon.com/images/I/61fEttGaK2L._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {sec:"代表的な種類", name:"DJミキサー", search:"DJミキサー",
+          text:"2台のターンテーブルのあいだに置いて、音を切り替える機械。",
+          facts:[["代表的な使い手", "クラブやフェスの舞台で、DJを問わず広く使われる"], ["音", "左右の音を、切り替えたり重ねたりする"], ["働き", "2台の音を混ぜる。客に聞かせていない側の音を、ヘッドホンで先に聞ける"], ["使われる音楽", "J-CORE・ハードコア・EDMなど、速いダンス音楽のDJ"], ["形", "つまみが並ぶ箱。手前に、横に動かすクロスフェーダーがある"], ["主なメーカー", "パイオニアDJ（日本）、ベスタクス（日本）、レーン（アメリカ）"], ["値段の目安", "Pioneer DJ DJM-250MK2 約5.4万円"]],
+          items:[
+            {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {sec:"代表的な種類", name:"DJコントローラー", search:"DJコントローラー",
+          text:"パソコンのDJソフトを、つまみや円盤で操る機械。プレーヤーとミキサーが1つの箱に入っていて、持ち運べる。",
+          facts:[["代表的な使い手", "自宅や小さな会場のDJで、DJを問わず広く使われる"], ["音", "音を作るのは、つないだパソコンのDJソフト。箱は、そのソフトを手で操る道具"], ["働き", "ソフトの曲を流し、混ぜ、切り替える。円盤とつまみで、手に触れて操る"], ["使われる音楽", "J-CORE・ハードコア・EDMなど、あらゆるDJ"], ["形", "左右に円盤、まんなかにつまみと横の棒が並ぶ、薄い箱"], ["主なメーカー", "AlphaTheta（日本・前のパイオニアDJ）、ナマーク（アメリカ）など"], ["値段の目安", "Pioneer DJ DDJ-FLX4 約4.9万円"]],
+          items:[
+            {asin:"B0BLSJZC94", title:"Pioneer DJ DDJ-FLX4", img:"https://m.media-amazon.com/images/I/71r44KVQJrL._AC_UL320_.jpg", kind:"same"},
+          ]},
+      ], stories:[
+      ]},
       {inst:"リズムマシン・打ち込み", hint:"速い拍を、パソコンの中で組み立てる", lead:"J-COREのリズムは、すべてパソコンの中で組み立てられる。1分間に180を超える速い拍に、太く歪んだバスドラムを打ち込み、その上に旋律やサンプルを重ねて、曲を作る。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"音楽制作ソフトのしくみ", search:"",
@@ -5121,6 +5148,12 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"Logic付属のES2で、音色をすべて自作する", who:"Sota Fujimori", search:"u-he Diva ソフトシンセ",
+          story:"Sota Fujimoriは、コナミの音楽ゲーム（beatmania IIDXなど）に多くの曲を書いてきた作り手で、シンセサイザーの収集家でもあると自分で語っている。2012年、4枚目のアルバム『SYNTHESIZED 4』の発売に合わせて、コナミの公式サイトが採録したTwitterでのインタビューで、曲はシンセサイザーとMac Proで作り、音楽制作ソフトはLogicを使うと答えた。このアルバムでいちばんよく使ったのは、Logicに付いてくるソフト・シンセのES2で、あらかじめ用意された音色（プリセット）は一切使わず、すべての音色を自分で作ったという。夏休みをすべてアルバムの仕上げに使ったが、一度できあがったものに納得がいかず、全部のミックスとマスタリングを見直した。少し前には、Divaというソフト・シンセも買ったと話している。",
+          items:[
+            {asin:"B085WK1D6W", title:"u-he Diva（この話に出るソフトシンセ）", img:"https://m.media-amazon.com/images/I/61RXMfmiPFL._AC_UL320_.jpg", kind:"own"},
+            {asin:"B0HGH1RV1L", title:"Apple Mac mini（この話に出るMacのメーカーの今の製品）", img:"https://m.media-amazon.com/images/I/51NBurcRq2L._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"マイク", hint:"速い拍の上に乗せる声を録る", lead:"J-COREには、歌やラップ、掛け声の入った曲もある。その声を、最初に電気に変えるのがマイクで、録音では、種類によって声の聞こえ方が変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
