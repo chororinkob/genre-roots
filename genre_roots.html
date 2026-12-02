@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.4</span>
+  <span id="version-info">v177.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5282,6 +5282,11 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"公共交通機関で運んだサンプラーのパソコン", who:"Rob Swire（Pendulum）", search:"Native Instruments Reaktor",
+          story:"Pendulumの Rob Swireは、1990年代の終わりに、サンプラーのソフト GigaStudio を入れた大きなタワー型のパソコンを、モニターと一緒に、公共の乗り物で持ち運んで演奏に使ったという。2010年の取材では、パソコンの中の音源ソフト Reaktor や impOSCar で、メロディの音を作ると話した。ライブでは、音源ソフトを動かす専用の機械 Muse Receptor が欠かせず、舞台に5台、スタジオにはもっと置いていると語った。",
+          items:[
+            {asin:"B0F9P7DPLJ", title:"Native Instruments Reaktor 6（話に出てくる音源ソフトの同じ製品）", img:"https://m.media-amazon.com/images/I/81-yVUqIL8L._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、速い曲をつなぐ", lead:"ドラムンベースは、クラブでDJが、速い曲を切れ目なくつないで鳴らす。レコードを回す機械と、音を混ぜる機械を使い、次の曲の速さを合わせながら重ねていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5319,6 +5324,16 @@ const NODES = [
             {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"『New Forms』を支えたRolandのサンプラー", who:"Roni Size", search:"Roland SP-404MKII",
+          story:"Roni Sizeは、1997年のアルバム『New Forms』を、パソコンのAtariに、曲を並べるソフトのCubaseとNotator、録音機のADATを2台つないで作った。音の元になったのは、Rolandのサンプラー（音を録って鳴らし直す機械）S550とS760で、これを多く使った。作っている途中で、パソコンをAppleのMac 7600に替えたが、S760は使い続けた。のちの取材では、ソフトのサンプラー MachFive を「S760を思わせる、よいサンプラー」と話している。",
+          items:[
+            {asin:"B0CD22DBKD", title:"Roland SP-404MKII（同じメーカーの今のサンプラー）", img:"https://m.media-amazon.com/images/I/61AvzCK4oDL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"子どものころのサンプラーと、Pendulumとのスタジオ", who:"Sub Focus", search:"Akai MPC Sample",
+          story:"Sub Focusの Nick Douwmaは、子どものころ、古いパソコンのAcornに、プリンター用の端子でつなぐサンプラーで音楽を作り始めた。付いてきたソフトは、音符を楽譜の形に並べる方式だった。2000年ごろ、新しいパソコンに替えて、曲を並べるソフトのCubaseを使い始めた。2005年ごろ、Pendulumとスタジオで過ごし、その音作りに感心した。そのころは、自分はまだサンプラーが中心だったので、シンセサイザーの音の作り方を、独学で覚え始めた。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じ働きの今のサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、速い拍と低音を書き込む", lead:"ドラムンベースの曲は、パソコンの音楽制作ソフトの中で、切ったドラムの音も低音も、1つずつ書き込んで作る。速い拍の細かい並べ方を、画面の上で決めていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5334,6 +5349,11 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"名前が朝食のシリアルのようだったFruityLoopsから、Abletonへ", who:"Netsky", search:"Ableton Live 12",
+          story:"Netskyは、本人によれば13〜14歳ごろ、父のパソコンに入っていた、ドラムやベースの型が付いた簡単なソフトで、曲を作り始めた。最初は、FL Studioになる前のFruityLoopsを約1年使い、次にCubase、ほかの制作ソフトも試した。「どれも同じことを、少しずつ違うやり方で行う」と感じ、最後に Ableton Live に落ち着いた。作業の流れのよさを挙げ、「数分で1曲の形が作れる」と話す。ただし、FL StudioやReasonで終わってもおかしくなかったとも語る。Abletonに付く Simpler というサンプラーは、ソフトのサンプラー Kontakt に劣らずよく、しかもとても速いという。",
+          items:[
+            {asin:"B0DFML94FR", title:"Ableton Live 12 Standard（話に出てくる制作ソフトの今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌い手とMCの声を、電気に変える", lead:"ドラムンベースには、歌い手を迎えた曲も多い。速い拍と重い低音の上に、歌が乗る。クラブでは、MCがマイクで客に声を掛けることもある。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
