@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v178.0</span>
+  <span id="version-info">v178.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4198,6 +4198,16 @@ const NODES = [
             {asin:"B09ZYRSLMH", title:"Roland AIRA Compact J-6（JUNO-60の音を入れた小型の機械）", img:"https://m.media-amazon.com/images/I/71pcjLitQzL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
+        {name:"バンドをやめて買った707とJupiter-6", who:"Larry Heard", search:"シンセサイザー",
+          story:"Larry Heardは、1984年、それまでのバンドをやめたあと、シンセサイザーとドラムマシンを買ったと、Red Bull Music Academyの講義で話している。ドラムマシンはRolandのTR-707、鍵盤はRolandのJupiter-6だったという。「Can You Feel It」の低音については、同じ講義で「Roland Juno 2だったと思う」と答えているが、2017年のViceでは、この曲に使った機材は「Juno-60とTR-909がすべて」と話している。講義での「Juno 2」は、本人の記憶があいまいな発言である。曲の元の録音は、カセットデッキ2台を使ったもので、そのカセットが曲のマスター録音だったとも話している。",
+          items:[
+            {asin:"B07XMMSN9W", title:"Roland JUPITER-Xm（Jupiter-6と同じメーカーの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/61+KJvUFg1L._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"屋根裏から借りたJuno-106", who:"Disclosure", search:"シンセサイザー",
+          story:"Disclosureの兄弟は、名付け親（父のバンドの仲間だった人）から、屋根裏でほこりをかぶっていたRolandのJuno-106（アナログのシンセサイザー）を借りた。2020年のSound On Soundの記事で、Guy Lawrenceは、これは「ずっと貸してもらっている状態」だと話している。MusicRadarのインタビューでは、パソコンのソフトLogicで打ち込んだ演奏をMIDIで送ると、Juno-106が自分で弾いてくれると語っている。2013年のViceは、Juno 106を使ったのは、MIDIで描いた音をLogicと同期できるからだと、2013年のアルバム『Settle』の紹介の中で書いている。",
+          items:[
+            {asin:"B0BNYLVRNY", title:"Roland JU-06A Boutique（Juno-106などの音を再現した今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/61dDSOjvuOL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、曲をつないで踊らせる", lead:"ハウスは、クラブでDJがレコードをかけ、曲を切れ目なくつないで鳴らす音楽として育った。レコードを回す機械は、曲を流すだけでなく、複数の曲の音を重ねて、新しい響きを作る道具にもなる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4266,6 +4276,16 @@ const NODES = [
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"Derrick Mayが売った909", who:"Frankie Knuckles", search:"リズムマシン",
+          story:"Frankie Knucklesは、1984年か85年ごろ、シカゴで、Derrick MayからRolandのTR-909というリズムマシンを手に入れた。Mayは「これはRoland 909のドラムマシンで、おれたちを未来へ連れていく」と言ったと、Knuckles本人はMusicRadarのインタビューで話している。Mayは2017年のRed Bull Music Academyで「Frankie Knucklesに909を売った」と話している。Knucklesは、数日かけて909のプログラムを組み、クラブに持ち込んだ夜は、かけたレコードのどれにも、下で909が鳴っていたという。「Your Love」については、初期のデモは生のドラムだったが、あとで909のバスドラムの音を足したと、本人は話している。",
+          items:[
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（TR-909などの音を再現した今のリズムマシン）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"自分で直した808", who:"Kerri Chandler", search:"リズムマシン",
+          story:"Kerri Chandlerは、1980年代の終わりごろから、持っている機械を自分で改造するようになったと、XLR8Rは書いている。本人はこれを「Chandlerizing」と呼ぶ。リズムマシンのRoland TR-808を、Studio Electronics社へ送ってMIDI（機械どうしをつなぐ規格）の基板を付けてもらったところ、戻ってきた機械には不具合があった。DJ Magでは、クラップとカウベルが同じキーに割り当てられていた、と本人が話している。電話をすると、「はんだごては使えるか」と聞かれ、自分で機械を開けて、不具合を直した。そのあと、909も同じように自分で手を入れたと、本人は話している。",
+          items:[
+            {asin:"B09NF1GFFQ", title:"Behringer RD-9（TR-909を再現した今のアナログ・リズムマシン）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌い手の声を、電気に変える", lead:"ディープ・ハウスには、柔らかな歌声を前に出した曲が多い。機械の音の上に、耳に残る歌が乗る。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
