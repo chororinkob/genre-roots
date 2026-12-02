@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v177.1</span>
+  <span id="version-info">v177.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5974,6 +5974,23 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"OB-6とProphet-6でアナログに目覚めたThe Midnight", who:"Tim McEwan（The Midnight）", search:"Sequential OB-6",
+          story:"The MidnightのTim McEwanは、MusicRadarの取材で、それまでアナログ・シンセには、まったく興味がなかったと話している。どれも1970年代の音がすると思っていたからだという。2020年の秋、相方のTyler Lyleに勧められて、シーケンシャルのOB-6とProphet-6を手に入れ、「目を開かされた」と語る。2022年のアルバム『Heroes』は、アナログ・シンセが中心で、ソフト・シンセは、いつもよりずっと少なかった。曲「Change Your Heart Or Die」の低音は、OB-6で作った音で、曲の頭に出てくる。この低音は、少し手を加えて、いくつかの曲にも使った。ほかに、ローランドのJuno-106をアルバム全体で使い、ラックに入る音源だけのオーバーハイムのMatrix 6を、「たぶん、これまで聞いたなかで、いちばんシンセウェイヴらしいシンセ」と語っている。",
+          items:[
+            {asin:"B01BPSB626", title:"Sequential Oberheim OB-6（2020年の秋に手に入れた機械）", img:"https://m.media-amazon.com/images/I/91PM7OjHK9L._AC_UL320_.jpg", kind:"own"},
+            {asin:"B00TQ26BT2", title:"Sequential Prophet-6（同じ時期に手に入れた機械）", img:"https://m.media-amazon.com/images/I/81HL1XDmviL._AC_UL320_.jpg", kind:"own"},
+          ]},
+        {name:"最初のシンセがミニモーグだったCom Truise", who:"Com Truise", search:"Moog Subsequent 37",
+          story:"Com Truiseは、2015年のFuture Musicの取材で、機材の歩みを話している。始めたころの環境は、パソコンと小さなMIDIキーボードで、FruityLoopsと、ドラム用のソフトHammerhead Rhythm Stationを使い、同じころにReasonも始めた。最初のシンセサイザーは、2003年に、ニューヨーク州のシラキュースの郊外に住んでいたときに買った、ムーグのMinimoog Voyager。「とても高い買い物」で、最初は慣れるのが難しかったという。取材の時点では、機材を絞り込もうとしているところで、アカイのAX80に集中し、ローランドのJuno-106を買い、デイヴ・スミスのProphet '08も持つが、いちばんのお気に入りはCrumarのBit Oneだと答えている。曲「Sundriped」では、揺れるような音は、たぶんアルチュリアのソフト音源Prophet Vで、金管のような音はオーバーハイムのMatrix 6だったと話している。",
+          items:[
+            {asin:"B074KCBLQ8", title:"MOOG Subsequent 37（Minimoogの流れをくむ、今のムーグのシンセ）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"ハードウェアをケースにしまったCarpenter Brut", who:"Carpenter Brut", search:"Arturia AstroLab",
+          story:"Carpenter Brutは、2026年のGuitarguitarの取材で、以前はProphet-6、OB-6、Pro 2といった実機のシンセを持ち、ライブでも使っていたと話している。ただ、自分のやり方では、実機とは完全にはしっくりこず、プラグインで制作を覚えてきたので、今もそれがいちばん速いという。2026年2月27日に出たアルバム『Leather Temple』では、実機をフライトケースにしまい、パソコンの中だけで作った。使ったのは、Ableton Live、アルチュリアのシンセ、Native InstrumentsやUniversal Audio、Softubeのプラグインなど。ライブでは、2025年から、アルチュリアのAstroLab 2台を使っている。AstroLabの音色は、パソコンの中の同じ音色と同じ順番で並べてあり、何か問題が起きたときは、MIDIキーボードでパソコンの音を鳴らす。",
+          items:[
+            {asin:"B0D3PJ1FNQ", title:"Arturia AstroLab 61（ライブで使うAstroLabの仲間）", img:"https://m.media-amazon.com/images/I/51ZcC03wAoL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B00TQ26BT2", title:"Sequential Prophet-6（以前の実機の1つ）", img:"https://m.media-amazon.com/images/I/81HL1XDmviL._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"1980年代の太鼓の音を、決めた順番で鳴らす", lead:"シンセウェイヴのリズムは、ほとんどが機械が刻む。リズムマシンの太鼓の音と、シーケンサーが繰り返す速い音の並びが、曲の走る感じを作る。パソコンのソフトが、そのすべてを1つでこなす。", note:"（値段は2026年12月時点の目安）",
        basics:[
