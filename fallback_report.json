@@ -1,38 +1,14 @@
 {
- "実行日": "2026-12-03 17:39",
- "件数": 6,
+ "実行日": "2026-12-05 01:15",
+ "件数": 3,
  "内容": [
   {
-   "種類": "代表曲の繰り上げ",
-   "ジャンル": "Swing",
-   "id": "swing_jazz",
-   "曲名": "Sing, Sing, Sing (Benny Goodman)",
-   "消えた動画": "6VHt4hazMG0",
-   "新しい動画": "u_E0UVNtJ9Y"
-  },
-  {
    "種類": "同じ曲の別の動画に差し替え",
-   "ジャンル": "Latin Jazz",
-   "id": "latin_jazz",
-   "曲名": "Afro Blue (Mongo Santamaría)",
-   "消えた動画": "cSvOP8TWF84, oNhPRWhMvGM",
-   "新しい動画": "yPlfoXogtdI"
-  },
-  {
-   "種類": "別の代表曲に差し替え",
-   "ジャンル": "Classical",
-   "id": "classical",
-   "曲名": "Symphony No. 5 (Herbert von Karajan)",
-   "消えた動画": "YTieVePclUU",
-   "新しい動画": "OV6Lp7cnX7s"
-  },
-  {
-   "種類": "消えた代表曲を戻した",
-   "ジャンル": "Electroclash",
-   "id": "electroclash",
-   "曲名": "Just Let Go (Fischerspooner)",
-   "消えた動画": "qcPSlfmYJDA",
-   "新しい動画": "tIvUyKFwZG0"
+   "ジャンル": "Synthwave",
+   "id": "synthwave",
+   "曲名": "Midnight City (M83)",
+   "消えた動画": "vabSeyO6pO8",
+   "新しい動画": "dX3k_QDnzHE"
   },
   {
    "種類": "差し替え待ち",
@@ -44,12 +20,12 @@
   },
   {
    "種類": "メイン動画の選び直し",
-   "ジャンル": "Latin Jazz",
-   "id": "latin_jazz",
-   "曲名": "Manteca (Dizzy Gillespie)",
-   "消えた動画": "A5tRGMHfKrE, KoGCrxZyU3o",
-   "新しい動画": "A5tRGMHfKrE, yPlfoXogtdI"
+   "ジャンル": "Synthwave",
+   "id": "synthwave",
+   "曲名": "Midnight City (M83)",
+   "消えた動画": "MV_3Dpw-BRY, -DSVDcw6iW8",
+   "新しい動画": "dX3k_QDnzHE, MV_3Dpw-BRY"
   }
  ],
- "コミットの題名": "feat: 代表曲の繰り上げ1件・同じ曲の別の動画に差し替え1件・別の代表曲に差し替え1件・消えた代表曲を戻した1件・差し替え待ち1件・メイン動画の選び直し1件 を追加 (2026年12月3日)"
+ "コミットの題名": "feat: 同じ曲の別の動画に差し替え1件・差し替え待ち1件・メイン動画の選び直し1件 を追加 (2026年12月5日)"
 }
