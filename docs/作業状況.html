@@ -389,6 +389,18 @@
 
 <div class="item">
   <div class="item-head">
+    <span class="status doing">本番反映済み・効果待ち（2026-12-08）</span>
+    <span class="item-title">専用ページに「使われる楽器」「名手の実話」を入れ、題名に「楽器」を足した</span>
+  </div>
+  <div class="item-body">
+    Search Consoleの分析（11/2〜12/6：表示5.09万・クリック764。9/27〜10/31は表示2.23万・クリック286）で、「カッワーリー 楽器」「ポルカ 楽器」「ドリームコア 種類」など<b>「ジャンル名＋楽器・種類」</b>の検索があるのに、専用ページに楽器の文字が無かったため。<code>tools/gen_stubs.js</code>を直し、「名手と楽器」がある226ジャンルのページだけ、題名に「・楽器」、説明文に楽器名、本文（<code>&lt;noscript&gt;</code>内）に「使われる楽器」「名手の実話」を足した（コミット a2629abf）。ほかのページは変わらない。<br>
+    <b>確かめたこと：</b>全ページを作って件数・題名の重複が0、ld+jsonは全ページJSONとして読める、punk・mariachi・gamelanの題名・見出しを確認。公開URL（genre-roots.com/genre/punk.html など）に新しい題名と見出しが出ていることも確認。<br>
+    <b>次：</b>①Googleへの見直しの申請（226件）は、パソコンをつけて「はい」を押すと自動で進む（<code>urls_recrawl.txt</code>に足し済み）。②2026-12-22〜2027-01-05ごろに <code>fetch_performance.py</code> で、「楽器」を含む検索語の表示・クリックと、楽器ありページ・なしページの伸びを比べる。③「名手と楽器」を足したジャンルが増えたら、地図を送ると自動で作り直され、同じ形になる。
+  </div>
+</div>
+
+<div class="item">
+  <div class="item-head">
     <span class="status doing">自動で進行中（2026-11-02〜）</span>
     <span class="item-title">題名を変えた専用ページの「見直しの申請」（残り362件）と、効果の測定</span>
   </div>
