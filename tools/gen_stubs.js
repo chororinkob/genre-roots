@@ -10,7 +10,8 @@
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');           // このファイルは <リポジトリ>/tools/ にある
-const SRC = path.join(ROOT, 'genre_roots.html');
+// 環境変数 GENRE_ROOTS_SRC があればその地図を読む（まだ公開していない作業中の地図を混ぜず、公開済みの版から作りたいとき用。2026-12-08）
+const SRC = process.env.GENRE_ROOTS_SRC || path.join(ROOT, 'genre_roots.html');
 const OUT = ROOT;                                   // 直接リポジトリ直下に書く（unzipして置き直す手間を無くす）
 const SITE = 'https://genre-roots.com';
 // 【2026-09-23、クローディアが修正】以前は日付が'2026-09-21'に固定されていて、
@@ -43,6 +44,38 @@ const byId = new Map(NODES.map(n => [n.id, n]));
 const label = gid => { const g = byId.get(gid); return g ? String(g.label || '').replace(/\n/g, ' ') : null; };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// 【2026-12-08】「名手と楽器」(node.instruments)から、Googleが読める文字を作る。地図に載っている文をそのまま使い、足さない。
+const instNames = n => Array.isArray(n.instruments) ? n.instruments.map(g => String(g.inst || '').trim()).filter(Boolean) : [];
+const hasInst = n => instNames(n).length > 0;
+function instHtml(n) {
+  if (!hasInst(n)) return '';
+  let h = '<h2>使われる楽器</h2>';
+  for (const g of n.instruments) {
+    if (!g.inst) continue;
+    h += '<h3>' + esc(g.inst) + (g.hint ? '：' + esc(g.hint) : '') + '</h3>';
+    if (g.lead) h += '<p>' + esc(g.lead) + '</p>';
+    const kinds = (g.basics || []).filter(b => b.sec === '代表的な種類');
+    if (kinds.length) {
+      h += '<ul>';
+      for (const b of kinds) {
+        const pick = k => { const f = (b.facts || []).find(x => x[0] === k); return f && f[1] ? k + '：' + esc(f[1]) : ''; };
+        const rest = ['代表的な使い手', '音', '使われる音楽'].map(pick).filter(Boolean).join('。 ');
+        h += '<li><strong>' + esc(b.name || '') + '</strong>' + (b.text ? '：' + esc(b.text) : '') + (rest ? ' ' + rest : '') + '</li>';
+      }
+      h += '</ul>';
+    }
+  }
+  const stories = [];
+  for (const g of n.instruments) for (const st of (g.stories || [])) if (st && st.story) stories.push({ inst: g.inst, st });
+  if (stories.length) {
+    h += '<h2>名手の実話</h2>';
+    for (const { inst, st } of stories) {
+      h += '<h3>' + esc(st.name || '') + (st.who ? '／' + esc(st.who) : '') + (inst ? '／' + esc(inst) : '') + '</h3><p>' + esc(st.story) + '</p>';
+    }
+  }
+  return h;
+}
+
 function metaFor(n) {
   const id = n.id;
   const 名 = String(n.label || '').replace(/\n/g, ' ');
@@ -54,10 +87,16 @@ function metaFor(n) {
   // 以前は題名に「(つながりの線の元)から生まれた」を自動で入れていたが、線には影響関係も含まれるため
   // 「Pop Rock…Alternative Rockから生まれた」のような誤りになっていた。題名には事実を自動で組み立てない。
   const N = (n.rep_tracks || []).length;
-  const T = 名読み + 'とは？特徴・歴史' + (N ? '・代表曲' + N + '選' : '') + ' | 音楽ジャンルルーツ辞典';
+  // 【2026-12-08】「名手と楽器」があるジャンルは、題名に「楽器」、説明文に楽器の名前を足す。
+  // Search Console（2026-11-02〜12-06）で「カッワーリー 楽器」「ポルカ 楽器」「ドリームコア 種類」のように
+  // 「ジャンル名＋楽器・種類」で検索されていたが、ページに楽器の文字が1つも無かったため。形（〇〇とは？特徴・歴史…）は変えない。
+  const insts = instNames(n);
+  const T = 名読み + 'とは？特徴・歴史' + (insts.length ? '・楽器' : '') + (N ? '・代表曲' + N + '選' : '') + ' | 音楽ジャンルルーツ辞典';
   // 説明文は本文の最初の1文＋このページで何ができるか（本文を途中で切らない）
   const first = String(n.desc || '').replace(/\s+/g, ' ').trim().split('。')[0];
-  const D = (first ? first + '。' : '') + (N ? '代表曲' + N + '曲を動画で聴け、' : '') + 'ルーツと影響のつながりを地図でたどれる。';
+  const D = (first ? first + '。' : '') + (N ? '代表曲' + N + '曲を動画で聴け、' : '') +
+    (insts.length ? '使われる楽器（' + insts.slice(0, 4).join('・') + (insts.length > 4 ? 'など' : '') + '）と名手の実話も読め、' : '') +
+    'ルーツと影響のつながりを地図でたどれる。';
   return { id, 名, 名読み, T, D, roots, infl, node: n };
 }
 
@@ -67,7 +106,10 @@ function page(m) {
   const tracks = (node.rep_tracks || []).map(t => '<li>' + esc(t) + '</li>').join('');
   const rlinks = roots.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
   const ilinks = infl.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
-  const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', name: T, description: D, url: SITE + '/genre/' + id + '.html' });
+  const ldObj = { '@context': 'https://schema.org', '@type': 'WebPage', name: T, description: D, url: SITE + '/genre/' + id + '.html' };
+  if (instNames(node).length) ldObj.keywords = instNames(node).join('、');
+  // 【2026-12-08】<script>の中に「</script>」や「<」が入って壊れないよう、「<」は < にする（JSONとしては同じ意味）
+  const ld = JSON.stringify(ldObj).replace(/</g, '\\u003c');
   return `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -103,7 +145,7 @@ html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden}
 <p>${esc(String(node.desc || ''))}</p>
 ${node.roots_story ? '<h2>成り立ち</h2><p>' + esc(String(node.roots_story)) + '</p>' : ''}
 ${tracks ? '<h2>代表曲</h2><ul>' + tracks + '</ul>' : ''}
-${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
+${instHtml(node) ? instHtml(node) + '\n' : ''}${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
 ${ilinks ? '<h2>影響を与えたジャンル</h2><p>' + ilinks + '</p>' : ''}
 <p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
 <p><a href="/song_file.html">音楽ファイルからジャンルを調べる</a> — 手元の音楽ファイル（mp3・m4a など）を選ぶだけ。</p>
