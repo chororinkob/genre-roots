@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v210.7</span>
+  <span id="version-info">v210.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5726,6 +5726,11 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"屋根裏に送られなかった最後のシンセ、Roland JX-8P", who:"Gaston Steenkist（Chocolate Puma）", search:"Roland JX-08",
+          story:"Chocolate Puma は、オランダの Gaston Steenkist と René Horst の2人組で、2011年10月に MusicRadar に載った Future Music の記事で、2人のスタジオが紹介されている。曲作りを始めたころは、Gaston の実家の寝室で作業していたと René は話している。取材のころには、古いシンセサイザーや大きなミキシング卓を屋根裏にしまい、パソコンの中だけで曲を作るようになっていた。その中で、屋根裏に送られなかった最後のアナログのシンセサイザーが、ローランドの JX-8P だった。ただし、音のために残したのではなく、「いまは MIDI の鍵盤（ほかの機械やソフトに、弾いた音の合図を送る鍵盤）としてだけ使っている」と Gaston は話している。",
+          items:[
+            {asin:"B09LCLVP5W", title:"Roland JX-08（話に出てくるJX-8Pの音を再現した、ローランドの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71havRuuKKL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、曲をつないで流す", lead:"スピード・ガラージは、DJがレコードをかけ、曲をつないで、クラブや海賊ラジオで鳴らして広まった。曲の速さを合わせながら、次の曲を重ねていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5767,6 +5772,11 @@ const NODES = [
           story:"Liam Howe（Sneaker Pimps）は、Sound On Sound の取材（2002年8月号）で、最初のアルバム『Becoming X』は「2台の Akai S900 で作った。それだけだった」と話している。サンプラーに録れるのは、1曲につき1分ほどだけだったという。多重録音のテープを使わなかったためで、曲はいつも、CubaseかLogicから、その場で順に鳴らして組み立てたと語っている。この制限について、「よい決まりで、通っておく価値のある勉強だった」とも話している。代表曲の「Spin Spin Sugar」は、この『Becoming X』に入っていた曲で、Armand van Helden がそのミックスを手がけた。",
           items:[
             {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One G2（話に出てくるAkaiのサンプラーと同じ働きの、いまの機械）", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"「これだ」と思った1台、Roland MV-8000", who:"Armand Van Helden", search:"Roland SP-404MKII",
+          story:"ローランドの取材記事「Monsters of the MV」は、Armand Van Helden の代表的なベースラインの仕事として、Tori Amos「Professional Widow」や Sneaker Pimps「Spin Spin Sugar」を挙げている。その記事で彼は、最初に手にしたローランドの機械は、リズムマシンの R-8 だったと話している。R-8 には 808 の音のカードを差して使い、古い 808 を探さなくても 808 のような音が出せたのが大きかったという。そのあと、サンプラーの W-30 を手に入れ、R-8 の音も入っていて、1台で何でもできると分かったと語る。のちに MV-8000 の仕様を見たときは、長いこと欲しかった機械だと感じ、「これだ。これだよ」と思ったという。レコードやCDを MV-8000 に直接つないで録っており、別の機械を通さないほうが音がよいと話している。",
+          items:[
+            {asin:"B09J4NHRNM", title:"Roland SP-404 MK II（話に出てくるローランドの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81hGd06BVYL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、拍と音の並びを書き込む", lead:"スピード・ガラージの曲は、サンプラーや音源の音を、パソコンのソフトで1つずつ決めた順に並べて作る。1990年代には、いまの音楽制作ソフトの前身にあたるソフトを、古いパソコンで動かして曲を作る人もいた。", note:"（値段は2026年12月時点の目安）",
