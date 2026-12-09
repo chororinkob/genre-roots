@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v230.7</span>
+  <span id="version-info">v230.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11167,6 +11167,12 @@ const NODES = [
             {asin:"B0116X2LVU", title:"YAMAHA reface DX", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"保管庫から出てきた「Space Boy」のデモテープ", who:"Dave Rodgers", search:"Roland シンセサイザー",
+          story:"Dave Rodgersの「Space Boy」は、1990年代の終わりに作られた曲だ。本人のレーベルDave Rodgers Musicは、2024年10月1日に、Bandcampの配信ページで、この曲の古いデモテープの粗い混ぜ（ラフミックス）を出した。レーベルの保管庫で見つかった、めずらしい音源だという。そのページの説明によると、このデモテープでは、打ち込みのキーボードを除くすべての楽器、つまりドラム、ベース、エレキギターを、Dave Rodgers Bandが演奏していたと書かれている。",
+          items:[
+            {asin:"B0DHVMGSBF", title:"Roland JUNO-D8（話に出てくる打ち込みのキーボードと同じ種類の、今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/6112BrpBjJL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0CSLNWTQ8", title:"Squier by Fender Debut Collection Stratocaster（話に出てくるエレキギターと同じ種類の、今のギター）", img:"https://m.media-amazon.com/images/I/619gzYqQraL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"機械が正確に刻む、止まらない拍", lead:"ユーロビートの速い拍と、休まず跳ねるベースの節は、機械が刻む。シーケンサーが、シンセサイザーに同じ節を、決めた速さで繰り返し弾かせる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -11199,12 +11205,6 @@ const NODES = [
             {asin:"B0C2BTT3DX", title:"ベリンガー XENYX 802S（8チャンネルのアナログミキサー）", img:"https://m.media-amazon.com/images/I/818vftUwM8L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"72チャンネルのSSLで混ぜた「Deja Vu」2019年版", who:"Dave Rodgers", search:"SSL SiX ミキサー",
-          story:"Dave Rodgersの「Deja Vu」は、2019年8月23日に、自分のレーベルDave Rodgers Musicから、2019年版が配信で出た。本人側の配信ページ（Bandcampの曲のページ）のクレジットには、この版を、Stefano CastagnaとDave Rodgersが、Ritmo&Blu Studioで、72チャンネルのSolid State Logic 6072-Gのミキサー卓を使って混ぜたと書かれている。同じ欄には、「TOTAL RECALL!」という一言も添えられている。プロデュースはDave Rodgers、共同プロデュースはAlberto Continiと記されている。",
-          items:[
-            {asin:"B07PTYKHM7", title:"Solid State Logic SiX（話に出てくるSSLの、今の6チャンネルのミキサー）", img:"https://m.media-amazon.com/images/I/81CiAVZWJ6L._AC_UL320_.jpg", kind:"maker"},
-            {asin:"B09MYMP5HN", title:"Solid State Logic Big SiX（同じメーカーの、今の16チャンネルのミキサー）", img:"https://m.media-amazon.com/images/I/61ZPRs9nN9L._AC_UL320_.jpg", kind:"maker"},
-          ]},
       ]},
       {inst:"マイク", hint:"歌い手の声を、電気に変える", lead:"ユーロビートは、速い拍の上に、力強い歌が乗る曲が多い。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
