@@ -47,6 +47,8 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 // 【2026-12-08】「名手と楽器」(node.instruments)から、Googleが読める文字を作る。地図に載っている文をそのまま使い、足さない。
 const instNames = n => Array.isArray(n.instruments) ? n.instruments.map(g => String(g.inst || '').trim()).filter(Boolean) : [];
 const hasInst = n => instNames(n).length > 0;
+// 【2026-12-10】名手の実話が1話も無いジャンルで、説明文に「名手の実話も読め」と書いていた誤りを直す。実話がある時だけ書く。
+const storyCount = n => Array.isArray(n.instruments) ? n.instruments.reduce((s, g) => s + (g.stories || []).filter(st => st && st.story).length, 0) : 0;
 function instHtml(n) {
   if (!hasInst(n)) return '';
   let h = '<h2>使われる楽器</h2>';
@@ -95,7 +97,7 @@ function metaFor(n) {
   // 説明文は本文の最初の1文＋このページで何ができるか（本文を途中で切らない）
   const first = String(n.desc || '').replace(/\s+/g, ' ').trim().split('。')[0];
   const D = (first ? first + '。' : '') + (N ? '代表曲' + N + '曲を動画で聴け、' : '') +
-    (insts.length ? '使われる楽器（' + insts.slice(0, 4).join('・') + (insts.length > 4 ? 'など' : '') + '）と名手の実話も読め、' : '') +
+    (insts.length ? '使われる楽器（' + insts.slice(0, 4).join('・') + (insts.length > 4 ? 'など' : '') + '）' + (storyCount(n) ? 'と名手の実話' : '') + 'も読め、' : '') +
     'ルーツと影響のつながりを地図でたどれる。';
   return { id, 名, 名読み, T, D, roots, infl, node: n };
 }
