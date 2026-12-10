@@ -108,11 +108,6 @@ function page(m) {
   const tracks = (node.rep_tracks || []).map(t => '<li>' + esc(t) + '</li>').join('');
   const rlinks = roots.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
   const ilinks = infl.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
-  // 【2026-12-10】「ジャンル名＋種類」で検索する人のために、影響を与えた先のうち同じ系統（cat）のジャンルを「〇〇の種類（派生ジャンル）」として並べる。
-  // 中身は今ある線と系統のデータだけ。別の系統へ影響しただけのジャンル（例：ジャズ→ヒップホップ）は種類に入れない。
-  const kinds = infl.filter(x => { const g = byId.get(x.id); return g && g.cat && g.cat === node.cat; });
-  const kname = (node.aliases || []).find(a => /^[ァ-ヴー・\s]+$/.test(a)) || String(node.label || '').replace(/\n/g, ' ');
-  const klinks = kinds.map(x => { const g = byId.get(x.id); const yomi = (g.aliases || []).find(a => /^[ァ-ヴー・\s]+$/.test(a)); return '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + (yomi ? '（' + esc(yomi) + '）' : '') + '</a>'; }).join('、 ');
   const ldObj = { '@context': 'https://schema.org', '@type': 'WebPage', name: T, description: D, url: SITE + '/genre/' + id + '.html' };
   if (instNames(node).length) ldObj.keywords = instNames(node).join('、');
   // 【2026-12-08】<script>の中に「</script>」や「<」が入って壊れないよう、「<」は < にする（JSONとしては同じ意味）
@@ -153,7 +148,7 @@ html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden}
 ${node.roots_story ? '<h2>成り立ち</h2><p>' + esc(String(node.roots_story)) + '</p>' : ''}
 ${tracks ? '<h2>代表曲</h2><ul>' + tracks + '</ul>' : ''}
 ${instHtml(node) ? instHtml(node) + '\n' : ''}${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
-${klinks ? '<h2>' + esc(kname) + 'の種類（派生ジャンル）</h2><p>' + klinks + '</p>\n' : ''}${ilinks ? '<h2>影響を与えたジャンル</h2><p>' + ilinks + '</p>' : ''}
+${ilinks ? '<h2>影響を与えたジャンル</h2><p>' + ilinks + '</p>' : ''}
 <p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
 <p><a href="/song_file.html">音楽ファイルからジャンルを調べる</a> — 手元の音楽ファイル（mp3・m4a など）を選ぶだけ。</p>
 <p><a href="/song_name.html">曲名で曲のジャンルを調べる</a> — 曲名か歌手名を入れるだけ。日本の曲は、曲ごとに判定している場合もあります。</p>
