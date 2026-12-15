@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v244.9</span>
+  <span id="version-info">v245.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -10180,6 +10180,11 @@ const NODES = [
           items:[
             {asin:"B0F9P7DPLJ", title:"Native Instruments Reaktor 6（話に出てくる音源ソフトの同じ製品）", img:"https://m.media-amazon.com/images/I/81-yVUqIL8L._AC_UL320_.jpg", kind:"same"},
           ]},
+        {name:"雑誌の付録のCDと、鍵盤で弾いたリフ", who:"Andy C（Origin Unknown）", search:"Roland JUNO-D7",
+          story:"Origin Unknownの Andy C（Andy Clarke）は、相方の Ant Milesと「Valley of the Shadows」を作った（曲は1993年に出た）。音の元の1つは、雑誌 Future Musicの付録CD『The Future Music CD Volume One』に入っていたサンプルの音。あの不気味な繰り返しの旋律は、鍵盤で弾いたものだという。Andy Cは「鍵盤で、オクターブを上下に動かして、遅く聞こえるようにし、少しディレイ（音を遅らせて繰り返す効果）を付けた」と話す。ドラムは、付録CDにあったブレイクを3つ同時に鳴らし、極端に引き伸ばしてから、速さを戻した。語りの声は、Ant Milesが、イギリスのテレビ番組『QED』をビデオに録ったもの。Andy Cは「曲は4時間ほどで形になった」と語っている。",
+          items:[
+            {asin:"B0DHVN6VB1", title:"Roland JUNO-D7（同じ種類の鍵盤のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71lvWsth8NL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、速い曲をつなぐ", lead:"ドラムンベースは、クラブでDJが、速い曲を切れ目なくつないで鳴らす。レコードを回す機械と、音を混ぜる機械を使い、次の曲の速さを合わせながら重ねていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -10201,6 +10206,12 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"祖父のサウンドシステムから、自分のサウンドシステムへ", who:"Shy FX（UK Apachi & Shy FX）", search:"Technics SL-1200",
+          story:"Shy FXの祖父 Count Shelley（本名 Shelley Barrett）は、1960年代の初めにジャマイカからイギリスへ来て、自分のサウンドシステム（巨大なスピーカーを持つDJの一座）を作り、ロンドンの「4大」の1つにまで育てた。Shy FXは、14歳のころ、その祖父の道を追って、友だちと自分たちのサウンドシステム Diamond Touchを作り、1日がかりのイベントで鳴らした。最初に作った曲「Everybody Needs Somebody」は、いとこと友だちと自分たちで録音して出し、ロンドン北部で人気になった。2曲目の「Gangsta」を録ったS.O.U.R.レーベルと、ソロで契約し、3枚目のシングルが「Original Nuttah」になった。",
+          items:[
+            {asin:"B0H35Q7T6K", title:"Technics SL-1200MK7（同じ種類のターンテーブル）", img:"https://m.media-amazon.com/images/I/61Qruf900bL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2（同じ働きのDJミキサー）", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"古いドラムの数秒を、切って並べ直す", lead:"ドラムンベースの土台は、古いレコードのドラムの数秒（ブレイクビーツ）。サンプラーで録って細かく切り、速く並べ直して、新しい拍にする。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -10226,6 +10237,16 @@ const NODES = [
           story:"Sub Focusの Nick Douwmaは、子どものころ、古いパソコンのAcornに、プリンター用の端子でつなぐサンプラーで音楽を作り始めた。付いてきたソフトは、音符を楽譜の形に並べる方式だった。2000年ごろ、新しいパソコンに替えて、曲を並べるソフトのCubaseを使い始めた。2005年ごろ、Pendulumとスタジオで過ごし、その音作りに感心した。そのころは、自分はまだサンプラーが中心だったので、シンセサイザーの音の作り方を、独学で覚え始めた。",
           items:[
             {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じ働きの今のサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"「サンプラーが主な道具」と言う、Rob Haigh", who:"Omni Trio", search:"Akai Professional MPC Live",
+          story:"Omni Trioの Rob Haighは、1992年、Parliamentというレーベルを自分で営み、自分と仲間の曲を、ホワイト盤（レーベルの印刷がない、少数だけ作る試し盤）で出していた。のちの取材で、スタジオの機材を、サンプラーはAkai S3000XL、シンセサイザーはRoland XV-88とSupernovaと答え、「使うのはそれだけ」と話した。そのうえで、「サンプラーが主な道具だ」と語っている。",
+          items:[
+            {asin:"B0FQJXMMMT", title:"Akai Professional MPC Live III（同じメーカーの今のサンプラー）", img:"https://m.media-amazon.com/images/I/81RVTtYP0nL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"ドラムの切り出しを、パッドに入れて鳴らすライブ", who:"Wilkinson（Wilkinson feat. Tom Cane）", search:"Native Instruments Maschine",
+          story:"Wilkinsonは、バンド編成のライブで、キーボードと、録った音を鳴らす役を受け持つ。ほかに、ギターの Tom Varrell、生と電子のドラムの Alex Todd、歌い手4人が加わる。ライブでは、電子ドラムのパッドの信号を Ableton（音楽制作ソフト）に送り、1回分の短い音を、パッドごとに鳴らし分ける。ドラムのブレイクが多い曲は、ブレイクをキックとスネアの所で切り分け、ヤマハのドラム音源機材 DTX に入れて、ミュートグループ（同じ組の音が重ならないようにする設定）に割り当てている。",
+          items:[
+            {asin:"B075FNQ1RN", title:"Native Instruments MASCHINE MK3（同じ働きの、パッドで音を鳴らす機械）", img:"https://m.media-amazon.com/images/I/71d6Y7geLhL._AC_UL320_.jpg", kind:"role"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、速い拍と低音を書き込む", lead:"ドラムンベースの曲は、パソコンの音楽制作ソフトの中で、切ったドラムの音も低音も、1つずつ書き込んで作る。速い拍の細かい並べ方を、画面の上で決めていく。", note:"（値段は2026年12月時点の目安）",
@@ -10268,6 +10289,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"頭の中で書いて覚える歌", who:"UK Apachi（UK Apachi & Shy FX）", search:"Shure SM58",
+          story:"UK Apacheは、曲を頭の中で作って、暗記する。「Original Nuttah」の歌詞は、ある取材では「Shy FXに会う10年前に書いていた」と話し、別の取材では「約6年前、1980年代の終わり」と話している。録音では、Shy FXが先に作ったリズム「Gangsta Kid」を流してもらい、2テイクで歌い切ったと語る。ラップや語りではなく、曲の上で歌ったのは、これが初めてだったという。2019年には、25周年の再録音版「Original Nuttah 25」のために、歌を録り直した。",
+          items:[
+            {asin:"B000GUBOYU", title:"SHURE SM58SE（同じ種類のダイナミックマイク）", img:"https://m.media-amazon.com/images/I/61yVNJQNdYL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
     ],
     desc:"ドラムンベースは、速いブレイクビーツと、その半分の速さで動く重い低音を組み合わせた電子ダンス音楽だ。ブレイクビーツは1秒あたり約2.8回の速さで刻まれる。\n\nテンポは一般に160〜180BPMで、1996年ごろからは主に170〜180になった。ところがベースラインとコード進行は、半分の速さにあたる80〜90BPMの感覚で捉えられることがある。そのため聴き手は、速さと遅さを同時に感じることがある。これが二重構造と呼ばれる。\n\nドラムは、アーメン・ブレイクをはじめとするファンクのドラム・ループを、一打ずつ切り離して作る。切り離した音は順序を組み替える。スネアの位置をずらすことで、うねりが生まれる。\n\n低音には、大きく分けて二つの種類がある。ひとつは、正弦波（なめらかな波形）に近いサブベースだ。耳より体に響く極低音をいう。もうひとつは、リース・ベースと呼ばれる音で、現在は、わずかにデチューンした鋸歯状波（のこぎりの歯のような波形）を重ねて作るのが一般的だ。こうした低音は、クラブの大音量のサウンドシステムで、体感として強く感じられる。\n\n曲の山場は、ドロップである。ドラムが一度引いた後、より複雑なビートと重いベースが戻る瞬間をいう。曲の構成は、8・16・32小節単位が一般的だ。\n\n上物（メロディーなど上に重ねる音）は、ジャズのピアノやサックス、映画音楽の弦、女性ボーカルの断片、SF的な効果音まで幅広い。上物、ベースの音色、ムードの違いによって、リキッド、ニューロファンク、ジャンプアップなどのスタイルに枝分かれする。\n\nハウスやテクノは、均等な四つ打ちで身体を上下させる。これに対し、ドラムンベースは不均等なブレイクビーツで、細かく身体を区切って動かす。この点が根本的に違う。",
