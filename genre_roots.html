@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v244.7</span>
+  <span id="version-info">v244.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5319,6 +5319,11 @@ const NODES = [
             {asin:"B07N28X3TF", title:"Squier Classic Vibe '70s Jaguar", img:"https://m.media-amazon.com/images/I/61ZnaxPrnsL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"手作りのファズ・ボックス", who:"Ronny Moorings（Clan of Xymox）", search:"ファズ",
+          story:"Clan of Xymoxは、オランダのバンド。ギターの音とシンセサイザーの音の組み合わせが、バンドの特徴とされる。Ronny Mooringsは、2021年ごろの取材で、インタビュアーから「フェンダーのギターで、その音をどう作ったのか」と聞かれ、故郷の町の「オタク」が手作りした、世界に1つのファズ・ボックス（音をひずませる箱）を使ったと答えた。このファズに、コーラスやディレイを重ねて音を整えると、シンセサイザーと合わせる曲にぴったりの音になったという。その箱は、取材の時点で、今もスタジオにあると語っている。",
+          items:[
+            {asin:"B09RP6Z692", title:"BOSS FZ-1W Fuzz（同じ種類の今の機械・ファズ）", img:"https://m.media-amazon.com/images/I/71DRP1hmRAL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5334,6 +5339,11 @@ const NODES = [
             {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"ベースの低音を作ったシンセ", who:"She Past Away", search:"シンセ ベース",
+          story:"She Past Awayは、トルコのバンド。メンバーのVolkan Canerは、音楽雑誌ReGenの取材で、スタジオの録音では、ベースギターをほとんど使わなかったと語っている。アルバムで聞こえる低音は、プログラムしたシンセサイザーの音で、ベースギターを弾くのは、ライブの舞台だった。",
+          items:[
+            {asin:"B00CAKQCHS", title:"KORG volca bass（同じ種類の今の機械・アナログ・ベースマシン）", img:"https://m.media-amazon.com/images/I/715tDgOiMnL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"キーボード", hint:"暗い和音を、厚く敷き詰める", lead:"シンセサイザーは、電気の回路で音を作る鍵盤楽器。音の高さ・明るさ・音の立ち上がりを、つまみで細かく変えられる。ダークウェイヴでは、和音を厚く敷いて、曲の暗い空気を作る役を受け持つ。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5349,6 +5359,17 @@ const NODES = [
             {asin:"B09ZYRSLMH", title:"Roland AIRA Compact J-6（JUNO-60の音を入れた小型の機械）", img:"https://m.media-amazon.com/images/I/71pcjLitQzL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
+        {name:"手が届く値段のサンプラーで作った弦楽", who:"Brendan Perry（Dead Can Dance）", search:"サンプラー",
+          story:"Dead Can Danceの「The Host of Seraphim」について、Brendan Perryは、オルガンが低音と最小限の和音を受け持ち、その上に弦楽を作っていったと振り返っている。弦楽の多くは、Ensoniq Mirageで作ったという。Mirageは、音を録音して鍵盤で鳴らす機械（サンプラー）の中で、初期に手の届く値段で買えたものの1つ。本人の記憶では、弦楽は約6人の奏者のパートとして作った。本物のオーケストラを雇う余裕がなかったので、同じ奏者に重ね録りをしてもらい、小さな室内オーケストラのように聞かせたという。",
+          items:[
+            {asin:"B08G4G8P8P", title:"KORG volca sample2（同じ種類の今の機械・サンプラー）", img:"https://m.media-amazon.com/images/I/71UZdxhEkrL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"好きな2台に戻るシンセ", who:"Wesley Eisold（Cold Cave）", search:"Korg MS-20",
+          story:"Cold Caveを率いるWesley Eisoldは、取材で、自分の主なシンセサイザーとして、Arp SolinaとKorg MS20の2台を挙げた。「しっくりくるし、さわっていたい」というのが理由。シンセサイザーは買っては手放すが、結局は好きな機械に戻るという。アルバム『Cherish the Light Years』（2011年）については、新しいシンセやソフトウェアのシンセは使わず、シンセサイザーは全部アナログだったと語っている。このアルバムには、弦やホーンの奏者も参加した。",
+          items:[
+            {asin:"B00B5SKWBS", title:"KORG MS-20 mini（本人が挙げた機械を今の形で作り直したもの）", img:"https://m.media-amazon.com/images/I/71BGZ1drz7S._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B0C6WWK8ZF", title:"Behringer SOLINA STRING ENSEMBLE（Arp Solinaの流れをくむ今の機械）", img:"https://m.media-amazon.com/images/I/51e9Fdxv5XL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"人の代わりに、冷たく拍を刻む", lead:"リズムマシンは、ドラムの音を決めた順番で繰り返し鳴らす機械。ダークウェイヴでは、ドラマーの代わりに、乾いた機械の拍が曲の骨組みになることが多い。", note:"（値段は2026年12月時点の目安）",
        basics:[
