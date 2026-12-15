@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v251.9</span>
+  <span id="version-info">v252.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5110,6 +5110,11 @@ const NODES = [
             {asin:"B08T12JYPY", title:"Behringer 2600（話に出てくる古いアナログ機を再現した、いまのセミモジュラー・シンセ）", img:"https://m.media-amazon.com/images/I/815-ihPSloL._AC_UL320_.jpg", kind:"type"},
             {asin:"B00SGY5CIW", title:"KORG SQ-1 ステップシーケンサー（同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/61Ib5hRodxL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {name:"最初のシンセサイザーは Roland System 101", who:"Daniel B（Front 242）", search:"Roland Boutique SH-01A",
+          story:"Front 242 の Daniel B の取材記事によれば、最初のシンセサイザーは1970年代の Roland System 101 だった。もとはドラムを叩く人で、ほかの楽器は覚えたくなかったため、シンセサイザーへ進んだという。楽器店で働いたので、出たばかりの新しい機材に触れられたとも書かれている。節を書き込んで繰り返し弾かせる初期の機械、Roland MC-4 もその1つだった。",
+          items:[
+            {asin:"B074T9BCHF", title:"Roland Boutique SH-01A（ローランドの、いまの小型モノフォニック・シンセ）", img:"https://m.media-amazon.com/images/I/61KoxC-UiCL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った音を切って、曲の材料にする", lead:"EBMの曲には、テレビや映画、ラジオから録った声や物音が、刻まれて入っている。サンプラーは、その音を録り、鍵盤などで高さを変えて鳴らす機械で、バンドの音の中心になった。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5125,6 +5130,16 @@ const NODES = [
             {asin:"B0CSYYJF3P", title:"Akai Professional MPC Key 37（鍵盤の付いた、同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/715hJlT7AyL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"サンプラー Emulator は車と同じ値段", who:"Patrick Codenys（Front 242）", search:"Akai MPC Key 37",
+          story:"Front 242 の Patrick Codenys は、2008年の Red Bull Music Academy の講義で、サンプラー Emulator の値段を「車と同じくらい」と語った。そして「私は、車を持たずに機械を持つことにした」と話している。",
+          items:[
+            {asin:"B0CSYYJF3P", title:"Akai Professional MPC Key 37（鍵盤の付いた、同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/715hJlT7AyL._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {name:"ライブで3台並ぶ Akai S1000", who:"Nitzer Ebb", search:"Akai MPC Sample",
+          story:"Nitzer Ebb のライブで音を受け持つ Steve Toth は、Sound On Sound の1992年7月号のツアー取材で、サンプラーの Akai S1000 を3台使うと語っている。2台は、MIDI の指示で、録っておいた伴奏を鳴らす。1曲のあいだに鳴るのは片方だけで、もう片方は、次の曲の音を読み込んで待つ。3台目は、音の合図で鳴らす。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（Akai の、いまの小型サンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"拍を機械で刻み、曲の設計図を書き込む", lead:"EBMの拍は、機械が正確に刻む。決めた節を繰り返すシーケンサーと、拍を決めるリズムマシン、それらをコンピューターで並べる音楽制作ソフトが、曲を組み立てる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5162,7 +5177,7 @@ const NODES = [
           ]},
         {sec:"代表的な種類", name:"ダイナミックマイク", search:"ダイナミックマイク ボーカル",
           text:"舞台で、手に持って歌うマイクの定番。丈夫で、大きな声にも強い。",
-          facts:[["代表的な使い手", "舞台の定番で、歌い手を問わず広く使われる"], ["音", "太く、芯のある音。細かい息づかいは拾いにくい"], ["音の出し方", "膜に付いたコイルが、磁石の中で動いて電気が起きる"], ["使われる音楽", "EBMのライブをはじめ、ロック・ポップスの舞台"], ["電源", "いらない"], ["丈夫さ", "衝撃や湿気に強い"], ["主なメーカー", "シュア（アメリカ）、ゼンハイザー（ドイツ）、オーディオテクニカ（日本）"], ["値段の目安", "SHURE SM58 約1.6万円（舞台の定番）"]],
+          facts:[["代表的な使い手", "Nitzer Ebb（Douglas McCarthy）"], ["音", "太く、芯のある音。細かい息づかいは拾いにくい"], ["音の出し方", "膜に付いたコイルが、磁石の中で動いて電気が起きる"], ["使われる音楽", "EBMのライブをはじめ、ロック・ポップスの舞台"], ["電源", "いらない"], ["丈夫さ", "衝撃や湿気に強い"], ["主なメーカー", "シュア（アメリカ）、ゼンハイザー（ドイツ）、オーディオテクニカ（日本）"], ["値段の目安", "SHURE SM58 約1.6万円（舞台の定番）"]],
           items:[
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
@@ -5173,6 +5188,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"声で2本をだめにした SM58", who:"Nitzer Ebb（Douglas McCarthy）", search:"SHURE SM58",
+          story:"Nitzer Ebb のライブで音を受け持つ Steve Toth は、Sound On Sound の1992年7月号のツアー取材で、Douglas McCarthy の声は驚くほど強く、SHURE SM58 を2本だめにしたと語っている。SM58 は、舞台で歌うためのダイナミックマイクの定番である。",
+          items:[
+            {asin:"B000CZ0R42", title:"SHURE SM58（話に出てくるのと同じ型のマイク）", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
     ],
     desc:"この音楽の名は、エレクトロニック・ボディ・ミュージックの略だ。インダストリアルの攻撃性と、ダンスフロアの機能性を接続した電子音楽である。名の通り、身体を動かすことを目的に設計されている。\n\n土台は四つ打ちのバスドラムだ。その上で、太く歪んだシーケンスベース（自動演奏で繰り返される低音）が、16分音符で執拗に反復することが多い。このベースラインが大きな特徴だ。アナログシンセを使った、反復するシーケンスのベースラインが、特徴的な要素になっている。\n\nテンポは、ダンス向けの速めのものだ。ドラムは、ドラムマシンやサンプルによる打音が中心で、機種はバンドごとに異なる。リヴァーブ（残響）を深くかけた、金属的な質感で鳴らす。パーカッションには、金属を叩く音を使う。サンプリング（録音して取り込んだ）した工場のノイズを混ぜることも多い。\n\nヴォーカルは、歌うというより、命令口調で怒鳴るか、低い声で唱えるスタイルだ。ほぼ無加工か、わずかに歪ませた程度で、リヴァーブやエコーを足すことが多い。\n\n歌詞は、挑発的・対決的な主題を、命令調の直接的な言葉で扱う。しばしば、軍服風の衣装や、全体主義を思わせる絵やマークが用いられた。そのため、政治的立場を巡る誤解や批判の的にもなった。\n\n曲の構成は、展開に乏しい。同じフレーズを長く回し、ブレイク（演奏が一瞬止まる部分）で抜き、また戻す。そういう単純な骨格を持つ。同時代のシンセポップと比べると、旋律性が薄いことが多い。テクノと比べると、人力の演奏とヴォーカルの存在感が強いとされる。",
