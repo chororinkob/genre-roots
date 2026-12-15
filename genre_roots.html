@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v242.3</span>
+  <span id="version-info">v242.4</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5976,6 +5976,12 @@ const NODES = [
             {asin:"B0DVBZTRSF", title:"Epiphone Les Paul Custom（同じ型の今のギター）", img:"https://m.media-amazon.com/images/I/61jZLzmhzPL._AC_UL320_.jpg", kind:"type"},
             {asin:"0571129129", title:"Robert Fripp: From King Crimson to Guitar Craft（ロバート・フリップの本・英語）", img:"https://m.media-amazon.com/images/I/41uV9tdfS4L._AC_UL320_.jpg", kind:"pbook"},
           ]},
+        {name:"金属の棒を滑らせたSG", who:"Steve Hillage", search:"ギター SG",
+          story:"Steve Hillageは、1979年に出したアルバム『Rainbow Dome Musick』で、Gibson SGを、標準の調弦のまま、おもに金属の棒（グリッサンド・ロッド）を弦に滑らせて弾いた。ほかにARP 2600、改造したMinimoog、2段のシーケンサー、Fender Rhodes Stage 73、金属の棒でたたくチベットの鈴、Eventide Harmonizer、ステレオのリバーブ、こだま用のRevoxも使われた。録音は本人がBrennell Mini 8で行い、A&Hのミキサーを通して、2チャンネルのLeevers Richに仕上げた。A面はMiquette Giraudyの作曲で、2段のシーケンサーも彼女が弾いた。B面はHillageが作曲した。Hillageは、アルバムの全編に参加し、制作も行ったと、1979年の記事に書かれている。この音楽は、1979年4月にロンドンのオリンピアで開かれたMind and Body Festivalの、静かな展示室「Rainbow Dome」のために作られた。",
+          items:[
+            {asin:"B0GQCN8ZHK", title:"Epiphone SG Standard Ebony（同じ型の今のギター）", img:"https://m.media-amazon.com/images/I/610diYwjSnL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B08WLV1PCZ", title:"Behringer 2600 GRAY MEANIE（ARP 2600を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61-YluD5iXL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"キーボード", hint:"電気で作る長い音と、響きの長いピアノ", lead:"アンビエントの音の土台は、シンセサイザーが作る、ゆっくり出てゆっくり消える長い音。ピアノも、1音ずつ長い余韻を残して、静かな背景として弾かれる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -6009,6 +6015,16 @@ const NODES = [
             {asin:"B08WLV1PCZ", title:"Behringer 2600 GRAY MEANIE（ARP 2600を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61-YluD5iXL._AC_UL320_.jpg", kind:"repro"},
             {asin:"0500031509", title:"Machines: A History of Electronic Music（ジャン＝ミッシェル・ジャールの本・英語）", img:"https://m.media-amazon.com/images/I/71Fm4tQQhQL._AC_UL320_.jpg", kind:"pbook"},
           ]},
+        {name:"3種類のピアノで録った『The Pearl』", who:"Harold Budd & Brian Eno", search:"ステージピアノ",
+          story:"Harold Buddは、1984年、カナダのオンタリオ州ハミルトンで、Brian EnoとDaniel Lanoisとともにアルバム『The Pearl』を録音した。1986年の取材で、本人は「Yamahaの電気式グランドピアノ、普通のアコースティックピアノ、Rhodesの電気ピアノ。その3つを使った」と語っている。ほかに、AMSのデジタル・ディレイ、Eventide Harmonizer、EMT 250のプレート・リバーブ、Yamaha DX7、Casioの機種を、本人は1986年の取材でCT-200と呼んでいる。Casioについては「安い楽器だが、すばらしい音だと思う」と話している。音を録り終えるまでは2週間で、毎日、休みなく作業した。Enoは1人での作業も多く、いろいろなテープの速さで録ったと、Buddは話している。",
+          items:[
+            {asin:"B07NKZGT7Z", title:"Yamaha CP88（同じメーカーの今のステージピアノ）", img:"https://m.media-amazon.com/images/I/51MrTIrEcIL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"MS-20とサンプラーの『Selected Ambient Works 85-92』", who:"Aphex Twin", search:"シンセサイザー MS-20",
+          story:"Aphex Twin（Richard D. James）の『Selected Ambient Works 85-92』には、おもに、Korg MS-20、Roland SH-101、Yamaha DX7のシンセサイザーが使われたと、1993年のFuture Music誌は伝えている。同じ記事は、Casioのサンプラー（FZ10）が、Richardの曲の約8割で使われていると書いた。これは記者の記述で、このアルバムだけの数字ではない。2014年のNoyzelabの書面の取材で、本人は、残響の機械Alesis Quadraverbを「SAW1の全曲で使った」と書き、その音を「暗くて、にごっている」と評した。",
+          items:[
+            {asin:"B00B5SKWBS", title:"KORG MS-20 mini（MS-20を復刻した今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71BGZ1drz7S._AC_UL320_.jpg", kind:"reissue"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"音を、こだまで何重にも伸ばす", lead:"アンビエントの響きの多くは、音を録音用のテープに通して作る、こだまや重なり。録音した音を輪にして回し続けるなど、テープの機械が、曲の作り方そのものになった。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -6030,6 +6046,11 @@ const NODES = [
           items:[
             {asin:"B09Q7QVKGV", title:"Catalinbread Belle Epoch（同じ働きの機械・テープでこだまを作るペダル）", img:"https://m.media-amazon.com/images/I/816LXbQIp7L._AC_UL320_.jpg", kind:"role"},
             {asin:"B08F9KJC75", title:"A Year with Swollen Appendices: Brian Eno's Diary（ブライアン・イーノの日記・英語）", img:"https://m.media-amazon.com/images/I/61UyyXd2K4L._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"ギターの音を重ねる、ペダルの病", who:"Marc Byrd（Hammock）", search:"リバーブ ペダル",
+          story:"HammockのMarc Byrdは、Guitar Worldの取材で、Andrew Thompsonと2人とも「ギター・ペダルという病気」にかかっていると語り、その興味のきっかけはThe Edgeだったという。記事によると、2人の曲には、ふつう12本以上のギターのパートが入る。Thompsonは、よくやる方法として、ステレオのギターで広がりを作り、そこに、右へ振った強く加工したモノのギターと、左へ振ったほぼ効果のないモノのギターを足す、と明かした。記事の取材の時点で、2人のいちばんのお気に入りのリバーブは、Neunaber Immerse MKII Ultimate Reverberatorで、Strymon NightSkyとWalrus AudioのR1も使っている。以前、機材の列の最後にあったRoland Space Echoは、これらに替わった。Byrdは、ペダルの列があれば誰でもアンビエントができるわけではなく、それ自体が1つの芸術だと話している。",
+          items:[
+            {asin:"B08JSQH7XW", title:"Strymon NightSky（Hammockが使うリバーブの今のペダル）", img:"https://m.media-amazon.com/images/I/81ZMAFWM2XL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
     ],
