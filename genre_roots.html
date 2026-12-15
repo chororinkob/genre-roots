@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v252.4</span>
+  <span id="version-info">v252.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -6736,6 +6736,12 @@ const NODES = [
           items:[
             {asin:"B082MQNRKC", title:"Behringer TD-3-SR（TB-303を再現した今の機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {sec:"代表的な種類", name:"SH-101", search:"Roland SH-01A シンセサイザー",
+          text:"ローランドが1982年に出した、アナログ式の小さなシンセサイザー。一度に1つの音だけが出て、太い低音や鋭い旋律を弾く。弾いた節を覚えさせて繰り返し鳴らす仕掛けも入っている。",
+          facts:[["代表的な使い手", "808 State（Graham Massey）"], ["音", "太く、くっきりした、一本の線のような音。つまみを回すと、音の明るさや鋭さが変わる"], ["音の出し方", "アナログ式。同時に出せる音は1つだけ。音の通り道にある「フィルター」のつまみで、音の明るさを変える"], ["使われる音楽", "アシッド・ハウス・テクノなどのダンス音楽"], ["形", "短い鍵盤が付いた軽い箱。つまみが並ぶ"], ["主なメーカー", "ローランド（日本）。いまは、同じ音を再現した機械も、ローランドが作る"], ["値段の目安", "Roland SH-01A 約8万円"]],
+          items:[
+            {asin:"B074PKTNW8", title:"Roland SH-01A（SH-101の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/51Pv613UW2L._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ], stories:[
         {name:"40ドルの中古の機械と、つまみを回し続けた1日", who:"DJ Pierre（Phuture）", search:"Roland TB-03",
           story:"Phuture の DJ Pierre は、Red Bull Music Academy の取材で、「Acid Tracks」ができたいきさつを話している。友人の Jasper G が作った曲の低音が気に入り、何で鳴らしているのかと尋ねると、Roland の TB-303 だという答えだった。Spanky がそれを中古店で見つけて買い、Pierre は値段を「40ドルくらい」と語っている。Spanky は拍を組んでいたが、2人とも TB-303 の打ち込み方は知らなかった。そこで Pierre がつまみを回して音を変え続け、Spanky は「そのまま続けろ」と言った。1〜2時間、つまみを回しながら音を打ち込み、カセットに録った。Spanky が拍を出し入れし、Pierre がつまみを回す即興で、できたものは15分ほどあったという。Pierre は、この最初の日に「Acid Tracks」ができたと話している。",
@@ -6764,6 +6770,12 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"食料品店の稼ぎで買ったターンテーブルと、テープを行き来した編集", who:"Steve \\\"Silk\\\" Hurley", search:"Gemini MM1",
+          story:"Steve \"Silk\" Hurley は、909originals の取材（2018年12月）で、DJの機材を手に入れたころのことを話している。クラブ The Loft に行った「たぶん1981年ごろ」のあと、「食料品店で働いて得たお金を全部使って」、ベルト式のターンテーブルと Gemini のミキサーを買い、木で自分のターンテーブル用のケースも作ったと語っている。その後、同居していた Farley \"Jackmaster\" Funk と、安いリズムマシンの Boss Dr. Rhythm と、Casio のキーボードを買ったが、すぐに足りないと分かったという。Hurley は「良かったが、ハウスを思うように盛り上げられなかった」と話している。そのころは、4小節ずつリール式テープに録り、カセットに移し、またリール式に戻して、編集を重ねた。リズムマシンを生で重ねて鳴らし、「完全ではなかったが、みんなそれで盛り上がった」と話している。",
+          items:[
+            {asin:"B0143J5NKA", title:"Gemini MM1（話に出てくる Gemini の、いまの小型DJミキサー）", img:"https://m.media-amazon.com/images/I/61q3tfNQOwL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B07QKTWB6H", title:"オーディオテクニカ AT-LP60X（話に出てくるのと同じ、ベルト式のレコードプレーヤー）", img:"https://m.media-amazon.com/images/I/71pIcGZzOZL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った声や音を、曲の材料にする", lead:"ハウスの曲は、短い声や音を録り、鳴らし直して曲に混ぜる。古い機種は録れる時間が短く、その短さが曲の作り方にも影響した。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -6835,6 +6847,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"ヘアスプレーを吹きつけたマイクと、ハイハットの音", who:"Mark Moore（S'Express）", search:"Shure SM58",
+          story:"S'Express の Mark Moore は、2015年1月の MusicRadar（Future Music）の取材で、「Theme from S-Express」のハイハットの音を作ったいきさつを話している。Moore によれば、ハイハットには、スプレー缶の音を録って使った。ハウスのレコードに入っている強い「ティス、ティス」という音を、ヘアスプレーで再現できると考えたという。プロデューサーの Pascal Gabriel がマイクを立て、Moore が吹きつけると、「ひどい音と散らかりようだった」と話している。Gabriel は「マイクから向きを外したら？」と言ったという。Moore は、ヒット曲を狙っていたわけではなく、遊んでいただけだったと語っている。",
+          items:[
+            {asin:"B000GUBOYU", title:"SHURE SM58（話に出てくるのと同じ種類の、ダイナミックマイク）", img:"https://m.media-amazon.com/images/I/61yVNJQNdYL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
     ],
     desc:"アシッドハウスは、Roland TB-303というベース用機材の誤用から生まれた、特異な音色を中心に据えたハウスの一系統だ。\n\nTB-303は、もともとベースギターの代用品として作られた。ところが、カットオフ周波数（音をどこから削るか）とレゾナンス（その境目を強調する度合い）のつまみを演奏中に動かすと、うねりながら唸る液状の音が出る。この音がアシッドと呼ばれ、ジャンルの最大の特徴になっている。\n\n作り方は単純だ。16ステップのシーケンサー（音の並びを自動で繰り返す装置）に短いフレーズを打ち込み、そこにスライド(音程を滑らかに繋ぐ)とアクセント(その音だけ強調する)を散らす。あとは延々とつまみを操作し続ける。\n\n土台は四つ打ちだ。Roland TR-808や909、707などのドラムマシンのバスドラムを1拍ごとに置く。裏拍にオープンハイハット（シンバルを開いて響かせた音）、2拍4拍にクラップ（手拍子の音）を重ねる。テンポはおおむね120〜130BPMである。\n\n和声（コードの響き）的な要素は控えめな曲が多い。インスト中心の曲が多いが、ヴォーカル曲もある。構成は長尺（10分超も珍しくない）で、フィルター操作が展開の中心になる。\n\n英国のレイヴ期には、MDMAなどの薬物文化と強く結びついた。テクノやハウスの一部として扱われるが、TB-303の音色を最大の特徴とするハウスの一系統である。",
