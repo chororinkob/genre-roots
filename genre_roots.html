@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v245.0</span>
+  <span id="version-info">v245.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4775,6 +4775,32 @@ const NODES = [
             {asin:"B08GWR3663", title:"Epiphone Les Paul Standard 60s", img:"https://m.media-amazon.com/images/I/51rzRHY7kIL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"ずっと手元に置くウェストーンのギター", who:"Justin Broadrick（Godflesh）", search:"Schecter 7弦",
+          story:"Justin Broadrickは、Godfleshの中心で、ギターを弾く。Napalm Deathのアルバム『Scum』で使ったウェストーンのST型ギターを、Godfleshの最初の2枚のアルバムでも使い、いまも自分のスタジオに置いている。デビューのミニアルバムと『Streetcleaner』では、このギターのトレモロ・アーム（弦の張りを変えて音程を揺らす部品）をよく使った。のちの『Decay』では、7弦のシェクター「Hellraiser Hybrid」を主に使った。本人は「結局、ギターは道具にすぎない」と語っている。",
+          items:[
+            {asin:"B003TKQSR2", title:"SCHECTER HELLRAISER C-7（同じメーカーの7弦ギター）", img:"https://m.media-amazon.com/images/I/31JR7oSd-EL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ]},
+      {inst:"ベース", hint:"低い音で、機械の拍を支える", lead:"ベースは、バンドの音をいちばん下で支える楽器。インダストリアルでは、機械が刻む拍の下で、うなるような低い音を鳴らす。音は、弦の揺れを拾う部品や胴の作りで決まる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"エレキベースのしくみ", search:"",
+          text:"エレキベースの音と弾き心地を決める場所は、おもに次の6つ。",
+          facts:[["ピックアップ", "エレキベースは、弦の揺れを「ピックアップ」という磁石の部品で電気に変えて音を出す。1組だけ付いたものと、離れた場所に2つ付いたものがある。1組だけのベースは、太くどっしりした1つの音で勝負する。2つあるベースは、2つの混ぜ具合で、丸い音から硬く輪郭のある音まで作り分けられる。"], ["電池を使う回路", "昔ながらのベースは、電池を使わない「パッシブ」。胴の中に電池で動く小さな回路を入れたものを「アクティブ」と呼ぶ。パッシブは、素直で温かい音。アクティブは、手元のつまみで低い音や高い音を足し引きでき、力強くくっきりした音になる。1970年代より後のロックやファンクの、前に出てくるベースの音は、アクティブが多い。"], ["弦の長さ", "標準のベースの弦の長さは約86cm（ロング・スケール）。約76cmの短いもの（ショート・スケール）もある。長いと、低い音がぼやけず、締まって聞こえる。短いと、手が届きやすく、音は丸くやわらかくなる。"], ["弦の数", "標準は4本。低い弦を1本足した5弦、さらに高い弦も足した6弦のベースもある。弦が増えると、出せる音の範囲が広がる。5弦ベースは、4弦では出せない、さらに低い音が出る。体に響くような重い低音が欲しい音楽で使われる。"], ["フレットの有無", "ふつうのベースは、棹に金属の棒（フレット）が打ってあり、押さえれば正しい音程が出る。これを無くしたものが「フレットレス」。フレットがあると、音の立ち上がりがはっきりする。フレットレスは、音と音のあいだをなめらかにつなげられ、人が歌っているような、やわらかい音になる。"], ["胴の作り", "ほとんどのベースは、中まで詰まった板の胴（ソリッド）。胴の中が空洞のものもある。詰まった胴は、音が長く伸び、芯がある。空洞の胴は、軽く、音は丸く、コントラバスに少し近い響きになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"エレキベース", search:"フレットレスベース",
+          text:"肩から下げて弾く、電気のベース。1970年代に、ジャズとロックが混ざり合う中で広まった。",
+          facts:[["代表的な使い手", "Stephen Mallinder（Cabaret Voltaire）"], ["音", "輪郭のはっきりした低音。フレットの無いものは、歌うようになめらかに音がつながる"], ["音の出し方", "指ではじくほか、親指で弦を叩く「スラップ」という弾き方もある"], ["使われる音楽", "フュージョン・ジャズ・ファンク"], ["胴の作り", "空洞の無い板。アンプが要る"], ["大きさ", "長さおよそ1.2メートル・重さ4キロ前後"], ["主なメーカー", "フェンダー（アメリカ）"], ["値段の目安", "およそ3万円から。Squier Classic Vibe ’60s Jazz Bass Fretless 約7.6万円"]],
+          items:[
+            {asin:"B07N2995J8", title:"Squier Classic Vibe ’60s Jazz Bass Fretless", img:"https://m.media-amazon.com/images/I/61qD-tpeBhL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0DM67ZV1S", title:"Fender Jaco Pastorius Jazz Bass", img:"https://m.media-amazon.com/images/I/81Uy9tmRr5L._AC_UL320_.jpg", kind:"own"},
+          ]},
+      ], stories:[
+        {name:"「一人のリズム・セクション」と語ったMallinder", who:"Stephen Mallinder（Cabaret Voltaire）", search:"Fender Precision Bass",
+          story:"Stephen Mallinderは、Cabaret Voltaireの創設メンバーで、ベースを弾く。初めのころは、Richard H. Kirkがギター、Chris Watsonがテープを受け持ち、リズムにはドラムマシンを使っていた。Mallinderは、2022年のインタビューで、ベースが入ったのは少し遅く、「ステージに立つ以上、何かやらなければと思った」ことへの答えだったと語っている。「ベースもリズムも大好きだ」「自分は、一人のリズム・セクションのようなものだったと思う」とも述べている。",
+          items:[
+            {asin:"B0DQ1YX1XR", title:"Fender Standard Precision Bass（同じ種類の今のベース）", img:"https://m.media-amazon.com/images/I/41EhO6W9vaL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"キーボード・シンセサイザー", hint:"電気で、不穏な音を作る", lead:"インダストリアルの音の中心には、シンセサイザーがある。電気の回路で音を一から作り、ふつうの楽器には無い、きしむ音やうなる音まで鳴らす。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4796,6 +4822,26 @@ const NODES = [
           items:[
             {asin:"B0D3VLZFHS", title:"Behringer MODEL 15（同じ種類の機械・モジュラー・シンセ）", img:"https://m.media-amazon.com/images/I/71rH4G4Te-L._AC_UL320_.jpg", kind:"mtype"},
             {asin:"1901033600", title:"Wreckers of Civilisation（バンドの本・英語）", img:"https://m.media-amazon.com/images/I/71byMazYfiL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+      ]},
+      {inst:"ドラム", hint:"生の太鼓か、電気の太鼓か", lead:"ドラムは、バンドの拍を叩く楽器。インダストリアルは、機械が刻む拍が中心だが、人が叩く太鼓や、電気で鳴らす電子ドラムも、機械の拍と組み合わされる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"電子ドラムのしくみ", search:"",
+          text:"電子ドラムは、叩いた強さを電気で読み取り、録音しておいた音を鳴らす楽器。音と叩き心地を決めるものは、おもに次の3つ。",
+          facts:[["パッド", "太鼓やシンバルの代わりに叩く板。ゴムのものは硬めで、跳ね返りが強い。網（メッシュ）を張ったものは、本物の皮に近い跳ね返りで、叩く音も静か。"], ["センサー", "パッドの中に入っていて、叩いた強さや場所を読み取る部品。細かく読み取れるほど、弱く叩いたときと強く叩いたときの音の差が、本物に近づく。"], ["音源", "センサーの信号を受けて、音を鳴らす機械。本物のドラムを録音した音が、何十種類も入っている。ここを替えると、セット全体の音が丸ごと変わる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"電子ドラム", search:"電子ドラム",
+          text:"ゴムやメッシュのパッドを並べたドラムセット。音量を自由に変えられる。",
+          facts:[["代表的な使い手", "機械の拍と組み合わせるバンドで、広く使われる"], ["音", "録音した本物のドラムの音。ボタンひとつで、ロック用からジャズ用まで音を丸ごと替えられる"], ["音の出し方", "パッドを叩いた強さを機械が読み取って、音を鳴らす。ヘッドホンで聴ける"], ["使われる音楽", "ロック・ポップスなど。音を加工しやすく、機械で作る音楽にも合う"], ["太鼓の数", "パッドの数は機種によって違う"], ["大きさ", "生のドラムセットより小さく、たたんで片付けられるものもある"], ["主なメーカー", "ローランド・ヤマハ（日本）"], ["値段の目安", "およそ5万円から数十万円。YAMAHA DTX402KS（手ごろなモデル）約5.7万円"]],
+          items:[
+            {asin:"B07FP271NM", title:"YAMAHA 電子ドラム DTX402KS", img:"https://m.media-amazon.com/images/I/51uEGi997YL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
+        {name:"電子ドラムを語ったMinistryのドラマー", who:"Bill Rieflin（Ministry）", search:"Roland 電子ドラム",
+          story:"Bill Rieflinは、Ministryでドラムを叩いた人。1999年のインタビューで、電子ドラムについて「ドラムを叩く感覚を、そのまま電子の楽器に当てはめても、退屈な結果にしかならない」と語り、電子ドラムでは、音色も使い方も、世界が広がると言った。Ministryの曲づくりは「みんながなんでもやった」といい、Paul Barkerが打ち込みなどをすべて作った曲で、その演奏をライブでRieflinが受け持ったこともあったという。",
+          items:[
+            {asin:"B09BRFN3VF", title:"Roland TD-07DMK 電子ドラム（同じ種類の今の機械）", img:"https://m.media-amazon.com/images/I/71Hi4jrVW1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
       {inst:"打楽器", hint:"楽器でない金属を、楽器にする", lead:"インダストリアルには、ドラムセットの代わりに、金属の廃材を叩くバンドがある。工場の音を、そのまま音楽にした。", note:"（値段は2026年12月時点の目安）",
@@ -4866,6 +4912,12 @@ const NODES = [
             {asin:"B00SGY5CIW", title:"KORG SQ-1 ステップシーケンサー", img:"https://m.media-amazon.com/images/I/61Ib5hRodxL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"909の音を作り変えたSkinny Puppy", who:"Skinny Puppy", search:"TR-909",
+          story:"Skinny Puppyは、1984年のEP『Remission』で、ローランドのリズムマシン、TR-909を使った。プロデューサーのDave Ogilvieによると、909の音は、そのままでは「きれいすぎた」。そこで、バスドラムの音をPA用のクロスオーバー（音を高さの帯ごとに分ける機械）を通してミキサーに入れ、帯ごとに別々に加工した。スネアは、スタジオにある響きの部屋に通した。こうして作った909の音をバンドは気に入り、作品全体に使いたがったという。",
+          items:[
+            {asin:"B09NF1GFFQ", title:"Behringer RD-9（909の音を再現した、同じ働きの機械）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"role"},
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（同じメーカーの今のリズムマシン）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"音を潰して、荒くする", lead:"インダストリアルでは、ギターも声も、機械で歪ませて荒くする。その役目を担うのが、アンプとエフェクター。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4893,6 +4945,12 @@ const NODES = [
             {asin:"B0002KYY14", title:"BOSS DS-1（ディストーション）", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"直接つないで歪ませたReznorのギター", who:"Trent Reznor（Nine Inch Nails）", search:"Marshall ギターアンプ",
+          story:"Nine Inch Nailsの「Closer」を含む『The Downward Spiral』の制作で、Trent Reznorのギターは、おもにZoomのエフェクター「9030」に直接つないで録られたと、エンジニアのSean Beavanは語っている。Reznor自身は、メインのプリアンプ（音を整えて大きくする前段の機械）にMarshallの「JMP-1」を使い、その出力をZoom 9030につないで、スピーカー・シミュレーター（スピーカーから出る音を電気で真似た機能）はZoom 9030のものだけを使ったと述べている。Beavanによると、Peavey 5150のアンプは、あまり使わなかった。音は、弾いている最中に、ペダルをつなぎ替えながら作ったという。",
+          items:[
+            {asin:"B079XS9YBP", title:"Marshall DSL1C（同じメーカーの今のギターアンプ）", img:"https://m.media-amazon.com/images/I/719ta5b7gPL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0BNZYLXJ2", title:"ZOOM G2X FOUR（同じメーカーの今のマルチエフェクター）", img:"https://m.media-amazon.com/images/I/81GAsWWvyTL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"マイク", hint:"叫びと囁きを、最初に受け止める", lead:"歌声を、最初に電気に変えるのがマイク。インダストリアルでは、録った声に、さらに歪みや加工をかけることが多い。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4908,6 +4966,11 @@ const NODES = [
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"金属に貼りつけたマイク", who:"Alexander Hacke（Einsturzende Neubauten）", search:"コンタクトマイク",
+          story:"Einstürzende Neubautenは、金属の打楽器などに、コンタクト・マイクを直接貼りつけて録音する。コンタクト・マイクは、空気の震えではなく、物そのものの震えを拾うマイクで、バンドは1980年から使っている。メンバーのAlexander Hackeは、2004年のインタビューで、歌うBlixa Bargeldは、バンドのNeumannのマイクを歌には好まず、ときにSoundfieldのマイクを使い、いまはBraunerのマイクにとても満足していると語った。",
+          items:[
+            {asin:"B0CSGN4GRF", title:"KORG CM-400 コンタクト・マイク（同じ種類のマイク）", img:"https://m.media-amazon.com/images/I/61gnLi0mqgL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
     ],
     desc:"インダストリアルは、工場や機械の騒音を音楽の素材として受け入れ、聴き手を不快にさせることも表現の一部とみなす音楽だ。\n\n音の素材はアーティストによって違う。非楽器を打つ人もいれば、自作の電子機器やテープ操作を使う人もいる。\n\nリズムが目立たない作品が多い。テンポ・拍節（拍の区切り）はまちまちで、そもそも拍節を持たない、音を伸ばし続けるだけの曲も多い。\n\n初期には、歌わない声や加工した声が多い。拡声器や歪ませたマイクを通したうめき声、演説の引用、ニュース音声の切り貼りが使われる。旋律も目立たない作品が多く、代わりに周波数の帯域と音量の圧力で曲を組み立てる。\n\n歌詞と主題は、全体主義、洗脳、収容所、連続殺人、性的な倒錯といった、社会が見ないふりをする領域に踏み込む。身体の改造や、医療写真・軍事記録のジャケットは、一部の作家の例にとどまる。上演では血や肉、映像の投射を伴うことも多い。\n\n単なる音楽のスタイルではない。情報統制への批評という立場を強く打ち出し、聴き手の耐性を試す試みとして構想された点が特徴である。",
