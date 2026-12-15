@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v244.5</span>
+  <span id="version-info">v244.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -9889,6 +9889,11 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"鍵盤が苦手だから、ギターで鳴らしたArp 2600", who:"The Chemical Brothers", search:"Behringer 2600",
+          story:"The Chemical Brothers の Tom Rowlands は、音楽サイト Enjoy the Music の取材で、自分たちは「あまり鍵盤がうまくない」ので、MIDIギター（Parker の MIDI Fly）を使い始めたと話している。彼はこのギターを「ちゃんと動くMIDIギター」と呼んだ。ギターを古いシンセサイザー Arp 2600 につないで弾くと、思いがけない音が出た。そのとき、MIDIの音符もギターとシンセの音と一緒に録っておいた。アルバム『Come With Us』の「My Elastic Eye」のベースラインは、この方法から生まれたという。",
+          items:[
+            {asin:"B08WLTKKH9", title:"Behringer 2600（Arp 2600 の音を再現した、いまのシンセサイザー）", img:"https://m.media-amazon.com/images/I/919R2d1gCjL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードの重いドラムを、DJが客席へ流す", lead:"ブレイクビーツは、クラブでDJが回すと、ロックの客も踊り出した。古いレコードのドラムを、重く跳ねる拍で繰り返し、ターンテーブルとミキサーで次の曲へつなぐ。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -9910,6 +9915,12 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"スタジオの機材を持ち出さず、デッキ4台で鳴らしたライブ", who:"Propellerheads", search:"Technics SL-1200MK7",
+          story:"Propellerheads の Alex Gifford は、1998年のラジオ番組 Fresh Air（NPR）で紹介された談話で、ライブは「2人で、デッキ4台、Will が叩くドラム、ハモンドオルガン、ベース」だと話している。ライブでは、あれこれ忙しく動き回り、必死でまとめているという。バンドの公式のプロフィールには、Gifford の言葉として、スタジオの機材をツアーに持っていく意味はないと感じて、今のライブの形になったとある。2人は自分たちで作ったアセテート盤（レコードの試作盤）をかけ、スタジオで作った音を、DJの演奏のように鳴らしたと紹介されている。",
+          items:[
+            {asin:"B0H35Q7T6K", title:"Technics SL-1200MK7（DJが使う、同じ種類のターンテーブル）", img:"https://m.media-amazon.com/images/I/61Qruf900bL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B08THB921W", title:"HAMMOND SK PRO（話に出てくるハモンドの、いまのステージ用キーボード）", img:"https://m.media-amazon.com/images/I/71bVtYtiYaL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"古いレコードのドラムを録って、重い拍に並べ直す", lead:"ブレイクビーツの土台は、古いレコードから録ったドラムの数秒。サンプラーで録って切り、速さや重さを変えて並べ直し、曲の拍にする。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -9975,6 +9986,11 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"古い機材で作った『Vegas』。録音は7トラック、ミックスでは別に30トラックのMIDI", who:"The Crystal Method", search:"Roland TR-8S",
+          story:"The Crystal Method の Ken Jordan は、2012年のKVR Audioの取材で、バンドを始めたころの機材を振り返っている。最初の2台の鍵盤は Ensoniq の Mirage と ESQ-1 だった。Scott Kirkland は、両親に助けてもらって E-mu の Emax というサンプラーを手に入れ、Roland の D-50 も持っていた。そのころはコンピューターが無く、音を並べる8トラックのシーケンサーは、たしか Alesis の MMT-8 だったと思うと話し、その見た目は Alesis のドラムマシンと同じだったという。最初のアルバム『Vegas』は、ラスベガスの小さなスタジオに2人の機材を持ち寄って作った。同時に録れたのは最大7トラックで、そのうち1トラックは同期用だった。ミックスのときは、それとは別に「30トラックの生のMIDI」を走らせたと語っている。",
+          items:[
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（音を並べて鳴らす、いまのリズムマシン）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"マイク", hint:"叫ぶ声や、歌い手の声を、電気に変える", lead:"ブレイクビーツには、叫ぶような歌や、歌い手を迎えた曲、古いレコードから録った声を使った曲がある。舞台で歌う声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
