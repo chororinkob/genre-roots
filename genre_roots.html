@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v244.4</span>
+  <span id="version-info">v244.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -13058,6 +13058,11 @@ const NODES = [
             {asin:"1495095215", title:"The Rickenbacker Electric Bass（英語の本）", img:"https://m.media-amazon.com/images/I/71Hf0duqZJL._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
+        {name:"ジミ・ヘンドリックスとのセッションに持っていったベース", who:"Jack Casady（Jefferson Airplane）", search:"Guild Starfire ベース",
+          story:"Jack Casadyは、Jefferson Airplaneのベース奏者。胴が半分空洞（セミホロウ）の、ギルドの「スターファイア」というベースを弾いていた。Casady本人は、フェンダーのジャズ・ベースは歪ませた音がよくなく、ギルドのほうが、歪ませて高い音を弾くと、伸びが気持ちよかったと語っている。1968年5月、ニューヨークのレコード・プラント・スタジオで、Jimi Hendrixが『Electric Ladyland』を録音していた。夜から明け方にかけて、Steve Winwoodなど何人かのミュージシャンが、Hendrixに会いに来ていた。Casadyの回想では、午前4時ごろ、Hendrixが一緒に弾こうと言い出した。Casadyは、ギルドをたまたま持っていた。このセッションが、アルバムに入った長いほうの「Voodoo Chile」の録音になった。",
+          items:[
+            {asin:"B08YKDZ1BB", title:"Guild Starfire I Bass（同じ型のベース）", img:"https://m.media-amazon.com/images/I/51R5IsuqzBL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"キーボード", hint:"オルガンの揺れと、テープの夢", lead:"サイケデリック・ロックの鍵盤は、持ち運べる小さなオルガンと、テープで鳴らすメロトロンが目印。音がゆらゆら揺れて、夢の中にいるような響きが生まれた。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -13090,6 +13095,11 @@ const NODES = [
             {asin:"B01ETLBC02", title:"Mellotron M4000D ミニキーボード（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/71WC2PJtQIL._AC_UL320_.jpg", kind:"same"},
             {asin:"349804396X", title:"Paul McCartney. Many Years From Now（ドイツ語版）", img:"https://m.media-amazon.com/images/I/512uI4coNPL._AC_UL320_.jpg", kind:"pbook"},
           ]},
+        {name:"2分だけ鳴らす古いオルガン", who:"Richard Wright（Pink Floyd）", search:"Hammond XK コンボオルガン",
+          story:"Pink Floydの鍵盤奏者Richard Wrightは、1975年のインタビューで、古いファーフィサ（Farfisa）のオルガンを、舞台では1回に約2分しか使わないと話している。このオルガンは、ビンソン社のエコー（音を遅れて重ねる機械）に通すと、ある音をとてもうまく出す、というのが理由だった。Wrightは、うまく扱えば、とてもきれいな弦楽器のような音が出ると語っている。同じ舞台には、ハモンドのC3オルガンも置いていた。",
+          items:[
+            {asin:"B01HXDBSDE", title:"HAMMOND XK-5（同じメーカーの今のコンボオルガン）", img:"https://m.media-amazon.com/images/I/61L3o2rtAIL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"ドラム", hint:"太鼓とシンバル、組み合わせで変わる", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。本物の太鼓を叩く生ドラムは、音がとても大きい。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -13121,6 +13131,11 @@ const NODES = [
           items:[
           ]},
       ], stories:[
+        {name:"Ginger Bakerに憧れて選んだドラム", who:"Nick Mason（Pink Floyd）", search:"Ludwig ドラムセット",
+          story:"Pink FloydのドラマーNick Masonは、最初にプレミア社のドラムを使った。その後、Ginger Bakerが叩くのを見て、ラディック（Ludwig）に強くひかれた、と本人が語っている。Masonは、Bakerを見たのは1966年ごろだと話している。「Ginger Bakerがいなければ、いまの自分はいない」とも語っている。その後、一時期ファイブス社のドラムも試したが、ラディックに戻った。さらに、「ラディックの持ち主が1980年代に変わったとき、DWに行った」と、本人は話している。",
+          items:[
+            {asin:"B0C5HLSXWT", title:"Ludwig Breakbeats ドラムセット（同じメーカーの今の製品）", img:"https://m.media-amazon.com/images/I/61m1hRNno6L._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"あの歪んだ音が生まれる場所", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年12月時点の目安）",
        basics:[
