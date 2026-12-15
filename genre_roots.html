@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v244.0</span>
+  <span id="version-info">v244.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11071,6 +11071,18 @@ const NODES = [
           items:[
             {asin:"B0116X2LVU", title:"YAMAHA reface DX", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {sec:"代表的な種類", name:"モノフォニック・シンセ", search:"KORG monologue モノフォニック アナログ シンセサイザー",
+          text:"一度に1つの音だけが出る、アナログ式のシンセサイザー。つまみで音色を作り、太い低音や、鋭い旋律を弾くのに向く。",
+          facts:[["代表的な使い手", "1980年代のダンス音楽の制作で、作り手を問わず広く使われる"], ["音", "太く、ざらついた、一本の線のような音。つまみを回すと、音の明るさや鋭さが変わる"], ["音の出し方", "アナログ式。同時に出せる音は1つだけ"], ["使われる音楽", "1980年代のダンス音楽・ポップス"], ["大きさ", "机に載る大きさ。持ち運べる"], ["鍵盤", "2〜3オクターブほどの短いものが多い。一度に1つの音だけが出る"], ["主なメーカー", "コルグ（日本）、ローランド（日本）、モーグ（アメリカ）など"], ["値段の目安", "KORG monologue 約5万円"]],
+          items:[
+            {asin:"B01MXVWGSW", title:"KORG monologue（同じ種類のいまのモノフォニック・シンセ）", img:"https://m.media-amazon.com/images/I/61wBu0FhQOL._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {sec:"代表的な種類", name:"ボコーダー", search:"ボコーダー VOCODER",
+          text:"人の声の特徴を取り出し、シンセサイザーの音にかぶせる機械。声の抑揚をなぞって、楽器の音が歌うように聞こえる。",
+          facts:[["代表的な使い手", "1980年代のダンス音楽の制作で、作り手を問わず広く使われる"], ["音", "ロボットが話すような、平らで金属的な声。和音を使うと、合唱のように聞こえる"], ["音の出し方", "マイクで拾った声を分析し、鍵盤で弾いたシンセサイザーの音に、声の抑揚をかぶせる"], ["使われる音楽", "1980年代のダンス音楽・ポップス"], ["大きさ", "鍵盤のある機械は机に載る大きさ。鍵盤の無い箱型のものもある"], ["鍵盤", "鍵盤を弾くと、その高さの声が出る。鍵盤の無いものは、つないだシンセサイザーを弾く"], ["主なメーカー", "ローランド・コルグ（日本）、ベリンガー（ドイツ）など"], ["値段の目安", "Behringer VC340 約9.6万円"]],
+          items:[
+            {asin:"B07QWYDJPC", title:"ベリンガー アナログボコーダー VC340（同じ種類の機械・今のボコーダー）", img:"https://m.media-amazon.com/images/I/61gZvJSatVL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ], stories:[
         {name:"「Vamos a la Playa」に欠かせなかったと語るプロフェット5", who:"Johnson Righeira（Righeira）", search:"Sequential Prophet-5",
           story:"Righeiraの「Vamos a la Playa」（1983年）のさびの節は、1981年のある夜、地下室でJohnson Righeiraの頭に浮かんだと、本人がイタリアの新聞アヴェニーレに語っている。最初の試し録り（デモ）は、カセットテープに録ったという。2011年の音楽サイトRockitのRigheiraへのインタビューでは、メンバーの一人が、アメリカのシーケンシャル・サーキット社のシンセサイザー「プロフェット5」が、この曲に欠かせない楽器だったと語っている。同じ答えの中で、ほかにもコルグのMS-20や、声を機械の音に変えるコルグのボコーダーなどを使ってきたと話し、好きだったリズムマシンとして、ローランドのTR-808とTR-909を挙げている。",
@@ -11109,6 +11121,12 @@ const NODES = [
           items:[
             {asin:"B09MVFVMN9", title:"Behringer 960 シーケンシャルコントローラー（モーグの960を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71IXmKSUymL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B00SGY5CIW", title:"KORG SQ-1 ステップシーケンサー", img:"https://m.media-amazon.com/images/I/61Ib5hRodxL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {sec:"代表的な種類", name:"TR-808", search:"リズムマシン Roland TR",
+          text:"ローランドが1980年に出したリズムマシン。本物のドラムに似ていない音が、かえって新しい音楽を生んだ。",
+          facts:[["代表的な使い手", "1980年代のダンス音楽の制作で、作り手を問わず広く使われる"], ["音", "低く長く伸びるバスドラム、乾いた手拍子、チキチキと鳴るハイハット"], ["働き", "回路で作ったドラムの音を、決めた順番で繰り返し鳴らす"], ["使われる音楽", "1980年代のダンス音楽・ポップス"], ["形", "机に載る箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）"], ["値段の目安", "当時の実物は、中古で数十万円以上。Roland TR-08（808の音を再現した今の機械）約5.7万円"]],
+          items:[
+            {asin:"B074T7MV9K", title:"Roland Boutique TR-08（808の音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61PVVT5wZ0L._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
         {name:"安い機械と少しの機材で作った『Problèmes d'Amour』", who:"Alexander Robotnick", search:"Behringer TD-3",
