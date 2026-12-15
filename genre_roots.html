@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v240.8</span>
+  <span id="version-info">v240.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3737,6 +3737,13 @@ const NODES = [
             {asin:"B000Y5X8KU", title:"YAMAHA フレンチホルン YHR-567", img:"https://m.media-amazon.com/images/I/71tXPzp7MlL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"ナチュラルホルンのために書いた三重奏", who:"Brahms", search:"ホルン",
+          story:"Johannes Brahmsは、1865年5月、バーデン・バーデン近くのリヒテンタールで、ホルン・トリオ（ピアノ、バイオリン、ホルンのための三重奏曲 作品40）を書いた。このころ、バルブのあるホルンはすでに広まっていたが、Brahmsは、バルブのない昔のホルン（ナチュラルホルン）の音の世界を取り戻そうとした。同じ年の12月には、ホルン奏者に、数週間前からナチュラルホルンを練習してほしいと、手紙で頼んでいる。Brahmsは、幼いころにナチュラルホルンを学んだとされ、父はホルンを職業にしていた。この年の初めにBrahmsの母が亡くなっており、この曲と母の死を結び付ける言い伝えもある。",
+          items:[
+            {asin:"B094YLQRTX", title:"PLAYTECH ナチュラルホルン（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/41UlDwpJcMS._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0058JRX8K", title:"YAMAHA YHR-314II シングルホルン（今のバルブつきホルン）", img:"https://m.media-amazon.com/images/I/714dBOmEXiL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4276221846", title:"ブラームス（作曲家・人と作品シリーズ）", img:"https://m.media-amazon.com/images/I/51V4VBMEECL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"弦楽器", hint:"弓でこすって、歌わせる音", lead:"オーケストラの中心は、弓でこすって音を出す弦楽器。バイオリンは高い旋律を歌い、チェロは低い声部を支えて、響きの土台を作る。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -3763,6 +3770,12 @@ const NODES = [
             {asin:"B000X8J7VM", title:"チェロ HC-450 4/4サイズ", img:"https://m.media-amazon.com/images/I/51vxctSoxTL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"カデンツァを断ったチェロ協奏曲", who:"Dvořák", search:"チェロ 4/4",
+          story:"Antonín Dvořákの友人で、チェロ奏者のHanuš Wihanは、チェロ協奏曲を書いてほしいと、以前から頼んでいた。Dvořákは、1894年3月にニューヨークで初演されたVictor Herbertのチェロ協奏曲第2番を聴き、この楽器の可能性に気づいたと言われる。1894年11月に書き始め、1895年2月にニューヨークで最初の形を完成させた。Wihanは、最後の楽章に自分で作った独奏の見せ場（カデンツァ）を入れたいと望んだが、Dvořákは断った。1895年10月には、出版社Simrockに「自分が書いたとおりに出版してほしい」と書き送った。1896年3月19日のロンドンの初演は、Wihanの日程が合わず、Leo Sternが弾いた。Wihanは、その後この曲を演奏した。",
+          items:[
+            {asin:"B0B3RNXH4Z", title:"ハルシュタット チェロ HC450（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51dV1ddxkPL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4276221862", title:"ドヴォルジャーク（作曲家・人と作品シリーズ）", img:"https://m.media-amazon.com/images/I/71yIXpj6nWL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"鍵盤楽器", hint:"叩いて響かせる、鍵盤の2つの顔", lead:"ピアノは、独奏にも、オーケストラとの協奏曲にも使われる。チェレスタは、ピアノと同じ鍵盤で金属の板を叩き、小さな鐘のような音を、オーケストラに足す。", note:"（値段は2026年12月時点の目安）",
        basics:[
