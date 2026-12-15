@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v246.5</span>
+  <span id="version-info">v246.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -20257,6 +20257,12 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B09YLP8L16", title:"TAMA Imperialstar（5点セット・シンバル付き）", img:"https://m.media-amazon.com/images/I/61vCewQoWkL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"プレミアからラディックへ", who:"Nick Mason（Pink Floyd）", search:"Ludwig ドラムセット",
+          story:"Nick Masonは、最初はイギリスのプレミアのドラムを使い、バンドがアメリカに渡ってからは、アメリカのラディックに替えた、と語っている。そのあとも長いあいだラディックを使い続け、のちにDWのJohn Goodと出会って、今はDWに満足しているという。音の好みについては、スネアとバスドラムは「とても乾いた音」が好きで、タムには少しこだま（エコー）を足した音が好きだと話している。",
+          items:[
+            {asin:"B0C5HLN955", title:"Ludwig ブレイクビーツ（同じメーカーの今のドラムセット）", img:"https://m.media-amazon.com/images/I/61CBqLZEgFL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B07629Y8XC", title:"Inside Out: A Personal History of Pink Floyd（Nick Masonの本・英語）", img:"https://m.media-amazon.com/images/I/81hL+yPXppL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"音を揺らし、歪ませ、広げる機械", lead:"スペース・ロックの音は、ギターだけでは決まらない。アンプ・歪みの機械・こだまを作る機械を通して、音が揺れ、重なり、果てしなく広がる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -20268,6 +20274,11 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
         {sec:"音は何で決まるか", name:"エフェクターのしくみ", search:"",
           text:"エフェクターの音を決めるものは、おもに次の2つ。",
           facts:[["働きの種類", "エフェクターは、ギターとアンプのあいだにつないで、音を変える小さな機械。大きく分けて、音を歪ませるもの、こだまや残響を付けるもの、音を揺らすものがある。歪ませると、音が太く荒々しくなり、長く伸びる。響かせると、広い場所で鳴っているような奥行きが出る。揺らすと、音がうねったり、きらきらしたりする。足もとの機械を踏むだけで、ギターの音が別物になる。"], ["アナログとデジタル", "電気の回路で直接音を変えるアナログ式と、音をいったん数字に変えて加工するデジタル式がある。アナログ式は、温かく、少しにじんだような音になりやすい。デジタル式は、澄んでいて、長いこだまや複雑な効果まで作れる。"]],
+          items:[
+          ]},
+        {sec:"音は何で決まるか", name:"テープエコーのしくみ", search:"",
+          text:"テープエコーの音を決めるものは、おもに次の3つ。",
+          facts:[["テープと頭", "輪にした磁気テープが回り続け、録音する部品（録音ヘッド）で音を書き込み、少し離れた再生ヘッドで読み出す。書き込んでから読み出すまでの、わずかな時間の差が、こだまになる。再生ヘッドが何個かあれば、こだまの間隔を組み合わせられる。"], ["速さと戻す量", "テープの回る速さを変えると、こだまの間隔が変わる。読み出した音を、もう一度録音に戻す量を増やすと、こだまが何度も繰り返す。さらに増やすと、音が膨らみ続けて、うなるような音になる。ダブでは、このつまみを動かして、音を大きく揺らした。"], ["テープの癖", "テープは、繰り返すたびに高い音が少しずつ失われ、回る速さもわずかに揺れる。そのため、こだまは繰り返すごとにこもって、揺れながら消えていく。デジタルのディレイには無いこの癖が、温かい音として好まれる。"]],
           items:[
           ]},
         {sec:"代表的な種類", name:"ギターアンプ", search:"ギターアンプ",
@@ -20295,7 +20306,24 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           items:[
             {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {sec:"代表的な種類", name:"テープエコー", search:"スペースエコー",
+          text:"録音用の磁気テープを使って、こだまを作る機械。",
+          facts:[["代表的な使い手", "Dave Brock（Hawkwind）"], ["音", "繰り返すたびにこもり、揺れながら消えていく"], ["働き", "音を録って少し遅らせて流し、こだまにする"], ["使われる音楽", "スペース・ロック、ダブ・レゲエ、ギターの演奏"], ["主なメーカー", "ローランド（日本・RE-201は1974年）。今は、同じ音を再現したボスの機械がある"], ["値段の目安", "BOSS RE-2 約2.9万円（音を再現した今の機械）"]],
+          items:[
+            {asin:"B09WF1LTCL", title:"BOSS RE-2 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71gwMTPLcEL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B09WDYWDYF", title:"BOSS RE-202 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/81tJhefzFqL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ], stories:[
+        {name:"テープのこだまと、テープの輪", who:"Dave Brock（Hawkwind）", search:"スペースエコー",
+          story:"Dave Brockは、若いころ、ハーモニーのストラトトーンというギターと、ダイナコードのこだまを作る機械、小さなヴォックスのアンプを手に入れ、家でそのこだまを鳴らしながらギターを弾いていた、と語っている。アニメの制作会社で働いていたときには、長いテープの輪を作り、ギターの雑音を重ねて試した。彼はこれを「自分のサイケデリックの始まり」と呼んでいる。Hawkwindの昔のアルバムで使ったテープ式のこだまの機械は、はじめはダイナコード、そのあとはテープをぐるりと回すワトキンスのコピキャットだったという。2018年のインタビューでは、ローランドのスペース・エコーも今も持っているが、テープがだめになるので、新しい輪を自分で作らなければならないのが面倒だと話している。",
+          items:[
+            {asin:"B09WDYWDYF", title:"BOSS RE-202 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/81tJhefzFqL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"長く使うファズと、2台のアンプ", who:"Stuart Braithwaite（Mogwai）", search:"ビッグマフ ファズ",
+          story:"Mogwaiのギタリスト Stuart Braithwaiteは、2018年のインタビューで、ダンエレクトロのファブ・トーンというファズを主力にして、長いあいだ使ってきたと語っている。そのときは、エレクトロ・ハーモニックスのビッグマフも2つ使っていて、1つはグリーン・ロシア、もう1つはオペアンプを使った型の復刻版だった。最初期に買ったペダルの1つである、安いRAKのスーパー・ディストーションもよく使ったが、今はツアーには持って行かないという。舞台では、マーシャルとフェンダーのツインの2台を同時に鳴らす（マーシャルの型番はJCM900とされる）。ツインは「より鋭く切れる」音、マーシャルは「太さ」を足す音だと説明している。",
+          items:[
+            {asin:"B078HDPH3F", title:"ELECTRO-HARMONIX OP-AMP Big Muff（オペアンプ式ビッグマフの復刻版）", img:"https://m.media-amazon.com/images/I/71jVE9p2a5L._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
