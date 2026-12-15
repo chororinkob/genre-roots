@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v253.2</span>
+  <span id="version-info">v253.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -7473,6 +7473,12 @@ const NODES = [
             {asin:"B074KCBLQ8", title:"MOOG Subsequent 37（話に出てくる Voyager と同じモーグ社の、今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B08D7C352K", title:"Kenton PRO SOLO Mk3（話に出てくる Yarns と同じ働きの、MIDI-CV 変換器）", img:"https://m.media-amazon.com/images/I/61hdU2wMrpL._AC_UL320_.jpg", kind:"role"},
           ]},
+        {name:"自分で組み立てたパソコンの Cubase と、持ったことのない Jupiter-8", who:"Dirty South", search:"Steinberg Cubase Elements",
+          story:"Dirty South は、Computer Music の特集（MusicRadar に2017年4月14日掲載）で、愛用するソフトを語っている。最初は Cubase で曲を作っていたといい、それは自分でパソコンを組み立てていたからだと話している。のちに Mac と Logic に移った。昔の本物のシンセサイザーを集めたい気持ちもあると語り、Arturia のソフト・シンセ Jupiter-8V については、本物の Jupiter-8 は持ったことがないと断ったうえで、すばらしいシンセサイザーだと話している。",
+          items:[
+            {asin:"B0HRV84DXN", title:"Cubase Elements 16（話に出てくる Cubase と同じ Steinberg 社の、今の音楽制作ソフト）", img:"https://m.media-amazon.com/images/I/41N2J4p-j9L._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0FHVZ346M", title:"ARTURIA V Collection 11 Pro（話に出てくる Jupiter-8V と同じ Arturia 社の、ソフト・シンセ集）", img:"https://m.media-amazon.com/images/I/511y1QEwYbL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"DJ機材", hint:"大きな音の曲を、切れ目なくつなぐ", lead:"エレクトロ・ハウスは、クラブやフェスで、DJが曲をつないで鳴らす。派手な低音の曲を、次々に重ねていくのに、CDやUSBメモリー、パソコンの曲を流す機械が使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -7520,6 +7526,11 @@ const NODES = [
           story:"Benny Benassi は、DJ LIFE の取材（2026年5月）で、最初のスタジオを語っている。Benassi によれば、そのスタジオは小さく、16チャンネルのミキサーには、動かないチャンネルが数本あった。そこにあった機械は、Korg の M1（鍵盤の付いた音源の機械）だったと話している。サンプラーは Roland のもので、記憶（メモリー）がとても少なかったという。Benassi は、あの時代を、ドラムからグルーヴまで、何もかもをサンプリングする時代だったと語っている。",
           items:[
             {asin:"B0CD22DBKD", title:"Roland SP-404MKII（話に出てくる Roland のサンプラーと同じ働きの、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/61AvzCK4oDL._AC_UL320_.jpg", kind:"role"},
+          ]},
+        {name:"友人と作ったサンプラーのスタジオと、Logic で作った曲", who:"Fedde Le Grand", search:"Akai Professional MPC One",
+          story:"Fedde Le Grand は、Computer Music の取材（MusicRadar に2015年11月26日掲載）で、曲作りのはじまりを語っている。DJをするとき、生のドラム奏者と、初期の Roland の V-Drum の音源の機械を組んだことがあり、うまくいかなかったあと、その機械を家のパソコンにつないだという。そのあと、3〜4人の友人と自分たちのスタジオを作り、Akai のサンプラー、初期の Mackie のデジタル卓、Roland の JP-8000 を2台、Nord Lead、909 のエミュレーターをそろえたと話している。それから約1年後に Logic が出て、そのスタジオはほぼ時代遅れになったといい、初めて Logic を見たときは泣いたことを覚えていて、「Logic は私の転機で、そこから本格的になった」と語っている。「Put Your Hands Up for Detroit」については、本人は、Logic だけを使い、ほかのプラグインは入れずに、実家の寝室で作ったと答えている。",
+          items:[
+            {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One G2（話に出てくる Akai のサンプラーと同じメーカーの、今の機械）", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、拍も音も書き込む", lead:"エレクトロ・ハウスの曲は、いまは、パソコンの音楽制作ソフトの中で、ドラムも低音も主旋律も、書き込んで作られる。外の機械の音を録り込み、ソフトの中で重ねて仕上げる。", note:"（値段は2026年12月時点の目安）",
