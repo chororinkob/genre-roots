@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v252.8</span>
+  <span id="version-info">v252.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -20259,6 +20259,11 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           facts:[["働きの種類", "エフェクターは、ギターとアンプのあいだにつないで、音を変える小さな機械。大きく分けて、音を歪ませるもの、こだまや残響を付けるもの、音を揺らすものがある。歪ませると、音が太く荒々しくなり、長く伸びる。響かせると、広い場所で鳴っているような奥行きが出る。揺らすと、音がうねったり、きらきらしたりする。足もとの機械を踏むだけで、ギターの音が別物になる。"], ["アナログとデジタル", "電気の回路で直接音を変えるアナログ式と、音をいったん数字に変えて加工するデジタル式がある。アナログ式は、温かく、少しにじんだような音になりやすい。デジタル式は、澄んでいて、長いこだまや複雑な効果まで作れる。"]],
           items:[
           ]},
+        {sec:"音は何で決まるか", name:"テープエコーのしくみ", search:"",
+          text:"テープエコーの音を決めるものは、おもに次の3つ。",
+          facts:[["テープと頭", "輪にした磁気テープが回り続け、録音する部品（録音ヘッド）で音を書き込み、少し離れた再生ヘッドで読み出す。書き込んでから読み出すまでの、わずかな時間の差が、こだまになる。再生ヘッドが何個かあれば、こだまの間隔を組み合わせられる。"], ["速さと戻す量", "テープの回る速さを変えると、こだまの間隔が変わる。読み出した音を、もう一度録音に戻す量を増やすと、こだまが何度も繰り返す。さらに増やすと、音が膨らみ続けて、うなるような音になる。ダブでは、このつまみを動かして、音を大きく揺らした。"], ["テープの癖", "テープは、繰り返すたびに高い音が少しずつ失われ、回る速さもわずかに揺れる。そのため、こだまは繰り返すごとにこもって、揺れながら消えていく。デジタルのディレイには無いこの癖が、温かい音として好まれる。"]],
+          items:[
+          ]},
         {sec:"代表的な種類", name:"ギターアンプ", search:"ギターアンプ",
           text:"ロックの大音量を生んだ機械。イギリスのマーシャルのアンプが、その代名詞。",
           facts:[["代表的な使い手", "Dick Dale（フェンダー・Dual Showman）"], ["音", "音量を上げると歪む"], ["働き", "ギターの音を大きくして鳴らす"], ["使われる音楽", "エレキギターを使う、すべての音楽"], ["主なメーカー", "マーシャル・VOX（イギリス）、フェンダー（アメリカ）、ボス（日本）"], ["値段の目安", "小型ならおよそ1万円から。BOSS KATANA-MINI 約1.3万円、Marshall MG10 約1.1万円"]],
@@ -20273,12 +20278,24 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B002IJQKX2", title:"BOSS FRV-1（フェンダーのリバーブの音を再現した今のペダル）", img:"https://m.media-amazon.com/images/I/71e3w4s7mGL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B0B1DTXPZV", title:"Fender Hammertone Reverb（同じメーカーの今のペダル）", img:"https://m.media-amazon.com/images/I/8177hfxfBFL._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {sec:"代表的な種類", name:"テープエコー", search:"スペースエコー",
+          text:"録音用の磁気テープを使って、こだまを作る機械。",
+          facts:[["代表的な使い手", "Hank Marvin（The Shadows）"], ["音", "繰り返すたびにこもり、揺れながら消えていく"], ["働き", "音を録って少し遅らせて流し、こだまにする"], ["使われる音楽", "サーフ・ロック、エレキのインスト、ダブ・レゲエ"], ["主なメーカー", "ローランド（日本・RE-201は1974年）。今は、同じ音を再現したボスの機械がある"], ["値段の目安", "BOSS RE-2 約2.9万円（音を再現した今の機械）"]],
+          items:[
+            {asin:"B09WF1LTCL", title:"BOSS RE-2 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71gwMTPLcEL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B09WDYWDYF", title:"BOSS RE-202 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/81tJhefzFqL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ], stories:[
         {name:"壊れたアンプから生まれた、大きなアンプ", who:"Dick Dale", search:"Fender Twin Reverb",
           story:"Dick Daleは、フェンダーのストラトキャスターを弾き、Guitar Playerによれば、1961年から1962年ごろには、2,000人から3,000人の若者が集まる会場で演奏した。あまりの音量に、フェンダーのアンプは、たびたび壊れた。Daleはレオ・フェンダーに、もっと丈夫なアンプを頼んだという。フェンダーは、出力トランス（電気の力を、スピーカーを鳴らす力に変える部品）を大きなものに替えた。スピーカーは、約100個を試したと言われる。最後に残ったのは、特別に作られたとされる、15インチ（約38cm）のJBLのD130Fで、約85ワットの出力に耐えた。この大きなアンプに、スピーカーを2つ入れた箱をつないだものが、Dual Showmanと呼ばれた。フェンダーのリバーブの装置（残響を作る機械）を足すと、サーフ・ミュージックらしい、水しぶきのような響きが出た。",
           items:[
             {asin:"B003ZLO6EW", title:"Fender 65 Twin Reverb（同じメーカーの今のアンプ）", img:"https://m.media-amazon.com/images/I/71TlyruWCUL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B0B1DTXPZV", title:"Fender Hammertone Reverb（同じメーカーの今のリバーブのペダル）", img:"https://m.media-amazon.com/images/I/8177hfxfBFL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"エコーの箱を愛用した、Hank Marvin", who:"Hank Marvin（The Shadows）", search:"テープエコー",
+          story:"Hank Marvinは、The Shadowsのリード・ギターで、Louderの2014年の取材で、1959年に、エコーの箱（音を遅らせて、こだまを作る機械）を手に入れたと話している。この取材では、機種名は語られていない。別のGuitar Worldの2023年の取材では、いちばんのお気に入りの機材に、イタリアで作られたMeazziのEchomatic 1を挙げた。これは、イギリスでは、Voxが輸入していた。録音用のヘッドが数個あり、エコーの速さや、ヘッドどうしの組み合わせを変えられると、Marvinは語っている。昔のロックンロールのような、短いこだま（スラップ・エコー）も出せるという。",
+          items:[
+            {asin:"B09WF1LTCL", title:"BOSS RE-2 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71gwMTPLcEL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ]},
     ],
