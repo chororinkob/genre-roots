@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v251.6</span>
+  <span id="version-info">v251.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3879,6 +3879,12 @@ const NODES = [
           items:[
             {asin:"B00COC61LO", title:"ION Audio レコードプレーヤー（78回転にも対応した今の機械）", img:"https://m.media-amazon.com/images/I/71JFdYFphNL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {name:"傷ついたレコードが、輪になった", who:"Pierre Schaeffer", search:"ターンテーブル",
+          story:"Pierre Schaefferは、フランスの放送局で、戦時中からラジオの仕事をした音響技師で、ミュージック・コンクレートを始めた人。国立視聴覚研究所（INA）の解説は、この音楽の出発点を、傷のついた78回転盤の同じ部分を繰り返し聴いたことと説明している。研究者のMichel ChionとGuy Reibelは、「閉じた溝（sillon fermé）」は偶然の技術上の出来事から生まれたと書く（資料によって成り立ちの説明は違う）。この閉じた溝は、のちのサンプリングの先駆けとされる。Schaefferは、1948年に「Étude aux chemins de fer」を含む「Cinq études de bruits」を作った。音は、パリのバティニョル駅で録った機関車などの音で、変形や繰り返しなどの手法で作った。レコード業界の媒体 The Vinyl Factory の記事は、機関車6台の音を録り、半分の速さにしたり、輪にしたり、並べ直したりした、と紹介している。",
+          items:[
+            {asin:"B00COC61LO", title:"ION Audio レコードプレーヤー（78回転にも対応した今の機械）", img:"https://m.media-amazon.com/images/I/71JFdYFphNL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"0520265734", title:"In Search of a Concrete Music（Schaeffer自身の本の英訳）", img:"https://m.media-amazon.com/images/I/61+ib6JpQRL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"テープ録音機", hint:"磁気の帯に音を書いて、切って貼る", lead:"テープ録音機は、磁気テープに音を録り、あとで回して聴く機械。ミュージック・コンクレートでは、録った音を、テープを切って貼ったり、回す速さを変えたりして、別の音に作り変える道具になった。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -3910,6 +3916,18 @@ const NODES = [
           items:[
             {asin:"B004QVGZ26", title:"TEAC X-10R オープンリールデッキ（同じ種類の機械）", img:"https://m.media-amazon.com/images/I/91UPULJi9EL._AC_UL320_.jpg", kind:"mtype"},
             {asin:"4480092021", title:"ジョン・ケージ著作選（Cage自身の文章集）", img:"https://m.media-amazon.com/images/I/71ITtKtqOiL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"音の長さを、テープのセンチに直して切った", who:"Kid Baltan", search:"オープンリール デッキ",
+          story:"Kid Baltanは、オランダのDick Raaijmakersの芸名。Raaijmakersは、1954年にフィリップス社のラジオの組み立てラインで働き始め、のちに研究所NatLabの音響の部署へ移った。研究所での呼び名「Dik NatLab」の文字を逆さにして、Kid Baltanと名乗った。1957年の「Song of the Second Moon」は、リズムの土台を、打楽器のような雑音を録ったテープの輪を切って作り、旋律は、オンド・マルトノ（電気で音を出す鍵盤楽器）で弾くか、口笛をマイクに吹き込んでテープエコーをかけたものだった。作曲家のKees Tazelaarは、フィリップスでこのころ作られた電子音楽の作品について、スタジオにはコンピューターもMIDIも多チャンネル録音のテープ機も無く、音の長さをテープの長さ（センチ）に計算し直し、層を1つずつ、ほぼ音符ごとにテープを切って貼って作ったと語っている。",
+          items:[
+            {asin:"B004QVGZ26", title:"TEAC X-10R オープンリールデッキ（同じ種類の機械）", img:"https://m.media-amazon.com/images/I/91UPULJi9EL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"9462080658", title:"On the Threshold of Beauty（フィリップスと電子音楽の始まりの研究書）", img:"https://m.media-amazon.com/images/I/61HksjELFDL._AC_UL320_.jpg", kind:"book"},
+          ]},
+        {name:"「もっと鼻にかかった音に」と頼んだ作曲家", who:"Edgard Varèse", search:"オープンリール デッキ",
+          story:"Edgard Varèseは、1957年9月、フィリップス社のあるオランダのアイントホーフェンへ来て、1958年のブリュッセル万国博覧会のフィリップス館のための「Poème électronique」を作り始めた。この作品のために、特別な設備のスタジオが用意された。フィリップスの技術者W. Takが当時の技術誌（Philips Technical Review）に書いた記事によると、Varèseは音の注文を「もっと鼻にかかった音に」「切れ味を弱く」「もっとざらついた音に」のような言い方で伝え（英語版からの訳）、技師たちは、フィルター、音を混ぜる回路、周波数をずらす回路でそれに応えた。素材は、電気で作った音のほか、ピアノの和音、鐘、合唱と独唱、ドラムの音、作業場の音などで、電気で加工してテープに録り直した。滞在は1958年4月までの約7か月で（論文によっては8か月）、できた音楽は8分（480秒）だった。",
+          items:[
+            {asin:"B004QVGZ26", title:"TEAC X-10R オープンリールデッキ（同じ種類の機械）", img:"https://m.media-amazon.com/images/I/91UPULJi9EL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"1843832119", title:"Edgard Varèse: Composer, Sound Sculptor, Visionary（Varèse研究の論集）", img:"https://m.media-amazon.com/images/I/41pHOtd5f-L._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
     ],
