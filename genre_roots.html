@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v246.6</span>
+  <span id="version-info">v246.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11924,6 +11924,11 @@ const NODES = [
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"Mother-32を3台重ねて鳴らすGunshipのDan Haigh", who:"Dan Haigh（Gunship）", search:"Moog Mother-32",
+          story:"GunshipのDan Haighは、2018年のVehlinggoの企画で、好きなシンセ10台を順に挙げている。ムーグのMother-32は2位で、「単純だが、とても美しい音」が出る機械だという。Gunshipでは、Mother-32を3台積み重ねて、決めた順に鳴らす音の並び（シーケンス）と、和音を1音ずつ鳴らすアルペジオの部分に、よく使うと話す。半モジュラーという作りも、夜中に遊び半分で試すときに役に立つという。7位にはアナログ・ソリューションズのFuseboxを挙げ、中のPatternator機能を「単純だが、アイデアを生む力がとても強い」と評している。",
+          items:[
+            {asin:"B0161LXW06", title:"MOOG Mother-32（Gunshipが3台重ねて使う機械）", img:"https://m.media-amazon.com/images/I/81M67EHO7mL._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"音を揺らし、こだまさせて、広げる", lead:"エフェクターは、元の音に手を加えて、響きを変える機械。シンセウェイヴでは、音を揺らして重ねるコーラスや、こだまを作るディレイが、音に1980年代らしい広がりを足す。シンセサイザーの音にもかけられる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -11945,6 +11950,12 @@ const NODES = [
             {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"ステレオで響かせるTyler Lyleのペダル", who:"Tyler Lyle（The Midnight）", search:"Walrus Audio Meraki",
+          story:"The MidnightのTyler Lyleは、2024年4月のMusicRadarの取材で、Neural DSPのQuad Cortexから出た音を広げるエフェクターの使い方を話している。ディレイは、ウォルラス・オーディオのMerakiを選んだ。ふつうのディレイ・ペダルは音が1つに混ざってしまうが、Quad Cortexからはステレオで音が出るので、混ざってほしくなかったからだという。「ステレオの広がりが、まるごと出て、とてもいい」と話している。リバーブは、Lexicon 224をもとにしたCXM 1978で、チェイス・ブリスのリバーブ機だと紹介している。ストライモンのVolanteは前にボードへ載せていたが、今も手元にある。コーラスはボスのCE-3で、取材の時点では改造に出していた。バンドは最初のツアーでは、ツインリバーブのアンプとペダルボードを買わず、Kemperのプリセットで済ませていたという。",
+          items:[
+            {asin:"B0HSV7WV87", title:"Walrus Audio Meraki（Tyler Lyleが選んだステレオ・ディレイ）", img:"https://m.media-amazon.com/images/I/71b2zKlC3mL._AC_UL320_.jpg", kind:"own"},
+            {asin:"B07PMS8J6Q", title:"Strymon Volante（以前にボードへ載せていたディレイ）", img:"https://m.media-amazon.com/images/I/71ar9lk8ZDL._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。シンセウェイヴには歌の入った曲が多く、機械の音の上に、歌が乗る。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -11966,6 +11977,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"Peluso 2247で歌を録ったM83のAnthony Gonzalez", who:"Anthony Gonzalez（M83）", search:"Peluso 22 47",
+          story:"M83のAnthony Gonzalezの歌は、2011年のアルバム『Hurry Up, We're Dreaming』では、Peluso 2247というチューブ式のマイクがメインだったと、MusicRadarの2025年の記事は伝えている。「Midnight City」とアルバムの歌の録音について、マイクの先はAurora AudioのGT2Qというマイク用アンプにつなぎ、音の調整にAPI 550A、音量をならす圧縮にPurple Audioの1176型のコンプレッサーを使ったという。「Midnight City」の目立つ旋律は、高い声で歌った自分の声を、強くひずませて、シンセのような音にしたもの。本人は2011年にPitchforkへ、旋律について「強くひずませた、自分の声だ」と話している。",
+          items:[
+            {asin:"B006IFB23U", title:"Peluso 22 47（歌のメインのマイクとされる型）", img:"https://m.media-amazon.com/images/I/51jC2IaNB7L._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
     ],
     desc:"シンセウェイヴは、1980年代の映画音楽とゲーム音楽の記憶を、現代の制作環境で再構成した電子音楽だ。\n\n音づくりには、アナログ・シンセの太い単音ベースやリード（主旋律の音）、電子ドラム、ゲート・リバーブをかけたスネアといった要素がよく用いられる。ゲート・リバーブとは残響を途中で強制的に断ち切る処理で、1980年代の録音のトレードマークともいえる、力強く歯切れのよい音を生む。\n\n旋律にはアルペジオ（分散和音の反復）がしばしば用いられる。和声（コードの響き）では、i–VI–III–VIIのような短調の循環進行もよく見られる。\n\nBPMはおおむね80〜118で、アップテンポ曲は128〜140となる。リズムは、四つ打ち（キックが毎拍）にスネア2・4拍が典型である。ベースの定型としては、16分の反復が挙げられる。\n\n歌が入る場合は、1980年代風に聴こえる処理（ヴォコーダー等）が好まれる。曲構成は、主として器楽曲が中心である。\n\n夜のハイウェイ、ネオンの街、ブラウン管の映像といった視覚的な連想と切り離せないほど結び付いている。実在した1980年代ではなく、記憶と想像で作り直された1980年代を鳴らす音楽である。",
