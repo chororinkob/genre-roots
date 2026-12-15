@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v251.4</span>
+  <span id="version-info">v251.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4480,6 +4480,12 @@ const NODES = [
             {asin:"B08VW3RR3C", title:"Sequential Prophet-5 モジュール（話に出てくるProphet 5の、シーケンシャルの今の製品）", img:"https://m.media-amazon.com/images/I/81N74cVmrUL._AC_UL320_.jpg", kind:"same"},
             {asin:"B0GHYM2Z26", title:"Oberheim TEO-5（話に出てくるOberheimの、シーケンサー付きの今の音源）", img:"https://m.media-amazon.com/images/I/81vImgd9KiL._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {name:"友達に借りたカシオで、耳だけで曲を当てる競い合い", who:"Hashim", search:"Casio ミニキーボード",
+          story:"Hashim（本名 Jerry Calliste Jr.）は、雑誌 Bidoun の取材で、音楽を習ったことも、ピアノのレッスンを受けたこともなかったと語っている。ラジオで流れる曲の音を耳で拾い、仲間の Whiz Kid と、どちらが先に音を当てるかを競った。Whiz Kid は小さなカシオの鍵盤を弾いていて、Hashim は、その競い合いのために友達のカシオを借りたという。ほとんどの曲を耳だけで正しく弾けるようになり、それが鍵盤を覚えた方法だったと語っている。カシオで次々に思い付いたフレーズが、「Al-Naafiysh」のメロディーにつながったという。",
+          items:[
+            {asin:"B0B681RVL3", title:"CASIO SA-50 Casiotone ミニキーボード（話に出てくるカシオの小さな鍵盤と同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/61-0PLb+edL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B010TVVKEY", title:"カシオ 44キーミニキーボード SA-81（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51RTFE6UFeL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、曲をつなぐ", lead:"エレクトロは、DJが、レコードを回してかける音楽でもあった。2台のレコードを回し、音を混ぜる機械で、曲から曲へ切れ目なくつないでいく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4501,6 +4507,12 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"Kool DJ D の「棺桶」と、2つの音響システム", who:"Afrika Bambaataa & Soulsonic Force", search:"Technics SL-1200",
+          story:"Afrika Bambaataa は、DJの歴史を集めたサイト DJHistory.com の取材（1998年10月、ニューヨークのブロンクスで収録）で、DJを始めたころのことを語っている。仲間のストリートギャング Black Spades で、最初に一式をそろえたのは Kool DJ D だった。「コフィン（棺桶）」と呼ばれる箱に、ターンテーブル、ミキサー、小さなエコー装置が入っていたという。パーティーでは、自分の家の音響システムを持ち込み、部屋の反対側にもう1つ別の人のシステムを置いた。明かりを消し、懐中電灯で手元を照らして次のレコードを選んだ。そのころは、ミックスというより、レコードをかけているだけだったと語っている。レコードは、母がたぶん最初の200枚ほどを買い、残りの数千枚は自分で買ったという。",
+          items:[
+            {asin:"B07S2JY9DH", title:"Technics SL-1200MK7（ヒップホップのDJが使ってきた、同じ種類の今のターンテーブル）", img:"https://m.media-amazon.com/images/I/61FADrsKxOL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4845634333", title:"Technics SL-1200の肖像 ターンテーブルが起こした革命", img:"https://m.media-amazon.com/images/I/71+SpviIHdL._AC_UL320_.jpg", kind:"book"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"拍を機械で刻み、曲の土台を作る", lead:"エレクトロの拍は、リズムマシンが刻む。本物のドラムに似ない低く長いバスドラムと、乾いた手拍子の音が、この音楽の土台になった。", note:"（値段は2026年12月時点の目安）",
        basics:[
