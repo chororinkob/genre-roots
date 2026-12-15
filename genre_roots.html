@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v247.2</span>
+  <span id="version-info">v247.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -67802,6 +67802,13 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           items:[
             {asin:"B0BVGRW2S1", title:"Squier Sonic Stratocaster", img:"https://m.media-amazon.com/images/I/61IHKdscPpL._AC_UL320_.jpg", kind:"entry"},
           ]},
+        {sec:"代表的な種類", name:"ドレッドノート型", search:"ドレッドノート アコースティックギター",
+          text:"マーティンが作った、肩の張った大きな胴の形。名前は、イギリスの大きな戦艦「ドレッドノート」から取った。1916年に別の会社のために作り、1931年からマーティンの名前で売られた。",
+          facts:[["代表的な使い手", "Gene Autry（「Rudolph the Red-Nosed Reindeer」の歌い手）"], ["音", "低い音が太く、音量が大きい"], ["音の出し方", "鉄の弦の揺れを、大きな胴の空洞で響かせる"], ["使われる音楽", "カントリー・ブルーグラス・フォーク、ロックの弾き語り"], ["胴の作り", "空洞。肩が張り、くびれの浅い大きな胴"], ["弦の長さ", "長め"], ["つなぎ方", "接着（マーティンの昔からの作りは、あり継ぎ）"], ["アーム", "なし"], ["主なメーカー", "マーティン・ギブソン（アメリカ）、ヤマハ（日本）など、多くのメーカーが作る"], ["値段の目安", "Martin D-28 約49万円"]],
+          items:[
+            {asin:"B07629J68X", title:"Martin D-28 Standard Series", img:"https://m.media-amazon.com/images/I/71uOzQrNjpL._AC_UL320_.jpg", kind:"same"},
+            {asin:"4863919867", title:"マーティンD-18 & D-28 + ギブソンJ-45 パーフェクトガイド", img:"https://m.media-amazon.com/images/I/91bR1sMTwEL._AC_UL320_.jpg", kind:"book"},
+          ]},
       ], stories:[
         {name:"ギターの和音から生まれ、故郷の楽器を足した曲", who:"José Feliciano", search:"クラシックギター",
           story:"José Felicianoは、1970年のクリスマス・アルバムの制作の途中で、プロデューサーのRick Jarrardに、自分でクリスマスの歌を書くように勧められた。それまで書いたことがなかったので、「パニックになった。Irving Berlinのような人たちが、たくさんの名曲を書いているから」と話している。そこで書いたのが「Feliz Navidad」である。ギターの和音が少しずつ浮かび、やがて、故郷プエルトリコへの敬意として、伴奏にクアトロを加えたという。",
@@ -67813,6 +67820,32 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           items:[
             {asin:"B000UJFR4A", title:"Jim Dunlop 210 スライドバー グラス（同じ種類のスライドバー）", img:"https://m.media-amazon.com/images/I/61okdrEnXyL._AC_UL320_.jpg", kind:"type"},
             {asin:"B07T47VS9L", title:"Squier Classic Vibe 60s Stratocaster（同じ年代の型の今のモデル）", img:"https://m.media-amazon.com/images/I/61GDc2VrxfL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"名前を真珠で入れた、世界で最初のD-45", who:"Gene Autry", search:"Martin D-28 ドレッドノート",
+          story:"Gene Autryは、1933年3月23日に、楽器商社のChicago Musical Instrumentsを通じて、アメリカのギター会社Martinに、特別なギターを注文した。これが、のちに「D-45」と呼ばれる型の、最初の1本になった。胴は、ドレッドノートという大きな形で、ネックは12フレットで胴につながる。指板には、真珠母貝（パール）で「Gene Autry」の名前がはめ込まれ、表の板の縁やサウンドホールの周りも、アワビの貝で飾られている。Autryは、すでにMartinのギターを持っていたが、収入が増え、貝の飾りを、できるだけ多く付けたギターが欲しかったと伝えられている。",
+          items:[
+            {asin:"B07629J68X", title:"Martin D-28 Standard Series（同じ型の今のギター）", img:"https://m.media-amazon.com/images/I/71uOzQrNjpL._AC_UL320_.jpg", kind:"same"},
+          ]},
+      ]},
+      {inst:"ベース", hint:"弟が兄に習って選んだ低音", lead:"クリスマスの歌では、ベースが低い音の土台をつくり、鈴や歌声の下を支える。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"エレキベースのしくみ", search:"",
+          text:"エレキベースの音と弾き心地を決める場所は、おもに次の6つ。",
+          facts:[["ピックアップ", "エレキベースは、弦の揺れを「ピックアップ」という磁石の部品で電気に変えて音を出す。1組だけ付いたものと、離れた場所に2つ付いたものがある。1組だけのベースは、太くどっしりした1つの音で勝負する。2つあるベースは、2つの混ぜ具合で、丸い音から硬く輪郭のある音まで作り分けられる。"], ["電池を使う回路", "昔ながらのベースは、電池を使わない「パッシブ」。胴の中に電池で動く小さな回路を入れたものを「アクティブ」と呼ぶ。パッシブは、素直で温かい音。アクティブは、手元のつまみで低い音や高い音を足し引きでき、力強くくっきりした音になる。1970年代より後のロックやファンクの、前に出てくるベースの音は、アクティブが多い。"], ["弦の長さ", "標準のベースの弦の長さは約86cm（ロング・スケール）。約76cmの短いもの（ショート・スケール）もある。長いと、低い音がぼやけず、締まって聞こえる。短いと、手が届きやすく、音は丸くやわらかくなる。"], ["弦の数", "標準は4本。低い弦を1本足した5弦、さらに高い弦も足した6弦のベースもある。弦が増えると、出せる音の範囲が広がる。5弦ベースは、4弦では出せない、さらに低い音が出る。体に響くような重い低音が欲しい音楽で使われる。"], ["フレットの有無", "ふつうのベースは、棹に金属の棒（フレット）が打ってあり、押さえれば正しい音程が出る。これを無くしたものが「フレットレス」。フレットがあると、音の立ち上がりがはっきりする。フレットレスは、音と音のあいだをなめらかにつなげられ、人が歌っているような、やわらかい音になる。"], ["胴の作り", "ほとんどのベースは、中まで詰まった板の胴（ソリッド）。胴の中が空洞のものもある。詰まった胴は、音が長く伸び、芯がある。空洞の胴は、軽く、音は丸く、コントラバスに少し近い響きになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"プレシジョン・ベース", search:"プレシジョンベース",
+          text:"フェンダーが1951年に出した、世界で初めて大量に作られたエレキベース。",
+          facts:[["代表的な使い手", "Brian Wilson（The Beach Boys）"], ["音", "太く、力強く、どっしり"], ["音の出し方", "2つに分かれた1組のピックアップ"], ["使われる音楽", "ロック・ソウル・パンクなど幅広い"], ["回路", "パッシブ"], ["胴の作り", "ソリッド。棹は太め"], ["弦の長さ", "ロング"], ["主なメーカー", "フェンダー（アメリカ）。同じ形を手ごろな値段で作るブランドがSquier"], ["値段の目安", "Squier Sonic Precision Bass 約2.9万円（手ごろなモデル）"]],
+          items:[
+            {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"entry"},
+          ]},
+      ], stories:[
+        {name:"兄に習って始めた、親指のベース", who:"Brian Wilson（The Beach Boys）", search:"プレシジョンベース",
+          story:"Brian Wilsonは、1961年に、ベースを弾き始めた。2004年のBass Player誌の取材で、最初に弾いたベースは、白いFender Precisionだったと話している。ベースの弾き方は、兄のCarl Wilsonが教えてくれたという。MusicRadarの取材では、Carlはベースもうまかったが、ギターを受け持っていたので、自分がベースを弾くことになったと語った。最初はピックで弦を弾いたが、好きになれず、親指で弦を下へ弾く奏法に変えた。そのほうが弾きやすかったからだと話している。",
+          items:[
+            {asin:"B0DQ1LR1Y4", title:"Fender Standard Precision Bass（同じ型の今のベース）", img:"https://m.media-amazon.com/images/I/41nyFPspPVL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B07C5LQ7ST", title:"I Am Brian Wilson（Brian Wilson自伝・英語）", img:"https://m.media-amazon.com/images/I/71kA3KpqpFL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"キーボード", hint:"ピアノの和音から、1台のシンセまで", lead:"クリスマスの歌では、ピアノが静かな和音を支え、1980年代以降は、シンセサイザーが、きらきらした音や、厚い伴奏を受け持った。", note:"（値段は2026年12月時点の目安）",
