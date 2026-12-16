@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v261.5</span>
+  <span id="version-info">v261.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -7000,6 +7000,12 @@ const NODES = [
             {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {sec:"代表的な種類", name:"ラック型サンプラー", search:"Akai MPC Sample",
+          text:"機械の箱の形をした、鍵盤の無いサンプラー。ほかの鍵盤やコンピューターから指示を受けて、録った音を鳴らす。",
+          facts:[["代表的な使い手", "ヒップホップ・ハウス・テクノなど、電子音楽の作り手に、広く使われた"], ["音", "古い機種は、録った音がざらつき、太く聞こえる"], ["働き", "録った音を、ほかの機械からの指示で鳴らす"], ["使われる音楽", "ヒップホップ・ハウス・テクノなどの電子音楽"], ["録れる長さ", "古い機種は短い。いまの機種は、ほぼ制限がない"], ["主なメーカー", "アカイ（日本）、ローランド（日本）、エンソニック・E-mu（アメリカ）"], ["値段の目安", "Akai MPC Sample 約6.3万円（いまの小型サンプラー）"]],
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（Akai の、いまの小型サンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ], stories:[
         {name:"4つしか音が入らなかった機械から、SP-1200へ", who:"Todd Terry", search:"Roland SP-404MKII",
           story:"Todd Terryは、2023年の909originalsの取材で、「最初の機械はカシオのRZ-1で、音を入れる枠は4つしかなかった」と語っている。4トラックの録音機しかなかったので、本人によれば、初期の曲「Bango」や「Can You Party」は、この方法で作ったという。ボスのDr. Rhythmは、低い音のブーンという雑音があり、レコードには使えなかったと話す。そのあと、サンプル用の小さなパッドが4つ付いたカシオを見つけて、「天国にいる気分だった」と語っている。さらにE-muのSP12、続いてSP1200が好きになった。理由は、音がもっと良く、パンチがあったからだと語っている。",
@@ -7010,6 +7016,16 @@ const NODES = [
           story:"Mousse T.は、2020年のMusicRadarの記事で、2002年のアルバム『Gourmet de Funk』を作ったときの大事な機材として、アカイのサンプラー6台を挙げ、「音がとても美しいので、いまも大好きだ」と語っている。歌はすべてアカイのサンプラーに録音し、そこから曲を鳴らし直した。サンプラーのうち3台には歌などを、残りには自分の作った音とビートを入れたという。このアルバムでは、「Horny」をジャズ版に作り直した。",
           items:[
             {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じアカイの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"200枚のフロッピーから、アカイのS6000へ", who:"Spiller", search:"Akai Professional MPC Sample",
+          story:"Spillerは、DefectedのサイトでGroovejetの制作の話を自分で語っている。この曲のもとの形は、1999年3月、スタジオを作り直している最中に、寝室へ機材を積み上げて作った。それから約20年後の2020年、曲を作り直すために、古いPowerMac G3を呼び戻して、昔のCubaseの曲を開いた。追加のドラムの音は、アカイのサンプルだった。Spillerは今もアカイのサンプラーS6000を持っていて、フロッピーディスクも捨てていなかったので、200枚以上を1枚ずつ読み込んで探したという。飛行機のような音や、追加のタム、効果音は、コルグのTR-Rackという音源の箱から来ていて、それを掘り出して録り直したと語っている。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じアカイの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"DATからS-760へ、また DATへ", who:"Thomas Bangalter（Bob Sinclar & Thomas Bangalter）", search:"Roland SP-404MKII",
+          story:"Thomas Bangalterは、1999年の日本の雑誌記事の中で、Daft Punkの機材の流れを説明したと、MusicRadarとMixmagが伝えている。アルバム『Homework』のころの、Daft Punkの作り方の話として報じられたもので、「Gym Tonic」の制作について語ったものではない。ハードで作った音は、ミキサーとコンプレッサーを通して、DAT（テープに録音する機械）に録る。次に、そのDATの音を、ローランドのサンプラーS-760にそのまま入れて、編集して細かく切り分ける。最後にS-760からもう一度DATに録音して、そこから先はMacintoshで作業する、という。",
+          items:[
+            {asin:"B0CD22DBKD", title:"Roland SP-404MKII（同じローランドの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/61AvzCK4oDL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"マイク", hint:"歌い手の声を、電気に変える入り口", lead:"ファンキー・ハウスは、機械の拍の上に、歌い手の声が乗る曲が多い。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
@@ -7032,6 +7048,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"古い真空管マイク、AKG C12", who:"Róisín Murphy（Moloko）", search:"AKG C414 XLII",
+          story:"MolokoのMark Brydonは、1999年10月号のSound On Soundの取材で、「Sing It Back」の歌を、古い真空管式のマイクAKG C12で録ったと話している。それまで使っていた安いオーディオテクニカのマイクより、C12にしてから音が大きく良くなった。ただ、C12の音は温かすぎたので、その温かさを少し減らしたという。そのC12に、レキシコンのMPXのリバーブ設定を合わせた。歌を歌ったのは、バンドの歌い手のRóisín Murphyである。",
+          items:[
+            {asin:"B006VSM8WS", title:"AKG C414 XL II（同じAKGの、いまのスタジオ用コンデンサーマイク）", img:"https://m.media-amazon.com/images/I/61Irtx8D9mL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
     ],
     desc:"ファンキーハウスは、ディスコとファンクのレコードから抜き出した断片を素材に、明るく踊りやすく仕立てたハウスの一種だ。\n\n中心になるのは、サンプリング（既存の録音の一部を取り込む）技法だ。1970年代〜1980年代初頭のディスコ、ソウル、ファンクの曲から、典型的には4小節から8小節の印象的な箇所を切り出す。弦楽器のリフ、ホーンのフレーズ、歌の一節、ギターのカッティングなどだ。これをループさせて土台にする。原曲より速度を上げてピッチが高くなり、声が甲高く聞こえる加工がされることがある。\n\n土台は四つ打ちで、テンポは約128 BPM前後（資料により120〜128、128〜136）だ。キックは中低域に厚みを持たせる。2拍4拍にクラップ（手拍子の音）かスネアを明瞭に鳴らし、16分音符のハイハットとシェイカーで、前へ押す勢いを作る。\n\nベースは、スラップベース（弦を叩いたりはじいたりして弾く低音）のサンプルか、それを模したシンセの跳ねる音だ。16分音符のシンコペーション（拍をずらして強調するリズム）を多用する。\n\n上物には、ブラスセクション（金管楽器の一団）のスタブ（短く刺す音）、Fender Rhodesのコード、ワウをかけたギターが重なる。和声（コードの響き）は、ディスコ由来のメジャーセブンスや9thを含む明るい響きが中心になることが多い。\n\n曲の構成は、DJ向けの長いイントロとアウトロを持つ。中盤にサンプルだけになるブレイクを置き、再び全要素を戻す。分かりやすい山場を作るのである。\n\n歌詞は、入る場合、典型的には踊ること、夜、愛といった明快な主題が多い。\n\nディープハウスと比べると、内面を見つめる性質は薄いとされる。フレンチハウスとは手法に重なる部分がある。",
