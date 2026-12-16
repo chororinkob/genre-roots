@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v272.2</span>
+  <span id="version-info">v272.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -7383,6 +7383,11 @@ const NODES = [
           items:[
             {asin:"B09LCLVP5W", title:"Roland JX-08（話に出てくるJX-8Pの音を再現した、ローランドの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71havRuuKKL._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {name:"Moog Voyager で重ねた電子音", who:"Tim Liken（Double 99）", search:"Moog Subsequent 37",
+          story:"Tim Liken（Double 99。Tim Deluxe の名前でも活動している）は、2022年5月に MusicRadar に載った Future Music の記事で、自分のアルバム『The Radicle』の作り方を話している。自分のスタジオの機材は「全部アナログだった。Midas 320 Venice のミキサー、Moog、Korg、借りた Rhodes」だったという。「Spirals Pt 1+2」では、生演奏の中から最もよいテイクを選び、「Moog に飛びついて、Voyager でやりきった」と話し、電子音を重ねた。今も持っている Moogerfooger 104 のエフェクターに「すべて通した」と話し、そのドライブとフィードバックが「とてもよかった」という。",
+          items:[
+            {asin:"B074KCBLQ8", title:"MOOG Subsequent 37（話に出てくるMoogの、いまのアナログ・シンセサイザー）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"鍵盤楽器", hint:"爪で弦をはじく、バロックの鍵盤", lead:"チェンバロは、鍵盤を押すと、爪で弦をはじいて鳴る、バロックを代表する鍵盤楽器。きらびやかで、すぐ消える音が特徴で、ポップスの録音にも使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -7451,11 +7456,6 @@ const NODES = [
           items:[
             {asin:"B09J4NHRNM", title:"Roland SP-404 MK II（話に出てくるローランドの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81hGd06BVYL._AC_UL320_.jpg", kind:"maker"},
           ]},
-        {name:"機械ごとに音が違った、SP-1200・S950・MPC60", who:"Tim Liken（Double 99）", search:"Akai Professional MPC Sample",
-          story:"Tim Liken（Double 99。Tim Deluxe の名前でも活動している）は、2016年2月に公開された 15 Questions のインタビューで、曲を作りはじめたころの機械のことを話している。当時は機械そのものが大事で、「SP-1200 は、Akai の S950 や MPC60 ととても違う音がした」という。そのころは、いつもドラムマシンの電源を入れて、拍を作ることから始めていた。「当時はサンプリングをたくさんした。そういう音の作り方も知らなかったし、必要な機材がすべてそろっていたわけでもなかったから」とも話している。",
-          items:[
-            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（話に出てくるAkaiのMPCの流れをくむ、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
-          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、拍と音の並びを書き込む", lead:"スピード・ガラージの曲は、サンプラーや音源の音を、パソコンのソフトで1つずつ決めた順に並べて作る。1990年代には、いまの音楽制作ソフトの前身にあたるソフトを、古いパソコンで動かして曲を作る人もいた。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -7492,11 +7492,6 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
-        {name:"動き回る自由をくれる、ワイヤレスのマイク", who:"Kele Le Roc", search:"ワイヤレスマイク ハンドヘルド Shure",
-          story:"Kele Le Roc は、2025年11月に公開された Just Listen To This の取材で、ステージで好きな楽器やエフェクトをたずねられ、「ステージで楽器はあまり弾かないけれど、ワイヤレスのマイクを使うのは大好き」と答えている。ワイヤレスのマイクは「動き回る自由をくれる」といい、「パフォーマンスのときは、跳ね回るのが好き」とも話している。",
-          items:[
-            {asin:"B00D72WIBM", title:"SHURE BLX24/SM58（手持ちのワイヤレスのボーカルマイク。話の本人の機種ではない）", img:"https://m.media-amazon.com/images/I/61LLzrWte7L._AC_UL320_.jpg", kind:"type"},
-          ]},
       ]},
     ],
     desc:"スピードガラージは、UKガラージの初期の形のひとつだ。四つ打ちを保ちながら、低音を極端に強調した、攻撃的な系統である。\n\nいちばんの特徴はベースだ。レゲエやジャングルから受け継いだ、うねりながら跳ねるベースラインが、曲の主役になる。この音が1オクターブ以上を跳躍し、ポルタメントで滑り、サブベースの領域まで沈み込む曲もある。\n\n上に重ねる音は薄い。歌の断片を切り刻んで音程を上げたものと、シンセの短い和音の突き刺しが中心になる。和音は単純な短調のくり返しになることが多い。和音を持たず、ベースの動きだけで曲が成り立つ場合もある。\n\n土台は四つ打ちのキックだ。テンポは130BPM前後を基本とし、140前後まで幅があり、ハウスより速い。ハイハットには深いスウィングがかかり、跳ねる質感を作ることが多い。\n\n特徴的な飾りとして、ジャングルやダブから受け継いだ銃声の効果音(ガンショット)、DJが曲を頭に戻すリワインドの操作、サイレンの音が差し込まれる。\n\nヴォーカルは、女性歌手のディーヴァ的な歌い方を加工したものが多い。その上から、MCが煽る。\n\n長さは、12インチのクラブ・ミックスが5〜9分程度、ラジオ・エディットが3分台だ。構成は、ベースが抜けるブレイクと、そこから低音が戻る瞬間の落差が、最大の見せ場になる。\n\n2ステップとは違って、拍の骨組みは崩さない。ハウスとは違って、低音の暴力性を前面に出す。この点が、見分けるポイントになる。",
