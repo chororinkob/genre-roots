@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v260.2</span>
+  <span id="version-info">v260.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5904,6 +5904,12 @@ const NODES = [
             {asin:"B07F43R45S", title:"Fender CD-60SCE 12弦（同じ種類の楽器・12弦ギター）", img:"https://m.media-amazon.com/images/I/61VMEvf1vLL._AC_UL320_.jpg", kind:"type"},
             {asin:"B09YDF1FM7", title:"Fingers Crossed: How Music Saved Me from Success（本人の自伝・英語の本）", img:"https://m.media-amazon.com/images/I/81kiwTF3GGL._AC_UL320_.jpg", kind:"pbook"},
           ]},
+        {name:"板きれのような安いギターから、ジャズマスターへ", who:"Robin Guthrie（Cocteau Twins）", search:"ジャズマスター",
+          story:"Robin Guthrieは、Cocteau Twinsのギタリスト。ギター・ワールド誌の取材で、最初に弾いたのは、カタログで買ったKayのギターだったと語っている。兄が誕生日に贈られたのに弾かずに置いてあったもので、こっそり弾いたという。本人は、これを「弦を張った板きれと大差ない」と言う。次に使ったのが、日本製の安いカワイのギターで、『Garlands』はこれで弾いた。そのあとしばらく、ゴードン・スミスを使った。バンドで主に使ったのは、'59年製のフェンダー・ジャズマスターで、今も持っていると語っている。なお、1984年の取材では、ロンドンで約350ポンドで買った1962年製のジャズマスターを主に使っていると話していて、年は食い違う。",
+          items:[
+            {asin:"B084W9LYMJ", title:"Fender Made in Japan Traditional 60s Jazzmaster（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/5183z6d7qNL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0DV1XDQ4W", title:"Cocteau Twins' Blue Bell Knoll (33 1/3)（バンドの本・英語）", img:"https://m.media-amazon.com/images/I/61vwLydHs4L._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
       {inst:"弦楽器", hint:"金属の弦が、よく通る", lead:"ブズーキは、ギリシャの民衆の音楽で中心になる弦楽器。洋なしの形の胴に長い棹が付き、金属の弦をピックではじくと、きらびやかによく通る音がする。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5912,13 +5918,28 @@ const NODES = [
           facts:[["胴", "洋なしを割ったような、丸い胴。中は空洞で、弦の震えを表の板に伝えて響かせる。背が丸く盛り上がった胴は、細い板を何枚も貼り合わせて作る。"], ["弦", "金属の弦を、2本ずつ組にして張る。3組6本のものと、4組8本のものがある。2本が同じ高さ、または1オクターブ違いで鳴るので、1つの音が厚く、きらびやかに響く。"], ["長い棹とフレット", "棹が長く、弦を押さえる目印の出っ張り（フレット）が打ってある。長い弦を張るので、音は低めで、よくのびる。"], ["弾き方", "ピックで弦をはじく。同じ音を細かく繰り返して、音を途切れさせずにのばす弾き方（トレモロ）も、よく使う。"]],
           items:[
           ]},
+        {sec:"音は何で決まるか", name:"揚琴のしくみ", search:"",
+          text:"揚琴の音を決めるものは、おもに次の4つ。",
+          facts:[["台形の胴", "台形の平たい木の箱に、多くの弦を張る。弦の震えが胴に伝わって響く。"], ["組にした弦", "1つの音に、2本から4本ほどの弦を組にして張る。"], ["駒", "弦の途中に駒が並び、弦を2つに分けて、左右で別の高さの音が出るようにする。"], ["細い撥", "細い竹の撥の先で、弦をたたいて鳴らす。先に布やゴムを貼った撥もある。"]],
+          items:[
+          ]},
         {sec:"代表的な種類", name:"ブズーキ", search:"ブズーキ",
           text:"ギリシャの民衆の音楽で、中心になる弦楽器。洋なしの形の胴に、長い棹が付く。3組6本の弦のものが古く、のちに4組8本のものが広まった。",
           facts:[["代表的な使い手", "Brendan Perry（Dead Can Dance・ピックアップを付けた電気化したものを使うと語っている）"], ["音", "金属的で、きらびやかによく通る"], ["音の出し方", "ピックで金属の弦をはじく。同じ音を細かく繰り返して、音をのばす"], ["使われる音楽", "ギリシャの民衆の音楽・レベティコ"], ["胴の作り", "空洞。洋なしを割った形で、背が丸く盛り上がったものが古い型"], ["弦の数", "3組6本、または4組8本"], ["フレット", "あり"], ["主なメーカー", "ギリシャの工房の手作りが中心"], ["値段の目安", "8弦のギリシャ・ブズーキ（MSB-304）約41万円"]],
           items:[
             {asin:"B08VDK8JHK", title:"スペシャル8弦ギリシャブズーキ MSB-304（8弦のブズーキ）", img:"https://m.media-amazon.com/images/I/31SuLk0YmCL._AC_UL320_.jpg", kind:"type"},
           ]},
+        {sec:"代表的な種類", name:"ハンマー・ダルシマー", search:"ハンマーダルシマー",
+          text:"台形の平たい木の箱に多くの弦を張り、2本の細い撥でたたいて鳴らす打弦楽器。中国の揚琴も、この仲間。",
+          facts:[["代表的な使い手", "Lisa Gerrard（Dead Can Dance）"], ["音", "きらびやかで、粒がそろい、余韻のある音"], ["音の出し方", "台の前に座り、両手に持った2本の撥で、弦をたたく"], ["使われる音楽", "中国の伝統音楽・民族音楽・合奏"], ["胴の作り", "空洞。台形の平たい木の箱"], ["弦の数", "多数（組にして張る）"], ["フレット", "なし"], ["主なメーカー", "工房ごとの手作りが中心"], ["値段の目安", "入門用から手作りの高級品まで幅が大きい"]],
+          items:[
+          ]},
       ], stories:[
+        {name:"調子外れでも、旋律を受け持った揚琴", who:"Lisa Gerrard（Dead Can Dance）", search:"ハンマーダルシマー",
+          story:"Lisa Gerrardは、Dead Can Danceの歌い手で、楽器も弾く。Fifteen Questionsの取材で、まず歌から始め、12歳ごろにピアノ・アコーディオンを知り、そのあとに、中国のハンマー式ダルシマーである揚琴（Yang Chin）が来たと話している。この2つの楽器と自分の声で、自分の音楽に必要なものがそろったと語っている。Brendan Perryは、guitarguitarの取材で、バンドの初期の録音「Frontier」のころ、旋律を受け持つ楽器はLisaの揚琴だけで、それが全く調子外れだったと思い出している。Lisaは、調律のしかたも知らなかったという。",
+          items:[
+            {asin:"B0HLVGXJMF", title:"伝説の町 ハンマーダルシマーで奏でる中村由利子の世界（同じ種類の楽器・ハンマーダルシマーの音）", img:"https://m.media-amazon.com/images/I/71Px1dgMsEL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5934,6 +5955,12 @@ const NODES = [
             {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"ベースを、ロビンと持ち替えたバンド", who:"Simon Raymonde（Cocteau Twins）", search:"プレシジョン・ベース",
+          story:"Simon Raymondeは、Cocteau Twinsのベース奏者で、ピアノも弾いた。1989年7月号のサウンド・オン・サウンドの記事で、アルバム『Treasure』ではベースを弾き、ライブでも弾いたと語っている。一方、タイトル曲「Blue Bell Knoll」では、メロディーのギターを自分が弾き、ベースと打ち込みはRobin Guthrieが全部やったと話している。「A Kissed Out Red Floatboat」でも、ベースと浮かぶようなギターとクリック音はRobinが弾き、自分はアコースティック・ギターを弾いたと話している。Robinも「ときどき自分がベースを弾き、Simonがギターを弾く」と述べている。2010年のファンジンの取材では、主な楽器を問われて「ピアノとベース」と答え、別の質問では、ベースを「弾いた」わけではなく、バンドで使っただけだと答えている。",
+          items:[
+            {asin:"B07N29RFB7", title:"Squier Classic Vibe '60s Precision Bass（同じ種類の楽器・プレシジョン・ベース）", img:"https://m.media-amazon.com/images/I/61tsjnxEL2L._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0D45MKFVW", title:"In One Ear: Cocteau Twins, Ivor and Me（本人の回想録・英語の本）", img:"https://m.media-amazon.com/images/I/81mHVrCFQrL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った音を、鍵盤で鳴らす", lead:"サンプラーは、音を録って、鍵盤などで高さを変えて鳴らす機械。録った音を材料にして、曲を組み立てられる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5987,6 +6014,11 @@ const NODES = [
             {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"ラック型を手放した、Lushのギター", who:"Emma Anderson（Lush）", search:"コーラス",
+          story:"Emma Andersonは、Lushのギタリスト。Tape Opの取材で、よく使う効果は、主にディレイ・コーラス・オーバードライブ・トレモロの4つだと話している。昔は、ラックに入れる型のエフェクターを使っていたが、好きになれず、手放したという。アンプにリバーブをかけてライブで弾いたことはなく、残響は、プロデューサーやライブの音響担当に任せているとも語っている。",
+          items:[
+            {asin:"B0002CZV78", title:"BOSS SUPER Chorus CH-1（同じ種類の機械・コーラス）", img:"https://m.media-amazon.com/images/I/71nEv+V6SDL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -6002,6 +6034,12 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"大きな本物のマイクの前に置かれた、小さなダミーのマイク", who:"Elizabeth Fraser（Cocteau Twins）", search:"コンデンサーマイク",
+          story:"Elizabeth Fraserは、Cocteau Twinsの歌い手。1987年7月のメイキング・ミュージック誌の取材で、取材の場で、Robin Guthrieは、ボーカル・ブースに立てた、大きくて高価なノイマンの87を指さした。初めてスタジオに入った頃の録音では、エンジニアが、小さな普通のボーカル・マイクを前に立て、大きなマイクを後ろに置いたという。Lizに、シュアか何かに歌っていると思わせるためだった。また、Lizはヘッドホンを付けずに歌うことが多く、音がマイクに漏れて、Robinの仕事が難しくなると語っている。",
+          items:[
+            {asin:"B0016ZSIP2", title:"Neumann U 87 Ai（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/61OHoRpxzFL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B0DV1XDQ4W", title:"Cocteau Twins' Blue Bell Knoll (33 1/3)（バンドの本・英語）", img:"https://m.media-amazon.com/images/I/61vwLydHs4L._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
     ],
     desc:"エセリアル・ウェイヴは、ダークウェイヴの一分派だ。暗さよりも、透明感と浮遊感を追求した音楽である。\n\n決定的な特徴は、エフェクトを多用したギターの音響空間だ。Cocteau Twinsなどの例では、ギターは、コーラス（音に厚みを出す効果）、フランジャー（音をうねらせる効果）、ロングディレイ（長く遅れて繰り返す反響）を何段も重ねる。原音がほとんど判別できないほど加工された持続音として鳴る。空間系エフェクト（音に広がりを足す効果）が中心だが、初期には歪みやフィードバックも使われた。和音をかき鳴らすというより、残響の層を作る道具として使われる。\n\nそこに、高音域の女声（時にオペラ的で、歌詞は聞き取りにくい）が加わる。Cocteau Twinsのように歌詞が聞き取りにくい例が代表的だが、ジャンル全体の条件ではない。多重録音とリヴァーブ（残響）によって、人の声が霧のように広がる。\n\nドラムマシンを使うことが多い。音は、代表例ほどはっきり前面に出るものもある。ベースは、ポスト・パンク由来のベースラインを持つ。テンポは遅く、拍の輪郭も意図的に曖昧にされる。\n\n和声（コードの響き）は短調中心だ。開放弦（押さえずに鳴らす弦）や、複数の弦の共鳴を利用したドローン（鳴り続ける低い音）が下敷きになる例がある。\n\n曲の構成は、Cocteau Twinsなどの例では、明確なサビを持たない。音の層が増減する波として進む。歌詞の主題は解釈に委ねられ、聴き手が意味を重ねる余地が設計上の狙いになっている。ドリームポップやシューゲイザーと隣接するが、ロマンティック／幻想的な主題が多い。",
