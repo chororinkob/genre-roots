@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v268.6</span>
+  <span id="version-info">v268.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11011,6 +11011,13 @@ const NODES = [
             {asin:"B085YD8Z5D", title:"u-he Hive2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/71GRjHOBicL._AC_UL320_.jpg", kind:"mtype"},
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {sec:"代表的な種類", name:"モジュラー・シンセ", search:"モジュラーシンセ",
+          text:"音を作る部品が別々の箱に分かれていて、それを線（パッチケーブル）でつないで音を作るシンセサイザー。1960年代のモーグの大きな装置は、この形だった。",
+          facts:[["代表的な使い手", "Thijs de Vlieger（Noisia。自分のスタジオで、モジュラーを少しずつ足してきたと語っている）"], ["音", "太く温かい音から、風や波のような音まで、つなぎ方しだいで変わる"], ["音の出し方", "アナログ式。部品どうしを線でつないで、音の通り道を決める"], ["使われる音楽", "電子音楽・テクノ・ドラムンベース"], ["大きさ", "部品の箱を並べた、たんすほどの装置から、机に載る小型のものまで"], ["鍵盤", "鍵盤は別につなぐ。一度に1つの音だけが出るものが多い"], ["主なメーカー", "モーグ・ブックラ（アメリカ）。いまは、決まった大きさの部品を、多くのメーカーが作る"], ["値段の目安", "Behringer MODEL 15 約5.3万円"]],
+          items:[
+            {asin:"B0D3VLZFHS", title:"Behringer MODEL 15（モーグのModel 15を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71rH4G4Te-L._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B0B35CLWCW", title:"MOOG Mavis（モーグの今の小型セミモジュラー）", img:"https://m.media-amazon.com/images/I/81YsvT4t-PL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ], stories:[
         {name:"Pro One を、コンピューターの合図で鳴らす", who:"Ed Rush & Optical", search:"Behringer Pro-1",
           story:"Ed Rush & Optical のロンドンのスタジオを紹介する MusicRadar の記事「In pictures: Ed Rush and Optical's London studio」（2016年3月26日付け。Future Music 編集部）に、機材の話が出ている。二人のうちの一人が、Sequential Circuits のシンセはたくさん使ってきたが、いちばん好きなのは Pro One で、取材の時点でも使い続けていると語っている（記事は、どちらの言葉かを書いていない）。ただ、鍵盤は10年ほど弾いていない。コンピューターから出した合図を、青い Emagic の箱で MIDI に変え、さらに Kenton の Pro Solo という機械で、シンセを動かす電圧（コントロール・ボルテージ）に変えて鳴らしている。同じスタジオには Oxford Synthesiser Company の OSCar もあり、「とても気まぐれ」な機械だと語られている。",
@@ -11021,6 +11028,11 @@ const NODES = [
           story:"Noisia の Nik Roos は、MusicRadar の記事「Noisia talk us through their individual production setups and side projects」（2016年8月9日付け。Future Music 編集部）で、自分のスタジオの機材を語っている。Moog の Sub 37 は、小さいわりに変調の機能が強く、12時の位置を過ぎると、オシレーターがもう飽和し始める点が気に入っているという。曲「Incessant」で使った曲がる低音の音は、Sub 37 のヘッドホン出力をパソコンに通し、位相をずらす変わったプラグインを通して戻したものだ。共振を強くしたカットオフの動きを重ねると、曲がるような低音になったと話している。",
           items:[
             {asin:"B074KCBLQ8", title:"Moog Subsequent 37（話に出てくる Sub 37 の後継にあたる、今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"手放した Prophet-8 と、少しずつ足したモジュラー", who:"Thijs de Vlieger（Noisia）", search:"ユーロラック モジュラー シンセ",
+          story:"Noisia の Thijs de Vlieger は、MusicRadar の記事「Noisia talk us through their individual production setups and side projects」（2016年8月9日付け。Future Music 編集部）で、自分のスタジオの機材を語っている。モジュラー・シンセは、部屋の中に少しずつ足して組み上げてきたという。その前に、もっと物としての機械がほしくて Prophet-8 を買ったが、1つの音に発振器（音のもとを作る部品）が2つで、自分にはぴんと来なかったと話し、手放している。モジュラーでは、機能で選ぶことが多く、波形をオーディオの速さで切り替えられるリレー・スイッチを気に入っているという。",
+          items:[
+            {asin:"B08KYB3VN1", title:"Behringer 110 VCO/VCF/VCA（話に出てくるモジュラー・シンセと同じ種類の、いまのモジュール）", img:"https://m.media-amazon.com/images/I/81FPNKYjndL._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、速い曲をつなぐ", lead:"ニューロファンクも、クラブでDJが、速い曲を切れ目なくつないで鳴らす。レコードを回す機械と、音を混ぜる機械を使い、次の曲の速さを合わせながら重ねていく。", note:"（値段は2026年12月時点の目安）",
@@ -11079,6 +11091,17 @@ const NODES = [
           items:[
             {asin:"B0HRTMFNK1", title:"Cubase Pro 16（話に出てくる Cubase と同じ、今のバージョン）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
             {asin:"B0DXBLTRR3", title:"Native Instruments FM8（話に出てくる FM8 と同じソフト・シンセ）", img:"https://m.media-amazon.com/images/I/61bMEB7I2aL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"給料でそろえたサンプラーと、Cubase 6.5", who:"Black Sun Empire", search:"Steinberg Cubase Elements",
+          story:"Black Sun Empire の Rene Verdult は、Salacious Sound のインタビュー（2013年6月12日付け。書き手 Filippo）で、制作の道具を語っている。バンドを組む前から、シンセサイザーに興味があったという。仕事の給料を出し合って、サンプラー、シンセ、スピーカー、ミキシング卓を買い揃えた。2013年当時の制作は、おもに Cubase 6.5 で、ときどき Live を使う。Live は古い版のままで、ちょっとした思いつきを試すときだけ使うと答えている。",
+          items:[
+            {asin:"B0HRV84DXN", title:"Cubase Elements 16（話に出てくる Cubase と同じ、いまのバージョン）", img:"https://m.media-amazon.com/images/I/41N2J4p-j9L._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"空き部屋の、Logic と MIDI キーボードだけのスタジオ", who:"The Upbeats", search:"MIDIキーボード 49鍵",
+          story:"The Upbeats の制作の場を、NZ Musician の記事「The Upbeats: From Noisia Land」（2013年6〜7月号。書き手 Martyn Pepperell）が伝えている。記事によると、Jeremy Glenn と Dylan Jones の2人は、平日に8時間ほど、曲を書き、ミックスし、仕上げており、その大半は Glenn の家の空き部屋のスタジオで行われる。機材は、記事の表記で Logic Audio Pro と、モニター・スピーカーと、MIDI キーボードだけの、最小限の組み合わせだという。記事は、アルバム「Primitive Technique」を、少ない機材でも、練習・集中・粘り強さがあればここまでできる例として挙げている。",
+          items:[
+            {asin:"4802513836", title:"MASTER OF Logic Pro［改訂第4版］（話に出てくる Logic の本）", img:"https://m.media-amazon.com/images/I/71iguR+iUoL._AC_UL320_.jpg", kind:"book"},
+            {asin:"B07DDN6TP6", title:"M-AUDIO Keystation 49 MK3（話に出てくる MIDI キーボードと同じ種類の、いまの機械）", img:"https://m.media-amazon.com/images/I/61+a04LX-7L._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
     ],
