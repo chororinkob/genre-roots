@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v261.8</span>
+  <span id="version-info">v261.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -7751,6 +7751,24 @@ const NODES = [
             {asin:"B085YD8Z5D", title:"u-he Hive2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/71GRjHOBicL._AC_UL320_.jpg", kind:"mtype"},
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {sec:"代表的な種類", name:"モーグ・シンセサイザー", search:"シンセサイザー",
+          text:"1960年代に、アメリカのロバート・モーグが作った。1970年の持ち運べる「ミニモーグ」で広まった。",
+          facts:[["代表的な使い手", "Armin van Buuren（Moog）、Chris Lake（Moog Voyager）"], ["音", "太く、温かい音"], ["音の出し方", "アナログ式"], ["使われる音楽", "ビッグ・ルームをはじめ、いまのダンス音楽"], ["大きさ", "最初は大きな装置。ミニモーグで持ち運べる大きさになった"], ["鍵盤", "ミニモーグは44鍵。一度に1つの音だけが出る"], ["主なメーカー", "モーグ（アメリカ）。シンセサイザーはほかに、コルグ・ローランド・ヤマハ（日本）など"], ["値段の目安", "およそ3万円から数十万円。KORG minilogue xd（手ごろなモデル）約7.9万円"]],
+          items:[
+            {asin:"B07MT9MYS4", title:"KORG minilogue xd", img:"https://m.media-amazon.com/images/I/61v2NE+U5SL._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {sec:"代表的な種類", name:"ポリフォニック・シンセ", search:"アナログシンセサイザー ポリフォニック",
+          text:"1970年代の終わりに出た、和音が弾けるアナログ式のシンセサイザー。1980年代のポップスの音を作った。",
+          facts:[["代表的な使い手", "Chris Lake（Prophet 08）"], ["音", "厚く、広がりのある音。曲を包む和音や、金管楽器のような力強い音"], ["音の出し方", "アナログ式。和音が出る"], ["使われる音楽", "ビッグ・ルームをはじめ、いまのダンス音楽"], ["大きさ", "机に載る大きさ。持ち運べる"], ["鍵盤", "61鍵が多い。同時に5〜8つの音が出る"], ["主なメーカー", "シーケンシャル（アメリカ・Prophet-5）、ローランド（日本・JUPITER-8、JUNO）、オーバーハイム（アメリカ）"], ["値段の目安", "当時の実物は、中古で数十万円から数百万円。Roland J-6（JUNOの音を入れた小型の機械）約2.8万円"]],
+          items:[
+            {asin:"B09ZYRSLMH", title:"Roland AIRA Compact J-6（JUNO-60の音を入れた小型の機械）", img:"https://m.media-amazon.com/images/I/71pcjLitQzL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {sec:"代表的な種類", name:"デジタル・シンセサイザー", search:"デジタルシンセサイザー",
+          text:"計算で音を作るシンセサイザー。1983年に出たヤマハのDX7が、世界中に広めた。",
+          facts:[["代表的な使い手", "Armin van Buuren（Yamaha TX81）"], ["音", "鐘のように澄んで、きらきらした音"], ["音の出し方", "デジタル式。波と波を掛け合わせて音を作る"], ["使われる音楽", "ビッグ・ルームをはじめ、いまのダンス音楽"], ["大きさ", "机に載る大きさ。持ち運べる"], ["鍵盤", "DX7は61鍵。同時に16の音が出る"], ["主なメーカー", "ヤマハ（日本）。ほかにローランド・コルグ（日本）"], ["値段の目安", "YAMAHA reface DX（DX7と同じ方式の小型の機械）約5.4万円"]],
+          items:[
+            {asin:"B0116X2LVU", title:"YAMAHA reface DX", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ], stories:[
         {name:"実機のシンセが並ぶスタジオで、音はおもに Sylenth1 から", who:"Afrojack（Afrojack & Martin Garrix）", search:"KORG Kaossilator 2",
           story:"Afrojack は、Image-Line の紹介ページの取材で、スタジオの機材を語っている。スタジオには、Virus TI、Moog の Little Phatty、Korg の Kaossilator、Yamaha の Motif-Rack XS といった、機械のシンセサイザーがあるという。それでも本人は、「自分のシンセの音は、おもに Sylenth1（パソコンの中で動くソフトのシンセサイザー）から出てくる」と話している。いまの制作の環境は、おもにノートパソコンと、beyerdynamic の DT 880 Pro のヘッドホンだとも語っている。",
@@ -7761,6 +7779,16 @@ const NODES = [
           story:"W&W は、Splice の取材記事（2014年7月2日）で、使っているソフトのシンセサイザーを語っている。Willem は、Sylenth は、おもにいちばん上の旋律、メインのリードに使い、「目の前に出てくる音だから」だと話している。Wardt は、Diva は、アナログのシンセサイザーらしい音がほしいときに使うと話している。昔のトランスのような音がほしいときは、Zeta、Vanguard、V-Station といった古い型のソフトに頼り、それらは音が細いが、その細さが、ある感じを作るのに良いと話している。",
           items:[
             {asin:"B085WK1D6W", title:"u-he Diva（話に出てくる、アナログの音を再現したソフトのシンセサイザー）", img:"https://m.media-amazon.com/images/I/61RXMfmiPFL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"12歳ごろにもらった TX81 と、低音のモーグ", who:"Armin van Buuren（Armin van Buuren & W&W）", search:"Yamaha reface DX",
+          story:"Armin van Buuren は、Sound On Sound の記事「Producing Trance」（2009年8月、Mike Senior 記者）で、自分の機械のシンセサイザーを語っている。Yamaha の TX81 は、「Blue Fear」で使ったもので、両親から、12歳ごろにもらったと話している。モーグのシンセサイザーは、低音の案を作るのによく使っているとも話している。",
+          items:[
+            {asin:"B0116X2LVU", title:"YAMAHA reface DX（TX81 と同じヤマハの、FM方式の小型のシンセサイザー）", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"最良の買い物の Prophet 08 と、1音だけのモーグ", who:"Chris Lake（Steve Aoki, Chris Lake & Tujamo）", search:"Sequential Prophet",
+          story:"Chris Lake は、Future Music の記事（2009年9月22日、ロンドンのスタジオの紹介）で、機械のシンセサイザーを語っている。Dave Smith の Prophet 08 は、「これまでで最良の買い物の1つ」で、音が良く、表現が豊かで、使って楽しいという。Moog Voyager は、音がいいと話し、1つの音しか出ない（モノフォニック）のが惜しいが、温かく目立つ旋律（リード）や低音、効果音には向くと話している。Access Virus は、持っているなかでいちばん使わないシンセかもしれないと話している。",
+          items:[
+            {asin:"B00TQ26BT2", title:"Sequential Prophet-6（話に出てくる Prophet 08 と同じ、Dave Smith が作った系統の今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/81HL1XDmviL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"DJ機材", hint:"大きな舞台で、曲を切れ目なく鳴らす", lead:"ビッグ・ルームは、大きなフェスの舞台で、DJが盛り上がりの大きな曲を次々につないで鳴らす。曲を流すプレーヤーと、音を混ぜるミキサーが、舞台の中心になる。", note:"（値段は2026年12月時点の目安）",
@@ -7804,7 +7832,7 @@ const NODES = [
           ]},
         {sec:"代表的な種類", name:"音楽制作ソフト", search:"DAW 音楽制作ソフト",
           text:"いまのポップスのほとんどは、このソフトの中で作られる。",
-          facts:[["代表的な使い手", "Martin Garrix（FL Studio）、KSHMR（Ableton Live）"], ["音", "ソフトの中の楽器しだいで、どんな音でも出せる"], ["働き", "録音、打ち込み、音の調整、仕上げ"], ["使われる音楽", "いまのビッグ・ルームなどのダンス音楽のほぼすべて"], ["形", "パソコンのソフト"], ["主なメーカー", "Pro Tools（アビッド）、Logic Pro（アップル）、Ableton Live（エイブルトン）、Cubase（スタインバーグ）、FL Studio（イメージライン）"], ["値段の目安", "無料の入門版から数万円台まで。Cubase Elements 約1.8万円"]],
+          facts:[["代表的な使い手", "Martin Garrix（FL Studio）、KSHMR（Ableton Live）、Showtek（Cubase）、Jay Hardway（FL Studio）"], ["音", "ソフトの中の楽器しだいで、どんな音でも出せる"], ["働き", "録音、打ち込み、音の調整、仕上げ"], ["使われる音楽", "いまのビッグ・ルームなどのダンス音楽のほぼすべて"], ["形", "パソコンのソフト"], ["主なメーカー", "Pro Tools（アビッド）、Logic Pro（アップル）、Ableton Live（エイブルトン）、Cubase（スタインバーグ）、FL Studio（イメージライン）"], ["値段の目安", "無料の入門版から数万円台まで。Cubase Elements 約1.8万円"]],
           items:[
             {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
           ]},
@@ -7818,6 +7846,16 @@ const NODES = [
           story:"KSHMR は、Sound On Sound の取材記事（2018年9月、Paul Tingen 記者）で、曲作りのソフトを語っている。長いあいだ Propellerhead の Reason を使い、そのあと Ableton Live に替えたという。Ableton Live については、「いまは、これなしでどうやってきたのか分からない」と語る一方、つまみや音量の動きを書き込む操作（オートメーション）が好きではなく、何回かの録音から良い部分を選んでつなぐ仕組み（コンピング）が無い点も不満だと話している。DJ をするときは、ふつうの DJ と同じように、曲を別々にかけて、音量やフェードを自分で操作するという。大きなショーのときは、やることを前もって決め、ショー全体を Ableton で組んでから、USB メモリーに入れて、CDJ に差すと話している。",
           items:[
             {asin:"B0DFLY7VHB", title:"Ableton Live 12 Standard（話に出てくる Ableton Live の、今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"替えられない Cubase と、Virus の音", who:"Showtek（Showtek & We Are Loud! ft. Sonny Wilson）", search:"Steinberg Cubase Pro",
+          story:"Showtek のヤンセン兄弟（Sjörd と Wouter）は、MusicRadar に載った Computer Music の記事（2018年2月8日）で、曲作りの道具の上位5つを語っている。ソフトは Steinberg の Cubase で、「別のソフトに替えることは、私たちにはあり得ない」と話している。シンセサイザーの音の多くは、Access の Virus TI 2 から来ているとも話している（Indigo と並んで）。",
+          items:[
+            {asin:"B0HRTMFNK1", title:"Steinberg Cubase Pro 16（話に出てくる Cubase の、今の版）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"Basshunter の動画から始まった FL Studio", who:"Jay Hardway（Martin Garrix & Jay Hardway）", search:"Image-Line FL STUDIO",
+          story:"Jay Hardway は、Image-Line の紹介ページで、制作ソフトとの出会いを語っている。ドラムを始めたあと、音楽を作ることに興味を持ち、Basshunter が曲の作り方を見せる動画を見て、FL Studio を試すことにしたという。FL Studio は自分にはいちばん分かりやすいソフトで、Martin Garrix と作るときも、アイデアを行き来させやすく、2人の良いところが出たと話している。",
+          items:[
+            {asin:"B0BYP17KS7", title:"Image-Line FL STUDIO 21 Producer（話に出てくる FL Studio の、今の版）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
     ],
