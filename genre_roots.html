@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v259.8</span>
+  <span id="version-info">v259.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -29041,9 +29041,20 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B0791T5MLV", title:"ベリンガー MODEL D（Minimoog の音を再現した、いまのシンセサイザー）", img:"https://m.media-amazon.com/images/I/819wXuv9+xL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B083XTGK65", title:"KORG SV-2（ローズの音を再現した、いまのステージ・ピアノ）", img:"https://m.media-amazon.com/images/I/71HW5ZjqxqL._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {name:"1曲に1台、古い電子楽器で作ったアルバム", who:"I Monster", search:"モノフォニック アナログ シンセサイザー",
+          story:"I Monster の Dean Honer と Jarrod Gosling は、2016年のアルバム『Bright Sparks』で、全8曲の1曲ごとに、ある古い電子楽器（または楽器の系列）の発明を題材にし、主にその実機で作った。楽器には、Moog、Mellotron、EMS Synthi、EDP Wasp が含まれる。Honer は、アルバムは「だいたい95%がオリジナルの楽器で、ソフトのシンセサイザーは少しだけ」と話し、2人は、こうした古い楽器を多く持っている。録音の一部は、Benge のロンドンのスタジオで行った。Benge は、1960年代の Buchla や、初期の ARP 2500 など、珍しいシンセサイザーを持っている。",
+          items:[
+            {asin:"B01MXVWGSW", title:"KORG monologue（同じ種類のいまのシンセサイザー）", img:"https://m.media-amazon.com/images/I/61wBu0FhQOL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0DZJ2SM1K", title:"MOOG Messenger（Moog の今のモノフォニック・シンセサイザー）", img:"https://m.media-amazon.com/images/I/81MeDTneU0L._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"打楽器", hint:"手で叩き、こすり、にぎやかな南の背景を作る", lead:"ラウンジの打楽器は、ボンゴやコンガ、ギロなどを重ねて、南の島や遠い国を思わせる背景を作る。主役の旋律の後ろで、細かい音をずっと刻む。", note:"（値段は2026年12月時点の目安）",
        basics:[
+        {sec:"音は何で決まるか", name:"ビブラフォンのしくみ", search:"",
+          text:"ビブラフォンの音を決めるものは、おもに次の4つ。",
+          facts:[["金属の音板", "ピアノの鍵盤のように並べた金属の板（音板）を、ばち（マレット）でたたいて鳴らす。板が長いほど低い音になる。"], ["共鳴管", "音板の下に、1枚ごとに管がぶら下がっている。管の中の空気が板の音に合わせて響き、音を大きく、豊かにする。"], ["回る羽根", "管の口には、モーターで回る小さな羽根が付いている。羽根が管の口を開けたり閉じたりすると、音がゆらゆらと揺れる。この揺れ（ビブラート）が、名前のもとになった。"], ["ペダル", "ふだんは音板にフェルトが押し当てられていて、音がすぐに止まる。足でペダルを踏むとフェルトが離れ、音が長くのびる。"]],
+          items:[
+          ]},
         {sec:"音は何で決まるか", name:"コンガ・ボンゴのしくみ", search:"",
           text:"コンガとボンゴの音を決めるものは、おもに次の4つ。",
           facts:[["胴", "細長い木の板を貼り合わせて作った胴の、片側だけに皮を張る。コンガは樽や筒の形で、ボンゴは小さな胴を2つつないだ形。胴が大きいほど、音は低くなる。"], ["皮", "動物の皮や、合成の膜を張る。張る強さは、金具のねじで変えられる。強く張ると高い音、ゆるめると低い音になる。"], ["叩く場所", "皮の真ん中を手のひらで叩くと、低く丸い音。皮のふちを指先で叩くと、鋭く高い音。同じ太鼓で、叩き分けられる。"], ["大きさの組み合わせ", "コンガは、大きさの違う2〜3本を並べる。ボンゴは、大小2つを組にして、高さの違う音を出す。"]],
@@ -29074,6 +29085,11 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B000TUZ722", title:"KC ギロ WG-4200（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/71ks3tf2rdL._AC_UL320_.jpg", kind:"type"},
             {asin:"B005SUVHLS", title:"LP ギロ Guicharo LP245（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/512074bya1L._AC_UL320_.jpg", kind:"type"},
           ]},
+        {sec:"代表的な種類", name:"ヴィブラフォン", search:"ビブラフォン",
+          text:"金属の音板を、ばちでたたいて鳴らす鍵盤の打楽器。音板の下の管で響かせ、回る羽根で音を揺らす。",
+          facts:[["代表的な使い手", "Arthur Lyman（Martin Denny の楽団、のち自分の楽団）、Julius Wechter（Martin Denny の楽団）"], ["音", "やわらかく澄んだ金属の音が、ゆらゆら揺れながら長くのびる"], ["音の出し方", "両手に持ったばちで音板をたたき、足のペダルで音をのばす"], ["使われる音楽", "ラウンジ・エキゾチカ・ジャズ・ムード音楽"], ["大きさ", "音板を並べた幅はおよそ1.3メートル。床に立てて置く"], ["主なメーカー", "ヤマハ（日本）、ムッサー（アメリカ）など"], ["値段の目安", "新品でおよそ数十万円から100万円あまり"]],
+          items:[
+          ]},
       ], stories:[
         {name:"ホテルの池のカエルと、ギロ", who:"Martin Denny", search:"ギロ",
           story:"Martin Denny は、1950年代にハワイ・ワイキキのホテルのバーで演奏していたとき、すぐ近くに池があり、バンドが演奏するとカエルが鳴き、演奏をやめると鳴きやんだと語っている。池のカエルの声と、鳥の鳴き声は、演奏に重なり、「Quiet Village」の編曲に取り入れられた。ホノルル・アドバタイザー紙は、カエルの声が、溝のある筒（ギロ）をコインでこすって出した音だと書いている。",
@@ -29085,6 +29101,11 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           items:[
             {asin:"B000QIZ1E6", title:"SONOR グロッケンシュピール SN-NG30（金属の板をばちで叩く、同じ働きの楽器）", img:"https://m.media-amazon.com/images/I/71pVnLsM7iL._AC_UL320_.jpg", kind:"type"},
             {asin:"B00BGMZ9CK", title:"Did They Mention the Music?: The Autobiography of Henry Mancini", img:"https://m.media-amazon.com/images/I/715BYVzZkSL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"ニューヨークの店で見つけた、音階のあるボンゴ", who:"Esquivel", search:"ボンゴ",
+          story:"Esquivel は、1995年4月の電話取材（Jack Diamond による）で、ニューヨークに、4階分ほどの楽器が並ぶ大きな建物の店があり、そこで、半音ずつ調律したボンゴの組を見つけたと語っている。音域は2オクターブで、旋律を弾くことができた。彼は、ニューヨークで作った最初の録音にこのボンゴを使い、その録音には「My Blue Heaven」が入っていたという。",
+          items:[
+            {asin:"B0833B4B43", title:"キクタニ ボンゴ BG-10（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51wKKg721dL._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
       {inst:"マイク", hint:"近くで息が聞こえる、ささやくような歌", lead:"ラウンジの歌は、ささやくような、くつろいだ声が多い。その声を最初に電気に変えるのがマイクで、種類しだいで、息づかいまで聞こえるかどうかが変わる。", note:"（値段は2026年12月時点の目安）",
