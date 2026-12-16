@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v260.1</span>
+  <span id="version-info">v260.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -65399,6 +65399,26 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
       {asin:"4865591060", title:"ポップ・アフリカ800", img:"https://m.media-amazon.com/images/I/61DNpnKiuuL._SY445_SX342_ML2_.jpg"}
     ],
     instruments:[
+      {inst:"ドラム", hint:"パッドを叩いて、拍を鳴らす", lead:"クドゥーロの曲は打ち込みの拍が中心だが、Buraka Som Sistema のライブでは、人が叩くドラムが、その上に重なる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"電子ドラムのしくみ", search:"",
+          text:"電子ドラムは、叩いた強さを電気で読み取り、録音しておいた音を鳴らす楽器。音と叩き心地を決めるものは、おもに次の3つ。",
+          facts:[["パッド", "太鼓やシンバルの代わりに叩く板。ゴムのものは硬めで、跳ね返りが強い。網（メッシュ）を張ったものは、本物の皮に近い跳ね返りで、叩く音も静か。"], ["センサー", "パッドの中に入っていて、叩いた強さや場所を読み取る部品。細かく読み取れるほど、弱く叩いたときと強く叩いたときの音の差が、本物に近づく。"], ["音源", "センサーの信号を受けて、音を鳴らす機械。本物のドラムを録音した音が、何十種類も入っている。ここを替えると、セット全体の音が丸ごと変わる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"電子ドラム", search:"電子ドラム",
+          text:"ゴムやメッシュのパッドを並べたドラムセット。音量を自由に変えられる。",
+          facts:[["代表的な使い手", "Riot（Buraka Som Sistema。ライブでドラムを叩いている）"], ["音", "録音した本物のドラムの音。ボタンひとつで、ロック用からジャズ用まで音を丸ごと替えられる"], ["音の出し方", "パッドを叩いた強さを機械が読み取って、音を鳴らす。ヘッドホンで聴ける"], ["使われる音楽", "クドゥーロのライブ・ダンス音楽・ポップス"], ["太鼓の数", "パッドの数は機種によって違う"], ["大きさ", "生のドラムセットより小さく、たたんで片付けられるものもある"], ["主なメーカー", "ローランド・ヤマハ（日本）"], ["値段の目安", "およそ5万円から数十万円。YAMAHA DTX402KS（手ごろなモデル）約5.7万円"]],
+          items:[
+            {asin:"B07FP271NM", title:"YAMAHA 電子ドラム DTX402KS", img:"https://m.media-amazon.com/images/I/51uEGi997YL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
+        {name:"ドラムに戻ったDJ", who:"Riot（Buraka Som Sistema）", search:"Roland SPD-SX",
+          story:"Buraka Som Sistema の Riot は、ポルトガルの雑誌 AZUL-ERICEIRA MAG のインタビューで、自分はドラム奏者として始め、ドラム奏者として終わったと語っている。はじめは、バンドでドラムを叩いていたが、のちにドラムをやめて、制作と電子音楽に打ち込んだ。その後、バンドが育つうちに、ライブでドラムを叩く役に戻り、2016年の取材の時点で、これまでバンドでそれを続けてきたと話している。2009年2月のロンドン公演を評した音楽誌 DIY Magazine は、Riot の使い込まれたドラムのパッドの音が、DJ Li'l John の、にぎやかな音のあいだに入ると書いている。",
+          items:[
+            {asin:"B0BFDYK6DF", title:"Roland SPD-SX PRO（叩いて音を出すパッドの、同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/81O+Xk6HS5L._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+      ]},
       {inst:"DJ機材", hint:"曲をつなぎ、ビートを重ねる", lead:"クドゥーロは、速く激しい打ち込みの拍で踊らせる音楽。クラブでは、DJが曲を重ねてつなぐ。小さなコントローラーでも、野外の会場でDJができる。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"DJ機材のしくみ", search:"",
@@ -65446,6 +65466,22 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B0HRV84DXN", title:"Steinberg Cubase Elements 16（話に出てくる Cubase の、今の製品）", img:"https://m.media-amazon.com/images/I/41N2J4p-j9L._AC_UL320_.jpg", kind:"maker"},
             {asin:"B0BYP1F78M", title:"Image-Line FL Studio Fruity（話に出てくる FruityLoops のもとになった FL Studio の、今の製品）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"maker"},
           ]},
+      ]},
+      {inst:"ミキサー", hint:"音を集めて、混ぜる", lead:"ミキサー卓は、録音した声や楽器の音を集めて、1つずつ大きさを整え、まとめて出す機械。Buraka Som Sistema は、質のよくないミキサー卓と、よいマイクで録音したと語っている。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"ミキサー卓のしくみ", search:"",
+          text:"ミキサー卓の働きを決めるものは、おもに次の3つ。",
+          facts:[["列ごとの調整", "録音した音は、1つの音につき1本の縦の列に入る。列の上には、音の大きさの入口を決めるつまみと、低い音・中くらいの音・高い音を強めたり弱めたりするつまみがあり、下には、音量を上下させる棒（フェーダー）がある。1本ずつ動かして、音の釣り合いを決める。"], ["送りと戻り", "列ごとに、音の一部を外の機械へ送るつまみ（センド）がある。こだまや残響を作る機械へ送ると、その機械で加工された音が、戻り口から混ぜ直される。送る量を変えると、その音にだけ、響きが付く。"], ["混ぜて出す", "すべての列の音を1つにまとめて、左右の出口から出す。録音機に送ることも、スピーカーに送ることもできる。列ごとに、音を一時的に消すボタンがあり、曲の途中で、楽器や歌を抜き差しできる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"ミキサー卓", search:"アナログミキサー",
+          text:"いくつもの音を、1つずつ音量や音色を変えて、混ぜ合わせる機械。録音スタジオや、ライブ会場の音響の席に置かれる。",
+          facts:[["代表的な使い手", "Buraka Som Sistema（Conductor。質のよくないミキサー卓を使っていると語っている）"], ["音", "音そのものは変えず、混ぜ方で、曲の景色が変わる"], ["働き", "多くの音を、1つずつ調整して、まとめて出す"], ["使われる音楽", "クドゥーロをはじめ、録音スタジオとライブ会場のほぼすべて"], ["代表的な機種", "ヤマハ MG10XU（10チャンネル）"], ["主なメーカー", "ヤマハ（日本）、マッキー（アメリカ）"], ["値段の目安", "MACKIE MIX5 約9,800円（小さなアナログミキサー）"]],
+          items:[
+            {asin:"B0129SXDLI", title:"MACKIE MIX5（小さなアナログミキサー）", img:"https://m.media-amazon.com/images/I/91ijaCCBO+L._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0C2BTT3DX", title:"ベリンガー XENYX 802S（8チャンネルのアナログミキサー）", img:"https://m.media-amazon.com/images/I/818vftUwM8L._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
       ]},
       {inst:"マイク", hint:"叫ぶ声も、かけ声も、受け止める", lead:"クドゥーロは、かけ声や歌を、拍に乗せて響かせる音楽。その声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
        basics:[
