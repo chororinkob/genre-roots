@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v255.9</span>
+  <span id="version-info">v256.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -9610,6 +9610,11 @@ const NODES = [
             {asin:"439393041X", title:"チェンバロ大事典", img:"https://m.media-amazon.com/images/I/71L+Egzeh-L._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
+        {name:"サンプルをやめて、プラハからチェンバロを運んだ", who:"Igorrr", search:"チェンバロ",
+          story:"Igorrr（Gautier Serre）は、アルバム『Savage Sinusoid』を作るとき、サンプル（ほかの録音から切り取った音）を使わない決まりにした、と音楽サイト Distorted Sound の取材（2017年6月13日掲載）で語っている。曲の種類ごと、楽器ごとに、いちばん合う演奏家を探し、全部の楽器を自分で弾くことはしなかった。チェンバロは、チェコに住むチェンバロ奏者の Katerina Chrobokova に頼みたかった。そのため、彼女のチェンバロをプラハから自分のスタジオまで運ぶトラックを借りた。スタジオに着いたあとは、楽器が部屋の温度になじむのを待って、彼女が音程の狂いなく弾けるようにしたという。",
+          items:[
+            {asin:"439393041X", title:"チェンバロ大事典（チェンバロの本）", img:"https://m.media-amazon.com/images/I/71L+Egzeh-L._AC_UL320_.jpg", kind:"book"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った音を切って、ざらついたまま鳴らす", lead:"ブレイクコアは、録った音を細かく切って並べ直して作る。古い機種のサンプラーは、音の細かさが粗く、ざらついた音になるため、その汚れた音を好んで使う作り手もいる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -9630,6 +9635,12 @@ const NODES = [
           items:[
             {asin:"B09J4NHRNM", title:"Roland SP-404MKII（同じ種類の機械、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81hGd06BVYL._AC_UL320_.jpg", kind:"type"},
             {asin:"B09NF1GFFQ", title:"Behringer RD-9（話に出てくる TR-909 を再現した、いまの機械）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"借り物の機材から、持ち運べる小さなサンプラーへ", who:"Nic Endo（Atari Teenage Riot）", search:"Korg Kaoss Pad",
+          story:"Nic Endo は、梅ヶ谷雄太による取材（note に掲載）で、Atari Teenage Riot に加わった最初の数年は、使う機材のほとんどを Alec Empire から借りていたと語っている。自分で最初に買ったのは、持ち運べて、ライブにも使える小さな機材だった。たとえば、Korg の Kaoss Pad、Yamaha の SU10 Pocket Sampler、ギター用のペダル、Fostex の4トラック・レコーダー（4本ぶんの音を重ねて録る機械）などだった。そのとき手元にあるものでとにかく試し続けることを、そうした限られた環境で覚えたと話している。",
+          items:[
+            {asin:"B0767BVJMX", title:"KORG KAOSS PAD KP3+（話に出てくる Kaoss Pad の流れをくむ、いまの機械）", img:"https://m.media-amazon.com/images/I/41t47eKaRwL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0CSTFMS3T", title:"KORG NTS-3 kaoss pad kit（同じ Kaoss Pad の名を持つ、いまのエフェクター）", img:"https://m.media-amazon.com/images/I/81fjT38KASL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンの表に、速い拍を書き込む", lead:"ブレイクコアの拍は、切り刻んだドラムの音を、パソコンで1つずつ順番に並べて作る。縦に流れる表に音を書き込むトラッカーというソフトを使う人もいる。", note:"（値段は2026年12月時点の目安）",
