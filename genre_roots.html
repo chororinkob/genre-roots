@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v255.2</span>
+  <span id="version-info">v255.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11396,6 +11396,12 @@ const NODES = [
           items:[
             {asin:"B0DQVGMZ48", title:"Behringer LM DRUM（音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71UNq-O3RDL._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {sec:"代表的な種類", name:"TR-808", search:"リズムマシン Roland TR",
+          text:"ローランドが1980年に出したリズムマシン。本物のドラムに似ていない音が、かえって新しい音楽を生んだ。",
+          facts:[["代表的な使い手", "Lime（Nini Nobless・Denis LePage。「Guilty」「Angel Eyes」で、808のシーケンサーをテープレコーダーと合わせたと語っている）"], ["音", "低く長く伸びるバスドラム、乾いた手拍子、チキチキと鳴るハイハット"], ["働き", "回路で作ったドラムの音を、決めた順番で繰り返し鳴らす"], ["使われる音楽", "ダンス音楽・ヒップホップ・ポップス・R&B"], ["形", "机に載る箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）"], ["値段の目安", "当時の実物は、中古で数十万円以上。Roland TR-08（808の音を再現した今の機械）約5.7万円"]],
+          items:[
+            {asin:"B074T7MV9K", title:"Roland Boutique TR-08（808の音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61PVVT5wZ0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
         {sec:"代表的な種類", name:"ステップ・シーケンサー", search:"ステップシーケンサー",
           text:"マスごとに音を決めて、シンセサイザーに同じ節を繰り返し弾かせる機械。1970年代の電子音楽やディスコの、機械らしい刻みを生んだ。",
           facts:[["代表的な使い手", "Giorgio Moroder（Donna Summer「I Feel Love」）"], ["音", "それ自体は音を出さない。つないだシンセサイザーが、粒のそろった節を刻む"], ["働き", "決めた音の並びを、同じ速さで繰り返しシンセサイザーへ送る"], ["使われる音楽", "ディスコ・Hi-NRG・電子音楽"], ["形", "机に載る箱。マスごとのつまみやボタンが横に並ぶ"], ["主なメーカー", "モーグ（アメリカ）、コルグ・ローランド（日本）など"], ["値段の目安", "Behringer 960 約4.5万円"]],
@@ -11409,6 +11415,12 @@ const NODES = [
           items:[
             {asin:"B09MVFVMN9", title:"Behringer 960 シーケンシャルコントローラー（モーグの960を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71IXmKSUymL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B0D3VLZFHS", title:"Behringer MODEL 15（モーグのModel 15を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71rH4G4Te-L._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"808を、テープレコーダーと合わせた Lime", who:"Lime", search:"Roland TR-08",
+          story:"Lime は、モントリオールの2人組。制作と機械のプログラミングを受け持ったのは、Nini Nobless（当時の名は Denis LePage）だった。Nobless は、作家 James Arena の取材で、「出たばかりの機械は、出てすぐに買った」と話している。5 Magazine が、Nobless の死を伝える記事で、この取材を紹介している。Nobless は、「Guilty」と「Angel Eyes」で、ローランドの TR-808 のシーケンサー（決めた順に音を鳴らす部分）を、テープレコーダーと同期させ、その合図を 808 に送り返したと語っている。同期させたのは、自分が最初だったとも話している。こうして、808 がテープに合ったまま鳴り、曲が機械の音になったという。ただし、機械が合わず、やり直しになることもあったと、Nobless は話している。",
+          items:[
+            {asin:"B074T7MV9K", title:"Roland Boutique TR-08（808の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/61PVVT5wZ0L._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（ローランドの今のリズムマシン）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"マイク", hint:"力強い歌声を、電気に変える入り口", lead:"Hi-NRGは、力強い歌声が曲の顔になる。速い拍の上で、歌い手の声を、最初に電気に変えるのがマイク。", note:"（値段は2026年12月時点の目安）",
