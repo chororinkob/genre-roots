@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v262.0</span>
+  <span id="version-info">v262.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5389,6 +5389,12 @@ const NODES = [
           items:[
             {asin:"B0116X2LVU", title:"YAMAHA reface DX", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {sec:"代表的な種類", name:"TB-303", search:"Behringer TD-3 ベースライン シンセサイザー",
+          text:"ローランドが1981年に出した、ベースの音を出す小さなシンセサイザー。決めた節を繰り返し弾かせる仕掛けが入っている。",
+          facts:[["代表的な使い手", "Jacky Meurisse（Signal Aout 42）"], ["音", "うねるような、くせのある低い音。つまみを回すと、音がぬるぬると変わる"], ["音の出し方", "アナログ式。同時に出せる音は1つだけ。音の通り道にある「フィルター」のつまみで、音の明るさを変える"], ["使われる音楽", "テクノ・ハウスなどのダンス音楽"], ["大きさ", "机に載る小さな箱"], ["鍵盤", "鍵盤は無く、ボタンが並ぶ"], ["主なメーカー", "ローランド（日本）。いまは、同じ音を再現した機械を、ベリンガー（ドイツ）なども作る"], ["値段の目安", "Behringer TD-3 約2.2万円"]],
+          items:[
+            {asin:"B082MQNRKC", title:"Behringer TD-3-SR（TB-303を再現した今の機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ], stories:[
         {name:"借り物のJuno-106から生まれた低音", who:"Augustus Muller（Boy Harsher）", search:"Roland JUNO-X",
           story:"Augustus Mullerは、Boy Harsherで曲の音作りを受け持つ人。活動を始めたころは、ローランドのMC-505と、借り物のJuno-106があり、Juno-106は音を出す回路の部品が壊れていたと語っている。その2台で、最初の曲を全部作ったという。Arturiaの記事によると、つまみの並びが単純で、音の流れを覚えるのに役立った。最初のEP『Lesser Man』の「Pain」の低音も、Juno-106の音を使ったと、本人が動画で述べている。",
@@ -5399,6 +5405,11 @@ const NODES = [
           story:"Alain Seghirは、フランスのMartin Dupontの中心人物。ふだんはアナログの機械を主に使うが、本人が「最初の手ごろなデジタル・シンセサイザー」と呼ぶヤマハのDX7が出ると、デジタルの可能性に気づいたと語っている。そこで、技術者の友人と、DX7につなぐ拡張基板を作った。アメリカでは、シモンズの電子ドラムも扱うロサンゼルスのGroup Centerを通じて流通させた。この基板が、自分の音楽に違いを生んだと語っている。",
           items:[
             {asin:"B0116X2LVU", title:"YAMAHA reface DX（同じメーカーの今のFMシンセサイザー）", img:"https://m.media-amazon.com/images/I/51TA+nBf34L._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"自分の代わりに選んだTB-303", who:"Jacky Meurisse（Signal Aout 42）", search:"Behringer TD-3",
+          story:"Jacky Meurisseは、ベルギーのSignal Aout 42を率いる人。自分は学校で習うような意味での音楽家ではないと言い、その代わりになる機械を選んだ。ローランドのTB-303は、そんな自分にぴったりの楽器だったと語っており、まだ誰も欲しがらないころの、最初の購入者の一人だったという。インタビューの時点で、TB-303を2台、TR-606を1台、Juno-106を1台持っていると語っており、この楽器の組み合わせが、自分にとって新しい音を作ったと話している。",
+          items:[
+            {asin:"B082MQNRKC", title:"Behringer TD-3-SR（TB-303を再現した今の機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"人の代わりに、冷たく拍を刻む", lead:"リズムマシンは、ドラムの音を決めた順番で繰り返し鳴らす機械。コールドウェイヴでは、ドラマーの代わりに、乾いた機械の拍が曲の骨組みになることが多い。", note:"（値段は2026年12月時点の目安）",
@@ -5413,6 +5424,12 @@ const NODES = [
           facts:[["代表的な使い手", "リズムマシンを使うバンドで、広く使われる"], ["音", "低く長く伸びるバスドラム、乾いた手拍子、チキチキと鳴るハイハット"], ["働き", "回路で作ったドラムの音を、決めた順番で繰り返し鳴らす"], ["使われる音楽", "1980年代のポップス・ヒップホップ・ダンス音楽・ポストパンク"], ["形", "机に載る箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）"], ["値段の目安", "当時の実物は、中古で数十万円以上。Roland TR-08（808の音を再現した今の機械）約5.7万円"]],
           items:[
             {asin:"B074T7MV9K", title:"Roland Boutique TR-08（808の音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61PVVT5wZ0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {sec:"代表的な種類", name:"TR-606", search:"Roland TR-06 ドラマティクス",
+          text:"ローランドが1981年に出した、小さなアナログのリズムマシン。ベース用のTB-303と並べて使う、小さな箱として売られた。",
+          facts:[["代表的な使い手", "Jacky Meurisse（Signal Aout 42）"], ["音", "軽く乾いた、小さな機械らしい音"], ["働き", "回路で作ったドラムの音を、決めた順番で繰り返し鳴らす"], ["使われる音楽", "1980年代のポップス・インダストリアル・ノイズ・ロック"], ["形", "机に載る小さな箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）"], ["値段の目安", "当時の実物は、中古。Roland TR-06（606を再現した今の機械）約6万円"]],
+          items:[
+            {asin:"B08KDDVXD3", title:"Roland Boutique TR-06（TR-606の音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/61XnqiV2QAL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
       ]},
@@ -5441,7 +5458,24 @@ const NODES = [
           items:[
             {asin:"B0002D0C5I", title:"Electro-Harmonix Small Clone（コーラス）", img:"https://m.media-amazon.com/images/I/71cGY+plYlL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {sec:"代表的な種類", name:"ディレイ", search:"",
+          text:"こだまを作る機械。",
+          facts:[["代表的な使い手", "Jae Matthews（Boy Harsher）"], ["音", "こだまのように繰り返し、広がりと奥行きが出る"], ["働き", "音を遅らせて繰り返す"], ["使われる音楽", "U2のような、広がりのあるロック"], ["主なメーカー", "ボス（日本）、エレクトロ・ハーモニックス（アメリカ）"], ["値段の目安", "BOSS DD-8 約2.2万円（手ごろなモデル）"]],
+          items:[
+            {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ], stories:[
+        {name:"ディレイとコーラスをつないで歌った声", who:"Jae Matthews（Boy Harsher）", search:"BOSS DD-8",
+          story:"Jae Matthewsは、Boy Harsherで歌う人。以前は、ディレイのペダルにコーラスのペダルをつないで歌っていたと語っており、そのときは「ずっとフィードバックしていた」と話している。そのインタビューの時点では、ライブの声の加工に、TC-Helicon のボーカル用の機械VoiceLive Rackを使っていた。",
+          items:[
+            {asin:"B07YDG7RLC", title:"BOSS DD-8 デジタルディレイ（同じ種類の今のペダル）", img:"https://m.media-amazon.com/images/I/61zVG2STOVL._AC_UL320_.jpg", kind:"mtype"},
+            {asin:"B01M8F1C2Y", title:"BOSS CE-2W Chorus（同じ種類の今のペダル）", img:"https://m.media-amazon.com/images/I/71PSkbIFPDL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
+        {name:"コーラスとフランジャーで作る、生き物のような音", who:"Luis Vasquez（The Soft Moon）", search:"BOSS CE-2W",
+          story:"Luis Vasquezは、The Soft Moonの曲を作っていた人。ベースの音について聞かれ、コーラスやフランジャーを使うと、音が流れるように、有機的で水のようになると答えている。無意識のうちに、肉や臓器や生き物をまねているのだと思う、とも話している。",
+          items:[
+            {asin:"B01M8F1C2Y", title:"BOSS CE-2W Chorus（同じ種類の今のペダル・コーラス）", img:"https://m.media-amazon.com/images/I/71PSkbIFPDL._AC_UL320_.jpg", kind:"mtype"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
