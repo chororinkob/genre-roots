@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v255.1</span>
+  <span id="version-info">v255.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -9350,6 +9350,26 @@ const NODES = [
           ]},
       ], stories:[
       ]},
+      {inst:"サンプラー", hint:"録った音を、並べ直して鳴らす", lead:"ガバの曲には、ほかのレコードの声や効果音を録って、曲の中で繰り返し鳴らす場面が多い。1990年代の初めは、機械の箱の形をしたサンプラーに、フロッピーディスクで音を入れて使った。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"サンプラーのしくみ", search:"",
+          text:"サンプラーは、音を録音して、ボタンや鍵盤で鳴らす機械。レコードの数秒を録り、並べ直して新しい曲を作る。音と使い方を決めるものは、おもに次の4つ。",
+          facts:[["録音できる長さ", "古いサンプラーは、録音できる長さが合わせて数秒から十数秒しかなかった。そのため、ドラムの1打や、演奏の短い一部分だけを録って、並べ直す作り方が生まれた。"], ["音の粗さ", "古いサンプラーは、音を数字に変える細かさが粗い。そのため、音がざらつき、太く聞こえる。この粗い音が、1990年代前後のヒップホップの音の特徴になった。"], ["パッド", "指で叩く、四角いゴムのボタン。録った音を1つずつ割り当て、ドラムのように叩いて鳴らす。叩く強さで、音の大きさが変わる機械が多い。"], ["切ることと繰り返すこと", "録った音を短く切り分けることを「チョップ」、同じ部分を繰り返し鳴らすことを「ループ」と呼ぶ。切った音を並べ直すと、元の曲とは違うメロディーやリズムになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"ラック型サンプラー", search:"Akai MPC Sample",
+          text:"機械の箱の形をした、鍵盤の無いサンプラー。ほかの鍵盤やコンピューターから指示を受けて、録った音を鳴らす。",
+          facts:[["代表的な使い手", "Michael Wells（Technohead。Tricky Disco のころ、Akai の900を使ったと語っている）"], ["音", "古い機種は、録った音がざらつき、太く聞こえる"], ["働き", "録った音を、ほかの機械からの指示で鳴らす"], ["使われる音楽", "ガバ・ハードコア・ヒップホップ・ハウス・テクノ"], ["録れる長さ", "古い機種は短い。いまの機種は、ほぼ制限がない"], ["主なメーカー", "アカイ（日本）、ローランド（日本）、エンソニック・E-mu（アメリカ）"], ["値段の目安", "Akai MPC Sample 約6.3万円（いまの小型サンプラー）"]],
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（Akai の、いまの小型サンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ], stories:[
+        {name:"絵の仕事の稼ぎで買った、Akai のサンプラー", who:"Michael Wells（Technohead）", search:"Akai MPC Sample",
+          story:"Technohead の名でも活動する Michael Wells は、2020年の音楽サイト 909originals の取材で、1990年にワープ・レコードから出した「Tricky Disco」を作ったころを語っている。相棒の Lee Newman と2人は、商業美術やイラストの仕事をしており、そこで稼いだお金で録音の機材を買い、自分たちのスタジオを作った。「Tricky Disco」を作った機材は、Atari 1040 のパソコン（ソフトは Creator）、Akai の900のサンプラー、Tascam の8トラックのテープ録音機、ディレイやリバーブの機械、Soundtracs のミキサーだったと話している。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じメーカー、Akai の今のサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ]},
       {inst:"リズムマシン・打ち込み", hint:"歪ませたバスドラムが、拍を打ち続ける", lead:"ガバの音の核は、極端に歪ませたバスドラムだ。もとの音は、ローランドのリズムマシンTR-909のバスドラムだとされる。いまは、パソコンの音楽制作ソフトの中で、バスドラムも旋律も書き込んで作る。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"リズムマシンのしくみ", search:"",
@@ -9364,7 +9384,7 @@ const NODES = [
           ]},
         {sec:"代表的な種類", name:"TR-909", search:"Behringer RD-9 リズムマシン",
           text:"ローランドが1983年に出したリズムマシン。バスドラムなどは回路で作り、シンバルやハイハットは録音した音を使う。",
-          facts:[["代表的な使い手", "Lenny Dee（Roland 909 を持っていると語っている）"], ["音", "ずしりと力強いバスドラム、鋭く乾いたスネア、さらさらしたハイハット"], ["働き", "ドラムの音を、決めた順番で、正確に繰り返し鳴らす"], ["使われる音楽", "ガバ・ハードコア・テクノ・ハウスなどのダンス音楽"], ["形", "机に載る箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）。いまは、同じ音を再現した機械を、ベリンガー（ドイツ）なども作る"], ["値段の目安", "中古の実物は、数十万円することがある。Behringer RD-9 約7.3万円"]],
+          facts:[["代表的な使い手", "Lenny Dee（Roland 909 を持っていると語っている）、Paul Elstak（TR-909 を、歪むまで上げて見せている）"], ["音", "ずしりと力強いバスドラム、鋭く乾いたスネア、さらさらしたハイハット"], ["働き", "ドラムの音を、決めた順番で、正確に繰り返し鳴らす"], ["使われる音楽", "ガバ・ハードコア・テクノ・ハウスなどのダンス音楽"], ["形", "机に載る箱。ボタンとつまみが並ぶ"], ["主なメーカー", "ローランド（日本）。いまは、同じ音を再現した機械を、ベリンガー（ドイツ）なども作る"], ["値段の目安", "中古の実物は、数十万円することがある。Behringer RD-9 約7.3万円"]],
           items:[
             {asin:"B09NF1GFFQ", title:"Behringer RD-9（TR-909を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
@@ -9387,6 +9407,17 @@ const NODES = [
           items:[
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B09J4NHRNM", title:"Roland SP-404MKII（同じ種類の機械、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/81hGd06BVYL._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {name:"909を、歪むまで開く", who:"Paul Elstak", search:"Behringer RD-9 リズムマシン",
+          story:"Paul Elstak は、2019年5月に、ロッテルダム地域の放送局 Rijnmond の番組「Party People」で、自分のスタジオを見せ、ハードコアの音の作り方を実演した。語られた手順は、ローランドのリズムマシン TR-909 を、音が歪む（割れる）ところまで開けることだ。そこに、同じく歪ませたリムショット（ドラムの縁と皮を同時に叩く、鋭い音）とスネアを足す。番組の紹介文は、これで出来上がりだと伝えている。",
+          items:[
+            {asin:"B09NF1GFFQ", title:"Behringer RD-9（TR-909を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"Amiga と、2度断られたデモ", who:"Jeroen Streunding（Neophyte）", search:"Renoise トラッカー",
+          story:"Neophyte の Jeroen Streunding は、2015年3月の VICE オランダの取材で、始まりを語っている。もともとは DJ で、自分の考えを音楽にしてくれる人を探していた。そこで出会ったのが、Amiga というパソコンを持つ人だった。本人は、その昔ながらのコンピューターで音楽が作れた、と説明している。作ったデモを Paul Elstak に持ち込むと、最初の2回は断られた。スタジオに戻り、3回目で認められた。それが1993年のことだという。音楽を習ったことは無く、和音が必要なときは、いまも人に手伝いを頼むと話している。",
+          items:[
+            {asin:"4777521222", title:"「Renoise」ではじめるミュージックトラッカー入門（トラッカーの本）", img:"https://m.media-amazon.com/images/I/713bWAMrg2L._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"混ぜる卓に、音を入れすぎて、歪ませる", lead:"ガバは、音を歪ませることが、音づくりの中心にある。歪みは、専用の機械だけでなく、音を混ぜる卓や、音量をそろえる機械に、大きな音を入れすぎることでも作れる。", note:"（値段は2026年12月時点の目安）",
