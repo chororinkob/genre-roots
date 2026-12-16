@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v255.6</span>
+  <span id="version-info">v255.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -7407,6 +7407,11 @@ const NODES = [
           items:[
             {asin:"B01LW9KEE8", title:"Roland SYSTEM-8（話に出てくる、Jupiter-8 と Juno-106 の音を中に入れられる、同じ型の機械）", img:"https://m.media-amazon.com/images/I/61TewMJAMPL._AC_UL320_.jpg", kind:"same"},
           ]},
+        {name:"15歳で買ったサンプラーと、うなる低音や Jupiter 8", who:"Darren Emerson（Sasha & Darren Emerson）", search:"Roland JUPITER-Xm",
+          story:"Darren Emerson は、Decoded Magazine の取材（2014年3月）で、15歳のときにサンプラーとシーケンサー（演奏を記録して鳴らす機械）を買い、スタジオの道へ最初から向かえたと語っている。DMC World の取材では、自分の曲「Hotdog」について、スタジオに戻って、クラブ向けの音楽を作りたかったと話している。機材を出して、勢いのある曲を書くのが楽しかったと言い、うなる低音と Jupiter 8 などを挙げている。スタジオでは MIDI を使い、MIDI には「ゆるさ」があるとも語っている。",
+          items:[
+            {asin:"B07XMMSN9W", title:"Roland JUPITER-Xm（話に出てくる Jupiter 8 の音を含む、ローランドの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/61+KJvUFg1L._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"DJ機材", hint:"長い曲を、切れ目なくつないで積み上げる", lead:"プログレッシブ・ハウスは、クラブやフェスで、DJが長い曲を重ねてつないで鳴らす。曲をゆっくり入れ替えていくのに、CDやUSBメモリー、パソコンの曲を流す機械が使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -7440,11 +7445,37 @@ const NODES = [
             {asin:"B0B6N1KBJH", title:"Teenage Engineering TX-6（話に出てくる Teenage Engineering の、今のミキサー）", img:"https://m.media-amazon.com/images/I/51URHEIqkiL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
+      {inst:"サンプラー", hint:"録った音を切って、曲の部品にする", lead:"プログレッシブ・ハウスのライブでは、録った音を鳴らし直す機械や、機械どうしの拍をそろえる機械が、演奏の中心になることがある。サンプラーは、その役を受け持ってきた。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"サンプラーのしくみ", search:"",
+          text:"サンプラーは、音を録音して、ボタンや鍵盤で鳴らす機械。レコードの数秒を録り、並べ直して新しい曲を作る。音と使い方を決めるものは、おもに次の4つ。",
+          facts:[["録音できる長さ", "古いサンプラーは、録音できる長さが合わせて数秒から十数秒しかなかった。そのため、ドラムの1打や、演奏の短い一部分だけを録って、並べ直す作り方が生まれた。"], ["音の粗さ", "古いサンプラーは、音を数字に変える細かさが粗い。そのため、音がざらつき、太く聞こえる。この粗い音が、1990年代前後のヒップホップの音の特徴になった。"], ["パッド", "指で叩く、四角いゴムのボタン。録った音を1つずつ割り当て、ドラムのように叩いて鳴らす。叩く強さで、音の大きさが変わる機械が多い。"], ["切ることと繰り返すこと", "録った音を短く切り分けることを「チョップ」、同じ部分を繰り返し鳴らすことを「ループ」と呼ぶ。切った音を並べ直すと、元の曲とは違うメロディーやリズムになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"MPC", search:"AKAI MPC",
+          text:"日本のアカイが1988年に出したMPC60から続くシリーズ。リンドラムを作ったロジャー・リンが設計に加わった。16個のパッドを叩いて、曲を組み立てる。",
+          facts:[["代表的な使い手", "Underworld（MPC2000）"], ["音", "機種によって違う。古い機種ほど、太く粗い音"], ["働き", "音を録り、切り分け、パッドで叩いて、曲の形に並べる"], ["使われる音楽", "ヒップホップ・ハウス・テクノ・プログレッシブ・ハウスなど"], ["録れる長さ", "最初のMPC60は十数秒。いまの機種は、ほぼ制限がない"], ["主なメーカー", "アカイ・プロフェッショナル（日本で生まれたブランド）"], ["値段の目安", "Akai MPC Sample 約6.3万円、MPC One 約14万円"]],
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ], stories:[
+        {name:"Rick の MPC2000 から時計を受ける、もう1台の MPC2000", who:"Karl Hyde（Underworld）", search:"Akai Professional MPC One",
+          story:"Underworld の Karl Hyde は、Sound On Sound（2000年12月号）の取材で、ライブで使う自分の機材を語っている。Hyde の機材の一式と MPC2000（サンプラー）は、Rick Smith の MPC2000 から「時計」（拍をそろえる合図）を受け取り、Hyde の MPC2000 は、小さな8チャンネルの Mackie（ミキサー）を通って、音を切ったり上げたりできると話している。ボコーダー（声を機械の音に変える機械）は Roland の VP330で、文字の入力と、ときどきの効果音には、Pioneer の CDJ-502（CDプレーヤー）を使うと語っている。",
+          items:[
+            {asin:"B0H2ZBMHX6", title:"Akai Professional MPC One G2（話に出てくる MPC2000 と同じ系統の、アカイの今のサンプラー）", img:"https://m.media-amazon.com/images/I/81VYL2LjJtL._AC_UL320_.jpg", kind:"same"},
+          ]},
+      ]},
       {inst:"リズムマシン・打ち込み", hint:"機械が刻む、乱れない拍", lead:"プログレッシブ・ハウスの拍は、リズムマシンの音を土台に作られる。機械の拍は、卓で強くひずませて、曲の骨組みにもなる。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"リズムマシンのしくみ", search:"",
           text:"リズムマシンは、ドラムの音を、決めた順番で繰り返し鳴らす機械。音とノリを決めるものは、おもに次の4つ。",
           facts:[["音の作り方", "電気の回路でドラムに似た音を作るアナログ式と、本物のドラムを録音した音を鳴らすサンプリング式がある。アナログ式は、本物のドラムとは違う、電気らしい音になる。サンプリング式は、本物に近い音になる。"], ["音の並べ方", "1小節を16個に区切ったボタンが横に並び、音を鳴らしたい場所のボタンを押して、リズムを組み立てる。人が叩かなくても、組んだリズムを同じ速さで正確に繰り返す。"], ["正確さと揺れ", "機械のリズムは、完全に均等に並ぶ。その正確さが、踊りやすい一定のノリを生む。音の位置をわざと少し後ろへずらして、人が叩いたような跳ねるノリを付けられる機械もある。"], ["音ごとのつまみ", "バスドラム、スネア、ハイハットなど、音ごとに、高さや長さを変えるつまみが付いている。バスドラムの音を長く伸ばすと、低く「ブーン」と響く、ベースのような音になる。"]],
+          items:[
+          ]},
+        {sec:"音は何で決まるか", name:"音楽制作ソフトのしくみ", search:"",
+          text:"パソコンの中で、録音から仕上げまでを1つでこなすソフト。DAW（ダウ）と呼ばれる。できることは、おもに次の4つ。",
+          facts:[["録音と重ね", "歌や楽器を、別々の列（トラック）に録音して、何十も重ねられる。1人でも、歌を何度も重ねて、大勢のコーラスのような厚い声を作れる。"], ["打ち込み", "音の高さ、長さ、強さを、画面のマス目に書き込んで、ソフトの中の楽器に演奏させる。楽器が弾けなくても、ドラムもベースも和音も鳴らせる。"], ["ソフトの中の楽器", "シンセサイザー、ピアノ、ドラム、弦楽器などの音が、ソフトとして入っている。あとから買い足すこともできる。パソコン1台が、楽団と録音スタジオの代わりになる。"], ["切り貼りと直し", "録った音を、画面の上で切って、動かして、貼れる。歌の音の高さや、ずれたタイミングも、あとから直せる。いちばん良い部分だけをつないで、1本の歌に仕上げることが多い。"]],
           items:[
           ]},
         {sec:"代表的な種類", name:"TR-909", search:"Behringer RD-9 リズムマシン",
@@ -7454,11 +7485,22 @@ const NODES = [
             {asin:"B09NF1GFFQ", title:"Behringer RD-9（TR-909を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71O4EwqdgWL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {sec:"代表的な種類", name:"音楽制作ソフト", search:"DAW 音楽制作ソフト",
+          text:"いまのポップスのほとんどは、このソフトの中で作られる。",
+          facts:[["代表的な使い手", "deadmau5（Cubase・Ableton Live・Pro Tools）、Underworld（Logic Audio・Pro Tools）"], ["音", "ソフトの中の楽器しだいで、どんな音でも出せる"], ["働き", "録音、打ち込み、音の調整、仕上げ"], ["使われる音楽", "いまのダンス音楽のほぼすべて"], ["形", "パソコンのソフト"], ["主なメーカー", "Pro Tools（アビッド）、Logic Pro（アップル）、Ableton Live（エイブルトン）、Cubase（スタインバーグ）、FL Studio（イメージライン）"], ["値段の目安", "無料の入門版から数万円台まで。Cubase Elements 約1.8万円"]],
+          items:[
+            {asin:"B0GLPTR1VL", title:"Cubase Elements 15", img:"https://m.media-amazon.com/images/I/41YW3w+AjqL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ], stories:[
         {name:"1984年に買った909", who:"Rick Smith（Underworld）", search:"Roland TR-8S",
           story:"Underworld の Rick Smith は、Roland の公式のアーティスト取材で、使っている機材を語っている。TR-909（リズムマシン）は、1984年に買い、それ以来ずっと使っていると話している。1992年にライブ活動を再開したとき、最初につないだリズムマシンも、この909だったと話している。「Born Slippy .NUXX」の909は、卓で強くひずませて加工してあるが、909だと語っている。",
           items:[
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（話に出てくる909の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"Ableton は手早く、Cubase は MIDI、Pro Tools は卓の記録", who:"deadmau5", search:"Steinberg Cubase Pro 16",
+          story:"deadmau5 は、MusicRadar の取材（Matt Mullen 記者。記事の更新日は2022年9月14日）で、音楽制作ソフトを使い分けていると語っている。Ableton Live は、開発に「18年」かけてきたので安定していると本人は話し、手早く作る作業に向くとも話している。MIDI を深く扱う作業では、より良く制御できる Cubase に移ると語っている。Pro Tools は、Neve の卓のフェーダーの位置を呼び出せる機能（SwiftMix）に対応しているため必要で、Cubase と Ableton にはその機能が無いと語っている。",
+          items:[
+            {asin:"B0HRTMFNK1", title:"Cubase Pro 16（話に出てくる Cubase の、今の版）", img:"https://m.media-amazon.com/images/I/41CJxRoTriL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
     ],
