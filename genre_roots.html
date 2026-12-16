@@ -1704,7 +1704,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v270.9</span>
+  <span id="version-info">v271.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -8271,6 +8271,18 @@ const NODES = [
             {asin:"B01M1DS5VV", title:"Roland TB-03（話に出てくるTB-303の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/714I81jBaML._AC_UL320_.jpg", kind:"repro"},
             {asin:"B082MQNRKC", title:"Behringer TD-3-SR（話に出てくるTB-303を再現した、いまの機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {name:"最初に買ったMS-20は、順番に弾かせる方法が分からなかった", who:"C.J. Bolland", search:"Korg MS-20 mini",
+          story:"C.J. Bolland は、Four Four Magazine の取材（2017年5月10日付け。取材は Jordan Kinlan、記事は Sam Greenwood）で、機材を集め始めた頃のことを語っている。最初に買ったのはコルグの MS-20 で、順番に弾かせる方法が分からず、ほとんど何もできなかったという。次に、エンソニックのサンプラー（本人は Mirage と呼んでいる）を買い、音を順番に鳴らす最初の機会になったが、出来はあまり良くなかったと話している。そのあとで 303 と 808 を買い足し、いきなり引き締まった拍が手に入ったという。機材を買うために、週末や休みの日に働いたとも語っている。",
+          items:[
+            {asin:"B00B5SKWBS", title:"KORG MS-20 mini（話に出てくる MS-20 を、コルグ自身が小さく作り直した機械）", img:"https://m.media-amazon.com/images/I/71BGZ1drz7S._AC_UL320_.jpg", kind:"reissue"},
+            {asin:"B082MQNRKC", title:"Behringer TD-3-SR（話に出てくる303を再現した、いまの機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"303が無く、小さなDXシンセを持っていた頃", who:"Chris Liberator（Chris Liberator & Sterling Moss）", search:"Roland TB-03",
+          story:"Chris Liberator は、Red Bull Music Academy Daily の記事「London Acid Techno」（2016年6月3日付け。書き手 Harry Sword）で、ロンドンの Liberator DJs がレコード会社 Stay Up Forever を始めた頃の機材のことを語っている。自分たちには、アシッドを作るのに合った機材が無いと気づいたという。小さな DX というシンセサイザーを持っていたが、303 は無かったため、思いどおりの音を作るのがとても難しかったと話している。",
+          items:[
+            {asin:"B01M1DS5VV", title:"Roland TB-03（話に出てくる303の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/714I81jBaML._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B082MQNRKC", title:"Behringer TD-3-SR（話に出てくる303を再現した、いまの機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードをかけ、曲をつなぐ", lead:"アシッド・テクノは、クラブのDJが、レコードを切れ目なくつないで鳴らす。レコードを回す機械と、音を混ぜる機械を使い、次の曲の速さを合わせながら重ねていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -8299,6 +8311,26 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2（話に出てくるパイオニアDJの、2チャンネルのミキサー）", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
+      {inst:"サンプラー", hint:"録った音を、鍵盤で鳴らす", lead:"アシッド・テクノの旋律には、シンセサイザーの音をサンプラーに録音して鳴らしたものがある。録音すると、鍵盤の位置に合わせて、音の高さを変えて鳴らせる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"サンプラーのしくみ", search:"",
+          text:"サンプラーは、音を録音して、ボタンや鍵盤で鳴らす機械。レコードの数秒を録り、並べ直して新しい曲を作る。音と使い方を決めるものは、おもに次の4つ。",
+          facts:[["録音できる長さ", "古いサンプラーは、録音できる長さが合わせて数秒から十数秒しかなかった。そのため、ドラムの1打や、演奏の短い一部分だけを録って、並べ直す作り方が生まれた。"], ["音の粗さ", "古いサンプラーは、音を数字に変える細かさが粗い。そのため、音がざらつき、太く聞こえる。この粗い音が、1990年代前後のヒップホップの音の特徴になった。"], ["パッド", "指で叩く、四角いゴムのボタン。録った音を1つずつ割り当て、ドラムのように叩いて鳴らす。叩く強さで、音の大きさが変わる機械が多い。"], ["切ることと繰り返すこと", "録った音を短く切り分けることを「チョップ」、同じ部分を繰り返し鳴らすことを「ループ」と呼ぶ。切った音を並べ直すと、元の曲とは違うメロディーやリズムになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"鍵盤付きサンプラー", search:"Akai MPC Key 37 サンプラー キーボード",
+          text:"鍵盤の付いたサンプラー。録った音を、鍵盤の位置に合わせて、高さを変えて鳴らせる。",
+          facts:[["代表的な使い手", "Second Phase（Mundo Muzique が「Mentasm」の旋律の録音に、カシオの FZ-1 を使ったと語っている）"], ["音", "録った音の細かさが粗い機種は、ざらついて、かたい"], ["働き", "録った音を鍵盤に割り当て、高さを変えて鳴らす"], ["使われる音楽", "アシッド・テクノ・アシッド・ハウス・テクノなどのダンス音楽"], ["音の細かさ", "古い機種は粗い。いまの機種は、ずっと細かい"], ["主なメーカー", "アカイ（日本）、エンソニック・E-mu（アメリカ）"], ["値段の目安", "Akai MPC Key 37 約14.5万円（鍵盤の付いた、いまの機械）"]],
+          items:[
+            {asin:"B0CSYYJF3P", title:"Akai Professional MPC Key 37（鍵盤の付いた、同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/715hJlT7AyL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
+        {name:"Alpha Juno の「What The」を曲げて作った、「Mentasm」の旋律", who:"Mundo Muzique（Second Phase）", search:"Roland JUNO-D8",
+          story:"Mundo Muzique（Second Phase）は、Red Bull Music Academy Daily の記事「Key Tracks」（2014年5月26日付け。書き手 Phil Moffa）で、曲「Mentasm」の作り方を語っている。叫ぶような旋律は、ローランドの Alpha Juno 1 にもともと入っている音色「What The」を自分で変えたもので、Apple Macintosh に入れた記録ソフトで音の高さを曲げながら動かして作ったという。Joey Beltram のスタジオでは、Mac とドラムマシンの MPC60 の拍が合わなかった。そこで、旋律をひとまとめにカシオの FZ-1 に録音し、拍を合わせる必要をなくしたと話している。",
+          items:[
+            {asin:"B0DHVMGSBF", title:"Roland JUNO-D8（話に出てくる Alpha Juno と同じ、ローランドの Juno の名を持つ今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/6112BrpBjJL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ]},
       {inst:"リズムマシン・打ち込み", hint:"拍を機械で刻み、曲の土台にする", lead:"アシッド・テクノの拍は、リズムマシンが刻む。速く硬いキックの上に、うねる低音の機械が重なる。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"リズムマシンのしくみ", search:"",
@@ -8314,6 +8346,12 @@ const NODES = [
             {asin:"B07B8ZGXTS", title:"Roland TR-8S（909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"中古ばかりの機材を、MIDIケーブルでつないだ部屋", who:"Joey Beltram（Second Phase）", search:"Behringer RD-8",
+          story:"Joey Beltram は、Iconic Underground Magazine の取材記事（取材は Mike Mannix）で、曲を作り始めた頃の機材のことを語っている。本人によると、早い時期に持っていた機材は中古ばかりで、新品のものは何も無かった。すべてが機械で、MIDIケーブルが物干しの紐のように部屋じゅうを走っていたという。当時はYouTubeのような解説動画が無く、808 と「101」の同期のような方法も、楽器店で聞いて自分で調べるしかなかったと話している。",
+          items:[
+            {asin:"B099D9LGVY", title:"Behringer RD-8（話に出てくる808を再現した、いまの機械）", img:"https://m.media-amazon.com/images/I/613e3VnsNKL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B07B8ZGXTS", title:"Roland TR-8S（808・909の音を入れた、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/71jpmNcYBtL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
     ],
     desc:"アシッドテクノは、テクノの硬いリズムに、Roland TB-303の唸る音色をまるごと組み込んだ系統だ。使う機材はアシッドハウスと同じである。違いは、テンポを上げ、キックを硬く歪ませ、音の全体を攻撃的に仕上げる点にある。\n\n中心になるのはTB-303だ。1台ではなく、複数台を同時に走らせることが多い。それぞれ違うフィルター設定とディストーション量で重ねるので、いくつものうねりが重なり合い、ごちゃごちゃに混ざった音の層が生まれる。重ねた303の音は、特徴の一つである。\n\n303のラインが中心で、メロディアスな要素を持つ曲もある。\n\nテンポは135〜150BPM。キックはコンプレッションとディストーションで潰され、アタックが鋭く短い。ハイハットは16分音符で細かく刻まれ、クラップは深いリヴァーブで空間を作る傾向がある。\n\n曲は起承転結を持たず、10分近く同じ骨格を保ちながら、つまみの操作だけで音の密度を上げ下げする傾向がある。演奏の場ではDJプレイ（ヴァイナル中心）が主流で、ライヴ演奏を行うアーティストもいる。",
