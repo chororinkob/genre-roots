@@ -93,11 +93,23 @@ function metaFor(n) {
   // Search Console（2026-11-02〜12-06）で「カッワーリー 楽器」「ポルカ 楽器」「ドリームコア 種類」のように
   // 「ジャンル名＋楽器・種類」で検索されていたが、ページに楽器の文字が1つも無かったため。形（〇〇とは？特徴・歴史…）は変えない。
   const insts = instNames(n);
-  const T = 名読み + 'とは？特徴・歴史' + (insts.length ? '・楽器' : '') + (N ? '・代表曲' + N + '選' : '') + ' | 音楽ジャンルルーツ辞典';
-  // 説明文は本文の最初の1文＋このページで何ができるか（本文を途中で切らない）
+  // 【2026-12-16】検索結果のいちばん上に Google のAIの要約が出るようになり、定義だけ知りたい人はそこで読み終えてしまう。
+  // 要約では済まない「動画で聴ける」「名手の実話」を、題名・説明文の頭に出す（スマホでは説明文の頭60字前後しか見えないため）。
+  // 「〇〇とは？」と「特徴・歴史・楽器」の言葉は、これまで検索されていた語なので残す。
+  const SC = storyCount(n);
+  const T = 名読み + 'とは？' + (N ? '代表曲' + N + '選を動画で／' : '') + '特徴・歴史' + (insts.length ? '・楽器' : '') + (SC ? 'と名手の実話' : '') + ' | 音楽ジャンルルーツ辞典';
+  // 説明文：①動画 ②名手の実話（そのページの実話の人の名前を2人まで。ページごとに中身が違う）③本文の最初の1文 ④地図
   const first = String(n.desc || '').replace(/\s+/g, ' ').trim().split('。')[0];
-  const D = (first ? first + '。' : '') + (N ? '代表曲' + N + '曲を動画で聴け、' : '') +
-    (insts.length ? '使われる楽器（' + insts.slice(0, 4).join('・') + (insts.length > 4 ? 'など' : '') + '）' + (storyCount(n) ? 'と名手の実話' : '') + 'も読め、' : '') +
+  const whos = [];
+  for (const g of (n.instruments || [])) for (const st of (g.stories || [])) {
+    if (!st || !st.story || !st.who) continue;
+    const w = String(st.who).split('（')[0].trim();
+    if (w && !whos.includes(w)) whos.push(w);
+  }
+  const D = (N ? '代表曲' + N + '曲をその場で動画で聴ける。' : '') +
+    (SC ? (whos.length ? whos.slice(0, 2).join('・') + 'など、' : '') + '名手が使った楽器・機材の実話' + SC + '話も。' :
+      (insts.length ? '使われる楽器（' + insts.slice(0, 4).join('・') + (insts.length > 4 ? 'など' : '') + '）も分かる。' : '')) +
+    (first ? first + '。' : '') +
     'ルーツと影響のつながりを地図でたどれる。';
   return { id, 名, 名読み, T, D, roots, infl, node: n };
 }
