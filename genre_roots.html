@@ -105,6 +105,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 #side-panel .sp-section.fold.fold-open > h4 + *{margin-top:10px}
 #side-panel .sp-section.fold.fold-open > .fold-h{border-bottom:1px solid rgba(255,255,255,.12) !important}
 #side-panel .sp-section.fold:not(.fold-open) > :not(h4){display:none !important}
+/* 【2026-12-17】出典の欄（見本：テクノポップだけ） */
+.src-ref{font-size:11px;vertical-align:super;margin-left:2px;white-space:nowrap}.src-ref a,#sp-src-body a{color:#9cc8ff}.src-ref a{text-decoration:none}
+#sp-src-body .src-lead{font-size:12px;opacity:.75;margin:0 0 6px}#sp-src-body details{margin:6px 0}#sp-src-body summary{cursor:pointer;font-weight:bold;font-size:13px;padding:4px 0}
+#sp-src-body ol{padding-left:20px;margin:6px 0;font-size:12.5px;line-height:1.6}#sp-src-body li{margin:3px 0;overflow-wrap:anywhere}#sp-src-body li.src-hl,.sp-inst-story.src-hl{background:rgba(255,210,80,.22);transition:background .6s}
 /* もとの枠（代表曲の囲み・影響の3つをまとめる囲み・区切り線）は外して、6つとも同じ箱にそろえる */
 #side-panel .sp-influence-group{border:0 !important;padding:0 !important;margin:0 !important}
 #side-panel .sp-explain-divider{display:none !important}
@@ -1704,7 +1708,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v278.7</span>
+  <span id="version-info">v278.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -1902,6 +1906,10 @@ html.gr-arrive #graph{visibility:hidden}</style>
       <h4 class="fold-h" tabindex="0"><span class="fold-mark">▶</span><span class="fold-t"><span class="sp-h4-em mutual">相互に</span>影響し合ったジャンル<span class="fold-n"></span></span><span class="fold-act"></span></h4>
       <div id="sp-mutual"></div>
     </div>
+    </div>
+    <div class="sp-section fold" id="sp-src-sec" style="display:none;">
+      <h4 class="fold-h" tabindex="0"><span class="fold-mark">▶</span><span class="fold-t">出典<span class="fold-n"></span></span><span class="fold-act"></span></h4>
+      <div id="sp-src-body"></div>
     </div>
     <div class="sp-section" id="sp-correction-sec">
       <button id="sp-correction-btn">✎ このジャンルについて修正更新</button>
@@ -96700,6 +96708,59 @@ node.on("click", (e, d) => {
         実話.map(g => 箱('sp-inst-g', grEsc(g.inst || '') + '<span class="sp-inst-n">（' + g.stories.length + '話）</span>',
           g.stories.map(x => 箱('sp-inst-one sp-inst-card', '<span class="sp-inst-who">' + grEsc(x.who || '') + '</span><span class="sp-inst-head">' + grEsc(x.name || '') + '</span>',
             商品(x) + '<p class="sp-inst-story sp-inst-after">' + grEsc(x.story || '') + '</p>')).join(''))).join('')) : '');
+  })();
+
+  // 【2026-12-17】出典の欄（見本：いまはテクノポップだけ・チョロさんの指示）。
+  //   名手の実話の終わりに［番号］を付け、パネルの一番下の「出典」に、話ごとの出どころと、説明・成り立ちの確認で読んだ資料を並べる。
+  //   データの無いジャンルでは欄ごと隠す。何かあっても他の欄を壊さないよう、全部 try の中で行う。
+  (function () {
+    const sec = document.getElementById('sp-src-sec'), body = document.getElementById('sp-src-body');
+    if (!sec || !body) return;
+    try {
+      const GR_SOURCES = { techno_kayo: {"s":{"雑音ごと選んだ、ヤマハのYC-10":[["http://www.ikebe-gakki.com/web-ikebe/gj_hirasawa-susumu-interview/index.html","イケベ楽器店の平沢進インタビュー。YC-10とP-MODELの1stアルバムの話"]],"数千の音を覚えた初期のシーケンサー":[["https://articles.roland.com/yellow-magic-orchestra-808-revolution/","ローランドの公式記事。YMOとTR-808・MC-8"],["https://music.kde.cs.tsukuba.ac.jp/recording/c93d71a5-9b6f-47fd-81af-b6fb57bfa8bb","『Thousand Knives』の録音クレジット"]],"武道館で初めて披露されたリズムマシン":[["https://articles.roland.com/yellow-magic-orchestra-808-revolution/","ローランドの公式記事。YMOとTR-808・MC-8"]],"説明書がまだ無かった、最初期のTR-808":[["https://articles.roland.com/listening-guide-the-future-is-still-808-ep-01-the-origins/","ローランドの公式記事。佐久間正英とTR-808の話"]],"シリアル番号060のエミュレーター":[["https://www.redbullmusicacademy.com/lectures/haruomi-hosono","Red Bull Music Academy の細野晴臣の講義。『Philharmony』とエミュレーターの話"]],"MacBookのマイクで録った鍵盤":[["https://realsound.jp/2017/02/post-11429.html","リアルサウンドの電気グルーヴのインタビュー。『TROPICAL LOVE』の制作の話"]]},"u":[["https://otonano-shumatsu.com/articles/298037/2","otonano-shumatsu.com"],["https://allabout.co.jp/gm/gc/205790/2/","allabout.co.jp"],["https://natalie.mu/music/column/492766","natalie.mu"],["https://www.4gamer.net/games/999/G999905/20230412057/","4gamer.net"],["https://igcc.jp/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%AD%E3%83%B32/","igcc.jp"],["https://ja.wikipedia.org/wiki/テクノポップ","ウィキペディア（日本語）「テクノポップ」"],["https://en.wikipedia.org/wiki/Electric_Caf%C3%A9","ウィキペディア（英語）「Electric Café」"],["https://ja.wikipedia.org/wiki/G.M.O.レコード","ウィキペディア（日本語）「G.M.O.レコード」"],["https://ja.wikipedia.org/wiki/Sweet_Vacation","ウィキペディア（日本語）「Sweet Vacation」"],["https://ja.wikipedia.org/wiki/ポリリズム_(Perfumeの曲","ウィキペディア（日本語）「ポリリズム (Perfumeの曲」"],["https://ja.wikipedia.org/wiki/Perfume_(日本の女性エレクトロニック・ミュージックグループ","ウィキペディア（日本語）「Perfume (日本の女性エレクトロニック・ミュージックグループ」"],["https://ja.wikipedia.org/wiki/アルファレコード","ウィキペディア（日本語）「アルファレコード」"],["https://ja.wikipedia.org/wiki/テクノ歌謡","ウィキペディア（日本語）「テクノ歌謡」"],["https://en.wikipedia.org/wiki/Yamaha_CS-80","ウィキペディア（英語）「Yamaha CS-80」"],["https://en.wikipedia.org/wiki/Roland_MC-4_Microcomposer","ウィキペディア（英語）「Roland MC-4 Microcomposer」"],["https://en.wikipedia.org/wiki/Roland_MC-8_Microcomposer","ウィキペディア（英語）「Roland MC-8 Microcomposer」"],["https://en.wikipedia.org/wiki/Roland_Jupiter-8","ウィキペディア（英語）「Roland Jupiter-8」"],["https://en.wikipedia.org/wiki/Roland_TR-808","ウィキペディア（英語）「Roland TR-808」"],["https://ja.wikipedia.org/wiki/サウスポー_(ピンク・レディーの曲","ウィキペディア（日本語）「サウスポー (ピンク・レディーの曲」"],["https://ja.wikipedia.org/wiki/ROBOT_(榊原郁恵の曲","ウィキペディア（日本語）「ROBOT (榊原郁恵の曲」"],["https://ja.wikipedia.org/wiki/ハイスクールララバイ","ウィキペディア（日本語）「ハイスクールララバイ」"],["https://ja.wikipedia.org/wiki/access_(音楽ユニット","ウィキペディア（日本語）「access (音楽ユニット」"],["https://ja.wikipedia.org/wiki/TM_NETWORK","ウィキペディア（日本語）「TM NETWORK」"],["https://ja.wikipedia.org/wiki/P-MODEL","ウィキペディア（日本語）「P-MODEL」"],["https://ja.wikipedia.org/wiki/ヒカシュー","ウィキペディア（日本語）「ヒカシュー」"],["https://ja.wikipedia.org/wiki/プラスチックス","ウィキペディア（日本語）「プラスチックス」"],["https://ja.wikipedia.org/wiki/クラフトワーク","ウィキペディア（日本語）「クラフトワーク」"],["https://ja.wikipedia.org/wiki/マン・マシーン","ウィキペディア（日本語）「マン・マシーン」"],["https://ja.wikipedia.org/wiki/MANDRAKE_(バンド","ウィキペディア（日本語）「MANDRAKE (バンド」"],["https://ja.wikipedia.org/wiki/平沢進","ウィキペディア（日本語）「平沢進」"],["https://en.wikipedia.org/wiki/Sweet_Vacation","ウィキペディア（英語）「Sweet Vacation」"],["https://ja.wikipedia.org/wiki/第2次バンドブーム","ウィキペディア（日本語）「第2次バンドブーム」"],["https://ja.wikipedia.org/wiki/VOCALOID","ウィキペディア（日本語）「VOCALOID」"],["https://ja.wikipedia.org/wiki/Perfume","ウィキペディア（日本語）「Perfume」"],["https://ja.wikipedia.org/wiki/きゃりーぱみゅぱみゅ","ウィキペディア（日本語）「きゃりーぱみゅぱみゅ」"],["https://ja.wikipedia.org/wiki/ソリッド・ステイト・サヴァイヴァー","ウィキペディア（日本語）「ソリッド・ステイト・サヴァイヴァー」"],["https://ja.wikipedia.org/wiki/イエロー・マジック・オーケストラ","ウィキペディア（日本語）「イエロー・マジック・オーケストラ」"],["https://ja.wikipedia.org/wiki/プログレッシブ・ロック","ウィキペディア（日本語）「プログレッシブ・ロック」"],["https://ja.wikipedia.org/wiki/PSY・S","ウィキペディア（日本語）「PSY・S」"],["https://en.wikipedia.org/wiki/Electronic_music","ウィキペディア（英語）「Electronic music」"],["https://en.wikipedia.org/wiki/Studie_II_(Stockhausen","ウィキペディア（英語）「Studie II (Stockhausen」"],["https://ja.wikipedia.org/wiki/細野晴臣","ウィキペディア（日本語）「細野晴臣」"],["https://ja.wikipedia.org/wiki/歌謡曲","ウィキペディア（日本語）「歌謡曲」"],["https://ja.wikipedia.org/wiki/渋谷系","ウィキペディア（日本語）「渋谷系」"],["https://en.wikipedia.org/wiki/Glam_rock","ウィキペディア（英語）「Glam rock」"],["https://ja.wikipedia.org/wiki/坂本龍一","ウィキペディア（日本語）「坂本龍一」"],["https://ja.wikipedia.org/wiki/高橋幸宏","ウィキペディア（日本語）「高橋幸宏」"],["https://ja.wikipedia.org/wiki/筒美京平","ウィキペディア（日本語）「筒美京平」"],["https://en.wikipedia.org/wiki/The_Pleasure_Principle_(album","ウィキペディア（英語）「The Pleasure Principle (album」"],["https://ja.wikipedia.org/wiki/テクノ御三家","ウィキペディア（日本語）「テクノ御三家」"],["https://en.wikipedia.org/wiki/Studie_II","ウィキペディア（英語）「Studie II」"],["https://en.wikipedia.org/wiki/Studie_I","ウィキペディア（英語）「Studie I」"],["https://en.wikipedia.org/wiki/Gesang_der_J%C3%BCnglinge","ウィキペディア（英語）「Gesang der Jünglinge」"],["https://ja.wikipedia.org/wiki/バンドブーム","ウィキペディア（日本語）「バンドブーム」"]]} };
+      const S = GR_SOURCES[d.id];
+      if (!S) { sec.style.display = 'none'; body.innerHTML = ''; return; }
+      const notes = [];
+      document.querySelectorAll('#sp-inst-body .sp-inst-card').forEach(c => {
+        const h = c.querySelector('.sp-inst-head'), p = c.querySelector('.sp-inst-story');
+        const src = h && S.s[h.textContent];
+        if (!src || !src.length || !p) return;
+        const n = notes.length + 1; notes.push([n, h.textContent, src]);
+        p.insertAdjacentHTML('beforeend', '<span class="src-ref"><a href="#" data-src-n="' + n + '" title="この話の出典">[' + n + ']</a></span>');
+      });
+      const リンク = (u, l) => '<a href="' + grEsc(u) + '" target="_blank" rel="noopener">' + grEsc(l) + '</a>';
+      body.innerHTML = '<p class="src-lead">文章は公開前に事実確認をしています。下は、名手の実話の出どころと、説明・成り立ちの確認で照らし合わせた資料です。</p>'
+        + (notes.length ? '<details class="src-stories" open><summary>名手の実話の出典（' + notes.length + '話）</summary><ol>'
+          + notes.map(([n, h, src]) => '<li data-src-cite="' + n + '"><a href="#" data-src-back="' + n + '" title="話に戻る">↑</a> 「' + grEsc(h) + '」：' + src.map(([u, l]) => リンク(u, l)).join('／') + '</li>').join('')
+          + '</ol></details>' : '')
+        + (S.u.length ? '<details class="src-docs"><summary>説明・成り立ちの確認に使った資料（' + S.u.length + '件）</summary><ol>'
+          + S.u.map(([u, l]) => '<li>' + リンク(u, l) + '</li>').join('') + '</ol></details>' : '');
+      const fn = sec.querySelector('.fold-n'); if (fn) fn.textContent = '（' + [notes.length ? '実話' + notes.length : '', S.u.length ? '資料' + S.u.length : ''].filter(Boolean).join('・') + '）';
+      sec.style.display = '';
+      if (!window.__grSrcBound) {
+        window.__grSrcBound = true;
+        const 光る = el => { el.classList.add('src-hl'); setTimeout(() => el.classList.remove('src-hl'), 1600); };
+        const 開く = s => { if (s && !s.classList.contains('fold-open')) { const h = s.querySelector('.fold-h'); if (h) h.click(); } };
+        document.addEventListener('click', e => {
+          const a = e.target.closest && e.target.closest('#side-panel [data-src-n], #side-panel [data-src-back]');
+          if (!a) return;
+          e.preventDefault();
+          if (a.dataset.srcN) {
+            const s = document.getElementById('sp-src-sec'); 開く(s);
+            const st = s.querySelector('details.src-stories'); if (st) st.open = true;
+            const li = s.querySelector('li[data-src-cite="' + a.dataset.srcN + '"]');
+            if (li) { li.scrollIntoView({ block: 'center', behavior: 'smooth' }); 光る(li); }
+          } else {
+            const m = document.querySelector('#sp-inst-body [data-src-n="' + a.dataset.srcBack + '"]');
+            if (!m) return;
+            開く(document.getElementById('sp-inst-sec'));
+            for (let p = m.parentElement; p && p.id !== 'sp-inst-body'; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true;
+            const st = m.closest('.sp-inst-story');
+            if (st) { st.scrollIntoView({ block: 'center', behavior: 'smooth' }); 光る(st); }
+          }
+        });
+      }
+    } catch (e) { sec.style.display = 'none'; body.innerHTML = ''; }
   })();
 
   // セクションの見出し（「受けた」「与えた」「相互に」）で方向は
