@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v279.3</span>
+  <span id="version-info">v279.4</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -26147,6 +26147,11 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B075T5Y46P", title:"YAMAHA Bフラットクラリネット YCL-255", img:"https://m.media-amazon.com/images/I/613dRZTgGPL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"家にあった楽器を、耳で覚えた", who:"Oprica Ivancea（Fanfare Ciocărlia）", search:"クラリネット",
+          story:"Fanfare Ciocărliaでクラリネットとサックスを吹くOprica Ivanceaは、楽器を吹きはじめたのは6〜7歳のころで、楽器は家にあり、父のところで見ていたと語っている。村の子どもたちは、祖父母や親から、耳で覚えた。13〜14歳のころから、大人たちに連れられて、一緒に演奏するようになったという。自分たちの楽団は、それまでのブラス・バンドになかった、打楽器とサックスを入れたとも語っている。",
+          items:[
+            {asin:"B075T5Y46P", title:"YAMAHA Bフラットクラリネット YCL-255（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/613dRZTgGPL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"金管楽器", hint:"唇の震えを、管で大きくする", lead:"バルカンのブラス・バンドの中心は、金管楽器。トランペットは高い旋律を受け持ち、チューバは、低い音で拍の土台を打つ。もとは、オスマン帝国の軍楽隊の流れをくむ楽団で、結婚式や葬式で、踊りや歌の伴奏をしてきた。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -26183,13 +26188,29 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
           items:[
             {asin:"B07S85YDZ8", title:"YAMAHA YTR-2330 B♭ トランペット（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/315GCBhNgJL._AC_UL320_.jpg", kind:"type"},
           ]},
+        {name:"父が吹かせたがらなかったトランペット", who:"Naat Veliov（Kočani Orkestar）", search:"トランペット",
+          story:"Naat Veliovは、父が自分を学校へ行かせようとして殴り、トランペットを吹くことを望まなかったと語っている。",
+          items:[
+            {asin:"B07S85YDZ8", title:"YAMAHA YTR-2330 B♭ トランペット（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/315GCBhNgJL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
-      {inst:"打楽器", hint:"叩いて、踊りの拍を刻む", lead:"バルカンのブラス・バンドでは、金管の下で、太鼓が拍を刻む。手で叩く、ゴブレット型のダルブッカは、踊りの勢いを支える。", note:"（値段は2026年12月時点の目安）",
+      {inst:"打楽器", hint:"叩いて、踊りの拍を刻む", lead:"バルカンのブラス・バンドでは、金管の下で、太鼓が拍を刻む。胴にヘッドを張った太鼓や、手で叩く、ゴブレット型の太鼓が、踊りの勢いを支える。", note:"（値段は2026年12月時点の目安）",
        basics:[
+        {sec:"音は何で決まるか", name:"太鼓のしくみ", search:"",
+          text:"太鼓の音を決めるものは、どの太鼓でも同じで、胴の材料・胴の大きさ・皮の3つ。",
+          facts:[["胴の材料", "胴は、木の薄い板を何枚も重ねて作ることが多い。メイプル（カエデ）は温かくバランスのよい音、バーチ（カバ）は明るくパンチのある音になる"], ["胴の大きさ", "直径が大きいほど、音は低く太くなる。深い胴は音量が大きく余韻が長く、浅い胴は反応が速く歯切れがよい"], ["皮", "叩く面には、プラスチックの薄い膜が張ってある（昔は動物の皮だった）。薄い皮は明るくよく響き、厚い皮は低く太く、余韻が短い。ねじで強く張ると高い音、ゆるく張ると低い音になる"]],
+          items:[
+          ]},
         {sec:"音は何で決まるか", name:"ダルブッカのしくみ", search:"",
           text:"ダルブッカの音を決めるものは、おもに次の3つ。",
           facts:[["打面", "上の面（打面）に、皮やプラスチックの膜（ヘッド）を張る。真ん中を叩くと低く「ドゥン」と鳴り、縁を叩くと高く「テック」と鳴る。"], ["胴の形", "胴は、杯を逆さにしたような形で、上が太く、下が細い。中は空洞で、下の端が開いている。"], ["下の穴", "胴の下の端が開いているので、打面の震えで揺れた空気が、そこから抜ける。低い音が、ふくらんで響く。"]],
           items:[
+          ]},
+        {sec:"代表的な種類", name:"小太鼓", search:"スネアドラム 14インチ",
+          text:"浅い胴の裏に、細い金属の線を張った太鼓。「タン」と鋭く、ざらついた音がする。",
+          facts:[["代表的な使い手", "Asmet Eminovic（Boban Marković Orkestar）"], ["音", "乾いて鋭く、歯切れがよい"], ["音の出し方", "スティックで皮を叩き、裏の金属の線を一緒に震わせる"], ["使われる音楽", "バルカンのブラスバンド・吹奏楽・ロック・ジャズ・マーチ"], ["大きさ", "直径およそ36センチ（14インチ）"], ["打面の素材", "皮またはプラスチックの膜。裏には薄い膜を張る"], ["主なメーカー", "ラディック（アメリカ）、パール・ヤマハ（日本）など"], ["値段の目安", "Ludwig LM402 約11.7万円"]],
+          items:[
+            {asin:"B00062G0RE", title:"ラディック スネアドラム LM402（スープラフォニック）", img:"https://m.media-amazon.com/images/I/71SDCewlQ8L._AC_UL320_.jpg", kind:"type"},
           ]},
         {sec:"代表的な種類", name:"ダルブッカ", search:"ダラブッカ",
           text:"北アフリカや中東で使う、杯の形の太鼓。脇に抱えるか、膝に載せて、手で叩く。",
