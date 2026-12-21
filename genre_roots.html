@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v282.0</span>
+  <span id="version-info">v282.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5866,6 +5866,11 @@ const NODES = [
           items:[
             {asin:"B0F6LR9BCJ", title:"SONICCOUTURE NYCKELHARPAS（ニッケルハルパの音を再現した今のソフト音源）", img:"https://m.media-amazon.com/images/I/51svAiurdbL._AC_UL320_.jpg", kind:"repro"},
           ]},
+        {name:"コンピューターで作り、ライブはピアノとチェロだけ", who:"Dietmar Greulich（Ophelia's Dream）", search:"チェロ",
+          story:"Ophelia's Dreamの公式サイトの質問集で、中心人物のDietmar Greulichは、この音楽は、1人の人間がコンピューターに向かい、MIDIのデータを作って直し、サンプルの音で聴かせたものだと説明している。ライブは、当時の質問集によれば、Wave Gotik Treffenで2回だけ開き、本物のピアノとチェロと歌だけの編成で、サンプルや再生音は足さなかった。アルバム『Not A Second Time』で聞こえる楽器の奏者は、ゲストの演奏家で、練習やライブには来ないとも書いている。",
+          items:[
+            {asin:"B0HH8S56GP", title:"チェロ入門セット 弓・弦・ソフトケース付（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51Ly+w1MIpL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"キーボード", hint:"鍵盤が、管弦楽の厚みを受け持つ", lead:"ピアノは、鍵盤を押すと、ハンマーが弦を叩いて鳴る楽器。シンセサイザーは、電気の回路で音を作る鍵盤楽器。ネオクラシカル・ダークウェイヴでは、どちらも、旋律や和音、管弦楽のような厚みを受け持つ。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5896,6 +5901,11 @@ const NODES = [
           story:"Elendは、1993年にフランスで結成されたバンドで、クラシックの訓練を受けたAlexandre Iskandar HasnaouiとRenaud Tschirnerが始めた。Hasnaouiは、「1997年」と題されて掲載された取材で、最初のアルバム『Leçons de Ténèbres』は、時間とシンセサイザーの機材が足りず、管弦楽のための編曲をすべては録音できなかったと語っている。1995年4月に開いた唯一のライブでは、より完全な形で演奏したという。次のアルバム『Les Ténèbres du Dehors』では、機材は足りたが、録音したスタジオが小さすぎたとも語っている。",
           items:[
             {asin:"B09ZYRSLMH", title:"Roland AIRA Compact J-6（和音が出るアナログ式シンセを再現した今の小型の機械）", img:"https://m.media-amazon.com/images/I/71pcjLitQzL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"コンピューターで作り、ピアノからも生まれた", who:"Olaf（Stoa）", search:"電子ピアノ",
+          story:"Stoaの中心にいるOlafは、Chain D.L.K.に載った、英訳された取材で、曲の作り方を聞かれ、おもにコンピューターとそれにつないだ機器で作ると答えている。ピアノで生まれた曲も、音符だけを紙に書いた基本の思いつきから始まった曲もあるという。アルバムの楽器は、チェロとオーボエ以外はすべて自分で入れたと答えた。一方で、弾ける楽器をすべて挙げてほしいと問われると、「ない。少なくとも、自分が望むようには」と答えている。",
+          items:[
+            {asin:"B00Y4CJACE", title:"ヤマハ 電子ピアノ P-45B（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/71ZCyH-bvBL._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
       {inst:"マイク", hint:"合唱のような声を、近くで録る", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
