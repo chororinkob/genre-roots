@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v284.2</span>
+  <span id="version-info">v284.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -8746,6 +8746,26 @@ const NODES = [
             {asin:"B00ZM2XPGW", title:"The Prophet from Silicon Valley: The complete story of Sequential Circuits（Prophet シリーズを作った会社の本・英語）", img:"https://m.media-amazon.com/images/I/81n0kMfkvXL._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
+      {inst:"サンプラー", hint:"古い機械を改造して、独特の音の質感を出す", lead:"ダブ・テクノの音のざらつきや濁りは、録った音を取り込んで鳴らすサンプラーからも生まれる。古いサンプラーを改造して使う人もいる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"サンプラーのしくみ", search:"",
+          text:"サンプラーは、音を録音して、ボタンや鍵盤で鳴らす機械。レコードの数秒を録り、並べ直して新しい曲を作る。音と使い方を決めるものは、おもに次の4つ。",
+          facts:[["録音できる長さ", "古いサンプラーは、録音できる長さが合わせて数秒から十数秒しかなかった。そのため、ドラムの1打や、演奏の短い一部分だけを録って、並べ直す作り方が生まれた。"], ["音の粗さ", "古いサンプラーは、音を数字に変える細かさが粗い。そのため、音がざらつき、太く聞こえる。この粗い音が、1990年代前後のヒップホップの音の特徴になった。"], ["パッド", "指で叩く、四角いゴムのボタン。録った音を1つずつ割り当て、ドラムのように叩いて鳴らす。叩く強さで、音の大きさが変わる機械が多い。"], ["切ることと繰り返すこと", "録った音を短く切り分けることを「チョップ」、同じ部分を繰り返し鳴らすことを「ループ」と呼ぶ。切った音を並べ直すと、元の曲とは違うメロディーやリズムになる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"ラック型サンプラー", search:"Akai MPC Sample",
+          text:"機械の箱の形をした、鍵盤の無いサンプラー。ほかの鍵盤やコンピューターから指示を受けて、録った音を鳴らす。",
+          facts:[["代表的な使い手", "Stephen Hitchell（Echospace。改造した Prophet 2002）"], ["音", "古い機種は、録った音がざらつき、太く聞こえる"], ["働き", "録った音を、ほかの機械からの指示で鳴らす"], ["使われる音楽", "ダブ・テクノ・テクノ・電子音楽"], ["録れる長さ", "古い機種は短い。いまの機種は、ほぼ制限がない"], ["主なメーカー", "アカイ（日本）、ローランド（日本）、エンソニック・E-mu（アメリカ）"], ["値段の目安", "Akai MPC Sample 約6.3万円（いまの小型サンプラー）"]],
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（Akai の、いまの小型サンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+      ], stories:[
+        {name:"回路を改造した Prophet 2002 の「Echospace box」", who:"Stephen Hitchell（Echospace）", search:"Akai MPC Sample",
+          story:"Echospace の Stephen Hitchell は、Textura の取材（2007年9月）で、アルバム『The Coldest Season』の曲がどう作られるかを聞かれ、Echospace の音作りでいちばん大事な部品のひとつとして、自分が「Echospace box」と呼ぶ機械を挙げている。その正体は、Prophet 2002 というサンプラー（録った音を鳴らす機械）で、回路に数多くの改造と、多くの追加がしてあり、とても独特な質感の音が出るという。同じ取材で、このアルバムでは、ウェーブテーブル、FM、モジュラー、減算方式と、ほぼあらゆる方式のシンセサイザーを使ったとも述べている。この機械を、特定の曲で使ったとは語っていない。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（話に出てくる Prophet 2002 と同じ、ラック型サンプラーの今の機械）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ]},
       {inst:"リズムマシン・打ち込み", hint:"ソフトの中で、音を作り、重ねる", lead:"ダブ・テクノは、音の素材づくりから並べ方まで、パソコンの音楽制作ソフトの中で組み立てることが多い。同じ短い音を、ずらしたり重ねたりしながら、少しずつ変えていく。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"音楽制作ソフトのしくみ", search:"",
@@ -8764,6 +8784,27 @@ const NODES = [
           story:"Monolake の Robert Henke は、Ableton の公式ブログ（2012年4月11日付け）で、FM 合成のシンセサイザー Operator を、2004年、Live 4 のころに「入門向けの楽器」を目指して設計したと話している。2012年の時点では、自分の音の7割ほどを Operator で作っていると語っている。Cycling '74 の取材（2009年11月。聞き手 Marsha Vdovin と Ron MacLeod）では、Live の効果の Grain Delay などを、先に Max というソフトで試作したと述べている。",
           items:[
             {asin:"B0DFLY7VHB", title:"Ableton Live 12 Standard（話に出てくる Live の、今のバージョン）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+          ]},
+      ]},
+      {inst:"ダブの機械", hint:"音を遅らせて繰り返し、こだまにする", lead:"ダブ・テクノは、ダブ・レゲエのこだまの技を受け継いでいる。音を遅らせて繰り返すテープエコーのような機械で、リズムや和音の響きを、奥行きのある空間に変える。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"テープエコーのしくみ", search:"",
+          text:"テープエコーの音を決めるものは、おもに次の3つ。",
+          facts:[["テープと頭", "輪にした磁気テープが回り続け、録音する部品（録音ヘッド）で音を書き込み、少し離れた再生ヘッドで読み出す。書き込んでから読み出すまでの、わずかな時間の差が、こだまになる。再生ヘッドが何個かあれば、こだまの間隔を組み合わせられる。"], ["速さと戻す量", "テープの回る速さを変えると、こだまの間隔が変わる。読み出した音を、もう一度録音に戻す量を増やすと、こだまが何度も繰り返す。さらに増やすと、音が膨らみ続けて、うなるような音になる。ダブでは、このつまみを動かして、音を大きく揺らした。"], ["テープの癖", "テープは、繰り返すたびに高い音が少しずつ失われ、回る速さもわずかに揺れる。そのため、こだまは繰り返すごとにこもって、揺れながら消えていく。デジタルのディレイには無いこの癖が、温かい音として好まれる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"テープエコー", search:"スペースエコー",
+          text:"録音用の磁気テープを使って、こだまを作る機械。1970年代のジャマイカの録音スタジオで、ダブの音作りに欠かせない道具になった。",
+          facts:[["代表的な使い手", "Moritz von Oswald（Basic Channel。テープエコーの音を良いと語っている）"], ["音", "繰り返すたびにこもり、揺れながら消えていく"], ["働き", "音を録って少し遅らせて流し、こだまにする"], ["使われる音楽", "ダブ・テクノ・ダブ・レゲエ・電子音楽"], ["代表的な機種", "ローランド RE-201（1974年）"], ["主なメーカー", "ローランド（日本）。今は、同じ音を再現したボスの機械がある"], ["値段の目安", "BOSS RE-2 約2.9万円（音を再現した今の機械）"]],
+          items:[
+            {asin:"B09WF1LTCL", title:"BOSS RE-2 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71gwMTPLcEL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B09WDYWDYF", title:"BOSS RE-202 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/81tJhefzFqL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+      ], stories:[
+        {name:"飽きない音だと語る、古いテープエコー", who:"Moritz von Oswald（Basic Channel）", search:"スペースエコー",
+          story:"Basic Channel の Moritz von Oswald は、2008年の Red Bull Music Academy（バルセロナ）の講義で、エコー室の話題に続けて、古いアナログのテープエコーは、今はデジタルで再現したものもあると話し、それを使うのは素晴らしいと思うと語っている。音に飽きることがなく、アナログは音が豊かだから、いつも惹かれるとも述べている。これは一般的な話で、Basic Channel のどの曲でテープエコーを使ったかまでは語っていない。",
+          items:[
+            {asin:"B09WF1LTCL", title:"BOSS RE-2 Space Echo（テープエコーの音を再現した今の機械）", img:"https://m.media-amazon.com/images/I/71gwMTPLcEL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ]},
     ],
