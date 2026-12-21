@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v281.0</span>
+  <span id="version-info">v281.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -8408,6 +8408,26 @@ const NODES = [
       {asin:"4845711591", title:"テクノ・ディスク・ガイド", img:"https://m.media-amazon.com/images/I/51Esy0G-RZL._AC_UY218_.jpg"}
     ],
     instruments:[
+      {inst:"キーボード", hint:"うねる低音の旋律を、つまみで動かして作る", lead:"ハードテクノの低音や、うねる旋律には、シンセサイザーが使われる。とくに小さな箱の TB-303 は、つまみを動かして音を変える使い方で、テクノの音を作ってきた。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"シンセサイザーのしくみ", search:"",
+          text:"シンセサイザーの音を決めるものは、おもに次の5つ。",
+          facts:[["音の作り方", "シンセサイザーは、電気で音を一から作る。電気の回路で波を作り、それを削って音にするのがアナログ式。計算で音を作るのがデジタル式。アナログ式は、太く温かく、少し揺らぎのある音。デジタル式は、鐘のように澄んだ音や、本物の楽器に似た音まで、作れる音の幅が広い。"], ["同時に鳴る音の数", "一度に1つの音しか出せないものを「モノフォニック」、和音が出せるものを「ポリフォニック」と呼ぶ。1音だけのシンセサイザーは、太い音でメロディーやベースを弾く役。和音が出せるものは、曲を包む広がりのある音も出せる。"], ["フィルター", "音の高い成分を削る回路。つまみを回すと、こもった音から、ぎらぎらした明るい音まで、連続して変わる。弾きながらつまみを回すと、音が「ミョーン」と開いたり閉じたりする。シンセサイザーと聞いて思い浮かぶ、あの動く音は、ここで作っている。"], ["音の出方と消え方", "鍵盤を押してから音が出るまでの速さと、指を離してから消えるまでの長さを、つまみで決められる。同じ音色でも、ぱっと出てすぐ消えれば打楽器のように、ゆっくり出てゆっくり消えればバイオリンの合奏のように聞こえる。1台で、まるで違う楽器のようになれる。"], ["鍵盤とつまみ", "鍵盤は、37鍵・49鍵・61鍵などがあり、ピアノより軽い鍵盤が多い。作った音を記憶して、ボタンひとつで呼び出せるものが多い。つまみが多いほど、音をその場で直接いじれる。記憶できるものは、曲ごとに違う音をすぐに呼び出せる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"TB-303", search:"Behringer TD-3 ベースライン シンセサイザー",
+          text:"ローランドが1981年に出した、ベースの音を出す小さなシンセサイザー。決めた節を繰り返し弾かせる仕掛けが入っている。",
+          facts:[["代表的な使い手", "Charlotte de Witte（自分の TB-303 を「golden friend」と呼んでいる）"], ["音", "うねるような、くせのある低い音。つまみを回すと、音がぬるぬると変わる"], ["音の出し方", "アナログ式。同時に出せる音は1つだけ。音の通り道にある「フィルター」のつまみで、音の明るさを変える"], ["使われる音楽", "アシッド・テクノ・ハードテクノ・テクノなどのダンス音楽"], ["形", "鍵盤は無く、ボタンが並ぶ。机に載る小さな箱"], ["主なメーカー", "ローランド（日本）。いまは、同じ音を再現した機械を、ベリンガー（ドイツ）なども作る"], ["値段の目安", "Behringer TD-3 約2.2万円"]],
+          items:[
+            {asin:"B082MQNRKC", title:"Behringer TD-3-SR（TB-303を再現した今の機械）", img:"https://m.media-amazon.com/images/I/712CS-1fT0L._AC_UL320_.jpg", kind:"repro"},
+          ]},
+      ], stories:[
+        {name:"年季の入った303を、MIDIで動かせるように直した", who:"Charlotte de Witte", search:"Roland TB-03",
+          story:"Charlotte de Witte は、FLOOD Magazine のデジタル表紙の記事（2026年2月26日・Mike Wass による取材）で、ローランドの TB-303 について語っている。本人によると、この古い機械は、何年も前に買ったもので、MIDIで動かせるように手を入れてある。本人は TB-303 を「golden friend」（金の友だち）と呼び、とても古い機械だからこそ、つまみを回して、機械のぱちぱちという雑音を聞くのが「すごくいい」と話している。",
+          items:[
+            {asin:"B01M1DS5VV", title:"Roland TB-03（話に出てくるTB-303の音を再現した、ローランドの今の機械）", img:"https://m.media-amazon.com/images/I/714I81jBaML._AC_UL320_.jpg", kind:"repro"},
+          ]},
+      ]},
       {inst:"DJ機材", hint:"曲を切れ目なくつなぎ、客を押し切る", lead:"ハードテクノは、クラブのDJが、速い曲を切れ目なくつないで鳴らす。曲を流す機械と、音を混ぜるミキサーが、DJの道具の中心になる。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"DJ機材のしくみ", search:"",
@@ -8431,7 +8451,7 @@ const NODES = [
         {name:"機材の組み合わせを「楽器」と呼ぶDJ", who:"Chris Liebing", search:"Native Instruments Maschine Mikro",
           story:"Chris Liebing は、Mixmag の記事「Achieving techno Zen with Chris Liebing」（2017年6月13日・Louis Anderson-Rich による取材）で、Native Instruments の機材を中心にした今のDJの組み合わせについて語っている。本人によると、この Native Instruments の組み合わせを、自分は「楽器」のように呼んでおり、慣れていくことを、ギターを弾くことにたとえた。今の組み合わせは、「自分にとっていちばん直感的で、いちばん安定していて、いちばん音が良い」と述べている。記事は、Maschine（MikroとJam）が、その組み合わせの中心にあると紹介している。",
           items:[
-            {asin:"B07GY8C68J", title:"Native Instruments MASCHINE MIKRO MK3（話に出てくる Maschine Mikro の今のモデル）", img:"https://m.media-amazon.com/images/I/71SYhAc6RBL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B07GY8C68J", title:"Native Instruments MASCHINE MIKRO MK3（話に出てくる Maschine Mikro の今のモデル）", img:"https://m.media-amazon.com/images/I/71tSq5WQ6nL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"硬いキックを機械で作り、歪ませて押し切る", lead:"ハードテクノは、速く硬いキックを、同じ形で繰り返して押し切る。キックの音は、リズムマシンやソフトの中で作り、歪ませて、さらに太く、荒くする。", note:"（値段は2026年12月時点の目安）",
@@ -8469,6 +8489,11 @@ const NODES = [
           story:"Paula Temple は、dummymag（DMY）のメール取材（2016年）で、音楽制作ソフト Ableton Live との付き合いを語っている。本人によると、Live の最初の版（バージョン1）は、おもにDJ型の作り手向けで、自分はDJと、曲の手直し（リエディット）に使っていた。MIDIの打ち込みとVSTインストゥルメントが使えるようになった版4から、曲作りにも使い始めたという。以前のスタジオには、ハードのコンプレッサー、Akaiのサンプラー、シンセサイザー、リバーブ、ミキシング卓があり、設定を手で書き留める必要があって、「この機材はどこにも持っていけなかった」と語っている。2012年末の Live 9 のベータ版では、新しくなったコンプレッサーで、ハードのコンプレッサーのときと同じように、ハイハットに歪みを足せて、設定も保存しやすくなった。一部の音をわざと強く圧縮し、サイドチェーンもかけて、「Colonized」の音を作ったと答えている。",
           items:[
             {asin:"B0DFLY7VHB", title:"Ableton Live 12 Standard（話に出てくる Ableton Live の今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"曲を作った機械の上で、そのまま演奏する", who:"Dax J", search:"Roland TR-1000",
+          story:"Dax J は、Unmixed の記事（Nina Katashvili による取材。2026年8月17日付け）で、Dekmantel Festival 2026 でのライブの組み方を語っている。本人によると、以前の演奏は、2台の Octatrack の上に TR-1000 を重ねて、パソコンで作った曲を作り直して鳴らしていたが、「元の曲より劣る版」に感じていた。いまは、すべての音を、ローランドの TR-1000 を複数台並べて、その上だけで直接作っており、機械どうしを同期させず、DJのように感覚で曲の長さを決めると話している。そして「曲を作った機械の上で曲を演奏することが、違いを生む」と述べている。",
+          items:[
+            {asin:"B0FTFL638S", title:"Roland TR-1000 リズムクリエーター（話に出てくる、本人がライブで使う機械）", img:"https://m.media-amazon.com/images/I/71C69toH-1L._AC_UL320_.jpg", kind:"own"},
           ]},
       ]},
     ],
