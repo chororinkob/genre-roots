@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v290.0</span>
+  <span id="version-info">v290.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -15104,6 +15104,12 @@ const NODES = [
             {asin:"B079PQQS8Q", title:"Sterling by Music Man StingRay Ray4（スティングレイ型の、手ごろなモデル）", img:"https://m.media-amazon.com/images/I/61Wg8X3GZmL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"録音で弾いた白いスタインバーガーと、ライブで弾くスティングレイ", who:"Steve Queralt（Ride）", search:"Steinberger bass",
+          story:"Steve Queralt は、1992年のアルバム『Going Blank Again』の制作のとき、エンジニアの Alan Moulder にすすめられて、4弦のスタインバーガーのベースを買ったと語っている。Queralt によれば、このベースは、歪ませた音も、歪みのない澄んだ音も、いつでもぴったりと出る。2017年のアルバム『Weather Diaries』でも、録音の多くにこのスタインバーガーを使ったという。一方で、2017年の時点で、ライブでは一度も弾いたことがないと話している。大きな白いスタインバーガーは、シューゲイザーの雰囲気に合わなかっただろう、というのが本人の言い分だ。ライブの主役は、1990年に新品で買ったミュージックマンのスティングレイである。",
+          items:[
+            {asin:"B00EGGIHNQ", title:"Steinberger XT-2（同じメーカーの今のベース）", img:"https://m.media-amazon.com/images/I/51bhR5UKU3L._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0851829YC", title:"Sterling by Music Man スティングレイ（同じ系統の今のベース）", img:"https://m.media-amazon.com/images/I/5167JiY133L._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"ドラム", hint:"厚い音の下で、拍を刻む", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -15191,6 +15197,11 @@ const NODES = [
             {asin:"B00SKJGWCI", title:"Jim Dunlop CBM95 CRYBABY（ワウペダル）", img:"https://m.media-amazon.com/images/I/812VP12JemL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"「ほとんどSlowdive」と記憶する、ヤマハのFX500", who:"Stephen Patman（Chapterhouse）", search:"Yamaha THR10II",
+          story:"Stephen Patman は、インタビューで、ヤマハの FX500 を、ギターにつなぐと豊かな音が出る機械だったと語っている。当時のペダルは、歪み・ファズ・コーラスなどの基本的な効果しか出せなかったが、FX500 は、スタジオの機材をギター用のひと箱にまとめたようなものだった。FX500 は1989年ごろに出た機械で、Chapterhouse の音作りが変わっていく時期と重なる。Patman の記憶では、この機械の設定のひとつは「ほぼ Slowdive」だった。Slowdive の Neil Halstead と Christian Savill も、この FX500 を使っていた。",
+          items:[
+            {asin:"B07Y9ZVR7Z", title:"YAMAHA THR10II（同じメーカーの今のアンプ）", img:"https://m.media-amazon.com/images/I/81x5B0syZZL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を、音の壁の中へ", lead:"マイクは、音を電気に変える機械。シューゲイザーでは、ささやくような歌声を拾い、厚いギターの壁の中で、聞こえる形にする。", note:"（値段は2026年12月時点の目安）",
        basics:[
