@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v296.6</span>
+  <span id="version-info">v296.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -14842,6 +14842,11 @@ const NODES = [
             {asin:"B0BVGRW2S1", title:"Squier Sonic Stratocaster（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61IHKdscPpL._AC_UL320_.jpg", kind:"type"},
             {asin:"4401615220", title:"パールジャム・イラストレイテッドS. (THE ILLUSTRATED STORY)", img:"https://m.media-amazon.com/images/I/41FelEjMkTL._AC_UL320_.jpg", kind:"bbook"},
           ]},
+        {name:"中古の約200ドルで買ったGuildのS-100", who:"Kim Thayil（Soundgarden）", search:"ギルド S-100",
+          story:"Kim Thayilは、SoundgardenでGuildのS-100を弾く。本人の回想では、1978年、18歳ごろに、中古で約200ドルで買った。本人は、S-100のネックはふつうのSGのネックより「速い」と語っている。SGのネックは太く、指板も広く感じて、手でうまく扱えなかったという。ペグ（弦を巻く部品）は純正のGrover製で、狂いにくいと語っている。ピックアップも、ギルドの純正のままだという。ドロップDの曲の多くは、S-100で弾くと語っている。のちにGuildから、本人モデルが出た。",
+          items:[
+            {asin:"B0CT47WJSH", title:"GUILD POLARA KIM THAYIL BLK（本人モデル）", img:"https://m.media-amazon.com/images/I/51tvrOZx04L._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -14961,6 +14966,11 @@ const NODES = [
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"ギターのピックアップに向かって歌った声", who:"Dean DeLeo（Stone Temple Pilots）", search:"レスポール",
+          story:"Stone Temple Pilotsの「Dead & Bloated」の冒頭の歌声は、ギターのピックアップに向かって、Scott Weilandが直接歌ったものだと、Dean DeLeoは語っている（Guitar World、2017年）。つないだDeLeoのレスポールの、高い音側のピックアップに向かって歌った。ピックアップは、音を拾うマイクのような性質（microphonic）があると皆が知っていたので、試してみようということになったという。そのギターは、1978年製のサンバーストのレスポールで、アルバム『Core』の主なギターだったと語っている。",
+          items:[
+            {asin:"B07RGPVPX1", title:"Gibson Les Paul Standard 60s（同じメーカーの今の製品）", img:"https://m.media-amazon.com/images/I/81LElXWuQBL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
     ],
     desc:"グランジは、1980年代半ばの米国北西部で生まれたロックだ。ヘヴィメタルの重さと、パンクの単純さを混ぜ合わせた音楽である。\n\n主役はギターの音色で、これは主要な特徴の一つだ。Big Muff（ファズ＝音を強く歪ませる）や、Cobainが特に使ったBoss DS-1/DS-2（ディストーション＝音の歪み）といったエフェクターを通して、輪郭のぼやけた砂のような歪みが作られる。中音域が厚く、高音域は抑えられている。意図的に洗練を欠いた、濁った歪みである。メタルはアンプの歪みとペダルを併用するが、グランジは歪みの大部分をペダルで作る点が異なる。\n\n奏法の中心は、パワー・コード（二つの音だけの力強い和音）の繰り返しだ。和声（コードの響き）はパワーコード中心で、より不協和。旋律や即興にはブルース系の音階も使われる。速弾きのソロはほぼ排される。ソロを弾く場合も、比較的短く旋律的でブルース由来のものが多い。\n\nテンポはパンクより遅く、泥くさい速度だ。ドラムは、1980年代ポップ・メタルの巨大なセットに比べて比較的小さいセットを使う。Soundgardenは6/4、15/8、7/8と4/4の交替など、変則拍子を多用した。\n\n歌唱は喉を潰すような濁った発声が多く、絶叫と呟きの落差が激しい。歌詞は自己嫌悪、孤立感、依存、無力感を扱うことが多く、勝利や誇示はあまり語らない。\n\n曲の組み立てでは、NirvanaがPixiesの静と動の落差を取り入れた。静かなヴァース（歌の節）から、爆発的なコーラス（繰り返しの部分）へ移る形である。\n\n衣服は、古着のフランネルシャツと破れたジーンズだ。安価で丈夫な実用品が、そのまま1980年代の派手な美意識とは逆の考え方になった。",
