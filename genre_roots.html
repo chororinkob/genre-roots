@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v310.1</span>
+  <span id="version-info">v310.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11990,16 +11990,16 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
-        {name:"ほこりをかぶったJP-8000と、ソフトだけの制作", who:"Porter Robinson", search:"Roland JUPITER-Xm",
-          story:"Porter Robinson は、2012年1月に MusicRadar へ載った自分のスタジオの紹介で、当時の道具の話をしている。EP『Spitfire』は、パソコンに付いている音の出入り口と、100ドルほどの市販のスピーカーで作ったと話している。当時のスタジオもパソコンのソフトが中心で、気に入っているソフトのシンセサイザーは Sytrus・Massive・Sylenth1・3xOSC の4つだという。ローランドのシンセサイザー JP-8000 は持っているが、「ほこりをかぶらせて、レトロなスーパーソーを作るのにいい」と言い、2012年の取材の時点で、録音した作品では一度も使っていないと語っている。",
-          items:[
-            {asin:"B07XMMSN9W", title:"Roland JUPITER-Xm（話に出てくるJP-8000と同じローランドの、いまのシンセサイザー）", img:"https://m.media-amazon.com/images/I/61+KJvUFg1L._AC_UL320_.jpg", kind:"maker"},
-          ]},
-        {name:"ハードウェアのシンセサイザーが土台のODESZA", who:"Clayton Knight（ODESZA）", search:"Novation Peak",
-          story:"ODESZA の Clayton Knight と Harrison Mills は、2025年5月に公開された Synth History の取材で、いま使っている機材の話をしている。Knight は、自分たちの土台はいまもハードウェアの機械だと語っている。Mills は、ハードウェアのシンセサイザーをたくさん使うと話し、よく使うものとして OB-6、Deckard's Dream、Minilogue、UDO Super 6 を挙げ、Novation の Peak も大事な1台だと言っている。Knight は、それらの機械を重ねて使うのが好きだとも話している。",
+        {name:"ハードウェアのシンセサイザーが主力のODESZA", who:"Clayton Knight（ODESZA）", search:"Novation Peak",
+          story:"ODESZA の Clayton Knight と Harrison Mills は、2025年5月に公開された Synth History の取材で、よく使う機材を聞かれている。Knight は、自分たちの主力はいまもハードウェアだと語り、Moog Matriarch も使ったと話している。重ねて使うのが好きで、アナログのベースをシンセの旋律の下に置き、デジタルの高い音をその上に重ねて、現代的な鋭さを出すのだという。Mills は、OB-6、Deckard's Dream、Minilogue、UDO Super 6 をよく使うものとして挙げ、Novation の Peak も大事な1台だと話している。",
           items:[
             {asin:"B06Y4FYPNY", title:"Novation Peak（話に出てくるPeakと同じ製品）", img:"https://m.media-amazon.com/images/I/91qFFZV3KIL._AC_UL320_.jpg", kind:"same"},
             {asin:"B07MT9MYS4", title:"KORG minilogue xd（話に出てくるMinilogueと同じ系統の、いまの機械）", img:"https://m.media-amazon.com/images/I/61v2NE+U5SL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"ハードウェアを使わないと答えたSeven Lions", who:"Seven Lions", search:"ZOOM H5",
+          story:"Seven Lions は、2022年10月ごろの DJ LIFE Magazine の取材で、スタジオで使う道具を聞かれている。いちばん好きなシンセサイザーは今も Sylenth1 だと答え、制作ソフトは FL Studio を使っていると話している。「10年前と同じ」で、新しく加わったのは Serum くらい（ただしそれも数年前）だという。ハードウェアの機械は使わないと答え、そのうえで、マイク、ぼろぼろのスピーカー、レコードプレーヤー、フィールドレコーダー（外で音を録る機械）、何本かのギターを挙げている。",
+          items:[
+            {asin:"B00KT3E1IK", title:"ZOOM H5 ハンディレコーダー（話に出てくるフィールドレコーダーと同じ働きの機械）", img:"https://m.media-amazon.com/images/I/61yhwAfWryL._AC_UL320_.jpg", kind:"role"},
           ]},
       ]},
       {inst:"サンプラー", hint:"声や音を切って、並べ直す", lead:"フューチャー・ベースの曲は、歌声を細かく切り、音の高さを変えて並べ直し、旋律のように鳴らすことが多い。声の切れ端を録って鳴らし直す機械やソフトが、曲の材料になる。", note:"（値段は2026年12月時点の目安）",
@@ -12085,10 +12085,9 @@ const NODES = [
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"ハードウェアを使わないと答えたSeven Lions", who:"Seven Lions", search:"ZOOM H5",
-          story:"Seven Lions は、2022年10月ごろの DJ LIFE Magazine の取材で、スタジオで使う道具を聞かれている。「10年前とほぼ同じ」と答え、新しく加わったのは Serum くらい（ただしそれも数年前）だという。ハードウェアの機械は使わないと答え、そのうえで、マイク、ぼろぼろのスピーカー、レコードプレーヤー、フィールドレコーダー（外で音を録る機械）、何本かのギターを挙げている。",
+        {name:"マイクに向かって旋律を試すPorter Robinson", who:"Porter Robinson", search:"オーディオテクニカ AT2020",
+          story:"Porter Robinson は、2021年2月の Audacy（RADIO.COM）の取材で、アルバム『Nurture』の歌の作り方を語っている。数少ない手法のひとつとして、マイクに向かって、ぶつぶつ言ったり、叫んだり、ささやいたりしながら、さまざまな旋律を試すという。30分ほどぶんを録り、それを切り貼りして、最終的な歌の旋律を組み立てると話している。自分の地声では合わない旋律や歌詞でも、声の高さを上げる効果を通すと合うものがある、とも語っている。",
           items:[
-            {asin:"B00KT3E1IK", title:"ZOOM H5 ハンディレコーダー（話に出てくるフィールドレコーダーと同じ働きの機械）", img:"https://m.media-amazon.com/images/I/61yhwAfWryL._AC_UL320_.jpg", kind:"role"},
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020（同じ種類のマイク）", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
