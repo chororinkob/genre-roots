@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v296.8</span>
+  <span id="version-info">v296.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5338,6 +5338,12 @@ const NODES = [
             {asin:"B07N25VX1X", title:"Squier Classic Vibe '60s Jazzmaster（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/6162fXA-WbL._AC_UL320_.jpg", kind:"type"},
             {asin:"B002VRZPBE", title:"Never Enough: The Story of The Cure（英語の本）", img:"https://m.media-amazon.com/images/I/91SuhNR6KuL._AC_UL320_.jpg", kind:"bbook"},
           ]},
+        {name:"アンプを通さず、マイクで録った12弦ギター", who:"Will Sergeant（Echo & the Bunnymen）", search:"12弦 エレキギター",
+          story:"Will Sergeantは、Echo & the Bunnymenのギタリスト。「The Killing Moon」の中ほどのパートは、Vox製の12弦ギターで録った。アンプにはつながず、2本のマイクで音を拾った。本人は「アンプを通さず、2本のマイクで録った」と語っている。曲の中で音を急に下げる「ダイブボム」を弾くたびに、ギターの調弦をやり直す必要があったとも語っている。",
+          items:[
+            {asin:"B0H5BN2CZ1", title:"Danelectro Dan O. Cool 12 Strings（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/51UIOEyzOoL._AC_UL320_.jpg", kind:"type"},
+            {asin:"1734842288", title:"Bunnyman: Post-War Kid to Post-Punk Guitarist of Echo and the Bunnymen（英語の本）", img:"https://m.media-amazon.com/images/I/81zGRulvGRL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5418,6 +5424,11 @@ const NODES = [
             {asin:"B079XXXT2J", title:"Marshall MG10（小型アンプ）", img:"https://m.media-amazon.com/images/I/81tdidX7+1L._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"高音を上げ切った、トランジスタのアンプ", who:"Andy Gill（Gang of Four）", search:"Roland JC-40 ギターアンプ",
+          story:"Andy Gillは、Gang of Fourのギタリスト。2017年のPremier Guitar誌の記事で、最初のアルバムで使ったアンプは、イギリスのCarlsbro社のトランジスタ式「Stingray」だったと語っている。高音のつまみは目いっぱい上げ、音量も大きく、ギターがハウリングを起こす寸前になることもあったという。理由として、本人は「温かい音がほしいわけではない。鋭く、とげのある音がほしい。トランジスタの機材なら、それが出せると思う」と語っている。",
+          items:[
+            {asin:"B016W5SNBO", title:"Roland JC-40 Jazz Chorus（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/81d1oc4SDnL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
