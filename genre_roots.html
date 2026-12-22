@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v301.8</span>
+  <span id="version-info">v301.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -14543,6 +14543,12 @@ const NODES = [
             {asin:"B004MM8I3S", title:"Ibanez AF75-BS フル・ホロウ・エレクトリック・ギター（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/61xOHGdFlFL._AC_UL320_.jpg", kind:"type"},
             {asin:"B0CXDML9B3", title:"All My Yesterdays: The Autobiography of Steve Howe", img:"https://m.media-amazon.com/images/I/71I4ozmUqkL._AC_UL320_.jpg", kind:"pbook"},
           ]},
+        {name:"ショーウィンドウで見つけた1959年のレスポール", who:"Robert Fripp（King Crimson）", search:"レスポール カスタム",
+          story:"Robert Frippは、Giles, Giles and FrippがKing Crimsonになる直前に、ロンドンのShaftesbury Avenueの楽器店で、窓に400ポンドで飾ってあったレスポール・カスタムを見つけた。本人の回想では、現金の値引きを頼むと、若い店員は「Eric Claptonに電話すれば、買いに来る」と言った。Frippは、それなら、なぜもう電話していないのかと思い、結局380ポンドで買ったと語っている。そのころ、バンドは実業家Angus Hunkingから7,000ポンドを借りていて、本人の記憶では、そのうち2,000ポンドは現金でブリーフケースに入って届いた。このギターは、Frippによれば、1969年の『In the Court of the Crimson King』から『Red』までの7枚で使われた。",
+          items:[
+            {asin:"B0DVBZTRSF", title:"Epiphone Les Paul Custom Ebony（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/61jZLzmhzPL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B07KPVXF5M", title:"KING CRIMSON'S MUSIC,HISTORY & CONNECTION キング・クリムゾンと変革の時代（King Crimsonの本）", img:"https://m.media-amazon.com/images/I/81p5G2kStqL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
       {inst:"ベース", hint:"低い音の土台が、旋律もこなす", lead:"プログレッシブ・ロックのベースは、低い音を支えるだけでなく、ギターのように動いて旋律を弾く。長い曲の中で、ベースが目立つ場面が多い。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -14619,6 +14625,27 @@ const NODES = [
           items:[
             {asin:"B01ETLBC02", title:"Mellotron M4000D ミニキーボード（同じメーカーの今の製品）", img:"https://m.media-amazon.com/images/I/71WC2PJtQIL._AC_UL320_.jpg", kind:"maker"},
             {asin:"1900924269", title:"In the Court of King Crimson（King Crimsonの本）", img:"https://m.media-amazon.com/images/I/31c0gKhOHcL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+      ]},
+      {inst:"ドラム", hint:"叩いた強さを読み取って、音を鳴らす", lead:"プログレッシブ・ロックのドラムは、リズムを刻むだけでなく、曲の色を変える役も受け持つ。生の太鼓に、電気でつないだパッドを足して、音の幅を広げたドラマーもいる。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"電子ドラムのしくみ", search:"",
+          text:"電子ドラムは、叩いた強さを電気で読み取り、録音しておいた音を鳴らす楽器。音と叩き心地を決めるものは、おもに次の3つ。",
+          facts:[["パッド", "太鼓やシンバルの代わりに叩く板。ゴムのものは硬めで、跳ね返りが強い。網（メッシュ）を張ったものは、本物の皮に近い跳ね返りで、叩く音も静か。"], ["センサー", "パッドの中に入っていて、叩いた強さや場所を読み取る部品。細かく読み取れるほど、弱く叩いたときと強く叩いたときの音の差が、本物に近づく。"], ["音源", "センサーの信号を受けて、音を鳴らす機械。本物のドラムを録音した音が、何十種類も入っている。ここを替えると、セット全体の音が丸ごと変わる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"電子ドラム", search:"電子ドラム",
+          text:"ゴムやメッシュのパッドを並べたドラムセット。音量を自由に変えられる。",
+          facts:[["代表的な使い手", "Bill Bruford（King Crimson・1981年からの再結成後）"], ["音", "録音した本物のドラムの音。ボタンひとつで、ロック用からジャズ用まで音を丸ごと替えられる"], ["音の出し方", "パッドを叩いた強さを機械が読み取って、音を鳴らす。ヘッドホンで聴ける"], ["使われる音楽", "ロック・ポップス・プログレッシブ・ロック"], ["太鼓の数", "パッドの数は機種によって違う"], ["大きさ", "生のドラムセットより小さく、たたんで片付けられるものもある"], ["主なメーカー", "ローランド・ヤマハ（日本）"], ["値段の目安", "およそ5万円から数十万円。YAMAHA DTX402KS（手ごろなモデル）約5.7万円"]],
+          items:[
+            {asin:"B07FP271NM", title:"YAMAHA 電子ドラム DTX402KS", img:"https://m.media-amazon.com/images/I/51uEGi997YL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
+        {name:"King Crimson再結成のころに使い始めた、Simmonsの電子ドラム", who:"Bill Bruford（King Crimson）", search:"電子ドラム",
+          story:"Bill Brufordは、1983年7月号のModern Drummerの取材で、自分のドラムを「半分が電気、半分が生の、ハイブリッドのセット」だと説明している。Simmonsの電子ドラムを使い始めたのは、King Crimsonが再び動き出したのと同じころだという。本人は、このセットがKing Crimsonでかなり役に立っていると語った。アルバム『Beat』の「The Waiting Man」について、この曲を演奏するのは、Simmonsのドラムを決まった音の高さに合わせていたからで、タムは全部Simmonsだと話している。取材のころのライブでは、本人の話で、約11枚のSimmonsのパッドを使っていた。",
+          items:[
+            {asin:"B09WTDG8MD", title:"Donner DED-200 電子ドラム（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/71vCG6zopvL._AC_UL320_.jpg", kind:"type"},
+            {asin:"1905792433", title:"Bill Bruford: The Autobiography（Bill Brufordの自伝）", img:"https://m.media-amazon.com/images/I/61BKPuJzJFL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"マイク", hint:"語るような歌声を、最初に受け止める", lead:"歌声を、最初に電気に変えるのがマイク。プログレッシブ・ロックの歌は、物語を語るように、静かに始まって大きく盛り上がる。マイクの種類で、息づかいまで聞こえるか、太く聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
