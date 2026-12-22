@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v287.6</span>
+  <span id="version-info">v287.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -2653,6 +2653,11 @@ const NODES = [
             {asin:"B00A2KN5OG", title:"YAMAHA YTS-380（テナーサックス）", img:"https://m.media-amazon.com/images/I/51k2ihpBs-L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"修理店の前で出会った、ソニー・ロリンズ", who:"Pee Wee Ellis（James Brown）", search:"アルトサックス",
+          story:"Pee Wee Ellisは、James Brownのバンドでサックスを吹いた人で、2020年6月の新聞The Independentの取材で、16歳のころのことを話している。ニューヨークのブロードウェイにある楽器の修理店へ自分のサックスを持っていくと、そこにソニー・ロリンズがいた。Ellisは、その場でレッスンを頼み、2人は近くのスタジオへ行ったという。そのあとも、ロリンズのレッスンを受けに通ったと語っている。また、1968年に録音した「Say It Loud (I'm Black and I'm Proud)」の記録では、Ellisがアルトサックス、Maceo Parkerがテナーサックスを吹いたことになっている。",
+          items:[
+            {asin:"B007G3T79E", title:"ヤマハ YAS-280 アルトサックス（同じ種類の楽器・アルトサックス）", img:"https://m.media-amazon.com/images/I/616+bItJydL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"トロンボーン", hint:"太く低い、ホーンの厚み", lead:"ファンクのトロンボーンは、サックスやトランペットと並び、ホーンの列の低い側を受け持つ。太い音で、リズムに重みを足した。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -2711,6 +2716,12 @@ const NODES = [
             {asin:"B091BCR2G3", title:"Squier Affinity Jazz Bass", img:"https://m.media-amazon.com/images/I/614G7ZiriBL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"当時は選べなかった、フェンダーのジャズ・ベース", who:"Verdine White（Earth, Wind & Fire）", search:"エレキベース ジャズベース",
+          story:"Verdine Whiteは、Earth, Wind & Fireのベース奏者で、ウッドベースから始めた人だ。MusicRadarの取材では、ジャズ・ベースを使い始めたころは、選べる楽器があまり多くなく、身近にあったのがフェンダーだったと話している。取材の当時、ジャズ・ベースを2本持ち、全部で30本ほどのベースを持っていて、手作りの楽器が必要だとも語っている。Guitar Worldのサイトに載った2004年の取材では、録音のとき、アンペグのB-15というアンプを通した音と、アンプを通さない直接の音を、混ぜて使うことが多いと話している。ピックは使ったことがなく、弦は舞台ごとに替えるとも語っている。",
+          items:[
+            {asin:"B07N292S5J", title:"Squier Classic Vibe '70s ジャズ・ベース（同じ種類の楽器・ジャズ・ベース）", img:"https://m.media-amazon.com/images/I/61ePFbvctQL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B00NEPDH7G", title:"My Life with Earth, Wind & Fire（バンドの本）", img:"https://m.media-amazon.com/images/I/81hOmR1dQXL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
       {inst:"キーボード", hint:"オルガンの太い和音と短い合いの手", lead:"ファンクの鍵盤は、オルガンの息の長い音で曲を下から支え、短い合いの手の節も入れた。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -2726,6 +2737,11 @@ const NODES = [
             {asin:"B0CBRKV74N", title:"HAMMOND XK-4", img:"https://m.media-amazon.com/images/I/71TUbXAVQ1L._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
+        {name:"「人生が変わった」と語るミニモーグ", who:"Larry Dunn（Earth, Wind & Fire）", search:"Moog シンセサイザー",
+          story:"Larry Dunnは、Earth, Wind & Fireのキーボード奏者で、Red Bull Music Academyの記事で、ミニモーグ（Minimoog）の話をしている。プロデューサーのCharles Stepneyに教えられたといい、「手にしたとき、人生が変わった」と語っている。リバーブなどの効果は付いておらず、毎晩、自分の部屋に持って帰ったという。アルバム『That's the Way of the World』の制作では、Verdine Whiteのベースと、1音ずつ同じ音をムーグのベースで重ね、太い低音にしたこともあると話している。",
+          items:[
+            {asin:"B0791T5MLV", title:"ベリンガー MODEL D（ミニモーグ Model D を再現した今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/819wXuv9+xL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"ドラム", hint:"拍の頭を強く、すき間を細かく埋める", lead:"ファンクのドラムは、拍の頭（1拍目）を強く叩き、そのほかの拍は、スネアとハイハットで細かく埋める。同じ型を繰り返して、踊るノリを作った。", note:"（値段は2026年12月時点の目安）",
        basics:[
