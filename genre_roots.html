@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v289.8</span>
+  <span id="version-info">v289.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4696,6 +4696,12 @@ const NODES = [
             {asin:"B07XHRNL6L", title:"Roland JU-06A（JUNO-60の音を再現した今の音源）", img:"https://m.media-amazon.com/images/I/61fJdN8s1KL._AC_UL320_.jpg", kind:"repro"},
             {asin:"B0F79ST9QD", title:"Classic Pop Presents A-HA（雑誌の特集号・英語）", img:"https://m.media-amazon.com/images/I/61QSsjyrD7L._AC_UL320_.jpg", kind:"bbook"},
           ]},
+        {name:"ミキサーも無かった頃のSYSTEM-100、そしてMC-4", who:"Martyn Ware（The Human League）", search:"",
+          story:"Martyn Wareは、The Human Leagueの創設メンバーの1人で、のちにHeaven 17も結成した。Rolandの記事で、バンドの初期の機材を語っている。主力だったのは、ローランドのシンセサイザーSYSTEM-100で、音を作るのは、Ian Marshのほうが得意だったという。ほぼ同じ頃に、モノフォニックのシンセサイザー700Sも買っている。ミキサーは無く、録音はソニーの2トラックのテープ機で行い、音を重ねるときは、録った音を別のトラックへ移しながら足していった。作曲の「主力の道具」と呼ぶのは、ローランドのシーケンサーMC-4で、「使ったシーケンサーの中で、タイミングはいちばんよかった」と語っている。",
+          items:[
+            {asin:"B0C4DSPP2L", title:"Roland S-1（同じローランドの今のシンセサイザー）", img:"https://m.media-amazon.com/images/I/71EK3HwZzeL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B08CYBK61C", title:"Behringer 182 SEQUENCER（シーケンサーのモジュール）", img:"https://m.media-amazon.com/images/I/6166JQWGrxL._AC_UL320_.jpg", kind:"role"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"決めた順番で、機械が拍を刻む", lead:"シンセ・ポップのリズムは、機械が刻むことが多い。リズムマシンは、ドラムの音を決めた順番で繰り返す機械。シーケンサーは、旋律や低音の並びを覚えて、正確に繰り返す。人が叩くと生まれるゆれが無く、冷たく、きっちりした拍になる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4733,6 +4739,18 @@ const NODES = [
           story:"Andy McCluskeyは、OMDの共同創設者。Electronic Soundの取材で、「Enola Gay」の録音には、コルグのMicro-Presetと、ローランドのSH-09を、旋律に使ったと話している。Micro-Presetは、母親のカタログで注文した通信販売の品で、36週の分割払いを、失業手当から払ったという。McCluskeyは、これを「最も原始的なシンセサイザーの1つ」と呼ぶ。リズムは、ローランドのドラムマシンCR-78で、パターンを、バンド自身がゼロから打ち込んだ。これは、録音の最後に入れた音だったという。「Enola Gay」の音は、すべて手で演奏したもので、旋律は3回重ねて録っている。",
           items:[
             {asin:"B0GL7BLQC7", title:"Roland CR-78 Software Rhythm Composer（音を再現した今のソフト）", img:"https://m.media-amazon.com/images/I/71z4--f7vLL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"1986年のDepeche Modeの機材：ドラムはSynclavier、サンプリングはEmulator II", who:"Martin Gore（Depeche Mode）", search:"",
+          story:"Martin Goreは、Depeche Modeの曲を書く人。1986年8月のElectronics & Music Maker誌の取材で、当時のバンドの機材を話している。Synclavierは、いまは「おもにドラムに使っている」と言い、悪くはないが、組んだ曲の構成を変えにくいので、実用的とは言えないと語る。サンプリングは、ほとんどをEmulator IIで行ったという。記事は、バンドの中枢が、BBC Microに、UMI 2Bのインターフェースとシーケンスのソフトを組み合わせたものだと書いている。Goreは、UMIは曲の構成を組むのにとても向いていると話している。",
+          items:[
+            {asin:"B0GNMZB7GB", title:"Akai Professional MPC Sample（同じ働きのサンプラー）", img:"https://m.media-amazon.com/images/I/81DS2MNYkOL._AC_UL320_.jpg", kind:"role"},
+            {asin:"B088Y1RKWJ", title:"Classic Pop Presents Depeche Mode: Synth-Pop Pioneers（雑誌の特集号・英語）", img:"https://m.media-amazon.com/images/I/619SWTsTEzL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+        {name:"弾けない音楽を作らせたMC-4", who:"Vince Clarke（Yazoo）", search:"",
+          story:"Vince Clarkeは、Yazooのシンセサイザー奏者。MusicRadarの取材で、Mute Recordsに入ったとき、Daniel Millerがシーケンサーを紹介してくれたことを、「本当に革命的な一歩」「ひらめきの瞬間」と呼んでいる。Sound On Soundの取材では、Depeche Modeの『Speak & Spell』の大半は、そのARPのシーケンサーで作ったと話す。Depeche Modeを離れたあとは、ローランドのシーケンサーMC-4で曲を書いた。自分が弾けない音楽を作れたのは、このときが初めてだったという。BBC Microを使い始めたあとも、ときどきMC-4に切り替えたという。理由は「とにかくタイトだから」と語っている。お気に入りのシンセサイザーは、Sequential CircuitsのPro-Oneで、新品で買ったと話している。",
+          items:[
+            {asin:"B081RJQSQR", title:"Behringer PRO-1（Pro-Oneを再現した今のシンセ）", img:"https://m.media-amazon.com/images/I/611GIx6PZKL._AC_UL320_.jpg", kind:"repro"},
+            {asin:"B07VZZPX9W", title:"Roland MC-101（同じローランドの今のシーケンサー付き機械）", img:"https://m.media-amazon.com/images/I/61R8TlywQtL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。シンセ・ポップは、機械の音の上に、歌が乗る曲が多い。", note:"（値段は2026年12月時点の目安）",
