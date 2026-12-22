@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v289.5</span>
+  <span id="version-info">v289.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -15442,6 +15442,12 @@ const NODES = [
             {asin:"1495095215", title:"The Rickenbacker Electric Bass（英語の本）", img:"https://m.media-amazon.com/images/I/71Hf0duqZJL._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
+        {name:"作り直してもらった、生産の終わった形のベース", who:"Tom Araya（Slayer）", search:"ESP トム・アラヤ ベース",
+          story:"SlayerのTom Arayaは、プレシジョン・ベースを長く使ったあと、B.C. Richに自分のベースを作ってもらった、と『Guitar World』のウェブ記事（2025年3月）に書かれている。記事に引かれたAraya本人の言葉によると、きっかけは、Kerry KingがB.C. Richと仕事をしていたことで、会社が、Arayaにも楽器を作ると申し出た。Arayaが頼んだのは、会社がもう作っていなかった「ウェーブ」という形のベースで、気に入っていた形だった。会社は、その形の型紙を探し出して、Arayaの1本を作った。その後、ESPからもベースのシリーズの話があった、と本人は語っている。",
+          items:[
+            {asin:"B01AIXFOZO", title:"ESP LTD TA-204 FRX Tom Araya シグネチャー（のちに組んだESPの、Arayaの名のモデル）", img:"https://m.media-amazon.com/images/I/81bU4cOfNbL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B0DQ1ZLPT5", title:"Fender Standard Precision Bass（Arayaが長く使った種類のベース）", img:"https://m.media-amazon.com/images/I/41Rk-s7-0oL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"ドラム", hint:"両足の連打で、速さを支える", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -15523,6 +15529,11 @@ const NODES = [
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"マイクが鳴らず、歌い手のマイクを分け合った", who:"James Hetfield（Metallica）", search:"Shure SM58 ダイナミックマイク",
+          story:"MetallicaのJames Hetfieldは、2017年のグラミー賞の舞台で、Lady Gagaと一緒に「Moth Into Flame」を演奏したとき、使えるマイクが無く、前半のあいだ、Hetfieldが歌う部分が聞こえなかった。CBSの報道によると、Hetfieldは途中でGagaのほうへ寄り、Gagaのマイクを共有して、曲の残りを歌った。同じ報道によると、Lars Ulrichは『The Late Late Show with James Corden』で、Hetfieldはひどく怒っていて、楽屋の最初の5分か10分は楽しい空気ではなかった、と話している。",
+          items:[
+            {asin:"B000CZ0R42", title:"SHURE SM58-LCE ダイナミックマイク（舞台で広く使われる種類のマイク）", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
     ],
     desc:"スラッシュメタルは、ヘヴィメタルにハードコア・パンクの速度と攻撃性を注ぎ込んだスタイルだ。\n\n主役はギターで、その右手の技術が特徴の一つになっている。低音弦をパーム・ミュート（手のひらで弦を軽く押さえて音を詰める奏法）しながら、8分音符を中心に刻むダウンピッキング（すべて下向きの一方向だけで弾く奏法）が代表的だ。上下交互に弾くより体力を使うが、音の粒がそろった機関銃のような刻みが生まれる。上下交互に弾く奏法も併用される。\n\n和音はパワー・コード（ルートと5度だけの力強い和音）が基本だ。これに加えて、半音や三全音（不安定に響く音程）を織り込んだ、緊張の高いリフが使われる。リフそのものが曲の主題として働く。\n\nテンポは一般に200前後か、それ以上と速い。ドラムは、バスドラムとスネアが交互に入る倍速のツービート（ポルカに似たリズム）、いわゆるスラッシュ・ビートが軸になる。\n\n歌い方は、旋律的に歌うものから、怒鳴り・絶叫まで幅がある。歌詞は、戦争、腐敗、不正、孤立、依存、政治への悲観など、社会的・個人的な主題が多い。一方、初期にはサタンや地獄を扱うバンドもある。\n\n曲は、複数の異なるリフを継ぎ足していく形になる。テンポの急激な変化、静かなクリーン・トーン（歪んでいない音）の導入部、技巧的なギター・ソロを含む曲も多い。ライブでは観客が押し合うモッシュや、円を描いて走るサークル・ピットが起こり、演奏と観客の身体が一体となる。",
