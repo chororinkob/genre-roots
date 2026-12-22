@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v288.5</span>
+  <span id="version-info">v288.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -16762,6 +16762,11 @@ const NODES = [
             {asin:"B0DM67ZV1S", title:"Fender Jaco Pastorius Jazz Bass", img:"https://m.media-amazon.com/images/I/81Uy9tmRr5L._AC_UL320_.jpg", kind:"own"},
           ]},
       ], stories:[
+        {name:"General Motorsをやめた退職金で買った、Oscar D'Leónの最初のベース", who:"Oscar D'León", search:"ウッドベース",
+          story:"Oscar D'Leónは、General Motorsの仕事をやめたとき、受け取った退職金で、最初のベースを買った。売り手は、Junco Parkで演奏していた音楽家のArán Laderaだった。D'Leónは、El Nacionalのインタビューで「ベースを習ったことはない」と語り、音は耳で覚えて弾いていた。別のインタビューでは、初めてベースを手にしたとき、自分がどの音（調）を弾いているのかも分からなかったが、大きな感動だったと話している。ベースを弾く方法は、La Sonora Matancera（キューバの楽団）の曲を聴き、まねして覚えた。ベースに引かれたのは、どんな楽団でも中心になって引っ張る楽器だからだという。",
+          items:[
+            {asin:"B000WMAFTM", title:"ウッドベース WBS-800（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51ium1kICvL._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"キーボード", hint:"和音を刻み、合いの手で駆ける", lead:"サルサのピアノは、和音を刻みながら、同じ短い型をくり返す伴奏で、リズムの合いの手を入れ、楽団をあおる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -16801,6 +16806,11 @@ const NODES = [
           facts:[["大きさと形", "箱が大きいほど音は低く、小さいほど高い。同じ大きさでも、板の厚みで音の伸びが変わる。"], ["叩く場所", "口のふちに近いところを叩くと高く鋭い音、箱の中ほどを叩くと低く丸い音になる。"], ["口を握るか", "手で口をふさぐと、音がすぐに止まって短くなる。口を開けたままだと、余韻が長く残る。"], ["叩く棒", "木の棒だと硬く乾いた音、金属の棒だと明るく響く音になる。"], ["電子の再現", "リズムマシンの中には、本物の金属ではなく、電気の回路で金属のような音を作るものがある。ローランドのTR-808のカウベルは、その代表。"]],
           items:[
           ]},
+        {sec:"音は何で決まるか", name:"クラベスのしくみ", search:"",
+          text:"クラベスの音を決めるものは、おもに次の3つ。",
+          facts:[["2本の棒", "硬い木で作った、太さ2〜3センチ、長さ20センチほどの丸い棒が2本1組。硬い木ほど、音は高く、よく響く。"], ["持ち方", "1本を、指先とてのひらで軽く包むように持ち、手のひらの空洞で音を響かせる。もう1本の棒で、持った棒を叩く。しっかり握ると、音がこもって響かなくなる。"], ["叩く強さ", "強く叩くと大きく、弱く叩くと小さな音になる。短く乾いた音なので、そのまま、曲全体の拍の目印になる。"]],
+          items:[
+          ]},
         {sec:"代表的な種類", name:"コンガ", search:"コンガ LP",
           text:"細長い樽の形をした、手で叩く太鼓。ラテン音楽で、リズムの土台を作る。",
           facts:[["代表的な使い手", "Johnny Rodríguez（Celia Cruz＆Johnny Pachecoの録音）"], ["音", "低く丸い音から、鋭く高い音まで、叩き方で出し分ける"], ["音の出し方", "手のひら・指・手の付け根で、皮を叩く"], ["使われる音楽", "サルサ・ラテン・マンボ・ジャズ"], ["大きさ", "高さおよそ75センチ。皮の直径は、およそ25〜30センチ"], ["主なメーカー", "LP（アメリカ）、マイネル（ドイツ）など"], ["値段の目安", "LP Giovanni Compact Conga 約5.7万円"]],
@@ -16826,6 +16836,13 @@ const NODES = [
           facts:[["代表的な使い手", "サルサの楽団で、拍の目印を打つ"], ["音", "乾いた、高く硬い金属の音。短く切れる"], ["音の出し方", "手に持つか、台に付けて、棒で叩く"], ["使われる音楽", "サルサ・ラテン・ファンク・ロック"], ["大きさ", "手のひらほどの小さいものから、両手ほどの大きなものまである"], ["主なメーカー", "LP（アメリカ）"], ["値段の目安", "LP Aspire E-Z Grip Cowbell 約4,800円"]],
           items:[
             {asin:"B003AILOIQ", title:"LP Aspire E-Z Grip Cowbell（今の製品）", img:"https://m.media-amazon.com/images/I/51HToF-CcaL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {sec:"代表的な種類", name:"クラベス", search:"クラベス",
+          text:"硬い木の棒を2本1組にして、打ち合わせて鳴らす打楽器。高く乾いた、よく通る音が出る。",
+          facts:[["代表的な使い手", "サルサの楽団で、リズムの型を打つ"], ["音", "高く乾いて、よく通る、短い音"], ["音の出し方", "1本を軽く持ち、もう1本で叩く"], ["使われる音楽", "サルサ・ラテン・ルンバ・カリブの音楽"], ["大きさ", "長さおよそ20センチ、太さ2〜3センチの棒が2本1組。硬い木（ローズウッドなど）"], ["主なメーカー", "LP（アメリカ）、マイネル（ドイツ）など"], ["値段の目安", "MEINL CL1RW 約2,600円"]],
+          items:[
+            {asin:"B000EIE6WG", title:"MEINL クラベス Wood Claves Classic CL1RW（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/91qXu8RU7-L._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0006A7WKK", title:"LP クラーベ Traditional Clave LP262（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/511u0+oCYIL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
       ]},
