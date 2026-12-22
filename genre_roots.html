@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v287.8</span>
+  <span id="version-info">v287.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3602,6 +3602,11 @@ const NODES = [
             {asin:"B0010YSF3E", title:"YAMAHA オーボエ YOB-431", img:"https://m.media-amazon.com/images/I/51ocC-HJ6HL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"オーボエ奏者だったJenkinsと、シンセサイザーで弾いた木管", who:"Karl Jenkins", search:"Roland D-50 Roland Cloud",
+          story:"Karl Jenkinsは1944年にウェールズで生まれ、子どものころにピアノとオーボエを学び、ウェールズ国立ユース・オーケストラの首席オーボエ奏者になった。のちにジャズ・ロックのバンドSoft Machineで、キーボードやサックスとともにオーボエを担当した。1997年のSound on Soundの取材で、『Adiemus』の最初のアルバム『Songs of Sanctuary』（1995年）について、歌の重ね録りのあとに、キーボードの仮の演奏をオーケストラの生演奏に置き換えたが、最初の4小節の木管だけはRoland D-50で弾かれた音で、「2枚のアルバムの中でシンセサイザーを使ったのはそこだけ」と語っている。自宅の部屋にはD-50とYamaha DX7などのキーボードがあり、そこで息子のJodyと基本のリズムを録ったとも話している。キーボードでごく単純なコードを、クリックに合わせて弾いたという。",
+          items:[
+            {asin:"B0C3V92GXQ", title:"Roland Cloud D-50（D-50の音を再現したソフト）", img:"https://m.media-amazon.com/images/I/41vWIUS80wL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ]},
       {inst:"弦楽器", hint:"弓でこすって、長くのびる音", lead:"ニューエイジの弦楽器は、弓でこすって、息の長いやわらかな旋律や、背景に広がる和音を作る。ピアノと2人だけで、静かに寄り添うように弾かれることも、大人数の弦楽合奏として曲を包むこともある。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -3617,6 +3622,11 @@ const NODES = [
             {asin:"B002021HIK", title:"STENTOR バイオリンセット SV-180 4/4", img:"https://m.media-amazon.com/images/I/713cyMah3NL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"バイオリン奏者のために書かれた『Spiegel im Spiegel』", who:"Arvo Pärt", search:"バイオリン 楽譜 ペルト",
+          story:"Arvo Pärtは1978年、ロシアのバイオリン奏者Vladimir Spivakovに頼まれて、バイオリンとピアノのための『Spiegel im Spiegel』を書いた。曲はSpivakovに捧げられ、1978年12月27日、モスクワ音楽院の大ホールで、Spivakovのバイオリンと、Boris Bekhterevのピアノで初演された。旋律を弾くのはバイオリンで、ピアノは3つの音の伴奏をつける。Arvo Pärt Centreは、この曲を一見単純だが、演奏者が音楽に命を与えるのは大きな難題だと紹介し、Pärtは、演奏者が自我を抑えることと、純粋さや無垢さを重んじる、と書いている。のちにSpivakovは、ピアノのSergei Bezrodnyiとともに、この曲をECMのアルバム『Alina』に録音した。",
+          items:[
+            {asin:"B00NYKL9VM", title:"Spiegel im Spiegel for Violin and Piano（バイオリンとピアノの楽譜・Universal Edition）", img:"https://m.media-amazon.com/images/I/41rYjKPT+EL._AC_UL320_.jpg", kind:"book"},
+          ]},
       ]},
       {inst:"ハーモニカ", hint:"息を吸って吐いて鳴らす、素朴な音", lead:"ニューエイジのハーモニカは、手のひらに収まる小さな楽器で、息を吸っても吐いても鳴る金属のリードを使い、素朴でやさしい旋律を添える。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -3633,6 +3643,11 @@ const NODES = [
             {asin:"B007J4AHLC", title:"HOHNER ブルースハープ 532/20MSX（同じ種類の楽器）", img:"https://m.media-amazon.com/images/I/51XENy17WIL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"調律まで自分で変える、ビッグ・リバーのハーモニカ", who:"George Winston", search:"HOHNER Big River Harp A",
+          story:"2023年に亡くなったGeorge Winstonは、ピアノのほかに、ハーモニカのひとり演奏も続けた。公式サイトのQ&Aによると、よく使ったのはHohnerのBig Riverの低いDの調子のもので、Aの調子のものも使った。低いDのものには、Hohnerの別の部品（Low D Cross Harpのリード板）を入れていたが、Winston自身は、どちらの部品ももう手に入らないと書いている。調律は、Rick Eppingが考えた、5番と9番の穴の吸う音を半音上げる方法が中心で、これで長7度の音が出せるようになる。Winstonは、調律のしかたもEppingから習ったと書いている。Winstonによれば、EppingはHohnerの製品担当を18年務めた人で、穴が12個ある低いDのハーモニカも、Eppingに作ってもらった。最初の主なハーモニカの師はSam Hintonで、もう一人の師がEppingだという。",
+          items:[
+            {asin:"B00V6CRYVE", title:"HOHNER Big River Harp/A（話に出てくるBig Riverの、Aの調子）", img:"https://m.media-amazon.com/images/I/41g0q5x+OUL._AC_UL320_.jpg", kind:"own"},
+          ]},
       ]},
       {inst:"キーボード", hint:"静かなピアノと、やわらかな電気の音", lead:"ニューエイジの音の中心は、ピアノの澄んだ長い響きと、シンセサイザーが作る、あたたかく広がる音。ゆったりした曲で、1音ずつの余韻や、重なる和音を聞かせるために使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
