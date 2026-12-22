@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v297.4</span>
+  <span id="version-info">v297.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -13878,6 +13878,12 @@ const NODES = [
             {asin:"B00XZ4CK92", title:"Fender Player II Precision Bass", img:"https://m.media-amazon.com/images/I/61JbOwYPwXL._AC_UL320_.jpg", kind:"same"},
             {asin:"4401657314", title:"ザ・クラッシュと日本", img:"https://m.media-amazon.com/images/I/816t-nEWYUL._AC_UL320_.jpg", kind:"bbook"},
           ]},
+        {name:"1本だけ録音に使った、Ibanezのベース", who:"Adam Clayton（U2）", search:"アイバニーズ ショートスケール ベース",
+          story:"U2のAdam Claytonは、2023年4月公開のGuitar Worldの取材記事で、「With or Without You」のベースについて話している。使ったのは、何年も前にIbanezからもらったままだった小さなベース。低音が多すぎて中音が無く、音が抜けてこないので、それまで一度も使っていなかった。ただ、この曲では「足元に響くような、鈍い低音」がほしくて、このベースを選んだ。",
+          items:[
+            {asin:"B004MMTIEQ", title:"Ibanez Gio SR miKro ショートスケール 4弦エレクトリックベース（同じメーカーの短いベース）", img:"https://m.media-amazon.com/images/I/71HgEIfHyqL._AC_UL320_.jpg", kind:"type"},
+            {asin:"0007196687", title:"U2 by U2", img:"https://m.media-amazon.com/images/I/61SUVPK7l-L._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
       {inst:"キーボード・シンセサイザー", hint:"弦を叩くか、電気で鳴らすか、音を作るか", lead:"鍵盤の楽器は、見た目は似ていても、音の出る仕組みがまるで違う。本物の弦を叩くピアノ、電気で鳴らすピアノ、音を伸ばし続けるオルガン、音を一から作るシンセサイザー。", note:"（値段は2026年11月時点の目安）",
        basics:[
@@ -14039,6 +14045,12 @@ const NODES = [
           story:"1967年、The Whoがアメリカのテレビ番組「スマザーズ・ブラザーズ・ショー」で「My Generation」を演奏したとき、Keith Moonは舞台係にお金を渡して、バスドラムに火薬を仕込ませていた。舞台係は火薬をいつもよりずっと多く詰めていて、演奏の最後に大爆発が起きた。そばにいたPete Townshendは髪を焦がし、耳を痛めたとも言われる。",
           items:[
             {asin:"4309980015", title:"ザ・フー（文藝別冊）", img:"https://m.media-amazon.com/images/I/81BrugSX4LL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+        {name:"ティンバレスのように鳴らすロトタム", who:"Roger Taylor（Queen）", search:"ロートタム",
+          story:"Queenの Roger Taylorは、Modern Drummerの1984年10月号の取材で、ステージで使うドラムについて話している。ふだん、セットのあちこちにシモンズの電子ドラムを散らして置き、ロトタム（回して音の高さを変えられる、小さな太鼓）を2つほど、ふつうのタムとしてではなく、ティンバレスのように使うという。そのほうが音がよく抜けるからだ、と本人は話している。",
+          items:[
+            {asin:"B0H6PTN317", title:"REMO ROTOTOM ロートタム 12インチ（同じメーカーの今の製品）", img:"https://m.media-amazon.com/images/I/613r-ertpzL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"4401647963", title:"MUSIC LIFE 特集 ロジャー・テイラー／QUEEN", img:"https://m.media-amazon.com/images/I/61zoCHHW1FL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"あの歪んだ音が生まれる場所", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年11月時点の目安）",
