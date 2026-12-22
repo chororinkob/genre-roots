@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v288.7</span>
+  <span id="version-info">v288.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -5768,6 +5768,12 @@ const NODES = [
             {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"和音の形に合わせて変えたベースの調弦", who:"Steve Severin（Siouxsie and the Banshees）", search:"Fender Jazz Bass",
+          story:"Siouxsie and the Banshees のベースのSteve Severinは、1986年5月の雑誌のインタビューで、ライブではフェンダーのジャズ・ベースに戻ったと語っている。Musician Stingrayというベースも持っているが、音があまり太くないので、舞台ではあまり使わないという。アンプはアンペグのSVTで、コーラス、フランジャー、オクターブ・ディバイダー（音を1オクターブ低くする機械）を詰めたラックも使っていると話している。また、ピアノで見つけた和音の形を、ベースでは指が届かず弾けなかったため、弦の調子を変え、E/A/D/GではなくA/C/D/A#にしたといい、ギターのJohn Carruthersにとっては困ったことになる、と語っている。",
+          items:[
+            {asin:"B0D2LP9QRN", title:"Fender Player II Jazz Bass（Severinが使うと語った型の今のモデル）", img:"https://m.media-amazon.com/images/I/519BjH-TbLL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B085TCRW6J", title:"Ampeg SVT-CL（Severinが使うと語ったアンプと同じシリーズの今の製品）", img:"https://m.media-amazon.com/images/I/61Tw6BzoyzL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"ドラム", hint:"太鼓とシンバル、組み合わせで変わる", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。本物の太鼓を叩く生ドラムは、音がとても大きい。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -5794,6 +5800,12 @@ const NODES = [
             {asin:"B0799L8MJT", title:"TAMA CLUB-JAM（4点セット）", img:"https://m.media-amazon.com/images/I/71qhFavzt0L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"前任者から引き継いだセットに飽きて組んだ、グレッチの胴のドラム", who:"Budgie（Siouxsie and the Banshees）", search:"Gretsch ドラムセット",
+          story:"Siouxsie and the Banshees のドラマーのBudgieは、1984年6月の雑誌のインタビューで、バンドに加わったとき、前任のKenny Morrisのころからあったパールのドラムセットを引き継いだが、飽きてしまったと語っている。次のセットは、ロンドン南部のパトニーのスタジオで手に入れた、金具の付いていないグレッチの太鼓の胴に、プレミアの金具を付けたものだという。1986年5月の別の雑誌のインタビューでは、グレッチのセットを1980年から使っていると語り、最近は違う音を探して、胴がもっと厚いソナーのセットも手に入れたと話している。",
+          items:[
+            {asin:"B01H40EY1O", title:"Gretsch Catalina Club（同じメーカーの今のドラムセット）", img:"https://m.media-amazon.com/images/I/618xgMZZ9yL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"4845640112", title:"That Great GRETSCH DRUMS（グレッチのドラムの本）", img:"https://m.media-amazon.com/images/I/91sjwVr75VL._AC_UL320_.jpg", kind:"book"},
+          ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"人の代わりに、冷たく拍を刻む", lead:"リズムマシンは、ドラムの音を決めた順番で繰り返し鳴らす機械。ゴシック・ロックでは、ドラマーの代わりに、乾いた機械の拍が曲の骨組みになるバンドもある。", note:"（値段は2026年12月時点の目安）",
        basics:[
