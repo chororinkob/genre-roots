@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v287.7</span>
+  <span id="version-info">v287.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -14080,6 +14080,18 @@ const NODES = [
             {asin:"4636910664", title:"ピアノ図鑑　歴史、構造、世界の銘器", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
+        {name:"ピアノの下から拾った音", who:"Jerry Lee Lewis", search:"グランドピアノ",
+          story:"Jerry Lee Lewisは、メンフィスのSun Recordsで、はじめ小さなスピネット（小型の縦型ピアノ）を弾いていた。録音を担当したJack Clementは、ほとんどの録音は、その小さな古いスピネットで録ったと語っている。のちに小型のコンサート用ピアノが入り、Clementの回想では、1957年の「Great Balls of Fire」は、その新しいピアノで、何度かのセッションを重ねて仕上げられた。Clementは、ピアノの上からではなく、下の板をはずして、中にマイクを差し込んで録ったところ、とてもいい音になったと語り、それがLewisの大ヒット曲すべてに聞こえる音だと言っている。",
+          items:[
+            {asin:"4636910664", title:"ピアノ図鑑 歴史、構造、世界の銘器（ピアノの本）", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
+            {asin:"B07F8GWQSV", title:"Jerry Lee Lewis: His Own Story（Rick Bragg・英語の本）", img:"https://m.media-amazon.com/images/I/81cDf8s5iML._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"80番の弦を切った叩き方", who:"Little Richard", search:"グランドピアノ",
+          story:"Little Richardは、1955年9月、ニューオーリンズのJ&Mスタジオで「Tutti Frutti」を録音し、ピアノとリード・ボーカルを受け持った。プロデューサーのBumps Blackwellは、Richardのことを、ピアノを強く叩きすぎて、太さ80番の弦を切ってしまう、自分の知るただ一人の人だったと振り返り、そういうことが数回あったと語った。米国議会図書館のサイトに載る、ロック史家Susan Masinoの寄稿が、この言葉を伝えている（寄稿は筆者の見解で、図書館の見解ではないと断ってある）。",
+          items:[
+            {asin:"4636910664", title:"ピアノ図鑑 歴史、構造、世界の銘器（ピアノの本）", img:"https://m.media-amazon.com/images/I/81sEcA9ZSPL._AC_UL320_.jpg", kind:"book"},
+            {asin:"B00CF4M84K", title:"The Life and Times of Little Richard: The Authorized Biography（英語の本）", img:"https://m.media-amazon.com/images/I/81pCITnSCbL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌を、近くで拾う", lead:"歌声を、最初に電気に変えるのがマイク。ロックンロールでは、叫ぶような歌や、息を切る歌い方を、舞台でも録音でも近くで拾うマイクが似合った。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -14095,6 +14107,11 @@ const NODES = [
             {asin:"B000CZ0R42", title:"SHURE SM58", img:"https://m.media-amazon.com/images/I/41KmMcrhTKL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
+        {name:"「エルヴィス・マイク」と呼ばれるShure 55S", who:"Elvis Presley", search:"Shure 55SH",
+          story:"Shure社の記事によると、Elvis Presleyは、できるときはいつも、同社のマイク55Sを使い、このマイクには「エルヴィス・マイク」という愛称がある。55Sは、1950年代にテレビが広まったとき、歌い手の顔を隠さない小さなマイクとして作られた、Unidyne I Model 55の小型版である。同社は、Elvisが1954年にSun Studiosで「That's All Right」を録音したときに歌ったのも、このマイクだと説明している。Sound on Soundによると、Sun Studioの録音室には、Elvisが録音で使ったマイクが、今も飾られている（機種は書かれていない）。",
+          items:[
+            {asin:"B0002GZKWU", title:"SHURE 55SH Series II（同じ型の流れをくむ今のモデル）", img:"https://m.media-amazon.com/images/I/81ZG4fZ0zSL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
     ],
     desc:"ロックンロールは、1950年代に定着した、ロックの最初の形だ。\n\n中心になるのは、ピアノとギターだ。ギターは、軽く歪ませた程度の音でリフとソロを弾く。Chuck Berryのトレードマークとされるのは、2音を同時に鳴らすダブルストップ（重音）の奏法で、これが定番になっている（Jordan楽団の奏法を取り入れた）。ピアノは打楽器のように激しく叩かれ、サックスがソロを取ることも多い。\n\n和声（コードの響き）は、非常に単純だ。ブルースから受け継いだ三つの和音による12小節形式、いわゆるブルース進行が、骨格をなす場合が多い。伴奏の要は、ブギウギ・ベースと呼ばれる音型だ。根音・3度・5度・6度（・短7度）を上下する定型を、ピアノの左手やギターが延々と刻む。これが、体を揺らす原動力になる。\n\nテンポは、BPM（1分間の拍数）が速い曲が多いが、90〜130台の曲も少なくない。拍子は4分の4だ。8分音符を三連符（1拍を三つに分けた形）寄りに跳ねさせるシャッフルと、跳ねないストレートな8分音符が、併存していた。1950年代半ば以降は、ストレートな8分音符が特徴的になった。これが、独特の前のめりな勢いを生む。ドラムは、スネアの2拍目と4拍目を強く叩く。\n\n歌唱は、叫びに近い高揚感を持つ。しゃがれ声やファルセットの裏返りも、表現として用いられる。\n\n歌詞は、恋愛、車、学校、踊りといった、若者の日常を扱う。大人の世界の価値観をからかう視点も含む。\n\n曲の長さは、当時のシングル盤の収録時間とラジオ向けの事情で、平均2分台後半だった。",
