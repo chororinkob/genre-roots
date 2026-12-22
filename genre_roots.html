@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v296.2</span>
+  <span id="version-info">v296.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -14672,6 +14672,16 @@ const NODES = [
             {asin:"B0BVGV7BSB", title:"Squier Sonic Telecaster（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61qHwIQNLVL._AC_UL320_.jpg", kind:"type"},
             {asin:"4401618505", title:"エグジット・ミュージック―レディオヘッド・ストーリー", img:"https://m.media-amazon.com/images/I/41SmxhMQg9L._AC_UL320_.jpg", kind:"bbook"},
           ]},
+        {name:"テレキャスターの相棒に選んだレスポール", who:"Joey Santiago（Pixies）", search:"Epiphone Les Paul Standard",
+          story:"Pixiesのギタリスト、Joey Santiagoは、本人の回想では、はじめOvationのViperというギターを持っていた。母親が買ってくれたものだった。やがてバンドの仲間のCharles Thompson（Black Francis）がテレキャスターを買い、Santiagoはレスポールを買った。本人は、この2本の組み合わせが「完璧に思えた」と語っている。アルバム『Beneath the Eyrie』の録音では、Bigsbyを付けた黒い'57年型レスポールの復刻版を、Marshall JCM 800につないで弾いたと、本人が語っている。",
+          items:[
+            {asin:"B0GK7KXSW9", title:"Epiphone Les Paul Standard 50s（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61sGg14Ip-L._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {name:"弦を1本外した「Iris」のギター", who:"John Rzeznik（Goo Goo Dolls）", search:"Epiphone Casino",
+          story:"Goo Goo DollsのJohn Rzeznikは、「Iris」を変則の調弦で弾く。本人は、調弦はB D D D D で、上のE弦を外したと語っている。変わった調弦のため、ネックに負担がかかり、ネックの反りを直すトラスロッドを、毎日か数日ごとに調整する必要があるとも語っている。",
+          items:[
+            {asin:"B003HAQ7W0", title:"Epiphone Casino（本人が好きなモデルと同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61iaBNoO6ML._AC_UL320_.jpg", kind:"type"},
+          ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -14764,6 +14774,12 @@ const NODES = [
             {asin:"B0002D0C5I", title:"Electro-Harmonix Small Clone（コーラス）", img:"https://m.media-amazon.com/images/I/71cGY+plYlL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
+        {name:"アンプを行き来した「The One I Love」", who:"Peter Buck（R.E.M.）", search:"VOX AC30",
+          story:"R.E.M.のPeter Buckは、「The One I Love」の録音で、MesaのBoogieとVoxのAC30の2つのアンプを行き来して使ったと、本人が語っている。生演奏のギターには、本人によれば、1981年製の黒いRickenbacker 360 Jetgloを重ねた。弦は、本人によれば、高いE弦に.014、低いE弦に.058を張った。本人は、スタジオではほとんどエフェクター（音を変える機械）を使わず、この曲にも使わなかったと語っている。",
+          items:[
+            {asin:"B0G7VMVCT1", title:"VOX AC30HWR2（同じ型の今のアンプ）", img:"https://m.media-amazon.com/images/I/91DQ7K1FruL._AC_UL320_.jpg", kind:"same"},
+            {asin:"478970713X", title:"R.E.M.スト-リ-", img:"https://m.media-amazon.com/images/I/71fu6lNyVgL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
