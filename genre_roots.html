@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v328.4</span>
+  <span id="version-info">v328.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -16440,33 +16440,22 @@ const NODES = [
             {asin:"B0BVGV7BSB", title:"Squier Sonic Telecaster", img:"https://m.media-amazon.com/images/I/61qHwIQNLVL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
-        {name:"弦に紙をはさんだギター", who:"Johnny Cash", search:"ドレッドノート アコースティックギター",
-          story:"Johnny Cashは、1955年にメンフィスのサン・レコードから歌い手として世に出た。バンドは、ギターのLuther PerkinsとベースのMarshall Grantの2人だけで、「Tennessee Two」と呼ばれた。ドラムの無い小さな編成だったので、Cashはギターの弦のあいだに紙をはさみ、かき鳴らすと小太鼓のような「シャッ」という音が出るようにしたと言われる。1956年の「I Walk the Line」は、汽車が走るような「ブーン・チカ・ブーン」の刻みに乗せて録音され、カントリーのヒット・チャートの1位になった。",
+        {name:"ピックガードの下に隠した、エスクァイアの首のピックアップ", who:"Brad Paisley（Brad Paisley feat. Alison Krauss）", search:"フェンダー エスクァイア",
+          story:"Brad Paisleyは、フェンダー社のエスクァイア（ピックアップが1つだけのギター）に、首の側のピックアップを、ピックガードの下に隠して足した。本人の話では、ピックアップの会社Seymour Duncanの工場を訪ねた。Paisleyは、ステージでエスクァイアを何本も弾いてきたが、曲によっては首の側の音が欲しかった。工場が作ったのは、ピックガードのすぐ下に置く、背の高いセラミックの磁石を使ったピックアップだった。弦から離れているので、磁石の引っぱりは小さい。Paisleyは、これを先に自分の古いエスクァイアの何本かに入れていて、のちにフェンダーに、売り出す製品にも付けようと持ちかけた。",
           items:[
-            {asin:"B07629J68X", title:"Martin D-28（同じ種類の楽器・ドレッドノート型）", img:"https://m.media-amazon.com/images/I/71uOzQrNjpL._AC_UL320_.jpg", kind:"type"},
-            {asin:"B0FW6Z6441", title:"Cash: The Autobiography（ジョニー・キャッシュの自伝・英語）", img:"https://m.media-amazon.com/images/I/01MKUOLsA5L._AC_UL320_.gif", kind:"pbook"},
+            {asin:"B073VSHD7S", title:"Fender Brad Paisley Road Worn Telecaster（本人モデル）", img:"https://m.media-amazon.com/images/I/71yF2By8KwL._AC_UL320_.jpg", kind:"own"},
+            {asin:"1451625529", title:"Diary of a Player（ブラッド・ペイズリーの本・英語）", img:"https://m.media-amazon.com/images/I/51H-281jHXL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"「Trigger」と呼ばれるギター", who:"Willie Nelson", search:"クラシックギター",
-          story:"Willie Nelsonが50年以上弾き続けているのは、マーティンのN-20という、ナイロン弦のクラシックギター。1969年、前のギターが壊れたとき、ナッシュビルのShot Jacksonの店にあったこのギターを、電話で、見ないまま買った。ずっと後になってから、西部劇の俳優Roy Rogersの馬の名前を取って、「Trigger」と呼ぶようになった。クラシックギターには、ピックから表の板を守る板（ピックガード）が無いため、長年ピックが当たり続けた表の板には、大きな穴が開いている。板には、最初に書いたLeon Russellをはじめ、音楽家や仕事仲間など、100人以上の友人のサインがある。",
+          story:"Willie Nelsonは、2020年のPremier Guitarの取材で、愛用のマーティンのギター「Trigger」をどう手に入れたかを、自分の言葉で語っている。ナッシュビルのShot Jacksonに「マーティンのギターを1本送ってくれ」と頼むと、そのとおりにマーティンが送られてきた。Nelsonは「ナッシュビルで、見ないまま買った」と話している。",
           items:[
             {asin:"B005DXYCXA", title:"YAMAHA CG102（同じ種類の楽器・クラシックギター）", img:"https://m.media-amazon.com/images/I/61v9dIDdeGL._AC_UL320_.jpg", kind:"type"},
             {asin:"B00QQPK40O", title:"It's a Long Story: My Life（ウィリー・ネルソンの自伝・英語）", img:"https://m.media-amazon.com/images/I/A1eYf6KmhiL._AC_UL320_.jpg", kind:"pbook"},
           ]},
         {name:"爪で刻んだ「9 to 5」", who:"Dolly Parton", search:"ドリー・パートン",
-          story:"Dolly Partonは、1979年、映画『9 to 5』の撮影の合間に、自分の爪どうしを打ち合わせて鳴らしながら、主題歌「9 to 5」を書いたと語っている。カチカチというその音が、オフィスのタイプライターの音に似ていたため、1980年のレコードの録音でも、本人の爪の音がリズムとして使われた。曲は1981年、アメリカのヒット・チャートの1位になった。",
+          story:"Dolly Partonは、映画『9 to 5』の撮影中に、主題歌「9 to 5」を書いたと語っている。現場の邪魔になること、気が散ることを避けたいと考え、ギターは持たず、アクリルの長い爪どうしを打ち合わせ、パチパチという打楽器のような音でリズムを取った。その音はタイプライターにも似ていると、本人は言っている。夜はホテルの部屋で、その日に作ったものを書き留めた。",
           items:[
             {asin:"B0892JKJ9D", title:"Dolly Parton, Songteller（ドリー・パートンが自分の歌を語った本・英語）", img:"https://m.media-amazon.com/images/I/91ocitoejmL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
-        {name:"17ドルのギター", who:"Loretta Lynn", search:"アコースティックギター",
-          story:"Loretta Lynnは、ケンタッキー州の炭鉱の村に生まれ、10代で結婚して、ワシントン州に移った。夫のDoolittleは、妻の歌のうまさを知っていて、シアーズ・ローバックで17ドルのハーモニー社のギターを買って贈った。Lorettaは、そのギターで独学で弾き方を覚え、自分で曲を作りはじめた。1970年には、炭鉱夫の娘として育った自分の子ども時代を歌った「Coal Miner's Daughter」を出した。",
-          items:[
-            {asin:"B084MHTQSZ", title:"Coal Miner's Daughter（ロレッタ・リンの自伝・英語）", img:"https://m.media-amazon.com/images/I/81SAk+K+psS._AC_UL320_.jpg", kind:"pbook"},
-          ]},
-        {name:"黒く塗られていた、ペイズリーのテレキャスター「La Brea」", who:"Brad Paisley", search:"フェンダー テレキャスター ペイズリー",
-          story:"Brad Paisleyは、フェンダー社が1968年から1969年に作ったペイズリー柄のテレキャスターを探して、直す人だった。本人の回想では、楽器店のChicago Music Exchangeに、塗り直された1968年製のテレキャスターが無いか尋ねたところ、黒いものがあるが塗りはよくない、と言われた。Paisleyは気にせず、それを買った。ペイズリー柄に仕立て直すつもりで、職人のBill Crookに見てもらうと、Crookは黒い塗装のひび割れに気づき、ネックを外した。すると下から、元のペイズリー柄の紙が出てきた。Paisleyは「うっかりペイズリーのテレキャスターを買っていた」と語っている。化石がタールの池から出てきたようだとして、このギターを「La Brea」と呼んでいる。のちに前の持ち主が名乗り出て、本人に語ったところでは、ペイズリーの型が売れなかったので安く買い、裏庭で黒く塗ったのだった。",
-          items:[
-            {asin:"B073VSHD7S", title:"Fender Brad Paisley Road Worn Telecaster（本人モデル）", img:"https://m.media-amazon.com/images/I/71yF2By8KwL._AC_UL320_.jpg", kind:"own"},
-            {asin:"1451625529", title:"Diary of a Player（ブラッド・ペイズリーの本・英語）", img:"https://m.media-amazon.com/images/I/51H-281jHXL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"スティール・ギター", hint:"すべって泣く、カントリーの音色", lead:"金属の棒で弦を押さえ、すべらせて弾くギターを、まとめてスティール・ギターと呼ぶ。音程がなめらかにすべる、すすり泣くような響きは、カントリーの音の代名詞になった。", note:"（値段は2026年12月時点の目安）",
@@ -16601,12 +16590,6 @@ const NODES = [
             {asin:"B06Y5CBK6C", title:"XIAOKOA ワイヤレス ヘッドセットマイク", img:"https://m.media-amazon.com/images/I/61n-U2z8ULL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"走り回るためのマイク", who:"Garth Brooks", search:"ヘッドセットマイク",
-          story:"Garth Brooksは、1990年代、ギターを壊したり、ロープで宙を舞ったりする、ロックのような大がかりな演出を、カントリーの舞台に持ち込んだ。それまでのカントリーの歌い手は、マイクの前に立って歌うのがふつうだったが、Brooksは、頭に付けるワイヤレスのヘッドセットマイクを使い、広い舞台を走り回って歌った。音響機器の会社クラウンは、Brooksのために、頭に付けるマイクCM311を作った。",
-          items:[
-            {asin:"B0001DBZNM", title:"SHURE WH20XLR（同じ種類のマイク・ヘッドセットマイク）", img:"https://m.media-amazon.com/images/I/41QW-A5UjJL._AC_UL320_.jpg", kind:"type"},
-            {asin:"1595910999", title:"Garth Brooks The Anthology: The First Five Years（ガース・ブルックスの本・英語）", img:"https://m.media-amazon.com/images/I/8103BTP15qL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
       ]},
     ],
     desc:"カントリーは、英国諸島系の民謡・舞踏音楽を土台に、アフリカ系アメリカ人の音楽（ブルース、バンジョー）などが混ざって形成された、米国南部および西部の大衆音楽だ。\n\n主役はフィドルとギターで、リズムの土台はギターまたはバンジョーが担う。バンジョーの位置づけは、スタイルによって違う。1950年代以降は、ペダル・スティール・ギターも加わった。ペダル・スティールは、膝と足でペダルを操作して弦の音程を変える楽器だ。和音の中の特定の音だけが滑らかに動くという独特の効果を生み、1950年代以降のカントリーの音色を特徴づける要素の一つとなっている。\n\n拍子は2/4・4/4・3/4（ワルツ）が中心だ。4拍子の曲では、2拍目と4拍目を強く弾くバックビートが多い。ベースは、根音（和音の基本の音）と5度を交互に弾く、いわゆるブンチャ型の刻みが基本になる。和声（コードの響き）は単純で、主和音（中心の和音）、属和音、下属和音の三つで成り立つ曲が多い。旋律はメジャー・ペンタトニック（明るい5音音階）を使うことが多く、比較的素朴な旋律が多い。\n\n歌では、言葉が明瞭に伝わることを最優先する。南部の訛りを隠さず、時に鼻にかかった発声や、裏声へ跳ね上がるヨーデル的な技法も使う。\n\n歌詞は、歌詞中心のスタイルが主流だ。失恋、家族、酒、労働、故郷、信仰、そして人生の後悔が、具体的な情景描写を通じて語られる。一方で、ブルーグラスやウエスタン・スウィングなど、楽器の技巧を重視するスタイルもある。",
