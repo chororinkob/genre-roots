@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v329.3</span>
+  <span id="version-info">v329.4</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3407,29 +3407,28 @@ const NODES = [
             {asin:"B0GK78RY5H", title:"Epiphone Les Paul Junior", img:"https://m.media-amazon.com/images/I/612U3W5vU9L._AC_UL320_.jpg", kind:"same"},
           ]},
       ], stories:[
-        {name:"約50ドルで買ったモズライト", who:"Johnny Ramone（Ramones）", search:"モズライト ギター",
-          story:"Johnny Ramoneは1974年、ニューヨークの楽器店で、モズライトの「ベンチャーズII」を約50ドルで買った。店でいちばん安いギターの1本で、ほかに使っている人がいないことも気に入った。ほぼ、ピックを上から下へ振り下ろすだけの弾き方で、速い和音を切れ目なく刻み続けた。最初の青い1本は1977年に盗まれ、そのあとに買った白いベンチャーズIIを、Ramonesの最後のライブまで使った。",
-          items:[
-            {asin:"B0DZ61FMQ7", title:"Aria DM-206（モズライトに似た形の今のモデル）", img:"https://m.media-amazon.com/images/I/5144BIT-LKL._AC_UL320_.jpg", kind:"type"},
-            {asin:"4898154697", title:"Thank You RAMONES", img:"https://m.media-amazon.com/images/I/81ZZx+nhvLL._AC_UL320_.jpg", kind:"bbook"},
-          ]},
-        {name:"ステッカーを貼った白いレスポール", who:"Steve Jones（Sex Pistols）", search:"レスポール ギター",
-          story:"Steve Jonesが弾いた白いギブソンのレスポール・カスタムは、もとはNew York DollsのSylvain Sylvainのものだった。マネージャーのMalcolm McLarenがアメリカから持ち帰り、Jonesに渡した。胴には、ピンナップの女性のステッカーが2枚貼ってあった。アルバム『Never Mind the Bollocks』では、Jonesがギターを何度も重ねて録音し、厚い音の壁を作った。",
-          items:[
-            {asin:"B08GWR3663", title:"Epiphone Les Paul（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/51rzRHY7kIL._AC_UL320_.jpg", kind:"type"},
-            {asin:"B09QQ5SJPT", title:"ロンリー・ボーイ ア・セックス・ピストル・ストーリー", img:"https://m.media-amazon.com/images/I/91Cnlu0UARL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
-        {name:"黒く塗りつぶしたテレキャスター", who:"Joe Strummer（The Clash）", search:"テレキャスター",
-          story:"Joe Strummerのギターは、1966年製のフェンダー・テレキャスター。The Clashを組む前の1975年に手に入れた。もとは3色のサンバースト塗装（ふちへ向かって色が濃くなる塗り方）だったが、車用の塗料で黒く塗りつぶした。胴には「Ignore Alien Orders」と書いたステッカーを貼った。塗装がはげ落ちても、亡くなるまで、主力のギターとして使い続けた。",
-          items:[
-            {asin:"B0BVGV7BSB", title:"Squier Sonic Telecaster（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61qHwIQNLVL._AC_UL320_.jpg", kind:"type"},
-            {asin:"440163134X", title:"リデンプション・ソング ジョー・ストラマーの生涯", img:"https://m.media-amazon.com/images/I/41Xa3x+HcmL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
         {name:"持ち主が見に来たレスポールTVジュニア", who:"Steve Diggle（Buzzcocks）", search:"レスポールジュニア",
           story:"Steve Diggleは、Buzzcocksのギタリスト。1978年のデビュー・アルバム『Another Music in a Different Kitchen』を録音するころ、1959年製のギブソン・レスポールTVジュニアを弾いていた。もとは、The Holliesの Tony Hicks のギターだった。録音中のスタジオにHicksが来て、そのギターを見ると「それは俺のギターだ」と言った。Diggleは「盗品のギターを買ってしまったのか」と思ったという。本人の回想では、Hicksはそのギターを店に売ったあと、手放したことを悔やんでいた。",
           items:[
             {asin:"B0GK78RY5H", title:"Epiphone Les Paul Junior TV Yellow（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/612U3W5vU9L._AC_UL320_.jpg", kind:"type"},
             {asin:"B0D1NQ11K1", title:"Autonomy: Portrait of a Buzzcock（英語の本）", img:"https://m.media-amazon.com/images/I/81Hea9EyLLL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"安い中古を聞いて回ったモズライト", who:"Johnny Ramone（Ramones）", search:"モズライト ギター",
+          story:"Johnny Ramoneは1974年、ニューヨークの楽器店 Manny's Music で、最初のギターとしてモズライトの「ベンチャーズII」を買った。記事によれば、安い中古ギターの値段を何度も店員に尋ねて店員を混乱させ、2度目にモズライトの値段を聞いたとき、店員は20ドル安い値段を告げ、50ドルになったという。ダウンストロークだけで弾く弾き方について、本人は「最初は拍を取る方法であり、パートを数える方法だった」と語っている。",
+          items:[
+            {asin:"B0DZ61FMQ7", title:"Aria DM-206（モズライトに似た形の今のモデル）", img:"https://m.media-amazon.com/images/I/5144BIT-LKL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4898154697", title:"Thank You RAMONES", img:"https://m.media-amazon.com/images/I/81ZZx+nhvLL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+        {name:"ニューヨーク・ドールズから来た白いレスポール", who:"Steve Jones（Sex Pistols）", search:"レスポール ギター",
+          story:"Steve Jonesの白いギターは、1974年製のギブソン・レスポール・カスタムだった。もとはNew York DollsのSylvain Sylvainのもの。本人の回想では、Malcolm McLarenがNew York Dollsのマネージメントを終えたあとに持ち帰り、Jonesが18〜19歳のころに渡したという。",
+          items:[
+            {asin:"B08GWR3663", title:"Epiphone Les Paul（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/51rzRHY7kIL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B09QQ5SJPT", title:"ロンリー・ボーイ ア・セックス・ピストル・ストーリー", img:"https://m.media-amazon.com/images/I/91Cnlu0UARL._AC_UL320_.jpg", kind:"pbook"},
+          ]},
+        {name:"100ポンドに足りなかった日本製のコピー", who:"Damian O'Neill（The Undertones）", search:"レスポール ギター",
+          story:"Damian O'Neillは、「Teenage Kicks」を日本製のCSLのレスポール・コピーで弾いた。本人は、あれはいまもレコードで得た最高の音だと思っていて、同じ音には二度と届かなかったと語っている。1976年に買ったときの値段は、たぶん100ポンドに届かなかっただろう、とも言う。そのギターはいまも持っていて、何曲かで引っ張り出して使ってもいいかもしれない、と話している。",
+          items:[
+            {asin:"B08GWR3663", title:"Epiphone Les Paul（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/51rzRHY7kIL._AC_UL320_.jpg", kind:"type"},
           ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
@@ -3447,7 +3446,7 @@ const NODES = [
           ]},
       ], stories:[
         {name:"ジャケットで叩きつけられたベース", who:"Paul Simonon（The Clash）", search:"プレシジョンベース",
-          story:"アルバム『London Calling』のジャケットは、Paul Simononがベースを舞台に叩きつける瞬間の写真。1979年9月、ニューヨークのパラディアムでのライブで、写真家のPennie Smithが撮った。叩きつけられたのは、フェンダーのプレシジョン・ベース。壊れたベースは、のちにロンドンの博物館に展示された。",
+          story:"アルバム『London Calling』のジャケットは、Paul Simononがフェンダーのプレシジョン・ベースをステージに叩きつける瞬間の写真。1979年9月、ニューヨークのパラディアムでのライブだった。Guitar Worldの記事によれば、Simononは Bass Player の取材で、観客を立たせない警備員に腹が立ち、ベースを壊したと語っている。Simononは同じ取材で、ピットのある会場では客席とつながれず、演奏するフリをしているような気分になる、とも語っている。壊したあとで気づくと、手元に残ったのは、気に入らない新しいプレシジョンだけだった。",
           items:[
             {asin:"B0BVGSCZGW", title:"Squier Sonic Precision Bass（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/6175SHAORWL._AC_UL320_.jpg", kind:"type"},
             {asin:"4401657314", title:"ザ・クラッシュと日本", img:"https://m.media-amazon.com/images/I/816t-nEWYUL._AC_UL320_.jpg", kind:"bbook"},
@@ -3478,8 +3477,8 @@ const NODES = [
             {asin:"B0799L8MJT", title:"TAMA CLUB-JAM（4点セット）", img:"https://m.media-amazon.com/images/I/71qhFavzt0L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"マネージャーが叩いたドラム", who:"Tommy Ramone（Ramones）", search:"ドラムセット",
-          story:"Tommy Ramoneは、もとはRamonesのマネージャー役だった。バンドに合うドラマーが見つからず、自分で叩くことになった。飾りの連打を入れず、速い一定のリズムをまっすぐ叩き続ける。ドラムは、ロジャースのセット。1975年から1977年は、22インチのバスドラムに、タムが2つ（13インチと16インチ）だった。最初の3枚のスタジオ・アルバムとライブ盤で叩き、1978年にバンドを離れたあとも、制作の側で関わり続けた。",
+        {name:"白くて大きなロジャースで録った最初の曲", who:"Marky Ramone（Ramones）", search:"ドラムセット",
+          story:"本人の回想では、Marky RamoneがRamonesで最初に録音した曲は「I Wanna Be Sedated」だった。使ったのは、白くて大きめのロジャースのドラムセットと、6.5インチのスレイングランドのスネア（クロムを張った木胴）。タムは下の皮を外し、マイクを太鼓の中に入れた。タムとバスドラムにはレモのブラック・ドットの皮を張り、ティッシュを下に敷いたテープを貼って音を少し抑えた。バスドラムの打面側のふちには、2インチの発泡材を当てて、音の輪郭をはっきりさせた。スネアの皮はレモのエンペラーで、消音はせず、いつもリムショットで叩いたという。",
           items:[
             {asin:"B0C5HLSXWT", title:"4点のドラムセット（同じ種類の今のセット）", img:"https://m.media-amazon.com/images/I/61m1hRNno6L._AC_UL320_.jpg", kind:"type"},
             {asin:"440165739X", title:"I Love RAMONES Deluxe Edition", img:"https://m.media-amazon.com/images/I/81vCDkys+pL._AC_UL320_.jpg", kind:"bbook"},
@@ -3500,6 +3499,11 @@ const NODES = [
             {asin:"B079XXXT2J", title:"Marshall MG10（小型アンプ）", img:"https://m.media-amazon.com/images/I/81tdidX7+1L._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"ブーツと交換した最初のアンプ", who:"James Williamson（Iggy and the Stooges）", search:"VOX AC30",
+          story:"James Williamsonの最初のアンプは、シルバートーンのアンプだった。母親を説得して買ってもらったもので、叔父がシアーズで働いていたので、その割引が使えた。最初のバンド Chosen Few で使ったあと、リズム・ギターの相手が持っていた気に入りのブーツと、このアンプを交換した。",
+          items:[
+            {asin:"B07F3DGZ31", title:"VOX AC30S1（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/71WqsskDqIL._AC_UL320_.jpg", kind:"same"},
+          ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
        basics:[
