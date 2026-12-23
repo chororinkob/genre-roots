@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v327.8</span>
+  <span id="version-info">v327.9</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -14834,20 +14834,8 @@ const NODES = [
             {asin:"486647243X", title:"リッケンバッカー大名鑑", img:"https://m.media-amazon.com/images/I/81ZoszAOF-L._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
-        {name:"左利き仕様のジャガーとムスタング", who:"Kurt Cobain（Nirvana）", search:"ジャガー ギター",
-          story:"Kurt Cobainは左利きで、左利き仕様のフェンダーのジャガーやムスタングを、舞台に持ち込んだ。ジャガーは、前の持ち主が手を加えたものを、中古で見つけたものだった。ジャズマスターは、本人は使わなかったとされる。ジャガーとムスタングを合わせた形のギターは、2つの写真を切り貼りして思いつき、スケッチも残した。のちに、この考えをもとにした「ジャグ・スタング」が作られた。",
-          items:[
-            {asin:"B07N28X3TF", title:"Squier Classic Vibe '70s Jaguar（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61ZnaxPrnsL._AC_UL320_.jpg", kind:"type"},
-            {asin:"4891763221", title:"ニルヴァーナ、ネヴァー・フェイド・アウェイ: カート・コバーン・ストーリー", img:"https://m.media-amazon.com/images/I/41xPFWUe1ZL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
-        {name:"「Creep」で鳴ったテレキャスター", who:"Jonny Greenwood（Radiohead）", search:"テレキャスター",
-          story:"Jonny Greenwoodは、フェンダーのテレキャスターを長く使ってきた。デビュー・シングル「Creep」（1992年9月）には、サビの直前に、ギターを激しくかき鳴らす、がりがりとした音が入る。この音は、テレキャスター（Telecaster Plus）で弾いたとされる。Jonnyは、この曲があまり好きではなく、曲を壊すつもりで弾いたと、バンドの仲間のEd O'Brienが語っている。この荒い音が、曲の大きな特徴になった。",
-          items:[
-            {asin:"B0BVGV7BSB", title:"Squier Sonic Telecaster（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61qHwIQNLVL._AC_UL320_.jpg", kind:"type"},
-            {asin:"4401618505", title:"エグジット・ミュージック―レディオヘッド・ストーリー", img:"https://m.media-amazon.com/images/I/41SmxhMQg9L._AC_UL320_.jpg", kind:"bbook"},
-          ]},
         {name:"テレキャスターの相棒に選んだレスポール", who:"Joey Santiago（Pixies）", search:"Epiphone Les Paul Standard",
-          story:"Pixiesのギタリスト、Joey Santiagoは、本人の回想では、はじめOvationのViperというギターを持っていた。母親が買ってくれたものだった。やがてバンドの仲間のCharles Thompson（Black Francis）がテレキャスターを買い、Santiagoはレスポールを買った。本人は、この2本の組み合わせが「完璧に思えた」と語っている。アルバム『Beneath the Eyrie』の録音では、Bigsbyを付けた黒い'57年型レスポールの復刻版を、Marshall JCM 800につないで弾いたと、本人が語っている。",
+          story:"Pixiesのギタリスト、Joey Santiagoは、バンドの仲間のCharles Thompson（Black Francis）がテレキャスターを買ったとき、レスポールを買った。本人は、この2本の組み合わせが「完璧に思えた」と語っている。アルバム『Beneath the Eyrie』の録音では、Bigsbyを付けた黒い'57年型レスポールの復刻版を、Marshall JCM 800につないで弾いたと、本人が語っている。",
           items:[
             {asin:"B0GK7KXSW9", title:"Epiphone Les Paul Standard 50s（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61sGg14Ip-L._AC_UL320_.jpg", kind:"type"},
           ]},
@@ -14855,6 +14843,12 @@ const NODES = [
           story:"Goo Goo DollsのJohn Rzeznikは、「Iris」を変則の調弦で弾く。本人は、調弦はB D D D D で、上のE弦を外したと語っている。変わった調弦のため、ネックに負担がかかり、ネックの反りを直すトラスロッドを、毎日か数日ごとに調整する必要があるとも語っている。",
           items:[
             {asin:"B003HAQ7W0", title:"Epiphone Casino（本人が好きなモデルと同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61iaBNoO6ML._AC_UL320_.jpg", kind:"type"},
+          ]},
+        {name:"ジャガーは磨き、ムスタングは守る", who:"Kurt Cobain（Nirvana）", search:"ジャガー ギター",
+          story:"Kurt Cobainは、『Nevermind』が出た週の1991年秋に受けたギター・ワールド誌の取材で、自分のギターについて語っている。本人は、世界じゅうのギターの中で、フェンダーのムスタングがお気に入りだと語り、持ったことがあるのは2本だけだとも語っている。ジャガーは、磨いて大事にしており、客席に飛び込むときも、誰にも触らせないと語っている。最近のライブでストラトを使うのは、ムスタングをまだ傷めたくないからだと語っている。アンプはよく壊すので、ジャンク屋で見つけたものを使うと語っている。ギター用のヘッドには、クラウンのPA用パワーアンプを使い、その理由を、面倒くさがりで、ひとまとめになっているのが好きだからと語っている。",
+          items:[
+            {asin:"B07N28X3TF", title:"Squier Classic Vibe '70s Jaguar（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/61ZnaxPrnsL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4891763221", title:"ニルヴァーナ、ネヴァー・フェイド・アウェイ: カート・コバーン・ストーリー", img:"https://m.media-amazon.com/images/I/41xPFWUe1ZL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年12月時点の目安）",
@@ -14871,12 +14865,6 @@ const NODES = [
             {asin:"B091BCR2G3", title:"Squier Affinity Jazz Bass", img:"https://m.media-amazon.com/images/I/614G7ZiriBL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
-        {name:"トランペットから始めたベース", who:"Flea（Red Hot Chili Peppers）", search:"ジャズベース",
-          story:"Fleaは、はじめトランペットを吹いていた。10代のころ、友人のギタリストHillel Slovakに誘われて、ベースを弾き始めた。のちに、Hillelらと一緒に、Red Hot Chili Peppersの前身にあたるバンドを組んだ。弦を親指で叩き、指で引っぱって鳴らす「スラップ」の奏法で、初期に注目された。トランペットは、のちの録音でも吹いている。",
-          items:[
-            {asin:"B091BCR2G3", title:"Squier Affinity Jazz Bass（同じ種類の今のモデル）", img:"https://m.media-amazon.com/images/I/614G7ZiriBL._AC_UL320_.jpg", kind:"type"},
-            {asin:"4401649532", title:"フリー自伝 アシッド・フォー・ザ・チルドレン", img:"https://m.media-amazon.com/images/I/71IeC25QCpL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
       ]},
       {inst:"ドラム", hint:"太鼓とシンバル、組み合わせで変わる", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。本物の太鼓を叩く生ドラムは、音がとても大きい。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -14903,10 +14891,11 @@ const NODES = [
             {asin:"B0799L8MJT", title:"TAMA CLUB-JAM（4点セット）", img:"https://m.media-amazon.com/images/I/71qhFavzt0L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"枕を叩いて覚えたドラム", who:"Dave Grohl（Nirvana）", search:"ドラムセット",
-          story:"Dave Grohlは、ドラムのセットを持っていなかった。十代のころ、床やベッドの上に枕を並べてドラムセットに見立て、レコードに合わせて叩いて覚えた。のちに、パンクのバンドScreamで叩き、1990年にNirvanaに加わった。ヘビーなドラミングで知られる。「Smells Like Teen Spirit」では、ギターのイントロに続いて入る、スネアのフラム（2つの音を、ほんの少しずらして重ねる叩き方）が印象的だ。",
+        {name:"2つの部屋のドラム", who:"Dave Grohl（Nirvana）", search:"Gretsch ドラムセット",
+          story:"Dave Grohlは、Them Crooked Vulturesのデビュー・アルバムの録音で、Josh Hommeのスタジオ「Pink Duck」を使った。本人は、スタジオには、古い赤いLudwigのある小さい部屋と、80年代の大きなGretschのある大きい部屋があったと、2010年のRhythm誌の取材で語っている。本人は、このアルバムでは、とにかく良い音にしたかったので、ドラムに効果をかけすぎず、機械的にもしたくなかったと語っている。",
           items:[
-            {asin:"B0DKJD6NC4", title:"Pearl ROADSHOW（5点セット・同じ種類の今のセット）", img:"https://m.media-amazon.com/images/I/81aV5m5LreL._AC_UL320_.jpg", kind:"type"},
+            {asin:"B0C5HLN955", title:"Ludwig BREAKBEATS（同じメーカーの今のドラムセット）", img:"https://m.media-amazon.com/images/I/61CBqLZEgFL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B01H40EY1O", title:"Gretsch Drums Catalina Club（同じメーカーの今のドラムセット）", img:"https://m.media-amazon.com/images/I/618xgMZZ9yL._AC_UL320_.jpg", kind:"maker"},
             {asin:"4866471786", title:"デイヴ・グロール自伝 THE STORYTELLER", img:"https://m.media-amazon.com/images/I/81Ekm5PpC2L._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
@@ -14953,6 +14942,11 @@ const NODES = [
           items:[
             {asin:"B0G7VMVCT1", title:"VOX AC30HWR2（同じ型の今のアンプ）", img:"https://m.media-amazon.com/images/I/91DQ7K1FruL._AC_UL320_.jpg", kind:"same"},
             {asin:"478970713X", title:"R.E.M.スト-リ-", img:"https://m.media-amazon.com/images/I/71fu6lNyVgL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+        {name:"「ソウル・ヘッド」のMarshall", who:"Billy Corgan（The Smashing Pumpkins）", search:"Marshall Origin",
+          story:"Billy Corganは、1995年のギター・ワールド誌の取材で、自分のMarshallのヘッド（アンプの本体）を「ソウル・ヘッド」と呼び、記事によれば1984年製のJCM 800だった。本人は、このヘッドは、Smashing Pumpkinsがやってきたあらゆる録音で使われてきたと語っている。ただし、アルバム『Mellon Collie and the Infinite Sadness』では、Marshallのキャビネット（スピーカーの箱）がギターの録音の約90％で使われ、ヘッドは約30％だったと語っている。基本の音は、Marshallのラック型プリアンプとAlesisのコンプレッサーを、Mesa/Boogieのヘッドにつないで作ったと語っている。ギターは、『Siamese Dream』の大半を録ったのと同じ、1957年型の復刻版ストラトキャスターを、多くのパートで使ったと語っている。",
+          items:[
+            {asin:"B07DVLFNZ5", title:"Marshall Origin 20H（同じメーカーの今のギターヘッドアンプ）", img:"https://m.media-amazon.com/images/I/61uYjivSK-L._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
