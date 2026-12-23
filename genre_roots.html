@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v323.2</span>
+  <span id="version-info">v323.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -3661,10 +3661,10 @@ const NODES = [
             {asin:"B002021HIK", title:"STENTOR バイオリンセット SV-180 4/4", img:"https://m.media-amazon.com/images/I/713cyMah3NL._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"バイオリン奏者のために書かれた『Spiegel im Spiegel』", who:"Arvo Pärt", search:"バイオリン 楽譜 ペルト",
-          story:"Arvo Pärtは1978年、ロシアのバイオリン奏者Vladimir Spivakovに頼まれて、バイオリンとピアノのための『Spiegel im Spiegel』を書いた。曲はSpivakovに捧げられ、1978年12月27日、モスクワ音楽院の大ホールで、Spivakovのバイオリンと、Boris Bekhterevのピアノで初演された。旋律を弾くのはバイオリンで、ピアノは3つの音の伴奏をつける。Arvo Pärt Centreは、この曲を一見単純だが、演奏者が音楽に命を与えるのは大きな難題だと紹介し、Pärtは、演奏者が自我を抑えることと、純粋さや無垢さを重んじる、と書いている。のちにSpivakovは、ピアノのSergei Bezrodnyiとともに、この曲をECMのアルバム『Alina』に録音した。",
+        {name:"『Tabula rasa』と、2人のバイオリン奏者", who:"Arvo Pärt", search:"Pärt Tabula rasa Kremer",
+          story:"Arvo Pärtは、『Tabula rasa』（1977年）を、指揮者のEri Klasに頼まれて書いた。Arvo Pärt Centreが載せる、ニューヨーク・タイムズ・マガジンの記事（2010年）によると、Klasは、Schnittkeの『合奏協奏曲第1番』と一緒に演奏する曲を探していて、同じ編成で3か月で書けるかとPärtに尋ねた。曲は、2台のバイオリンと弦楽合奏、プリペアド・ピアノのためのもので、初演は1977年9月30日、タリンで、Gidon KremerとTatiana Grindenkoが2台のバイオリンを弾き、Klasが指揮した。Arvo Pärt Centreが載せている1988年のインタビュー（Fanfare誌）で、Pärtは、演奏者が初めてこの楽譜に向かったとき、GrindenkoとKremerは「溺れる者は藁をもつかむ」ような状況だったと思う、と語っている。「何か不可能なものが生まれなければならなかった」と言い、この考えは初演直前の状況を指すと断ったうえで、「すべての音を美しく弾くだけで足りる」という考え自体が自分にとって「大きな発見」だったと話している。2人はこの真実を聴き手に伝えることに成功した、とも語っている。",
           items:[
-            {asin:"B00NYKL9VM", title:"Spiegel im Spiegel for Violin and Piano（バイオリンとピアノの楽譜・Universal Edition）", img:"https://m.media-amazon.com/images/I/41rYjKPT+EL._AC_UL320_.jpg", kind:"book"},
+            {asin:"B0000262K7", title:"Tabula Rasa（Gidon Kremerらが演奏した録音のCD）", img:"https://m.media-amazon.com/images/I/51ozPMpaIML._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
       {inst:"ハーモニカ", hint:"息を吸って吐いて鳴らす、素朴な音", lead:"ニューエイジのハーモニカは、手のひらに収まる小さな楽器で、息を吸っても吐いても鳴る金属のリードを使い、素朴でやさしい旋律を添える。", note:"（値段は2026年12月時点の目安）",
@@ -3739,6 +3739,11 @@ const NODES = [
           story:"Enyaは、「Orinoco Flow」（1988年。アルバム『Watermark』の最初のシングル）を作るとき、借りたRoland D-50の中の、弦をはじくピチカートの音色がきっかけになった。制作時の取材記事は、この音色で、曲の中の和音と橋渡しの部分の発想が、すぐ形になったと書いている。MusicRadarは、Enyaが偶然見つけたと書いている。この音色は、Rolandの記事では「Pizzagogo」という名前で、曲の中心の旋律になっている。ただし、アルバムの音色は多くが手直しされていて、録音された音が出荷時のままとは言い切れない。『Watermark』ではシーケンサー（弾いた順を記憶して自動で演奏させる機械）は使われず、鍵盤の演奏はEnya自身が弾き、重ねて録音した。",
           items:[
             {asin:"B0C3V92GXQ", title:"Roland Cloud D-50（D-50の音を再現したソフト）", img:"https://m.media-amazon.com/images/I/41vWIUS80wL._AC_UL320_.jpg", kind:"repro"},
+          ]},
+        {name:"フェルトを足したハンマーで録った『Underwater』", who:"Ludovico Einaudi", search:"Einaudi Underwater Piano Solo",
+          story:"Ludovico Einaudiは、ピアノ独奏のアルバム『Underwater』（2020年のコロナ禍のなかで書かれた）のために、グランドピアノのハンマー（弦をたたく部分）に、技術者に頼んでフェルトを余分に足してもらった。音をできるだけやわらかくするためで、Beat誌の取材で本人は、そう「ピアノを準備した」と話している。Beat誌は、山の中で曲を書くのに使った縦型のアップライト・ピアノの音を、できるだけ再現しようとしたと書いている。Classical Music誌も、このアルバムのピアノは、ハンマーにフェルトを足して「準備」されたと伝えている。",
+          items:[
+            {asin:"B0BD2X516R", title:"Ludovico Einaudi - Underwater: Piano Solo（話に出てくるアルバムのピアノ楽譜）", img:"https://m.media-amazon.com/images/I/518cEOd6QYL._AC_UL320_.jpg", kind:"book"},
           ]},
       ]},
     ],
