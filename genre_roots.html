@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v316.5</span>
+  <span id="version-info">v316.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -58466,6 +58466,26 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
       {asin:"4336055149", title:"ダブステップ・ディスクガイド", img:"https://m.media-amazon.com/images/I/81z+nZL+PXL._AC_UY218_.jpg"}
     ],
     instruments:[
+      {inst:"サックス", hint:"息を吹き込んで、歌うように鳴らす管", lead:"リディムは、パソコンで作る電子音の音楽だが、演奏者が自分でサックスを吹く人もいる。サックスは、息を吹き込んで鳴らす金属の管で、歌に近い、のびやかな音が出る。", note:"（値段は2026年12月時点の目安）",
+       basics:[
+        {sec:"音は何で決まるか", name:"サックスのしくみ", search:"",
+          text:"サックスは、金属でできているが、木管楽器の仲間。音の元は、口にくわえる部分に付けた、1枚の薄い板の震え。",
+          facts:[["リード", "マウスピースに付ける、葦（あし）で作った薄い板。息を吹き込むと細かく震えて、音の元になる。厚いと太く張りのある音、薄いと軽く明るい音になる。"], ["マウスピース", "口にくわえる部分。中の空洞の形で、音の性格が変わる。空洞が広いと丸く柔らかい音、狭いと鋭く明るい音。材料は、硬いゴムか金属。"], ["管の長さ", "管が長いほど、低い音が出る。ソプラノがいちばん短く、アルト、テナー、バリトンの順に長く、大きくなる。"], ["管の形", "先に向かって太くなっていく、円すいの形。この形が、人の声に近いと言われる、太くて豊かな音を作る。"], ["キー", "管に開いた穴を、指で押すふたで開け閉めして、音の高さを変える。穴は20個以上ある。"], ["管の材料", "真鍮（しんちゅう）という、銅と亜鉛を混ぜた金属。表面の仕上げ（金色の塗装、銀のめっきなど）でも、音の印象が少し変わると言われる。"]],
+          items:[
+          ]},
+        {sec:"代表的な種類", name:"アルトサックス", search:"アルトサックス",
+          text:"中くらいの大きさで、サックスの中でいちばん広く使われている。",
+          facts:[["代表的な使い手", "GRiZ（iZotope の取材で、自分のサックスにボコーダーを重ねると語っている）"], ["音", "明るく、軽やかに歌う音。速いフレーズがくっきり聞こえる"], ["音の出し方", "首から下げて、体の前か右わきに構えて吹く"], ["使われる音楽", "リディム・ダブステップ・ベース・ミュージック"], ["音の高さ", "ソプラノより低く、テナーより高い"], ["大きさ", "高さおよそ70センチ・重さ2.5キロほど"], ["主なメーカー", "セルマー（フランス）、ヤマハ・ヤナギサワ（日本）、コーン（アメリカ）"], ["値段の目安", "およそ3万円から。YAMAHA YAS-280 約16万円"]],
+          items:[
+            {asin:"B007G3T79E", title:"YAMAHA YAS-280（アルトサックス）", img:"https://m.media-amazon.com/images/I/616+bItJydL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ], stories:[
+        {name:"好きな子の隣に座りたくて選んだサックス", who:"GRiZ", search:"アルトサックス",
+          story:"GRiZ は、Detroit Music Magazine の取材「Interview: GRiZ」で、取材の時点で、自分が吹くのは Andreas Eastman の 52nd Street というタイプのアルトサックスだと話している。サックスを選んだのは、クラスに好きな女の子がいたからだという。その子は首席の席にいて、隣に座りたくて、うまくなったと語っている。iZotope のブログの取材（2019年2月12日付け。書き手 Bill Podolak）では、中学校でサックスのソロがあったとき、緊張しすぎたと話している。また、ボーカル加工ソフト VocalSynth のポリハーモニックのボコーダーを、自分のサックスに重ねて、音の質感やバックの声に使うと語っている。",
+          items:[
+            {asin:"B007G3T79E", title:"YAMAHA YAS-280（話に出てくるアルトサックスと同じ種類）", img:"https://m.media-amazon.com/images/I/616+bItJydL._AC_UL320_.jpg", kind:"type"},
+          ]},
+      ]},
       {inst:"キーボード", hint:"低音の「うなり」を、ソフトの中で作る", lead:"リディムは、ダブステップから分かれた、重く削った低音の音楽である。うなる低音や金属のような音は、パソコンの中のソフト・シンセで1音ずつ作り込まれる。", note:"（値段は2026年12月時点の目安）",
        basics:[
         {sec:"音は何で決まるか", name:"シンセサイザーのしくみ", search:"",
@@ -58480,11 +58500,22 @@ rep_tracks:["Despacito（Luis Fonsi ft. Daddy Yankee）", "Gasolina（Daddy Yank
             {asin:"B085YD8Z5D", title:"u-he Hive2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/71GRjHOBicL._AC_UL320_.jpg", kind:"mtype"},
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
+        {sec:"代表的な種類", name:"ポリフォニック・シンセ", search:"アナログシンセサイザー ポリフォニック",
+          text:"1970年代の終わりに出た、和音が弾けるアナログ式のシンセサイザー。1980年代のポップスの音を作った。",
+          facts:[["代表的な使い手", "Boogie T（Korg Minilogue を MIDI の操作に使うと語っている）"], ["音", "厚く、広がりのある音。曲を包む和音や、金管楽器のような力強い音"], ["音の出し方", "アナログ式。和音が出る"], ["使われる音楽", "リディム・ダブステップ・ベース・ミュージック"], ["大きさ", "机に載る大きさ。持ち運べる"], ["鍵盤", "61鍵が多い。同時に5〜8つの音が出る"], ["主なメーカー", "シーケンシャル（アメリカ・Prophet-5）、ローランド（日本・JUPITER-8、JUNO）、オーバーハイム（アメリカ）"], ["値段の目安", "当時の実物は、中古で数十万円から数百万円。Roland J-6（JUNOの音を入れた小型の機械）約2.8万円"]],
+          items:[
+            {asin:"B09ZYRSLMH", title:"Roland AIRA Compact J-6（JUNO-60の音を入れた小型の機械）", img:"https://m.media-amazon.com/images/I/71pcjLitQzL._AC_UL320_.jpg", kind:"repro"},
+          ]},
       ], stories:[
         {name:"長く録った音を、Serum の波形に変える", who:"Virtual Riot", search:"Xfer Serum",
           story:"Virtual Riot は、Antares のブログ記事「This Riot is Real」（2022年10月6日付け）で、自分の使う道具を語っている。Serum を「いつも多く使う」と話し、Pigments、Hive、Nexus も使うという。音作りでは、2時間ほど音を作ってその出力を録音し、それを Serum に取り込んで、波形（ウェーブテーブル）を作ることがあると話している。また、ツアーで移動することが多く、ノートパソコンから離れられないため、ほとんどの作業はプラグイン（パソコンのソフト）でやると語っている。",
           items:[
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（話に出てくる Serum の、今の版）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"same"},
+          ]},
+        {name:"MIDIの操作は、アナログのシンセでやる", who:"Boogie T", search:"Korg minilogue",
+          story:"Boogie T は、Dancing Astronaut の取材（2020年12月7日付け。書き手 Chris Stack）で、MIDI の操作はほとんど Korg Minilogue でやっていると話している。Minilogue はアナログのシンセでもあるため、USB でパソコンに MIDI の情報を送り、4分の1インチ（約6.3ミリ）の端子からはアナログの音も取り出して、アナログの音もたくさん作っていると語っている。ベースの音を打ち込むときは、本体の音量を下げて、MIDI の情報だけを使うという。",
+          items:[
+            {asin:"B01AUN3HEW", title:"KORG minilogue（話に出てくるシンセ）", img:"https://m.media-amazon.com/images/I/61yikFTzh-L._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
       {inst:"DJ機材", hint:"速い入れ替えを、手元の機械でやる", lead:"リディムは、クラブやフェスの舞台で、DJが曲をつないで鳴らす。重い低音の曲を、短い間隔で次々に重ねるため、パソコンの曲を流す機械や、CDやUSBメモリーの曲を流す機械が使われる。", note:"（値段は2026年12月時点の目安）",
