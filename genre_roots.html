@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v324.1</span>
+  <span id="version-info">v324.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4869,8 +4869,8 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
-        {name:"デジタルピアノで曲を始め、Prophet VSとMellotronも出発点になる", who:"Michael Angelakos（Passion Pit）", search:"Yamaha P-225",
-          story:"Passion PitのMichael Angelakosは、Universal Audioの取材で、曲の作り始めを語っている。ほとんどの曲は、ヤマハのデジタルピアノP250（本人の言葉では「初代の、巨大なほう」）で始めるという。旋律かリズムの変化が頭の中で聞こえてから、このピアノで形にする。Sequential CircuitsのProphet VSには、曲を進める向きを教えてくれる音色がいつもあると話し、Mellotronも、ピアノと同じように曲の出発点になると語っている。また、Passion Pitの音は、ヤマハのSK30かSK50の音がとても多く、どこで鳴っているのか自分でも分からないほどだ、とも話している。",
+        {name:"デジタルピアノP250で曲を始め、Mellotronも出発点になる", who:"Michael Angelakos（Passion Pit）", search:"Yamaha P-225",
+          story:"Passion PitのMichael Angelakosは、Universal Audioの取材で、曲の作り始めを語っている。ほとんどの曲は、ヤマハのデジタルピアノP250（本人の言葉では「初代の、巨大なほう」）で始めるという。旋律かリズムの変化が頭の中で聞こえてから、このピアノで形にする。Sequential CircuitsのProphet VSには、ある方向へ進む気持ちを呼び起こす音色がいつもあると話し、Mellotronは、ピアノと同じように曲の出発点にもなると語っている。また、Passion Pitの音は、ヤマハのSK30かSK50の音がとても多く、どこで鳴っているのか自分でも分からないほどだ、とも話している。",
           items:[
             {asin:"B0C9CRF45F", title:"ヤマハ 電子ピアノ P-225B（話に出るP250と同じメーカーの、いまのPシリーズ）", img:"https://m.media-amazon.com/images/I/617bAS6voYL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B00TQ26BT2", title:"Sequential Prophet-6（話に出るProphet VSと同じメーカーの、いまのシンセ）", img:"https://m.media-amazon.com/images/I/81HL1XDmviL._AC_UL320_.jpg", kind:"maker"},
@@ -4939,8 +4939,8 @@ const NODES = [
             {asin:"B0018B8LDI", title:"Alesis ドラムマシン SR-16（同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/71AGAS6Fk1L._AC_UL320_.jpg", kind:"type"},
             {asin:"B074KCBLQ8", title:"MOOG Subsequent 37（同じメーカーの、いまのムーグのシンセ）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"maker"},
           ]},
-        {name:"FL Studioに出会ったのは11歳のころ、曲は「すべてFL Studio」", who:"Afrojack feat. Eva Simons", search:"FL Studio",
-          story:"Afrojackは、Image-Lineの紹介ページで、FL Studioを11歳のころに見つけたと紹介されている。本人は、FL Studioはとても使いやすく、直感で触れたので、使うのをやめなかったと語っている。自分の曲は「すべてFL Studio」で作ると話し、よく使うのはFruityのコンプレッサーとイコライザーだという。ほかのソフトが上だと言う人がいても、大事なのは練習と経験だ、とも語っている。",
+        {name:"曲は「すべてFL Studio」で作る", who:"Afrojack feat. Eva Simons", search:"FL Studio",
+          story:"Afrojackは、Image-Lineの紹介ページで、FL Studioはとても使いやすく、直感で触れたので、使うのをやめなかったと語っている。自分の曲は「すべてFL Studio」で作ると話し、よく使うのはFruityのコンプレッサーとイコライザーだという。ほかのソフトが上だと言う人がいても、大事なのは練習と経験だ、とも語っている。",
           items:[
             {asin:"B0BYP1F78M", title:"Image Line FL STUDIO Fruity（話に出るFL Studioの、いまの製品）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
           ]},
@@ -4965,6 +4965,11 @@ const NODES = [
             {asin:"B0006H92QK", title:"オーディオテクニカ AT2020", img:"https://m.media-amazon.com/images/I/7146ChhunvL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
+        {name:"Telefunken U47 AEで録った「Video Games」の歌", who:"Lana Del Rey", search:"TELEFUNKEN マイク",
+          story:"Sound On Soundの記事によれば、Lana Del Reyの「Video Games」の歌の録音について、制作を手がけたRobopopのBrandon Lowryが語っている。マイクはTelefunken U47 AEで、Avalon 737のマイク・プリアンプを通し、少しだけコンプレッションをかけた。さらに、記事が「Chandler TG1 EQ」と書いている機器で、90Hz以下を削ったという。歌は20回ほど録り、その中から5トラックに組み上げた。Lowryは、ピッチ補正は要らず、つなぎ合わせと小さなタイミングの直しだけで済んだと話している。",
+          items:[
+            {asin:"B00GFYTDY4", title:"TELEFUNKEN M81（同じメーカーの、いまのダイナミックマイク）", img:"https://m.media-amazon.com/images/I/61Zqsc4WquL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
     ],
     desc:"エレクトロポップは、シンセサイザーとドラムマシンで作られた電子音の伴奏に、明快なポップスの歌メロを乗せる音楽だ。シンセポップの派生で、硬質な電子音を強調する。1980年代初頭に成立し、2000年代後半に再び主流化した。実験性より、歌のキャッチー（耳に残りやすい）さを優先する。この点で、同じ電子音楽でも、テクノやインダストリアルとは目的が異なる。\n\n音の中心は、アナログシンセの太いベース音と、パッド（持続する背景の音）だ。そこに、電子音のリード（主旋律の音）が加わる。定番の機材は、アナログ機のRoland Jupiter-8やJuno-106、Korg Polysix、デジタル機のYamaha DX7といったものだ。1980年代には、LinnDrumやRoland TR-808、Oberheim DMXの打ち込みドラムが乗った。\n\n和声は、マイナー調のシンプルな4コード循環の例がある。コーラス部分で長調へ抜けて、開放感を出す構成の例もある。\n\nリズムは、4拍子の四つ打ちか、ゲート処理（残響を急に断ち切る処理）をかけたスネアが2拍4拍で鳴る、単純な形がよく見られる形のひとつだ。テンポは110〜130BPM前後の曲が多い。人力では困難な正確な16分音符の連打を、シーケンサーが刻む。そこに生の歌が乗る対比が、このジャンルの快感になる。\n\nヴォーカルは、張り上げるよりも、囁くように歌う抑制された発声も見られる。ハーモナイザー（声に和音を足す機器）や、後年はオートチューン（音程を自動で補正する処理）で加工されることも多い。\n\n歌詞は、恋愛、都市の孤独、機械と人間の関係といった主題の曲もある。\n\n曲の構成は、ヴァースとコーラスを基本とし、3〜4分台に収まることが多い。日本のポップスでは、Aメロ、Bメロ、サビという型が使われる。",
