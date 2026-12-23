@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v319.2</span>
+  <span id="version-info">v319.3</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -13315,11 +13315,6 @@ const NODES = [
             {asin:"B083XTGK65", title:"KORG SV-2（ステージ・ビンテージ・ピアノ）", img:"https://m.media-amazon.com/images/I/71HW5ZjqxqL._AC_UL320_.jpg", kind:"repro"},
           ]},
       ], stories:[
-        {name:"鍵盤の代わりにフェーダーで弾く、Vestax Faderboard", who:"Shing02（Nujabes & Shing02）", search:"サンプラー",
-          story:"Shing02は、Create Digital Music（CDM）の2007年3月22日の記事「Faders as Instrument」で、Vestax Faderboardの設計者として紹介されている。Faderboardは、フェーダーだけで弾く、鍵盤のような形の楽器だ。Shing02は、記事を書いたPeter Kirnに、自分の作った楽器のことを書き送った。本人の言葉によると、内蔵の音色とドラムキットは、KORG EM-1と同じチップから選んだもので、Vestax と Korg が共同で開発した。ふだんは、動画のように、アナログ・シンセやオルガンをマイクで録った長い音を、Cで弾くことが多いという。",
-          items:[
-            {asin:"B08G4G8P8P", title:"KORG volca sample2（Faderboardを共同で開発したコルグの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/71UZdxhEkrL._AC_UL320_.jpg", kind:"maker"},
-          ]},
       ]},
       {inst:"ターンテーブル", hint:"レコードの音を、手元に取り込む", lead:"ローファイ・ヒップホップの材料は、古いレコードの音。レコードを回して聞き、使える数秒を探す作業の入り口が、ターンテーブル。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -13335,6 +13330,12 @@ const NODES = [
             {asin:"B0H35Q7T6K", title:"Technics SL-1200MK7", img:"https://m.media-amazon.com/images/I/61Qruf900bL._AC_UL320_.jpg", kind:"same"},
           ]},
       ], stories:[
+        {name:"病院へターンテーブルとレコードを運んだ、『Donuts』のころ", who:"J Dilla", search:"Technics SL-1200MK7",
+          story:"J Dillaの母Maureen \"Ma Dukes\" Yanceyは、息子が入院していたとき、機材を家から病院へ運んで、作業ができるようにしたと語っている。2018年のWPRの取材では、「ターンテーブルと、コンピューターと、たくさんのレコードを持っていった」と話し、病室にテーブルがなかったので、食事用のトレイテーブルを借りて並べたという。2007年のCMJ誌の記事（Reed Fischer）では、『Donuts』を作ったのは、その病院だったと語っている。一方、Dan Charnasの『Dilla Time』は、元の版は病院ではなく、自宅のPro Toolsで作られたと書いている。『Donuts』は、J Dillaの誕生日の2006年2月7日に発売され、その3日後の2月10日に、J Dillaは亡くなった。",
+          items:[
+            {asin:"B07S2JY9DH", title:"Technics SL-1200MK7（話に出てくるターンテーブルと同じ種類の、いまの型）", img:"https://m.media-amazon.com/images/I/61FADrsKxOL._AC_UL320_.jpg", kind:"same"},
+            {asin:"4866472618", title:"ディラ・タイム あたらしいリズムを創ったヒップホップ・プロデューサー", img:"https://m.media-amazon.com/images/I/71ezokVAf0L._AC_UL320_.jpg", kind:"pbook"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"古いレコードの数秒が、曲の土台になる", lead:"ローファイ・ヒップホップは、古いジャズやソウルのレコードから、数秒の音を切り取って作る。切り取った音を、ざらつかせ、ゆるく並べ直す機械がサンプラー。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -13357,11 +13358,10 @@ const NODES = [
             {asin:"B0CD22DBKD", title:"Roland SP-404MKII", img:"https://m.media-amazon.com/images/I/61AvzCK4oDL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ], stories:[
-        {name:"病院で作ったと伝わる『Donuts』", who:"J Dilla", search:"SP-404 サンプラー",
-          story:"『Donuts』（2006年）は、J Dillaの誕生日の2006年2月7日に発売され、その3日後の2月10日に、J Dillaは亡くなった。病院には、BOSSの小型サンプラーSP-303と、小さな45回転のレコードプレーヤーが持ち込まれ、それで『Donuts』の多くが作られたと伝えられてきた。一方、Dan Charnasの『Dilla Time』は、元の版は病院ではなく、自宅のPro Toolsで作られたと書いている。「Last Donut of the Night」は30曲目で、最後から2番目の曲。",
+        {name:"鍵盤の代わりにフェーダーで弾く、Vestax Faderboard", who:"Shing02（Nujabes & Shing02）", search:"サンプラー",
+          story:"Shing02は、Create Digital Music（CDM）の2007年3月22日の記事「Faders as Instrument」で、Vestax Faderboardの設計者として紹介されている。Faderboardは、フェーダーだけで弾く、鍵盤のような形の楽器だ。Shing02は、記事を書いたPeter Kirnに、自分の作った楽器のことを書き送った。本人の言葉によると、内蔵の音色とドラムキットは、KORG EM-1と同じチップから選んだもので、Vestax と Korg が共同で開発した。ふだんは、動画のように、アナログ・シンセやオルガンをマイクで録った長い音を、Cで弾くことが多いという。",
           items:[
-            {asin:"B0CD22DBKD", title:"Roland SP-404MKII（今の小型サンプラー）", img:"https://m.media-amazon.com/images/I/61AvzCK4oDL._AC_UL320_.jpg", kind:"maker"},
-            {asin:"4866472618", title:"ディラ・タイム あたらしいリズムを創ったヒップホップ・プロデューサー", img:"https://m.media-amazon.com/images/I/71ezokVAf0L._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"B08G4G8P8P", title:"KORG volca sample2（Faderboardを共同で開発したコルグの、いまのサンプラー）", img:"https://m.media-amazon.com/images/I/71UZdxhEkrL._AC_UL320_.jpg", kind:"maker"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンの中で、曲を組み立てる", lead:"ローファイ・ヒップホップの多くは、パソコンの中で作られる。音を並べ、少しずらし、ざらつきを足して、わざと粗い手作りの音に仕上げる。", note:"（値段は2026年12月時点の目安）",
