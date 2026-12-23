@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v329.7</span>
+  <span id="version-info">v329.8</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -11667,12 +11667,6 @@ const NODES = [
             {asin:"B0FBL7B74T", title:"XFER RECORDS SERUM 2（同じ種類のソフト）", img:"https://m.media-amazon.com/images/I/413JvIUiXeL._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
-        {name:"6トラックまでの古いキーボードから、Reason へ", who:"Noisestorm", search:"Reason 11",
-          story:"Noisestorm は、子どものころ、クラシックのピアノを習っていた。最初に曲作りに使ったのは、1990年代の古いヤマハのキーボードで、6トラックまで重ねて録音できるものだった。できたのは、拍のずれた短い曲ばかりだったと本人は振り返る。そのあと、兄弟に制作ソフトの Reason の第3版を教えられ、6トラックまでという制限がなくなって、思い描いた音をほとんど作れるようになったという。Reason で数年のあいだ曲を作ってから、ドラムンベースとダブステップを知り、音楽への興味が一段と深まったと語っている。",
-          items:[
-            {asin:"B088KGTJH5", title:"音楽制作ソフト Reason 11 Suite（話に出てくる Reason の、あとの版）", img:"https://m.media-amazon.com/images/I/61vKm8VdW4L._AC_UL320_.jpg", kind:"same"},
-            {asin:"B0D1Q73669", title:"ヤマハ キーボード PSR-E383（話に出てくるヤマハの、今のキーボード）", img:"https://m.media-amazon.com/images/I/71DWwmvXA+L._AC_UL320_.jpg", kind:"maker"},
-          ]},
       ]},
       {inst:"DJ機材", hint:"速く重い曲を、手元の機械でつなぐ", lead:"ドラムステップは、クラブやフェスの舞台で、DJが曲をつないで鳴らす。重い低音の曲を次々に重ねるのに、パソコンのDJソフトとつなぐ機械や、音を混ぜる機械が使われる。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -11694,11 +11688,10 @@ const NODES = [
             {asin:"B06XCTSS96", title:"Pioneer DJ DJM-250MK2", img:"https://m.media-amazon.com/images/I/61Bd1iy0o1L._AC_UL320_.jpg", kind:"type"},
           ]},
       ], stories:[
-        {name:"本人の語る、70曲ぶんの映像を流す Serato と、照明につないだ Ableton", who:"Excision", search:"Serato DJ Pro",
-          story:"Excision は、2013年の取材（2016年3月にブログへ再掲されたもの）で、自分の大きな舞台装置「The Executioner」の仕掛けを語っている。本人の説明では、DJソフトの Serato の映像の機能を使い、70曲ぶんの映像を用意していて、1回の公演ではふつう55曲ほどを流す。Serato の映像の技術は、いまのところ完璧だと話している。さらに、制作ソフトの Ableton を Serato につなぎ、時刻の合図を照明の機械へ送って、光の演出を曲に合わせたと語っている。",
+        {name:"映像つきの MP4 でかける、Executioner から続く DJ の仕組み", who:"Excision", search:"Serato DJ Pro",
+          story:"Excision は、2018年1月の Insomniac Magazine の取材で、ステージ「Paradox」では DJ をしながら、映像も自分で操っていると語っている。本人の説明では、この DJ の仕組みは、前の舞台装置「Executioner」のために作った仕組みを発展させたものだ。音だけの MP3 ではなく、映像つきの MP4 のファイルで曲をかけるので、客に聞かせる音と見せる映像を、同時に自分で動かせる。映像は、曲ごとにその曲のために作られている。舞台では、かけている曲の映像を映すモニターを手元に置き、映像はクロスフェーダーで、音は縦に動かすフェーダーで、別々に混ぜると話している。慣れるまで時間がかかるが、調子が出てくると楽しくなるという。",
           items:[
-            {asin:"B08GLGPMG2", title:"SERATO Serato DJ Pro（話に出てくる Serato の、今の版）", img:"https://m.media-amazon.com/images/I/31iOc+1cVvL._AC_UL320_.jpg", kind:"same"},
-            {asin:"B0DFML94FR", title:"Ableton Live 12 Standard（話に出てくる制作ソフトの今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
+            {asin:"B08GLGPMG2", title:"SERATO Serato DJ Pro（DJ の曲を操るソフトの、今の版）", img:"https://m.media-amazon.com/images/I/31iOc+1cVvL._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
       {inst:"リズムマシン・打ち込み", hint:"パソコンで、曲の設計図を書き込む", lead:"ドラムステップの曲は、パソコンの音楽制作ソフトの中で、ドラムも低音も1つずつ書き込んで作る。速い拍と重い低音の動きを、画面の上で細かく描いていく。", note:"（値段は2026年12月時点の目安）",
@@ -11716,19 +11709,9 @@ const NODES = [
           ]},
       ], stories:[
         {name:"朝の思いつきを、ノートパソコンの Ableton Live へ打ち込んだ「Disconnected」", who:"Pegboard Nerds", search:"Ableton Live 12",
-          story:"Pegboard Nerds は、ノルウェーの Alexander Odden と、コペンハーゲンの Michael Parsberg の2人組だ。2017年10月の、ノルウェーの著作権の団体 TONO の取材記事は、2人の音楽がダブステップやドラムステップなどにまたがると紹介している。記事で Alexander は、曲作りの中心は音楽制作ソフトの Ableton Live だと語っている。前は Pro Tools を使っていたが、Ableton Live の道具の少なさを、かえって強みと見ているという。シンセサイザーの音は、すぐに録音した音のかたまりに変えて、切ったり加工したりするとも話している。メンバーの1人は、曲「Disconnected」の生まれ方を語っている。ある朝、目が覚めると、曲の繰り返しのフレーズがほぼ丸ごと頭の中にあった。忘れないうちにすぐ起きて、居間でノートパソコンを開き、Ableton Live に、シンセサイザーの飾りのない最初の音色で、メロディーと和音を打ち込んだ。それで覚えておくには十分で、そのあと数週間かけて、きちんと仕上げたという。",
+          story:"Pegboard Nerds は、ノルウェーの Alexander Odden と、コペンハーゲンの Michael Parsberg の2人組だ。2017年10月の、ノルウェーの著作権の団体 TONO の取材記事は、2人の音楽がダブステップやドラムステップなどにまたがると紹介している。メンバーの1人は、曲「Disconnected」の生まれ方を語っている。ある朝、目が覚めると、曲の繰り返しのフレーズがほぼ丸ごと頭の中にあった。忘れないうちにすぐ起きて、居間でノートパソコンを開き、Ableton Live に、シンセサイザーの飾りのない最初の音色で、メロディーと和音を打ち込んだ。それで覚えておくには十分で、そのあと数週間かけて、きちんと仕上げたという。",
           items:[
             {asin:"B0DFML94FR", title:"Ableton Live 12 Standard（話に出てくる Ableton Live の、今の版）", img:"https://m.media-amazon.com/images/I/31Npc5M9hWL._AC_UL320_.jpg", kind:"same"},
-          ]},
-        {name:"13歳で教わった FL Studio の第8版と、ピアノロール", who:"Tristam", search:"FL Studio",
-          story:"Tristam は、制作ソフト FL Studio を作る会社 Image-Line の、アーティスト紹介ページの取材で、曲作りを始めたきっかけを語っている。13歳のころ、ネットで知り合った友だちに、何をしているのかと聞くと「テクノを作っている」と返事が来た。その友だちに、制作ソフトの第8版を教えられた。本人は「Fruity loops studio 8」と呼んでいるが、FL Studio 8 にあたる。自分のような子どもでも、家の地下室でこういう音楽が作れると知って驚き、夢中になったという。第9版が出ると、すぐに買ったと話している。取材の当時、長年このソフトを使い続けてきた一番の理由は、音の高さと長さを画面のマス目に書き込む「ピアノロール」の使いやすさだと語っていた。旅にも持ち運びやすいので、道具はソフトを中心にしているとも話していた。",
-          items:[
-            {asin:"B0BYP12PDB", title:"Image-Line FL Studio Signature（話に出てくる FL Studio の、今の製品）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
-          ]},
-        {name:"セビリアの仲間がみな使っていた FL Studio", who:"Different Heaven", search:"FL Studio",
-          story:"Different Heaven（本名 Alvaro Perea）は、スペインのセビリアに住む作り手だ。FL Studio を作る会社 Image-Line の、アーティスト紹介ページの取材で、子どものころ『ゼルダ』や『ポケモン』などのゲームの音楽を聴き、どうやって作るのかと興味を持ったのが始まりだと語っている。電子音楽を作り始めたとき、セビリアで知り合った作り手は、みな制作ソフトの FL Studio を使っていて、技やコツを教え合ったので、覚えるのはたやすかったという。始めたのは2008〜2009年ごろで、FL Studio の第8版だった。FL Studio なら、思いつきから1曲を数時間で仕上げられると話している。機材は高価なものではなく、パソコンと小さな MIDI キーボード（パソコンに音の指示を送る鍵盤）、スピーカーとヘッドホンだけで、大事なのはソフトのほうだと語っている。",
-          items:[
-            {asin:"B0BYP12PDB", title:"Image-Line FL Studio Signature（話に出てくる FL Studio の、今の製品）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
     ],
