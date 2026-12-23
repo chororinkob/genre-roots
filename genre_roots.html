@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v329.1</span>
+  <span id="version-info">v329.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -15537,23 +15537,17 @@ const NODES = [
             {asin:"B07LFVCVPV", title:"Jackson JS32 Dinky Arch Top", img:"https://m.media-amazon.com/images/I/41vQZW7jzIL._AC_UL320_.jpg", kind:"entry"},
           ]},
       ], stories:[
-        {name:"指先を失ったギタリストのSG", who:"Tony Iommi（Black Sabbath）", search:"SG ギター",
-          story:"Tony Iommiは17歳のとき、板金工場の機械で、右手の中指と薬指の先を切り落とした。左利きのIommiにとって、弦を押さえる側の手だった。洗剤の容器のプラスチックを溶かして指先にかぶせるキャップを自分で作り、古い革のジャケットを切って貼って、ギターを弾き続けた。弦は、指に食い込みにくい細いものを使った（最初はバンジョーの弦）。1971年のアルバム『Master of Reality』からは、音の高さも下げた。より大きく重い音にするためで、弦の張りを弱めて指の痛みを和らげるためでもあった。その低く重い音が、Black Sabbathの音になった。おもに使ったギターは、ギブソンのSG。",
-          items:[
-            {asin:"B0GK7VTM7K", title:"Epiphone SG Standard", img:"https://m.media-amazon.com/images/I/61FOCJrpznL._AC_UL320_.jpg", kind:"same"},
-            {asin:"4636882938", title:"アイアン・マン トニー・アイオミ", img:"https://m.media-amazon.com/images/I/91sC4DryHJL._AC_UL320_.jpg", kind:"pbook"},
-          ]},
-        {name:"コピーモデルのフライングV", who:"James Hetfield（Metallica）", search:"フライングV ギター",
-          story:"Metallicaの最初のアルバム『Kill 'Em All』（1983年）の頃にJames Hetfieldが弾いていたのは、ギブソンの本物のフライングVではなく、日本で作られたコピーモデル（エレクトラというブランドの白いギター）だった。本人は、ギブソンのVだと言われて手に入れた、と語っている。このギターは、ツアーの途中で何度も折れ、そのたびに直して使われた。",
-          items:[
-            {asin:"B0GK7J57B9", title:"Epiphone Flying V 70s", img:"https://m.media-amazon.com/images/I/51WD7Ts4ouL._AC_UL320_.jpg", kind:"type"},
-            {asin:"4309978053", title:"メタリカ 不屈のヘヴィ・メタル・モンスター (文藝別冊)", img:"https://m.media-amazon.com/images/I/916izeFrmFL._AC_UL320_.jpg", kind:"bbook"},
-          ]},
         {name:"盗まれたストラトのあと、買い直したストラトを経て、SGへ", who:"Glenn Tipton（Judas Priest）", search:"ストラトキャスター",
           story:"Glenn Tiptonは、1984年の取材で、自分のギターの歴史を語っている。最初はセミアコースティックのヘフナー、次にリッケンバッカー、そして1967年製のストラトキャスターへ移った。本人の回想では、このストラトは「いちばん好きなギターの1本」で、サーモンピンクの色だった。そのギターは盗まれ、弾いていたクラブが弁償してくれたので、そのお金で、別のストラトを「とても安く」買った。そのあと、ギブソンのSGに移り、これも好きなギターになった、と語っている。",
           items:[
             {asin:"B07W3HFTWX", title:"Fender Player II Stratocaster（同じ型の今のモデル）", img:"https://m.media-amazon.com/images/I/612Jthcg2zL._AC_UL320_.jpg", kind:"same"},
             {asin:"0760389292", title:"Judas Priest: Album by Album", img:"https://m.media-amazon.com/images/I/81yMNIIqlDL._AC_UL320_.jpg", kind:"bbook"},
+          ]},
+        {name:"1本だけだった、白いフライングVのコピー", who:"James Hetfield（Metallica）", search:"フライングV ギター",
+          story:"Metallicaの最初のアルバム『Kill 'Em All』を録音したとき、James Hetfieldが持っていたギターは、白い安いフライングVのコピーモデル1本だけだった。1997年のギター・ワールドの取材で、本人は「自分が持った2本目のギターで、『Kill 'Em All』を録音したときに持っていたのはそれだけだった」と語っている。同じ取材で、バンドの仲間のLars Ulrichは、『Kill 'Em All』のツアーのあいだ、Hetfieldがこのギターをひどく乱暴に扱っていたと語っている。",
+          items:[
+            {asin:"B0GK7J57B9", title:"Epiphone Flying V 70s", img:"https://m.media-amazon.com/images/I/51WD7Ts4ouL._AC_UL320_.jpg", kind:"type"},
+            {asin:"4309978053", title:"メタリカ 不屈のヘヴィ・メタル・モンスター (文藝別冊)", img:"https://m.media-amazon.com/images/I/916izeFrmFL._AC_UL320_.jpg", kind:"bbook"},
           ]},
       ]},
       {inst:"ベース", hint:"太い音、硬い音、丸い音", lead:"ベースは、バンドの音をいちばん下で支える楽器。太くどっしり鳴るか、硬く前に出るか、丸くやわらかく包むかは、次の場所の違いで決まる。", note:"（値段は2026年11〜12月時点の目安）",
@@ -15577,11 +15571,16 @@ const NODES = [
             {asin:"1495095215", title:"The Rickenbacker Electric Bass（英語の本）", img:"https://m.media-amazon.com/images/I/71Hf0duqZJL._AC_UL320_.jpg", kind:"book"},
           ]},
       ], stories:[
-        {name:"塗り替え続けたメインのベース", who:"Steve Harris（Iron Maiden）", search:"プレシジョンベース",
-          story:"Steve Harrisのメインのベースは、1970年代に作られたフェンダーのプレシジョン・ベース。Iron Maidenのすべてのアルバムで使われている。色は、白、黒、青のラメと塗り替えられ、いまは白地に、Harrisが応援するサッカークラブ、ウェストハム・ユナイテッドの紋章と、クラブの色の線が入っている。ピックを使わず、指で弦をはじいて、馬が駆けるようなリズムを刻む。",
+        {name:"20周年ツアーで作り直した『Rust in Peace』の頃の音", who:"Dave Ellefson（Megadeth）", search:"ジャクソン ベース",
+          story:"Dave Ellefsonは、ギア・ゴッズの取材で、2010年のMegadeth『Rust in Peace』20周年ツアーのことを語っている。ねらいは、その頃の見た目も、音も、感触も作り直すことだった。『Rust in Peace』の頃の音は、ジャクソンのベースをGKの800RBというアンプにつなぎ、アルミ製のスピーカーが入った4×10インチの密閉型のキャビネット2台で鳴らして出していた、と本人は語っている。本人の回想では、そのときの狙いは、ギターよりも下の低い音域で、バスドラムのすぐ内側に入り込むような位置に座りながら、音の上のほうには打楽器のような輪郭を持たせることだった。そのために、中音域はよけた。",
           items:[
-            {asin:"B0FT63ZNLK", title:"Fender Steve Harris Precision Bass（50周年の限定モデル）", img:"https://m.media-amazon.com/images/I/51hmxnc9fML._AC_UL320_.jpg", kind:"own"},
-            {asin:"4401642856", title:"アイアン・メイデン読本 (BURRN!叢書)", img:"https://m.media-amazon.com/images/I/71GVgsaJyAL._AC_UL320_.jpg", kind:"bbook"},
+            {asin:"B07N2JWLVQ", title:"JACKSON JS Series Concert Bass JS3（同じメーカーの今のベース）", img:"https://m.media-amazon.com/images/I/611yr6SPQLL._AC_UL320_.jpg", kind:"maker"},
+          ]},
+        {name:"最初のリッケンバッカーに付けたギブソンのピックアップ", who:"Lemmy（Motörhead）", search:"リッケンバッカー ベース",
+          story:"Motörheadで歌いながらベースを弾いたLemmyは、「最後のインタビュー」と紹介されている2015年の取材（アルバム『Bad Magic』が出た少しあとに行われた）で、自分のベースのことを語っている。本人の話では、リッケンバッカーのベースを手に入れては、ピックアップを替えていた。最初の1本には、ギブソンのサンダーバードのピックアップを付けた。その音は、本人の言葉で「ブルドーザーのような」ものだった。",
+          items:[
+            {asin:"B003HJ3R5Q", title:"Rickenbacker 4003（同じ型のモデル）", img:"https://m.media-amazon.com/images/I/61p6jlEB07L._AC_UL320_.jpg", kind:"same"},
+            {asin:"B078M3JMRQ", title:"レミー・キルミスター自伝 ホワイト・ライン・フィーヴァー", img:"https://m.media-amazon.com/images/I/912Qaf9vkIL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"ドラム", hint:"太鼓とシンバル、組み合わせで変わる", lead:"ドラムセットは、役目の違う太鼓とシンバルの集まり。低い音で土台を作るもの、鋭い音でノリを決めるもの、細かく刻むもの。1つずつ、音も役目もまるで違う。本物の太鼓を叩く生ドラムは、音がとても大きい。", note:"（値段は2026年11〜12月時点の目安）",
@@ -15614,11 +15613,11 @@ const NODES = [
           items:[
           ]},
       ], stories:[
-        {name:"両足の連打で始まる「Painkiller」", who:"Scott Travis（Judas Priest）", search:"ツインペダル ドラム",
-          story:"Judas Priestの「Painkiller」（1990年）は、この作品からバンドに加わったScott Travisのドラムだけで始まる。両足でバスドラムを踏む、速い連打。人が実際に叩く両足の連打が、バンドに新しい音と重さを加えた。",
+        {name:"スネア「The Beast」と、ラディックのペダル", who:"Nicko McBrain（Iron Maiden）", search:"ラディック スネア",
+          story:"Nicko McBrainは、1985年12月号のモダン・ドラマーの取材で、自分のドラムを語っている。セットはソナー。本人は、最初のセットの次のセット以来ずっとソナーを使ってきて、Pat Traversのバンドにいた頃に契約を頼んだと語っている。全面契約にはならなかったが、工場原価でセットをもらった。スネアは、1974年にマニーズ・ミュージックで買ったラディックのスーパー・センシティブを、「The Beast」と呼んでいる。取材より前に、パールの「フリーフローティング・スネア」を試し、本人は「すばらしい太鼓」だが、1回のライブしかもたないと語っている。バスドラムのペダルも、ほかのものを試したうえで、いつもラディックのスピード・キングに戻る、と語っている。",
           items:[
-            {asin:"B00BBRM0EA", title:"TAMA Iron Cobra 200 ツインペダル（両足で踏むためのペダル）", img:"https://m.media-amazon.com/images/I/81QXNphJDNL._AC_UL320_.jpg", kind:"role"},
-            {asin:"4401646916", title:"ザ・ジューダス・プリースト (シンコー・ミュージックMOOK)", img:"https://m.media-amazon.com/images/I/71tkVXSydIL._AC_UL320_.jpg", kind:"bbook"},
+            {asin:"B08HM5WR9G", title:"Ludwig Speed King（話に出てくるペダルの、いまのモデル）", img:"https://m.media-amazon.com/images/I/01RmK+J4pJL._AC_UL80_.gif", kind:"own"},
+            {asin:"4401642856", title:"アイアン・メイデン読本 (BURRN!叢書)", img:"https://m.media-amazon.com/images/I/71GVgsaJyAL._AC_UL320_.jpg", kind:"bbook"},
           ]},
       ]},
       {inst:"アンプ・エフェクター", hint:"あの歪んだ音が生まれる場所", lead:"エレキギターの音は、ギターだけでは決まらない。アンプ・スピーカー・エフェクター（音を変える機械）を通って、あの音になる。", note:"（値段は2026年11〜12月時点の目安）",
@@ -15659,11 +15658,11 @@ const NODES = [
             {asin:"B0002KYY14", title:"BOSS DS-1（ディストーション）", img:"https://m.media-amazon.com/images/I/71WAFbpOI-L._AC_UL320_.jpg", kind:"mtype"},
           ]},
       ], stories:[
-        {name:"ベースを歪ませたマーシャルのアンプ", who:"Lemmy（Motörhead）", search:"マーシャル アンプ",
-          story:"Motörheadで歌いながらベースを弾いたLemmyは、リッケンバッカーのベースを、マーシャルの真空管アンプにつないだ。本人の話では、アンプの低音と高音のつまみを絞りきり、中音を全開にした。単音だけでなく、ギターのように和音を多く使って弾いた。愛用のアンプ（1976年製のマーシャル・スーパー・ベース）には「Murder One」という名前が付いていた。",
+        {name:"アメリカで鳴らなかったレイニーのアンプ", who:"Tony Iommi（Black Sabbath）", search:"レイニー アンプ",
+          story:"1974年のギター・プレイヤー誌の取材記事によれば、Tony Iommiは、100ワットのヘッド4台とレイニーの4×12のキャビネット6台をつないで鳴らしていた。ブースター（音を持ち上げる機械）は、ローディが作り直したトレブル・ブースターを使った。アメリカでは、電気の接地の違いのせいで、レイニーのアンプが思うように鳴らなかった。そこで、アンプを最大音量にして、プレゼンス・ミドル・トレブルを10、低音を0にした。",
           items:[
-            {asin:"B079XXXT2J", title:"Marshall MG10（小型アンプ）", img:"https://m.media-amazon.com/images/I/81tdidX7+1L._AC_UL320_.jpg", kind:"maker"},
-            {asin:"B078M3JMRQ", title:"レミー・キルミスター自伝 ホワイト・ライン・フィーヴァー", img:"https://m.media-amazon.com/images/I/912Qaf9vkIL._AC_UL320_.jpg", kind:"pbook"},
+            {asin:"B00IXM9CCO", title:"Laney LX10（同じメーカーの今のアンプ）", img:"https://m.media-amazon.com/images/I/917EItEGnbL._AC_UL320_.jpg", kind:"maker"},
+            {asin:"4636882938", title:"アイアン・マン トニー・アイオミ", img:"https://m.media-amazon.com/images/I/91sC4DryHJL._AC_UL320_.jpg", kind:"pbook"},
           ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。", note:"（値段は2026年12月時点の目安）",
