@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v324.4</span>
+  <span id="version-info">v324.5</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -4875,6 +4875,12 @@ const NODES = [
             {asin:"B0C9CRF45F", title:"ヤマハ 電子ピアノ P-225B（話に出るP250と同じメーカーの、いまのPシリーズ）", img:"https://m.media-amazon.com/images/I/617bAS6voYL._AC_UL320_.jpg", kind:"maker"},
             {asin:"B00TQ26BT2", title:"Sequential Prophet-6（話に出るProphet VSと同じメーカーの、いまのシンセ）", img:"https://m.media-amazon.com/images/I/81HL1XDmviL._AC_UL320_.jpg", kind:"maker"},
           ]},
+        {name:"低音はSYSTEM-100、台所のテーブルで作ったアルバム", who:"La Roux（Elly Jackson）", search:"Roland JUNO-X",
+          story:"La RouxのElly Jacksonは、Rolandの取材で、2枚目のアルバム『Trouble in Paradise』のころ、低音には主にSYSTEM-100を使ったと語っている。SYSTEM-100は、「Silent Partner」という曲で大きく使われたという。2020年のアルバム『Supervision』は、まず台所のテーブルの上で、ノートパソコン、MIDIキーボード、SYSTEM-100、JUNO-106、ギター、Mustangのベース、マイク・プリアンプを使って作ったと話している。そのあと、Dan Careyのスタジオへ行ったとも語っている。JUNO-106は「一般に、史上最高のシンセと言われている」と語り、JUPITER-8は、その「すぐ次」だと言っている。",
+          items:[
+            {asin:"B09YXQMLVB", title:"Roland JUNO-X（話に出るJUNO-106と同じメーカーの、いまのJUNOシリーズ）", img:"https://m.media-amazon.com/images/I/611qxLva77L._AC_UL320_.jpg", kind:"maker"},
+            {asin:"B01LW9KEE8", title:"Roland SYSTEM-8（話に出るSYSTEM-100と同じメーカーの、いまのシンセ）", img:"https://m.media-amazon.com/images/I/61TewMJAMPL._AC_UL320_.jpg", kind:"maker"},
+          ]},
       ]},
       {inst:"サンプラー", hint:"録った音を切って、旋律や低音にする", lead:"サンプラーは、音を録って、切り分け、鍵盤やボタンで鳴らす機械。いまはパソコンの中のソフトでも同じことができる。レコードの断片や、自分で録った1音を、そのまま旋律や低音に変える。", note:"（値段は2026年12月時点の目安）",
        basics:[
@@ -4938,11 +4944,6 @@ const NODES = [
           items:[
             {asin:"B0018B8LDI", title:"Alesis ドラムマシン SR-16（同じ種類のいまの機械）", img:"https://m.media-amazon.com/images/I/71AGAS6Fk1L._AC_UL320_.jpg", kind:"type"},
             {asin:"B074KCBLQ8", title:"MOOG Subsequent 37（同じメーカーの、いまのムーグのシンセ）", img:"https://m.media-amazon.com/images/I/71Uj3LQb2cL._AC_UL320_.jpg", kind:"maker"},
-          ]},
-        {name:"曲は「すべてFL Studio」で作る", who:"Afrojack feat. Eva Simons", search:"FL Studio",
-          story:"Afrojackは、Image-Lineの紹介ページで、FL Studioはとても使いやすく、直感で触れたので、使うのをやめなかったと語っている。自分の曲は「すべてFL Studio」で作ると話し、よく使うのはFruityのコンプレッサーとイコライザーだという。ほかのソフトが上だと言う人がいても、大事なのは練習と経験だ、とも語っている。",
-          items:[
-            {asin:"B0BYP1F78M", title:"Image Line FL STUDIO Fruity（話に出るFL Studioの、いまの製品）", img:"https://m.media-amazon.com/images/I/71UGSxxKW9L._AC_UL320_.jpg", kind:"same"},
           ]},
       ]},
       {inst:"マイク", hint:"歌声を最初に受け止める機械", lead:"歌声を、最初に電気に変えるのがマイク。同じ声でも、マイクの種類で、太く聞こえるか、息づかいまで聞こえるかが変わる。エレクトロポップは、機械の音の上に、歌が乗る曲が多い。", note:"（値段は2026年12月時点の目安）",
