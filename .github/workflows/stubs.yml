@@ -20,6 +20,7 @@ on:
     paths:
       - 'genre_roots.html'
       - 'sources/**'
+      - 'tools/gen_stubs.js'
   # 手で流したいとき用のボタン
   workflow_dispatch:
 
