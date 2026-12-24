@@ -549,6 +549,13 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sp-meter-pct { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 9.5px; font-weight: 800; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.75); letter-spacing: 0.1px; line-height: 1; }
 .sp-mutual-arrow { color: #c9a6ff; font-weight: 700; font-size: 13px; flex-shrink: 0; }
 .sp-card-desc { font-size: 12px; color: #aaa; line-height: 1.7; }
+.sp-card-pts { list-style: none; margin: 6px 0 0; padding: 0; }
+.sp-card-pts li { display: flex; gap: 7px; align-items: flex-start; margin: 4px 0; color: #c8c8d4; }
+.sp-pt-label { flex: 0 0 auto; font-size: 10px; font-weight: 700; color: #fff; border-radius: 5px; padding: 0 6px; margin-top: 2px; line-height: 17px; }
+.sp-pt-label.in { background: linear-gradient(145deg, #2a76a3, #4fb4e8); }
+.sp-pt-label.out { background: linear-gradient(145deg, #23935f, #57d197); }
+.sp-pt-label.mutual { background: linear-gradient(145deg, #7e4bc0, #c9a6ff); }
+.sp-pt-dir { display: block; font-size: 10px; color: #8a8aa0; }
 
 /* 音楽用語のツールチップ。ホバー/フォーカス時だけ表示する仕組みで、
    常時動くアニメーションではない。当初はCSSのhover/focusだけで中央揃え
@@ -1710,7 +1717,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v330.6</span>
+  <span id="version-info">v330.7</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -97383,9 +97390,50 @@ function spInfluenceCardHtml(l, 向き, 相手id, 追加クラス) {
       <a href="#" class="sp-genre-link sp-card-name" data-id="${相手id}">${名}</a>${_influenceLvHtml(l)}
     </div>
     <div class="sp-card-score-row">${_scoreMeterHtml(l, 向き)}</div>
-    <div class="sp-card-desc">${_applyGlossary(l.desc || '')}</div>
+    <div class="sp-card-desc" data-lk="${l.s}>${l.t}" data-dir="${向き}">${_linkDescHtml(l, 向き)}</div>
   </div>`;
 }
+// 【線の説明：札ごとの中身】2026-12-24
+// 札（リズム・楽器など）ごとに「何がどう受け継がれたか」を資料で確かめた中身を、
+// link_pts.json に「影響元>影響先」の名前で入れてある。地図本体の線の行には足さない
+// （サーバーの道具が線の行を desc で終わる形として読んでいるため）。
+// 決まり（チョロさん 2026-12-24）：誤りと確かめられたもの以外は、そのまま載せる。
+//   ・確かめられた札だけ、説明文の下に1行ずつ中身を足す
+//   ・確かめられなかった札も、札も説明文も今のまま出す
+//   ・説明文が誤りと分かった線（desc_wrong）だけ、説明文を出さない
+// 中身のファイルが届く前に描いたカードは、届いた時点で入れ替える。
+// 相互のカードは2本の線を1枚にまとめているので、両方の向きの中身を並べ、
+// どちら向きかを札の横に小さく書く。
+function _linkDescHtml(l, 向き) {
+  const 全 = window.LINK_PTS || {};
+  const P = 全[l.s + '>' + l.t];
+  const 説明 = (P && P.desc_wrong) ? '' : _applyGlossary(l.desc || '');
+  const 向きの組 = l.mutual ? [[l.s, l.t], [l.t, l.s]] : [[l.s, l.t]];
+  const 名 = id => (nodeMap[id] && nodeMap[id].label ? nodeMap[id].label : id).replace("\n", " ");
+  const 行 = 向きの組.map(([a, b]) => {
+    const Q = 全[a + '>' + b];
+    if (!Q) return '';
+    const 線 = (a === l.s && b === l.t) ? l : LINKS.find(x => x.s === a && x.t === b);
+    if (!線 || !線.score) return '';
+    const 注 = l.mutual ? `<span class="sp-pt-dir">${名(a)} → ${名(b)}</span>` : '';
+    return SCORE_DIMS.filter(d => Q[d.key] && 線.score[d.key])
+      .map(d => `<li><span class="sp-pt-label ${向き}">${d.label}</span><span>${注}${_applyGlossary(Q[d.key])}</span></li>`).join('');
+  }).join('');
+  return 説明 + (行 ? `<ul class="sp-card-pts">${行}</ul>` : '');
+}
+(function () {
+  const 版 = ((document.getElementById('version-info') || {}).textContent || '').trim();
+  fetch('link_pts.json?v=' + encodeURIComponent(版)).then(r => r.ok ? r.json() : null).then(P => {
+    if (!P) return;
+    window.LINK_PTS = P;
+    document.querySelectorAll('.sp-card-desc[data-lk]').forEach(el => {
+      const [s, t] = el.dataset.lk.split('>');
+      if (!P[s + '>' + t] && !P[t + '>' + s]) return;
+      const l = linkData.find(x => x.s === s && x.t === t) || LINKS.find(x => x.s === s && x.t === t);
+      if (l) el.innerHTML = _linkDescHtml(l, el.dataset.dir);
+    });
+  }).catch(() => {});
+})();
 
 function _influenceLvHtml(l) {
   if (!l.score) return '';
