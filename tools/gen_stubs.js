@@ -49,7 +49,7 @@ const instNames = n => Array.isArray(n.instruments) ? n.instruments.map(g => Str
 const hasInst = n => instNames(n).length > 0;
 // 【2026-12-10】名手の実話が1話も無いジャンルで、説明文に「名手の実話も読め」と書いていた誤りを直す。実話がある時だけ書く。
 const storyCount = n => Array.isArray(n.instruments) ? n.instruments.reduce((s, g) => s + (g.stories || []).filter(st => st && st.story).length, 0) : 0;
-function instHtml(n) {
+function instHtml(n, R) {
   if (!hasInst(n)) return '';
   let h = '<h2>使われる楽器</h2>';
   for (const g of n.instruments) {
@@ -72,7 +72,7 @@ function instHtml(n) {
   if (stories.length) {
     h += '<h2>名手の実話</h2>';
     for (const { inst, st } of stories) {
-      h += '<h3>' + esc(st.name || '') + (st.who ? '／' + esc(st.who) : '') + (inst ? '／' + esc(inst) : '') + '</h3><p>' + esc(st.story) + '</p>';
+      h += '<h3>' + esc(st.name || '') + (st.who ? '／' + esc(st.who) : '') + (inst ? '／' + esc(inst) : '') + '</h3><p>' + esc(st.story) + (R ? R.story(st.name) : '') + '</p>';
     }
   }
   return h;
@@ -126,15 +126,38 @@ function srcLists(S) {
   const sec = k => { const X = S[k]; if (!X) return []; const m = new Map(); for (const [u, l] of [...X.all, ...X.p.flatMap(x => x[2])]) if (u && !m.has(u)) m.set(u, l); return [...m]; };
   return { d: sec('d'), r: sec('r'), s: Object.entries(S.s || {}).filter(([, v]) => v[1].length) };
 }
-function srcHtml(id) {
-  const S = srcData(id); if (!S) return '';
-  const L = srcLists(S);
+// 【2026-12-24】地図と同じく、段落ごと・話ごとに［番号］を付け、その番号の資料を出典の欄に並べる（文章と出典を対応させる）。
+// 番号の振り方も地図と同じ：音楽性・特徴の段落 → 成り立ちの段落 → 名手の話（ページに出る順）。
+function srcRefs(id, node) {
+  const S = srcData(id);
+  const R = { desc: null, roots: null, story: () => '', list: '' };
+  if (!S) return R;
+  let n = 0; const parts = [];
+  const mark = k => '<sup><a href="#src-' + k + '">[' + k + ']</a></sup>';
   const li = ([u, l]) => '<li>' + (u ? '<a href="' + esc(u) + '" rel="noopener">' + esc(l) + '</a>' : esc(l)) + '</li>';
-  let h = '';
-  if (L.d.length) h += '<h3>音楽性・特徴</h3><ul>' + L.d.map(li).join('') + '</ul>';
-  if (L.r.length) h += '<h3>成り立ち</h3><ul>' + L.r.map(li).join('') + '</ul>';
-  if (L.s.length) h += '<h3>名手が使った楽器</h3><ul>' + L.s.map(([name, [who, items]]) => '<li>「' + esc(name) + '」（' + esc(who) + '）：' + items.map(([u, l]) => u ? '<a href="' + esc(u) + '" rel="noopener">' + esc(l) + '</a>' : esc(l)).join('／') + '</li>').join('') + '</ul>';
-  return h ? '<h2>出典</h2><p>文章は公開前に事実確認をしています。確認に使った資料です。</p>' + h : '';
+  const sec = (key, title, text) => {
+    const X = S[key]; const paras = String(text || '').split('\n\n');
+    const at = new Map();
+    let h = '';
+    if (X && X.all.length) h += '<p>この項目全体</p><ul>' + X.all.map(li).join('') + '</ul>';
+    if (X) for (const [pi, head, list] of X.p) { const k = ++n; at.set(pi, k); h += '<p id="src-' + k + '">[' + k + '] 第' + (pi + 1) + '段落「' + esc(head) + '…」</p><ul>' + list.map(li).join('') + '</ul>'; }
+    if (h) parts.push('<h3>' + title + '</h3>' + h);
+    return paras.map((t, i) => '<p>' + esc(t) + (at.has(i) ? mark(at.get(i)) : '') + '</p>').join('\n');
+  };
+  R.desc = sec('d', '音楽性・特徴', node.desc);
+  R.roots = node.roots_story ? sec('r', '成り立ち', node.roots_story) : null;
+  const order = [];
+  for (const g of (node.instruments || [])) for (const st of (g.stories || [])) if (st && st.story) order.push(st.name);
+  const sk = new Map(); let sh = '';
+  for (const name of order) {
+    const v = (S.s || {})[name]; if (!v || !v[1].length || sk.has(name)) continue;
+    const k = ++n; sk.set(name, k);
+    sh += '<p id="src-' + k + '">[' + k + '] 「' + esc(name) + '」（' + esc(v[0]) + '）</p><ul>' + v[1].map(li).join('') + '</ul>';
+  }
+  if (sh) parts.push('<h3>名手が使った楽器</h3>' + sh);
+  R.story = name => sk.has(name) ? mark(sk.get(name)) : '';
+  if (parts.length) R.list = '<h2>出典</h2><p>文章は公開前に事実確認をしています。本文の［番号］が、その部分の確認に使った資料です。</p>' + parts.join('');
+  return R;
 }
 function srcCite(id) {
   const S = srcData(id); if (!S) return [];
@@ -145,6 +168,7 @@ function srcCite(id) {
 
 function page(m) {
   const { id, 名, 名読み, T, D, roots, infl, node } = m;
+  const R = srcRefs(id, node);   // 【2026-12-24】段落ごとの出典の番号
   const era = esc(String(node.era || ''));
   const tracks = (node.rep_tracks || []).map(t => '<li>' + esc(t) + '</li>').join('');
   const rlinks = roots.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
@@ -186,12 +210,12 @@ html,body{margin:0;padding:0;height:100%;background:#1a1a2e;overflow:hidden}
 <noscript><div class="ns">
 <h1>${esc(名読み)}とは</h1>
 <p>${esc(D)}</p>
-<p>${esc(String(node.desc || ''))}</p>
-${node.roots_story ? '<h2>成り立ち</h2><p>' + esc(String(node.roots_story)) + '</p>' : ''}
+${R.desc !== null ? R.desc : '<p>' + esc(String(node.desc || '')) + '</p>'}
+${node.roots_story ? '<h2>成り立ち</h2>' + (R.roots !== null ? R.roots : '<p>' + esc(String(node.roots_story)) + '</p>') : ''}
 ${tracks ? '<h2>代表曲</h2><ul>' + tracks + '</ul>' : ''}
-${instHtml(node) ? instHtml(node) + '\n' : ''}${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
+${instHtml(node, R) ? instHtml(node, R) + '\n' : ''}${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
 ${ilinks ? '<h2>影響を与えたジャンル</h2><p>' + ilinks + '</p>' : ''}
-${srcHtml(id) ? srcHtml(id) + '\n' : ''}<p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
+${R.list ? R.list + '\n' : ''}<p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
 <p><a href="/song_file.html">音楽ファイルからジャンルを調べる</a> — 手元の音楽ファイル（mp3・m4a など）を選ぶだけ。</p>
 <p><a href="/song_name.html">曲名で曲のジャンルを調べる</a> — 曲名か歌手名を入れるだけ。日本の曲は、曲ごとに判定している場合もあります。</p>
 <p>地図で${esc(名読み)}のルーツをたどるには、JavaScriptを有効にして <a href="/genre_roots.html?genre=${encodeURIComponent(id)}">音楽ジャンルルーツ辞典</a> を開いてください。</p>
