@@ -1710,7 +1710,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v330.5</span>
+  <span id="version-info">v330.6</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -99889,9 +99889,14 @@ node.on("click", (e, d) => {
         const marks = new Map(); const before = 全URL.size;
         let h = '';
         if (X.all.length) h += '<div class="src-sub">この項目全体</div>' + 一覧(X.all);
-        for (const [pi, head, list] of X.p) {
-          const k = ++n; marks.set(pi, k);
-          h += '<div class="src-sub" data-src-cite="' + k + '"><a href="#" data-src-back="' + k + '" title="本文に戻る">↑</a> [' + k + '] 第' + (pi + 1) + '段落 <span class="src-q">「' + grEsc(head) + '…」</span></div>' + 一覧(list);
+        // 【2026-12-24】段落は「何番目か」ではなく、書き出し（最初の24字）で探す。修正更新で段落が増えたり減ったりしても、
+        //   正しい段落に［番号］が付くようにするため。書き出しが見つからない段落（書き直された段落）には［番号］を付けない。
+        const 今の段落 = el ? (c => { c.querySelectorAll('.gloss-tip, .src-ref').forEach(x => x.remove()); return c.textContent.split('\n\n'); })(el.cloneNode(true)) : [];   // 用語の吹き出しの文字は本文ではないので除く
+        const 探す = (pi, head) => (今の段落[pi] || '').startsWith(head) ? pi : 今の段落.findIndex(t => t.startsWith(head));
+        for (const [pi0, head, list] of X.p) {
+          const pi = 探す(pi0, head);
+          const k = ++n; if (pi >= 0) marks.set(pi, k);
+          h += '<div class="src-sub" data-src-cite="' + k + '">' + (pi >= 0 ? '<a href="#" data-src-back="' + k + '" title="本文に戻る">↑</a> ' : '') + '[' + k + '] ' + (pi >= 0 ? '第' + (pi + 1) + '段落 ' : '') + '<span class="src-q">「' + grEsc(head) + '…」</span></div>' + 一覧(list);
         }
         段落に印(el, marks);
         const c = new Set([...X.all, ...X.p.flatMap(x => x[2])].map(x => x[0])).size;

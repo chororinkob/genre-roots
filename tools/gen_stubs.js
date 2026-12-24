@@ -140,7 +140,9 @@ function srcRefs(id, node) {
     const at = new Map();
     let h = '';
     if (X && X.all.length) h += '<p>この項目全体</p><ul>' + X.all.map(li).join('') + '</ul>';
-    if (X) for (const [pi, head, list] of X.p) { const k = ++n; at.set(pi, k); h += '<p id="src-' + k + '">[' + k + '] 第' + (pi + 1) + '段落「' + esc(head) + '…」</p><ul>' + list.map(li).join('') + '</ul>'; }
+    // 段落は書き出し（最初の24字）で探す。修正更新で段落がずれても正しい段落に付け、書き直された段落には付けない（地図と同じ・2026-12-24）
+    const 探す = (pi, head) => (paras[pi] || '').startsWith(head) ? pi : paras.findIndex(t => t.startsWith(head));
+    if (X) for (const [pi0, head, list] of X.p) { const pi = 探す(pi0, head); const k = ++n; if (pi >= 0) at.set(pi, k); h += '<p id="src-' + k + '">[' + k + '] ' + (pi >= 0 ? '第' + (pi + 1) + '段落' : '') + '「' + esc(head) + '…」</p><ul>' + list.map(li).join('') + '</ul>'; }
     if (h) parts.push('<h3>' + title + '</h3>' + h);
     return paras.map((t, i) => '<p>' + esc(t) + (at.has(i) ? mark(at.get(i)) : '') + '</p>').join('\n');
   };
