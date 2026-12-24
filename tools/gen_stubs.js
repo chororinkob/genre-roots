@@ -114,6 +114,35 @@ function metaFor(n) {
   return { id, 名, 名読み, T, D, roots, infl, node: n };
 }
 
+// 【2026-12-24】出典の欄。地図と同じ sources/<id>.json（tools/build_sources.py が作る）を読み、
+// Google が読める文字（音楽性・特徴／成り立ち／名手が使った楽器ごとの資料の一覧）と、構造化データの citation にする。
+// 出典のファイルが無いジャンルでは何も足さない。
+function srcData(id) {
+  const p = path.join(ROOT, 'sources', id + '.json');
+  if (!fs.existsSync(p)) return null;
+  try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { return null; }
+}
+function srcLists(S) {
+  const sec = k => { const X = S[k]; if (!X) return []; const m = new Map(); for (const [u, l] of [...X.all, ...X.p.flatMap(x => x[2])]) if (u && !m.has(u)) m.set(u, l); return [...m]; };
+  return { d: sec('d'), r: sec('r'), s: Object.entries(S.s || {}).filter(([, v]) => v[1].length) };
+}
+function srcHtml(id) {
+  const S = srcData(id); if (!S) return '';
+  const L = srcLists(S);
+  const li = ([u, l]) => '<li>' + (u ? '<a href="' + esc(u) + '" rel="noopener">' + esc(l) + '</a>' : esc(l)) + '</li>';
+  let h = '';
+  if (L.d.length) h += '<h3>音楽性・特徴</h3><ul>' + L.d.map(li).join('') + '</ul>';
+  if (L.r.length) h += '<h3>成り立ち</h3><ul>' + L.r.map(li).join('') + '</ul>';
+  if (L.s.length) h += '<h3>名手が使った楽器</h3><ul>' + L.s.map(([name, [who, items]]) => '<li>「' + esc(name) + '」（' + esc(who) + '）：' + items.map(([u, l]) => u ? '<a href="' + esc(u) + '" rel="noopener">' + esc(l) + '</a>' : esc(l)).join('／') + '</li>').join('') + '</ul>';
+  return h ? '<h2>出典</h2><p>文章は公開前に事実確認をしています。確認に使った資料です。</p>' + h : '';
+}
+function srcCite(id) {
+  const S = srcData(id); if (!S) return [];
+  const L = srcLists(S), m = new Map();
+  for (const [u, l] of [...L.d, ...L.r, ...L.s.flatMap(([, [, it]]) => it)]) if (u && !m.has(u)) m.set(u, l);
+  return [...m].slice(0, 60).map(([u, l]) => ({ '@type': 'CreativeWork', name: l, url: u }));
+}
+
 function page(m) {
   const { id, 名, 名読み, T, D, roots, infl, node } = m;
   const era = esc(String(node.era || ''));
@@ -122,6 +151,7 @@ function page(m) {
   const ilinks = infl.slice(0, 8).map(x => '<a href="/genre/' + encodeURIComponent(x.id) + '.html">' + esc(x.label) + '</a>').join('、 ');
   const ldObj = { '@context': 'https://schema.org', '@type': 'WebPage', name: T, description: D, url: SITE + '/genre/' + id + '.html' };
   if (instNames(node).length) ldObj.keywords = instNames(node).join('、');
+  const cite = srcCite(id); if (cite.length) ldObj.citation = cite;   // 【2026-12-24】出典（Google が読む構造化データ）
   // 【2026-12-08】<script>の中に「</script>」や「<」が入って壊れないよう、「<」は < にする（JSONとしては同じ意味）
   const ld = JSON.stringify(ldObj).replace(/</g, '\\u003c');
   return `<!DOCTYPE html>
@@ -161,7 +191,7 @@ ${node.roots_story ? '<h2>成り立ち</h2><p>' + esc(String(node.roots_story)) 
 ${tracks ? '<h2>代表曲</h2><ul>' + tracks + '</ul>' : ''}
 ${instHtml(node) ? instHtml(node) + '\n' : ''}${rlinks ? '<h2>ルーツ（影響を受けたジャンル）</h2><p>' + rlinks + '</p>' : ''}
 ${ilinks ? '<h2>影響を与えたジャンル</h2><p>' + ilinks + '</p>' : ''}
-<p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
+${srcHtml(id) ? srcHtml(id) + '\n' : ''}<p><a href="/song.html">曲を聴かせてジャンルを調べる（この曲なんてジャンル？）</a> — 流れている曲を聴かせるだけで、曲名・歌手を当てて、ジャンルを答えます。</p>
 <p><a href="/song_file.html">音楽ファイルからジャンルを調べる</a> — 手元の音楽ファイル（mp3・m4a など）を選ぶだけ。</p>
 <p><a href="/song_name.html">曲名で曲のジャンルを調べる</a> — 曲名か歌手名を入れるだけ。日本の曲は、曲ごとに判定している場合もあります。</p>
 <p>地図で${esc(名読み)}のルーツをたどるには、JavaScriptを有効にして <a href="/genre_roots.html?genre=${encodeURIComponent(id)}">音楽ジャンルルーツ辞典</a> を開いてください。</p>

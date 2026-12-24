@@ -19,6 +19,7 @@ on:
     branches: [main]
     paths:
       - 'genre_roots.html'
+      - 'sources/**'
   # 手で流したいとき用のボタン
   workflow_dispatch:
 
