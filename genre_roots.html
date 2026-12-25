@@ -556,10 +556,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sp-pt-label.out { background: linear-gradient(145deg, #23935f, #57d197); }
 .sp-pt-label.mutual { background: linear-gradient(145deg, #7e4bc0, #c9a6ff); }
 .sp-pt-dir { display: block; font-size: 10px; color: #8a8aa0; }
-.sp-pt-n { color: #ffd166; font-size: 9px; margin-left: 2px; }
-.sp-pt-src { margin-top: 6px; font-size: 10.5px; color: #8a8aa0; line-height: 1.6; }
-.sp-pt-src span { display: block; }
-.sp-pt-src a { color: #8ec5ff; }
 
 /* 音楽用語のツールチップ。ホバー/フォーカス時だけ表示する仕組みで、
    常時動くアニメーションではない。当初はCSSのhover/focusだけで中央揃え
@@ -1721,7 +1717,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v330.9</span>
+  <span id="version-info">v331.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -97399,7 +97395,7 @@ function spInfluenceCardHtml(l, 向き, 相手id, 追加クラス) {
 // （サーバーの道具が線の行を desc で終わる形として読んでいるため）。
 // 決まり（2026-12-25）：
 //   ・札ごとの文がある線では、今の説明文（desc）の代わりに札ごとの行を出す（desc はデータに残す）
-//   ・出典のある行には [1][2] の番号を付け、カードの下に同じ番号で出典のリンクを並べる
+//   ・出典は、ほかの欄と同じく「出典」の欄にまとめる（「ジャンル同士の影響」の項目）。行の終わりに［番号］が付き、押すと出典へ飛ぶ
 //   ・相互のカードは2本の線を1枚にまとめているので、両方の向きの行を並べ、向きを札の横に小さく書く
 // 中身のファイルが届く前に描いたカードは、届いた時点で入れ替える。
 function _linkDescHtml(l, 向き) {
@@ -97416,19 +97412,17 @@ function _linkDescHtml(l, 向き) {
     return SCORE_DIMS.filter(d => Q[d.key] && 線.score[d.key]).map(d => {
       const q = Q[d.key];
       const 文 = typeof q === 'string' ? q : (q.t || '');
-      let 番 = '';
-      if (q && q.src && q.src.length) { 出典.push(q.src); 番 = `<sup class="sp-pt-n">[${出典.length}]</sup>`; }
-      return 文 ? `<li><span class="sp-pt-label ${向き}">${d.label}</span><span>${注}${_applyGlossary(文)}${番}</span></li>` : '';
+      const 源 = (q && q.src && q.src.length) ? ` data-pt-src="${a}>${b}|${d.key}"` : '';
+      return 文 ? `<li${源}><span class="sp-pt-label ${向き}">${d.label}</span><span class="sp-pt-body">${注}${_applyGlossary(文)}</span></li>` : '';
     }).join('');
   }).join('');
   if (!行) return _applyGlossary(l.desc || '');
-  const 欄 = 出典.length ? `<div class="sp-pt-src">出典：${出典.map((xs, i) => `<span>[${i + 1}] ${xs.map(([u, n]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('、')}</span>`).join('')}</div>` : '';
-  return `<ul class="sp-card-pts">${行}</ul>${欄}`;
+  return `<ul class="sp-card-pts">${行}</ul>`;
 }
 (function () {
   const 版 = ((document.getElementById('version-info') || {}).textContent || '').trim();
-  fetch('link_pts.json?v=' + encodeURIComponent(版)).then(r => r.ok ? r.json() : null).then(P => {
-    if (!P) return;
+  window.__grPtsP = fetch('link_pts.json?v=' + encodeURIComponent(版)).then(r => r.ok ? r.json() : null).then(P => {
+    if (!P) return null;
     window.LINK_PTS = P;
     document.querySelectorAll('.sp-card-desc[data-lk]').forEach(el => {
       const [s, t] = el.dataset.lk.split('>');
@@ -97436,7 +97430,8 @@ function _linkDescHtml(l, 向き) {
       const l = linkData.find(x => x.s === s && x.t === t) || LINKS.find(x => x.s === s && x.t === t);
       if (l) el.innerHTML = _linkDescHtml(l, el.dataset.dir);
     });
-  }).catch(() => {});
+    return P;
+  }).catch(() => null);
 })();
 
 function _influenceLvHtml(l) {
@@ -99902,6 +99897,7 @@ node.on("click", (e, d) => {
   //   大分類「出典」の中を、本文と同じ順番・同じ名前で「音楽性・特徴」「成り立ち」「名手が使った楽器」に分ける。
   //   音楽性・特徴／成り立ちは、段落ごとに確認に使った資料を並べ、本文のその段落の終わりに［番号］を付ける（押すと出典へ、↑で本文へ）。
   //   名手が使った楽器は、話ごとに出どころを並べ、話の終わりに［番号］を付ける。番号は本文の上から順に通しで振る。
+  //   【2026-12-25】ジャンル同士の影響（線の札ごとの行）も同じ形で「ジャンル同士の影響」の項目にまとめる。
   //   データの無いジャンルでは欄ごと隠す。何かあっても他の欄を壊さないよう、全部 try の中で行う。
   (function () {
     const sec = document.getElementById('sp-src-sec'), body = document.getElementById('sp-src-body');
@@ -99911,8 +99907,9 @@ node.on("click", (e, d) => {
     sec.style.display = 'none'; body.innerHTML = '';
     const 番 = window.__grSrcTok = (window.__grSrcTok || 0) + 1;
     const 版 = ((document.getElementById('version-info') || {}).textContent || '').trim();
-    fetch('sources/' + encodeURIComponent(d.id) + '.json?v=' + encodeURIComponent(版)).then(r => r.ok ? r.json() : null).then(S => {
-    if (!S || 番 !== window.__grSrcTok) return;
+    Promise.all([fetch('sources/' + encodeURIComponent(d.id) + '.json?v=' + encodeURIComponent(版)).then(r => r.ok ? r.json() : null).catch(() => null), window.__grPtsP || null]).then(([S]) => {
+    if (番 !== window.__grSrcTok) return;
+    S = S || { s: {} };   // 【2026-12-25】本文の出典が無いジャンルでも、線の出典があれば欄を出す
     try {
       let n = 0; const 全URL = new Set(); let 本など = 0;
       const 印 = k => '<span class="src-ref" data-src-ref="' + k + '"><a href="#" data-src-n="' + k + '" title="この部分の出典">[' + k + ']</a></span>';
@@ -99966,6 +99963,19 @@ node.on("click", (e, d) => {
         items.push('<div class="src-sub" data-src-cite="' + k + '"><a href="#" data-src-back="' + k + '" title="話に戻る">↑</a> [' + k + '] 「' + grEsc(hd.textContent) + '」<span class="src-q">（' + grEsc(v[0]) + '）</span></div>' + 一覧(v[1]));
       });
       if (items.length) html += '<details class="src-g"><summary>名手が使った楽器（資料' + cnt.size + '件）</summary>' + items.join('') + '</details>';
+      // 【2026-12-25】ジャンル同士の影響（線の説明の札ごとの行）の出典。カードの並び順（受けた→与えた→相互）で通し番号を振る。
+      const 線items = []; const 線cnt = new Set(); const 全P = window.LINK_PTS || {};
+      document.querySelectorAll('#sp-in li[data-pt-src], #sp-out li[data-pt-src], #sp-mutual li[data-pt-src]').forEach(li => {
+        const [ab, key] = li.dataset.ptSrc.split('|'); const q = (全P[ab] || {})[key];
+        if (!q || !q.src || !q.src.length) return;
+        const [a, b] = ab.split('>'); const 名 = id => (nodeMap[id] && nodeMap[id].label ? nodeMap[id].label : id).replace('\n', ' ');
+        const 札 = (SCORE_DIMS.find(x => x.key === key) || {}).label || '';
+        const k = ++n; const bd = li.querySelector('.sp-pt-body'); (bd || li).insertAdjacentHTML('beforeend', 印(k));
+        q.src.forEach(x => 線cnt.add(x[0] || x[1]));
+        線items.push('<div class="src-sub" data-src-cite="' + k + '"><a href="#" data-src-back="' + k + '" title="線の説明に戻る">↑</a> [' + k + '] ' + grEsc(名(a)) + ' → ' + grEsc(名(b)) + '<span class="src-q">（' + grEsc(札) + '）</span></div>' + 一覧(q.src));
+      });
+      if (線items.length) html += '<details class="src-g"><summary>ジャンル同士の影響（資料' + 線cnt.size + '件）</summary>' + 線items.join('') + '</details>';
+      if (!html) { sec.style.display = 'none'; return; }
       body.innerHTML = '<p class="src-lead">文章は公開前に事実確認をしています。本文の［番号］を押すと、その部分の出典に飛びます（↑で本文に戻ります）。</p>' + html;
       const fn = sec.querySelector('.fold-n'); if (fn) fn.textContent = '（資料' + (全URL.size + 本など) + '件）';
       sec.style.display = '';
