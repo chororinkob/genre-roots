@@ -575,25 +575,6 @@
 "src": []
 }
 },
-"hiphop>funk": {
-"c": {
-"t": "ヒップホップが昔のファンクを切り取って使ったことで、元の曲やミュージシャンが若い世代に知られ、再評価された。",
-"src": [
-[
-"https://en.wikipedia.org/wiki/Deep_funk",
-"ウィキペディア（英語）「Deep funk」"
-],
-[
-"https://ethanhein.substack.com/p/the-natural-history-of-the-funky-drummer-break",
-"ethanhein.substack.com"
-],
-[
-"https://en.wikipedia.org/wiki/Rare_groove",
-"ウィキペディア（英語）「Rare groove」"
-]
-]
-}
-},
 "post_punk>funk": {
 "i": {
 "t": "硬く鋭い響きで隙間を空けて刻むポストパンクのギターの音が、同じ時代の一部のファンク寄りのバンドに現れた。",
@@ -645,12 +626,6 @@
 ]
 }
 },
-"old_school_hiphop>funk": {
-"c": {
-"t": "公園やブロックパーティーのDJがファンクの古いレコードを回し続けたことで、それらの曲が若い世代に聴き直された。",
-"src": []
-}
-},
 "funk>old_school_hiphop": {
 "r": {
 "t": "歌が止まりドラムが目立つ部分を、同じレコード2枚で交互にかけて長く延ばし、踊りとラップの土台のビートにした。",
@@ -671,21 +646,6 @@
 [
 "https://en.wikipedia.org/wiki/DJ_Kool_Herc",
 "ウィキペディア（英語）「DJ Kool Herc」"
-]
-]
-}
-},
-"golden_age_hiphop>funk": {
-"c": {
-"t": "ジェームス・ブラウンなどの曲がさかんにサンプリングされたことで、ファンクの旧作の再発売や再評価が進んだ。",
-"src": [
-[
-"https://en.wikipedia.org/wiki/In_the_Jungle_Groove",
-"ウィキペディア（英語）「In the Jungle Groove」"
-],
-[
-"https://en.wikipedia.org/wiki/Ultimate_Breaks_and_Beats",
-"ウィキペディア（英語）「Ultimate Breaks and Beats」"
 ]
 ]
 }
