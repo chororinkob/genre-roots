@@ -15,5 +15,2973 @@
 "r": "遅いテンポと、つっかえるように途切れるビート。",
 "i": "濁った重いベースと、音の高さを少しずらしたシンセ、ヒップホップ風のドラムマシンを組み合わせる。",
 "v": "声の高さを下げ、ゆがませ、深い残響（リバーブ）をかける。"
+},
+"funk>disco": {
+"r": {
+"t": "ベースとドラムが拍の裏をついて絡み合い、同じ型を繰り返して踊らせるファンクのノリが、ディスコの土台になった。ディスコはそれを1拍ごとに大太鼓を踏む4つ打ちに整えた。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"i": {
+"t": "前に出て動き回るエレキベース、短く刻むカッティングギター、歯切れのよい管楽器という組み合わせがディスコに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Slapping_(music)",
+"ウィキペディア（英語）「Slapping (music)」"
+]
+]
+},
+"c": {
+"t": "黒人音楽のダンスの場で、歌をじっくり聴くより長く踊り続けることを大事にする感覚がディスコに引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+}
+},
+"blues>funk": {
+"h": {
+"t": "ブルースの音階の音使いが、初期ファンクのベースラインや旋律に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"v": {
+"t": "叫ぶ、うなる、語りかけるように歌うといったブルースの声の使い方がファンクの歌に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"c": {
+"t": "アメリカの黒人社会の日常の苦労や楽しみを、飾らない言葉で表す伝統がファンクにつながった。",
+"src": []
+}
+},
+"soul>funk": {
+"v": {
+"t": "ゴスペル仕込みの叫びや、歌い手の呼びかけに仲間が応える掛け合いが、ソウルを通してファンクの歌に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Soul_music",
+"ウィキペディア（英語）「Soul music」"
+],
+[
+"https://timeline.carnegiehall.org/genres/funk",
+"timeline.carnegiehall.org"
+]
+]
+},
+"c": {
+"t": "公民権運動の時代に黒人の誇りを歌ったソウルの姿勢が、ファンクの自己肯定のメッセージにつながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Soul_music",
+"ウィキペディア（英語）「Soul music」"
+],
+[
+"https://timeline.carnegiehall.org/genres/funk",
+"timeline.carnegiehall.org"
+]
+]
+}
+},
+"funk>chicago_house": {
+"r": {
+"t": "ファンクの影響は間接的で、ファンクを土台にしたブギーの重いベースを通じて初期のシカゴハウスに届いた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+],
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+},
+"i": {
+"t": "ファンクのレコードから取ったドラムやベースの断片が、サンプルや差し込みの素材として使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"c": {
+"t": "黒人の聴き手を中心に、踊り続けるための音楽を大事にする流れが、ディスコを経てシカゴのクラブに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+}
+},
+"funk>electro": {
+"r": {
+"t": "拍の裏をつくシンコペーションの効いたベースとドラムの型が、ドラムマシンで打ち込むエレクトロのビートに移された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+"ウィキペディア（英語）「Planet Rock (song)」"
+]
+]
+},
+"i": {
+"t": "70年代のファンクはスライ・ストーン、ジョージ・クリントンのPファンク、ハービー・ハンコックらによって電子楽器の使い方を広げ、その工夫がエレクトロに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://timeline.carnegiehall.org/genres/electro-funk",
+"timeline.carnegiehall.org"
+]
+]
+},
+"c": {
+"t": "アフリカ・バンバータはジョージ・クリントンの影響でグループを大人数で組んだと述べている。率いたソウル・ソニック・フォースの外見も、パーラメントやファンカデリックと比べられる。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+"ウィキペディア（英語）「Planet Rock (song)」"
+],
+[
+"https://timeline.carnegiehall.org/genres/funk",
+"timeline.carnegiehall.org"
+]
+]
+}
+},
+"funk>funky_house": {
+"r": {
+"t": "ファンクの跳ねるドラムの型（ブレイク）とシンコペーションの効いたベースの動きが、4つ打ちのキックの上に重ねられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+},
+"i": {
+"t": "ファンクの録音がサンプルとして使われ、ファンク由来のベースラインも取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+}
+},
+"funk>salsa": {
+"r": {
+"t": "キューバのソンゴはルンバと北米のファンクのリズムを混ぜ、イラケレはファンクをバタ太鼓と融合させた。一方、ニューヨークのサルサの大勢は古いキューバの型を守った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Songo_music",
+"ウィキペディア（英語）「Songo music」"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+],
+[
+"https://www.grammy.com/news/guide-to-fania-records-important-artists-albums-genres/",
+"grammy.com"
+],
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+]
+]
+}
+},
+"funk>afrobeat": {
+"r": {
+"t": "フェラ・クティはジェームス・ブラウンに強く影響され、長いグルーヴと小節の1拍目（ワン）を重んじるノリがアフロビートに通じている。ただし影響は一方向ではなく、ブラウンの側もフェラのバンドのリズムを取り入れた。",
+"src": [
+[
+"https://www.edgeoftheline.co/articles/felafunk",
+"edgeoftheline.co"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Fela_Kuti",
+"ウィキペディア（英語）「Fela Kuti」"
+]
+]
+},
+"i": {
+"t": "2本のギターに別々の役を与えるブラウンのバンドのやり方を受け継いだ。1本は弦をミュートして擦るように刻み、もう1本は短い単音のフレーズを繰り返す。打楽器のように短く鳴らす管楽器のリフも受け継ぎ、そこに旋律や即興も担わせた。",
+"src": [
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+],
+[
+"https://www.edgeoftheline.co/articles/felafunk",
+"edgeoftheline.co"
+]
+]
+},
+"c": {
+"t": "フェラ・クティは、ブラウンの音楽だけでなく、バンドを率いる姿や、黒人の誇りを歌った「Say It Loud – I'm Black and I'm Proud」（1968年）を手本にした。",
+"src": [
+[
+"https://s-usih.org/2020/05/fela-kuti-soundtrack-to-a-quarantine/",
+"s-usih.org"
+],
+[
+"https://www.okayplayer.com/how-fela-kuti-channeled-james-browns-funk-to-spark-his-own-revolution/1414597",
+"okayplayer.com"
+],
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Fela_Kuti",
+"ウィキペディア（英語）「Fela Kuti」"
+]
+]
+}
+},
+"funk>fusion": {
+"r": {
+"t": "2拍目と4拍目を強く打ち、16分音符で細かく刻むドラムと反復するベースの型が、ジャズフュージョンに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+]
+]
+},
+"i": {
+"t": "ハービー・ハンコックのファンク寄りの作品『ヘッド・ハンターズ』では、ギターを使わずにクラヴィネット（弦をたたいて鳴らす鍵盤楽器）を用い、その音が作品を特徴づける一つとなった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Head_Hunters",
+"ウィキペディア（英語）「Head Hunters」"
+],
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+]
+]
+},
+"c": {
+"t": "ハービー・ハンコックは、マイルス・デイヴィスがジェームス・ブラウンなどを聴く姿も一つのきっかけに、ジャズしか聴かない姿勢を改め、ブラウンやスライ・ストーンに刺激されてファンクを自分のバンドに持ち込んだ。",
+"src": [
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Head_Hunters",
+"ウィキペディア（英語）「Head Hunters」"
+],
+[
+"https://www.funkretrospect.com/stories/herbie-hancock-redefining-jazz-with-funk-grooves",
+"funkretrospect.com"
+]
+]
+}
+},
+"funk>britfunk": {
+"r": {
+"t": "16分音符で細かく刻み、拍の裏をつくアメリカのファンクのノリが、イギリスのバンドの曲の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Brit_funk",
+"ウィキペディア（英語）「Brit funk」"
+],
+[
+"https://www.theguardian.com/music/2021/apr/02/how-britfunk-overcame-racism-to-reinvigorate-uk-pop",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "親指で弦をたたくスラップベース、刻むギター、管楽器やシンセサイザーの合いの手が受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/apr/02/how-britfunk-overcame-racism-to-reinvigorate-uk-pop",
+"ガーディアン"
+],
+[
+"https://daily.bandcamp.com/lists/brit-funk-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Brit_funk",
+"ウィキペディア（英語）「Brit funk」"
+]
+]
+},
+"c": {
+"t": "イギリスの若者が輸入盤のファンクで踊るクラブの場から、自分たちで演奏するバンドが生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/apr/02/how-britfunk-overcame-racism-to-reinvigorate-uk-pop",
+"ガーディアン"
+],
+[
+"https://magazine.waxpoetics.com/article/uk-jazz-funk-epic-3/",
+"magazine.waxpoetics.com"
+]
+]
+}
+},
+"funk>funk_metal": {
+"r": {
+"t": "拍の裏をつく16分音符の跳ねたノリが、ロックの激しい演奏に持ち込まれた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/funk-metal-ma0000012114",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Funk_metal",
+"ウィキペディア（英語）「Funk metal」"
+]
+]
+},
+"i": {
+"t": "弦をたたき、はじくスラップベースの硬い音や、刻むギターの音が、歪んだギターと組み合わされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk_metal",
+"ウィキペディア（英語）「Funk metal」"
+],
+[
+"https://www.allmusic.com/subgenre/funk-metal-ma0000012114",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "体を動かして楽しむファンクの陽気さと派手な舞台の振る舞いが、ファンクメタルのバンドに受け継がれた。",
+"src": []
+}
+},
+"funk>acid_jazz": {
+"r": {
+"t": "16分音符で刻むドラムと反復するベースの型が、アシッドジャズの踊れるビートになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Acid_jazz",
+"ウィキペディア（英語）「Acid jazz」"
+],
+[
+"https://www.allmusic.com/subgenre/acid-jazz-ma0000002414",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "昔のファンクの珍しいレコードを掘り出して踊るイギリスのDJ文化が、アシッドジャズを生む場になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Acid_jazz",
+"ウィキペディア（英語）「Acid jazz」"
+],
+[
+"https://www.allmusic.com/subgenre/acid-jazz-ma0000002414",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Rare_groove",
+"ウィキペディア（英語）「Rare groove」"
+]
+]
+}
+},
+"funk>nu_funk": {
+"r": {
+"t": "拍の裏をつくドラムの型と、短いフレーズを繰り返すベースのノリを、昔のファンクにならって演奏した。",
+"src": []
+},
+"i": {
+"t": "70年前後のシングル盤のような、乾いたドラムや少し荒い録音の手触りを再現した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sharon_Jones_%26_the_Dap-Kings",
+"ウィキペディア（英語）「Sharon Jones & the Dap-Kings」"
+],
+[
+"https://en.wikipedia.org/wiki/Nu-funk",
+"ウィキペディア（英語）「Nu-funk」"
+]
+]
+},
+"c": {
+"t": "昔のファンクの45回転盤を集めて回すDJやレコード収集家の文化が、ヌーファンクの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu-funk",
+"ウィキペディア（英語）「Nu-funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Deep_funk",
+"ウィキペディア（英語）「Deep funk」"
+]
+]
+}
+},
+"funk>soul": {
+"v": {
+"t": "叫びや短い掛け声をリズム楽器のように打ち込むファンクの歌い方が、後のソウルの歌にも現れた。",
+"src": []
+},
+"c": {
+"t": "黒人の誇りや社会への主張を前に出すファンクの姿勢が、70年代のソウルにも広がった。",
+"src": []
+}
+},
+"disco>funk": {
+"r": {
+"t": "大太鼓を1拍ごとに踏む4つ打ちのビートが、ディスコ期のファンクの曲に取り入れられた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/funk",
+"timeline.carnegiehall.org"
+],
+[
+"https://timeline.carnegiehall.org/genres/disco",
+"timeline.carnegiehall.org"
+]
+]
+},
+"i": {
+"t": "弦楽器の重ね録りやシンセサイザーを使った、滑らかで華やかな音がファンクにも加わった。",
+"src": []
+},
+"c": {
+"t": "ダンスクラブでかかることを意識し、踊りやすさと華やかな装いを重んじる流れがファンクにも及んだ。",
+"src": []
+}
+},
+"funk>hiphop": {
+"r": {
+"t": "ファンクのドラムの見せ場（ブレイク）を繰り返す型が、ラップを乗せるビートの基本になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip_hop_music",
+"ウィキペディア（英語）「Hip hop music」"
+],
+[
+"https://ethanhein.substack.com/p/the-natural-history-of-the-funky-drummer-break",
+"ethanhein.substack.com"
+]
+]
+},
+"i": {
+"t": "ファンクのレコードのドラム、ベース、管楽器の音が、サンプリング（録音の一部を切り取って使う技法）でそのまま使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sampling_(music)",
+"ウィキペディア（英語）「Sampling (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"v": {
+"t": "ジェームス・ブラウンに多い、歌とも語りともつかないリズムに乗せた宣言のような声の使い方は、ラップの技法に大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/James_Brown",
+"ウィキペディア（英語）「James Brown」"
+]
+]
+},
+"c": {
+"t": "黒人社会の誇りや街の暮らしを語るファンクの姿勢が、ヒップホップに受け継がれた。",
+"src": []
+}
+},
+"hiphop>funk": {
+"c": {
+"t": "ヒップホップが昔のファンクを切り取って使ったことで、元の曲やミュージシャンが若い世代に知られ、再評価された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deep_funk",
+"ウィキペディア（英語）「Deep funk」"
+],
+[
+"https://ethanhein.substack.com/p/the-natural-history-of-the-funky-drummer-break",
+"ethanhein.substack.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rare_groove",
+"ウィキペディア（英語）「Rare groove」"
+]
+]
+}
+},
+"post_punk>funk": {
+"i": {
+"t": "硬く鋭い響きで隙間を空けて刻むポストパンクのギターの音が、同じ時代の一部のファンク寄りのバンドに現れた。",
+"src": []
+}
+},
+"funk>post_punk": {
+"r": {
+"t": "拍の裏をつくベースとドラムの反復するノリが、ポストパンクのバンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+],
+[
+"https://recordcollectormag.com/articles/post-punk-funk",
+"recordcollectormag.com"
+],
+[
+"https://www.popmatters.com/punk-funk-2648195803.html",
+"popmatters.com"
+]
+]
+},
+"i": {
+"t": "低音を前に出すエレキベースと、短く鋭く刻むカッティングギターの音が受け継がれた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/post-punk-funk",
+"recordcollectormag.com"
+],
+[
+"https://www.popmatters.com/punk-funk-2648195803.html",
+"popmatters.com"
+],
+[
+"https://tapeop.com/interviews/71/andy-gill",
+"tapeop.com"
+]
+]
+},
+"c": {
+"t": "1979年ごろのポストパンクのバンドは、神経質で理屈っぽい自分たちの音に合う活力の源としてファンクを選んだ。ギャング・オブ・フォーは、ロックの硬直した決まりごとから抜け出す手段と考えた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/post-punk-funk",
+"recordcollectormag.com"
+]
+]
+}
+},
+"old_school_hiphop>funk": {
+"c": {
+"t": "公園やブロックパーティーのDJがファンクの古いレコードを回し続けたことで、それらの曲が若い世代に聴き直された。",
+"src": []
+}
+},
+"funk>old_school_hiphop": {
+"r": {
+"t": "歌が止まりドラムが目立つ部分を、同じレコード2枚で交互にかけて長く延ばし、踊りとラップの土台のビートにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/DJ_Kool_Herc",
+"ウィキペディア（英語）「DJ Kool Herc」"
+],
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+]
+]
+},
+"c": {
+"t": "ジェームス・ブラウンらのファンクで踊り、盛り上げ役が声をかけるパーティーの場が、初期のヒップホップに引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/DJ_Kool_Herc",
+"ウィキペディア（英語）「DJ Kool Herc」"
+]
+]
+}
+},
+"golden_age_hiphop>funk": {
+"c": {
+"t": "ジェームス・ブラウンなどの曲がさかんにサンプリングされたことで、ファンクの旧作の再発売や再評価が進んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/In_the_Jungle_Groove",
+"ウィキペディア（英語）「In the Jungle Groove」"
+],
+[
+"https://en.wikipedia.org/wiki/Ultimate_Breaks_and_Beats",
+"ウィキペディア（英語）「Ultimate Breaks and Beats」"
+]
+]
+}
+},
+"funk>golden_age_hiphop": {
+"r": {
+"t": "ファンクの跳ねるドラムの型を切り取って繰り返し、ラップを乗せるビートにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"i": {
+"t": "古いレコードのざらついたドラム、ベース、管楽器の響きを、サンプラーで重ねて使った。",
+"src": []
+},
+"c": {
+"t": "黒人の誇りを歌ったジェームス・ブラウンらの声や言葉が、黒人の意識を語るラップの中で引用された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Say_It_Loud_–_I'm_Black_and_I'm_Proud",
+"ウィキペディア（英語）「Say It Loud – I'm Black and I'm Proud」"
+]
+]
+}
+},
+"afrobeat>funk": {
+"r": {
+"t": "ジェームス・ブラウンは自伝で、フェラ・クティのバンドの強いリズムをドラマーのクライド・スタブルフィールドが取り入れたと述べている。ただしフェラのドラマーだったトニー・アレンは、フェラの側がすでにブラウンの音を取り込んでいたと反論している。",
+"src": [
+[
+"https://www.edgeoftheline.co/articles/felafunk",
+"edgeoftheline.co"
+]
+]
+}
+},
+"funk>city_pop": {
+"r": {
+"t": "16分音符で刻むドラムとギター、跳ねるベースのノリが、シティポップの曲の下支えになった。",
+"src": []
+},
+"i": {
+"t": "伊藤広規らのスラップベースがシティポップの時代を支え、山下達郎の曲にはファンク風のリフも現れた。",
+"src": [
+[
+"https://www.vice.com/en/article/city-pop-guide-history-interview/",
+"vice.com「The Guide to Getting Into City Pop, Toky」"
+],
+[
+"https://en.wikipedia.org/wiki/City_pop",
+"ウィキペディア（英語）「City pop」"
+]
+]
+}
+},
+"funk>gangsta_rap": {
+"r": {
+"t": "Pファンクなどのゆったりした反復するドラムとベースの型を借りて、ラップを乗せるビートを作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Gangsta_rap",
+"ウィキペディア（英語）「Gangsta rap」"
+],
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+],
+[
+"https://www.edgeoftheline.co/articles/letmeride",
+"edgeoftheline.co"
+]
+]
+},
+"c": {
+"t": "ドクター・ドレーは「Let Me Ride」で、パーラメントの「Mothership Connection (Star Child)」のサビの一節を引用した。",
+"src": [
+[
+"https://www.edgeoftheline.co/articles/letmeride",
+"edgeoftheline.co"
+]
+]
+}
+},
+"funk>g_funk": {
+"r": {
+"t": "Pファンクの重く跳ねる反復のノリを受け継ぎ、遅めのテンポのゆったりしたビートにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+]
+]
+},
+"i": {
+"t": "多重のシンセサイザー、深いベース、高い音域で滑らかに音程が移る旋律に加え、トークボックス（楽器の音を口で加工する装置）も使われた。とくにトークボックスは、ザップのロジャー・トラウトマンの音がサンプリングされたことで西海岸のヒップホップに影響した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Talk_box",
+"ウィキペディア（英語）「Talk box」"
+],
+[
+"https://www.edgeoftheline.co/articles/letmeride",
+"edgeoftheline.co"
+]
+]
+},
+"c": {
+"t": "ジョージ・クリントンらのパーティー感覚や独特の言い回しが、西海岸の車やパーティーの文化を描くGファンクに引き継がれた。",
+"src": []
+}
+},
+"funk>timba": {
+"r": {
+"t": "1990年までに複数のバンドがアメリカ式のドラムセットを取り入れ、力強いファンクのビートを加えた。ファンクのフレーズは、クラーベ（キューバ音楽の軸となる拍の型）の枠組みに組み込まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Timba",
+"ウィキペディア（英語）「Timba」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"i": {
+"t": "親指でたたき指ではじくスラップベースの音が、ティンバのベースに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Timba",
+"ウィキペディア（英語）「Timba」"
+]
+]
+}
+},
+"funk>post_disco": {
+"r": {
+"t": "ファンク寄りのベースラインがポストディスコに使われ、そこから派生したブギーでは、中くらいのテンポにスラップベースが多用された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+},
+"i": {
+"t": "ファンク寄りのベースラインが、多くはミニモーグ（シンセサイザーの一種）で演奏された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"c": {
+"t": "黒人の聴き手が親しんだファンクを土台に、ディスコ流行の後も踊れる音楽を求めるクラブの場が続いた。",
+"src": []
+}
+},
+"funk>p_funk": {
+"r": {
+"t": "小節の最初の拍を強く打ち、短い型を長く繰り返すジェームス・ブラウン流のノリが、Pファンクの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Parliament-Funkadelic",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+},
+"i": {
+"t": "エレキベース、刻むギター、管楽器という音が受け継がれ、そこにシンセサイザーの音が重ねられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Parliament-Funkadelic",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+},
+"c": {
+"t": "黒人の誇りと解放を訴えるファンクの姿勢が、宇宙船や架空の人物が登場するPファンクの物語に広がった。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+}
+},
+"funk>electro_funk": {
+"r": {
+"t": "拍の裏をつくファンクのノリが、ドラムマシンの打ち込みで演奏されるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"i": {
+"t": "ファンクでうねるように弾かれたベースの役割が、シンセベースに移った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "ファンクが持つ宇宙や未来への想像が、ロボットや機械を演じる世界観につながった。",
+"src": []
+}
+},
+"funk>southern_hiphop": {
+"r": {
+"t": "拍の裏をつく跳ねたノリが、南部ヒップホップの低音とドラムの組み立てに生きた。",
+"src": []
+},
+"i": {
+"t": "メンフィスのラップはソウルやファンクのサンプルを多く使い、南部の制作者の一部はファンクなどに着想した生演奏を重んじた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+],
+[
+"https://www.grammy.com/news/guide-to-dirty-south-hip-hop-major-releases-artists-labels-history-playlist/",
+"grammy.com"
+]
+]
+},
+"c": {
+"t": "南部の黒人社会で親しまれたファンクのパーティー感覚が、地元のラップに受け継がれた。",
+"src": []
+}
+},
+"funk>ethio_jazz": {
+"r": {
+"t": "2拍目と4拍目を強く打つドラムと、短い型を繰り返すベースのノリが、エチオ・ジャズの演奏に加わった。",
+"src": []
+},
+"i": {
+"t": "アメリカのソウルやファンクの電気楽器の編成が、エチオピアの5音音階、ジャズの和声、アフロ・キューバンの打楽器と結びついた。ファンクの影響を受けた管楽器の編曲も生まれた。",
+"src": [
+[
+"https://bassculture.substack.com/p/swinging-addis-the-ethio-funk-and",
+"bassculture.substack.com"
+]
+]
+}
+},
+"psychedelic_soul>funk": {
+"i": {
+"t": "ワウやファズ（音を激しく歪ませる機器）をかけたギター、エコーを使った音の広がりが、ファンクに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_funk",
+"ウィキペディア（英語）「Psychedelic funk」"
+]
+]
+},
+"c": {
+"t": "サイケデリックソウルがもっていた薬物文化の影響と、公民権運動を受けた政治意識は、ファンクの発展に大きく関わった。ファンカデリックの現実離れしたイメージや舞台演出には、スライ・ストーンなどの影響もある。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+],
+[
+"https://en.wikipedia.org/wiki/Funkadelic",
+"ウィキペディア（英語）「Funkadelic」"
+]
+]
+}
+},
+"funk>boogie_genre": {
+"r": {
+"t": "拍の裏をつくファンクの反復するノリが、少し落ち着いたテンポのブギーのダンスの型になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://electrofunkroots.co.uk/articles/the_building_blocks_of_boogie.html",
+"electrofunkroots.co.uk"
+]
+]
+},
+"i": {
+"t": "スラップベースがブギーの特徴となり、1980年代前半は生のエレキベースで、中ごろ以降はシンセベースで低音を鳴らした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+}
+},
+"funk>go_go": {
+"r": {
+"t": "跳ねるドラムと打楽器の型を切れ目なく続けるファンクのノリが、ゴーゴーの長く続くビートになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Go-go",
+"ウィキペディア（英語）「Go-go」"
+],
+[
+"https://timeline.carnegiehall.org/genres/go-go",
+"timeline.carnegiehall.org「History of Go-Go」"
+],
+[
+"https://www.amis.org/post/go-go-101",
+"amis.org"
+]
+]
+},
+"i": {
+"t": "初期のゴーゴーは管楽器、エレキベース、キーボードを備え、ファンクの編成を引き継いでいた。",
+"src": [
+[
+"https://www.amis.org/post/go-go-101",
+"amis.org"
+],
+[
+"https://timeline.carnegiehall.org/genres/go-go",
+"timeline.carnegiehall.org「History of Go-Go」"
+],
+[
+"https://en.wikipedia.org/wiki/Go-go",
+"ウィキペディア（英語）「Go-go」"
+]
+]
+},
+"c": {
+"t": "踊らせ続けることを重んじるファンクの姿勢がゴーゴーに受け継がれた。ゴーゴーはそこから、客を巻き込む掛け合いをさらに進めた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/go-go",
+"timeline.carnegiehall.org「History of Go-Go」"
+],
+[
+"https://en.wikipedia.org/wiki/Go-go",
+"ウィキペディア（英語）「Go-go」"
+]
+]
+}
+},
+"funk>future_funk": {
+"r": {
+"t": "ファンクやディスコの録音から取った素材を、ダフト・パンクのような4つ打ちのビートに乗せる。",
+"src": []
+},
+"i": {
+"t": "シティポップの録音に含まれるスラップベースや刻むギターの音が、切り取って使われた。",
+"src": []
+}
+},
+"funk>no_wave": {
+"r": {
+"t": "ジェームズ・チャンスとコントーションズは、拍の裏をつくファンクの反復するノリに、耳ざわりな演奏を乗せた。",
+"src": [
+[
+"https://magazine.waxpoetics.com/rediscovery/james-white-and-the-blacks-melt-yourself-down/",
+"magazine.waxpoetics.com"
+],
+[
+"https://www.freejazzblog.org/2024/06/james-chance-1953-2024.html",
+"freejazzblog.org"
+],
+[
+"https://en.wikipedia.org/wiki/James_Chance",
+"ウィキペディア（英語）「James Chance」"
+]
+]
+},
+"v": {
+"t": "ジェームス・チャンスは、ジェームス・ブラウンをしのぐほど叫ぶ歌い手と評された。ブラウンの曲のカバーもしており、声にはブラウンへの傾倒が表れている。",
+"src": [
+[
+"https://magazine.waxpoetics.com/rediscovery/james-white-and-the-blacks-melt-yourself-down/",
+"magazine.waxpoetics.com"
+]
+]
+},
+"c": {
+"t": "ジェームス・チャンスは、ジェームス・ブラウンのダンスの動きや堂々とした見せ方を、誇張し、かき乱した形で取り入れた。",
+"src": [
+[
+"https://magazine.waxpoetics.com/rediscovery/james-white-and-the-blacks-melt-yourself-down/",
+"magazine.waxpoetics.com"
+]
+]
+}
+},
+"funk>jazz_funk": {
+"r": {
+"t": "2拍目と4拍目を強く打ち、16分音符で刻むファンクのドラムとベースの型が、ジャズの即興の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+]
+]
+},
+"h": {
+"t": "少ない和音を長く繰り返すファンクの曲の作り方が、その上で即興を広げる形として使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+],
+[
+"https://www.insidethesleeve.com/article/jazz-funk",
+"insidethesleeve.com"
+]
+]
+},
+"i": {
+"t": "エレキベース、クラヴィネット、ワウをかけたギターなどの電気楽器の音が取り入れられた。",
+"src": [
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+],
+[
+"https://www.insidethesleeve.com/article/jazz-funk",
+"insidethesleeve.com"
+]
+]
+},
+"v": {
+"t": "曲によっては、長く歌い上げずに短い言葉を掛け声のように繰り返すファンク流の声の使い方が入った。",
+"src": []
+},
+"c": {
+"t": "ジャズを座って聴くだけでなく、踊れて大勢に親しまれる音楽にしようとする流れがファンクから生まれた。",
+"src": [
+[
+"https://www.npr.org/2008/12/28/98723278/head-hunters-found-a-new-direction-in-jazz",
+"npr.org"
+],
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://www.insidethesleeve.com/article/jazz-funk",
+"insidethesleeve.com"
+]
+]
+}
+},
+"funk>krautrock": {
+"r": {
+"t": "短いドラムとベースの型を延々と繰り返すファンクのやり方が、クラウトロックの反復するビートに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Krautrock",
+"ウィキペディア（英語）「Krautrock」"
+],
+[
+"https://onramp.fm/can",
+"onramp.fm"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+}
+},
+"funk>dance_punk": {
+"r": {
+"t": "拍の裏をつく鋭いベースとドラムの型が、ダンスパンクの踊れるビートに使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+],
+[
+"https://www.masterclass.com/articles/dance-punk-music-guide",
+"masterclass.com"
+]
+]
+}
+},
+"funk>jungle": {
+"r": {
+"t": "ファンクなどのドラムの見せ場を切り取り、速度を上げて細かく並べ替え、ジャングルの複雑なビートにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+],
+[
+"https://en.wikipedia.org/wiki/Amen_break",
+"ウィキペディア（英語）「Amen break」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+]
+]
+},
+"i": {
+"t": "ファンクなどの古い録音のドラムブレイク（ドラムの見せ場）がサンプリングの素材となり、「アーメン・ブレイク」などがジャングルで頻繁に使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+]
+]
+}
+},
+"funk>new_jack_swing": {
+"r": {
+"t": "ファンクはニュージャックスウィングの土台の一つである。ジャム＆ルイスは『コントロール』（1986年）でファンクとディスコのリズムを三連の跳ねるノリと融合させ、その流れを通してファンクのリズムが入った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+],
+[
+"https://www.britannica.com/topic/New-jack-swing-1688519",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Control_(Janet_Jackson_album)",
+"ウィキペディア（英語）「Control (Janet Jackson album)」"
+],
+[
+"https://www.sweetwater.com/insync/recreating-80s-new-jack-swing-in-the-box/",
+"sweetwater.com"
+]
+]
+}
+},
+"funk>contemporary_rnb": {
+"r": {
+"t": "拍の裏をつくベースとドラムの跳ねたノリが、コンテンポラリーR&Bの曲のビートに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+],
+[
+"https://en.wikipedia.org/wiki/Control_(Janet_Jackson_album)",
+"ウィキペディア（英語）「Control (Janet Jackson album)」"
+]
+]
+}
+},
+"funk>breakbeat": {
+"r": {
+"t": "『ファンキー・ドラマー』などのドラムの見せ場にある、大太鼓の位置をずらした不規則な型が、ブレイクビートの基本になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Breakbeat",
+"ウィキペディア（英語）「Breakbeat」"
+],
+[
+"https://en.wikipedia.org/wiki/Funky_Drummer",
+"ウィキペディア（英語）「Funky Drummer」"
+],
+[
+"https://articles.roland.com/behind-the-beat-funky-drummer-by-james-brown/",
+"articles.roland.com"
+]
+]
+},
+"i": {
+"t": "古いファンクの録音の生ドラムの響きが、サンプリングによってそのまま使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Breakbeat",
+"ウィキペディア（英語）「Breakbeat」"
+],
+[
+"https://en.wikipedia.org/wiki/Funky_Drummer",
+"ウィキペディア（英語）「Funky Drummer」"
+],
+[
+"https://theconversation.com/funky-drummer-how-a-james-brown-jam-session-gave-us-the-greatest-drum-break-of-them-all-134493",
+"theconversation.com"
+]
+]
+}
+},
+"funk>detroit_techno": {
+"r": {
+"t": "拍の裏をつくファンクのノリを、ドラムマシンやシーケンサー（音を自動で順に鳴らす装置）の反復に移した。",
+"src": []
+},
+"i": {
+"t": "パーラメント・ファンカデリックの『Flash Light』に代表される太いシンセベースの音が、デトロイトテクノの作り手を刺激した。",
+"src": [
+[
+"https://web.archive.org/web/20240819132329/https://www.rollingstone.com/music/music-features/juan-atkins-detroit-techno-1235075186/",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Flash_Light_(song)",
+"ウィキペディア（英語）「Flash Light (song)」"
+],
+[
+"https://en.wikipedia.org/wiki/Juan_Atkins",
+"ウィキペディア（英語）「Juan Atkins」"
+]
+]
+},
+"c": {
+"t": "Pファンクの宇宙や未来の物語が、未来や技術を思い描くデトロイトテクノの世界観につながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+}
+},
+"funk>french_house": {
+"r": {
+"t": "Pファンクやブーツィー・コリンズの跳ねる反復のノリが、4つ打ちの上のベースの動きに生かされた。",
+"src": []
+},
+"i": {
+"t": "うねるシンセベースやエレキベース、刻むギターの音が、サンプルや弾き直しで使われた。",
+"src": []
+},
+"c": {
+"t": "フランスのディスコやパーティーでPファンクが親しまれた体験が、フレンチハウスの作り手の下地になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+}
+},
+"funk>techno": {
+"r": {
+"t": "短い型を繰り返して体を揺らすパーラメントなどのノリが、デトロイトの初期の作り手の打ち込みに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ホアン・アトキンスは、ほぼ電子音で作られたファンカデリックの「Flash Light」を、自分のサウンドに最も近い直接の影響に挙げた。パーラメントを聴いてシンセサイザーを手に入れる気になったともいわれる。",
+"src": [
+[
+"https://web.archive.org/web/20240819132329/https://www.rollingstone.com/music/music-features/juan-atkins-detroit-techno-1235075186/",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+},
+"c": {
+"t": "ホアン・アトキンスはPファンクの舞台装置やジャケットを、自分の未来志向の美学に早くから影響したものに挙げている。デトロイトではDJのエレクトリファイング・モジョがパーラメントやファンカデリックをラジオで流し、ファンクが描く未来の主題が作り手に届いた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+]
+]
+}
+},
+"funk>dnb": {
+"r": {
+"t": "ファンクのドラムの見せ場を切り取って速く回す型が、ドラムアンドベースのビートの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+],
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"i": {
+"t": "ファンクの録音のドラムブレイク（ドラムの見せ場）がサンプリングの素材として大量に使われ、ドラムアンドベースはとくにこれを多く取り込んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+]
+]
+}
+},
+"funk>liquid_dnb": {
+"r": {
+"t": "ファンクのドラムブレイクに由来する跳ねた型が、速いテンポで滑らかに流れるビートに使われた。",
+"src": []
+},
+"i": {
+"t": "丸く温かいベースの動きや、ファンクの録音から取った楽器の断片が使われることがある。",
+"src": []
+}
+},
+"funk>neurofunk": {
+"r": {
+"t": "ファンク由来の拍の裏をつく跳ねた感覚が、速いドラムと低音の型に残った。",
+"src": []
+},
+"i": {
+"t": "短く区切ってうねるシンセベースの音で、ファンクのベースのような弾む感じを作った。",
+"src": []
+}
+},
+"funk>drumfunk": {
+"r": {
+"t": "ファンクのドラムの見せ場を細かく切り刻み、並べ替えて複雑な型を作ることが中心になった。",
+"src": []
+},
+"i": {
+"t": "人がたたいた生のドラムの響きを、ファンクの録音や生演奏の素材から生かした。",
+"src": []
+}
+},
+"funk>smooth_soul": {
+"r": {
+"t": "スムースソウルのビートにはファンクらしさが残っており、それがポップとの違いになっている。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-soul-ma0000011955",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Smooth_soul",
+"ウィキペディア（英語）「Smooth soul」"
+]
+]
+}
+},
+"funk>psychedelic_rap": {
+"i": {
+"t": "パーラメント・ファンカデリックはヒップホップで特に多くサンプリングされ、サイケデリックラップでもファンクのサンプルが使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_rap",
+"ウィキペディア（英語）「Psychedelic rap」"
+],
+[
+"https://en.wikipedia.org/wiki/Parliament-Funkadelic",
+"ウィキペディア（英語）「Parliament-Funkadelic」"
+]
+]
+},
+"c": {
+"t": "アウトキャストは、ジョージ・クリントンやスライ・ストーンの、アフリカに根を置くサイケデリックな世界観、とりわけPファンクのサイケデリックファンクに触発された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_rap",
+"ウィキペディア（英語）「Psychedelic rap」"
+]
+]
+}
+},
+"funk>phonk": {
+"i": {
+"t": "古いファンクのレコードから取った楽器の音が、こもった低音質の加工をされて使われることがある。",
+"src": [
+[
+"https://blog.landr.com/what-is-phonk/",
+"blog.landr.com"
+],
+[
+"https://en.wikipedia.org/wiki/Phonk",
+"ウィキペディア（英語）「Phonk」"
+]
+]
+}
+},
+"funk>neo_soul": {
+"r": {
+"t": "拍の裏をつき、わざと少し後ろにもたれるように打つノリなど、ファンクを下地にした生のグルーヴがネオソウルに使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Voodoo_(D'Angelo_album)",
+"ウィキペディア（英語）「Voodoo (D'Angelo album)」"
+],
+[
+"https://en.wikipedia.org/wiki/Neo_soul",
+"ウィキペディア（英語）「Neo soul」"
+]
+]
+},
+"i": {
+"t": "生演奏のエレキベースやドラム、電気ピアノなど、70年代の黒人音楽の温かい楽器の音が好まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Voodoo_(D'Angelo_album)",
+"ウィキペディア（英語）「Voodoo (D'Angelo album)」"
+],
+[
+"https://en.wikipedia.org/wiki/Neo_soul",
+"ウィキペディア（英語）「Neo soul」"
+]
+]
+}
+},
+"disco>chicago_house": {
+"r": {
+"t": "大太鼓を1拍ごとに踏むディスコの4つ打ちが、シカゴハウスではドラムマシンの打ち込みで受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+},
+"i": {
+"t": "ディスコのレコードを切り貼りしてループし、各パートやベースラインを安価なシンセサイザーで弾き直して使った。",
+"src": [
+[
+"https://theshfl.com/guide/Chicago-House-Discos-Revenge",
+"theshfl.com"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+},
+"c": {
+"t": "黒人やラテン系、同性愛者の人々が集まって踊るクラブと、DJが曲をつなぎ続ける文化がシカゴに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+}
+},
+"disco>italo_disco": {
+"r": {
+"t": "1拍ごとに大太鼓を踏む4つ打ちのビートが、ドラムマシンの打ち込みで受け継がれた。",
+"src": [
+[
+"https://theshfl.com/guide/Il-Suono-Del-Futuro-ItaloDisco",
+"theshfl.com「Il Suono Del Futuro: Italo-Disco · Shfl」"
+],
+[
+"https://medium.com/micromusings/the-80s-italo-disco-dream-7422b545208d",
+"medium.com"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"i": {
+"t": "ディスコで使われ始めたシンセサイザーの反復するベースが、弦や管楽器に代わって曲の中心になった。",
+"src": [
+[
+"https://djnajade.com/what-is-italo-disco/",
+"djnajade.com"
+],
+[
+"https://theshfl.com/guide/Il-Suono-Del-Futuro-ItaloDisco",
+"theshfl.com「Il Suono Del Futuro: Italo-Disco · Shfl」"
+]
+]
+},
+"c": {
+"t": "アメリカでディスコが衰えた1979年以降も、イタリアの小さなスタジオが踊りの音楽を作り続け、ディスコのバトンを受け継いだ。",
+"src": [
+[
+"https://djnajade.com/what-is-italo-disco/",
+"djnajade.com"
+],
+[
+"https://theshfl.com/guide/Il-Suono-Del-Futuro-ItaloDisco",
+"theshfl.com「Il Suono Del Futuro: Italo-Disco · Shfl」"
+]
+]
+}
+},
+"disco>hi_nrg": {
+"r": {
+"t": "ディスコの4つ打ちを受け継ぎ、テンポを速めて16分音符の繰り返しを重ねた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://daily.bandcamp.com/lists/hi-nrg-list",
+"daily.bandcamp.com"
+]
+]
+},
+"i": {
+"t": "シーケンサーで鳴らすシンセベースが、高低1オクターブを行き来する音を作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://daily.bandcamp.com/lists/hi-nrg-list",
+"daily.bandcamp.com"
+]
+]
+},
+"c": {
+"t": "ハイエナジーは、70年代末のサンフランシスコのゲイ・クラブでディスコより速い曲がかかり始めたところから育ち、80年代もゲイ・クラブの客に強く支持された。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/hi-nrg-list",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+]
+]
+}
+},
+"disco>funky_house": {
+"r": {
+"t": "大太鼓の4つ打ちと、裏拍で開くハイハットのディスコの型が使われた。",
+"src": []
+},
+"h": {
+"t": "ディスコのレコードを切り取って使うことで、7度の音などを加えた明るく豊かな和音の進行が持ち込まれた。",
+"src": []
+},
+"i": {
+"t": "ディスコやファンクのサンプルを使い、ディスコ風の弦楽器の重なりをしばしば取り入れる。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+},
+"v": {
+"t": "古いソウルやディスコのレコードから歌声を切り取り、ループやサンプルとして使う。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+}
+},
+"disco>jpop": {
+"r": {
+"t": "大太鼓を1拍ごとに踏む速めの4つ打ちのビートが、90年代のJ-POPのダンス曲に使われた。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーの打ち込みと弦楽器風の華やかな音など、ディスコ系の音作りが取り入れられた。",
+"src": []
+},
+"c": {
+"t": "踊る場であるディスコの流行が、聴くだけでなく踊る歌謡曲やダンスグループを受け入れる下地になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
+},
+"disco>dance_pop": {
+"r": {
+"t": "1拍ごとに大太鼓を踏む踊りやすい4つ打ちが、ダンスポップの基本のビートになった。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーのベースや手拍子の音、華やかな伴奏など、ディスコ系の音作りが受け継がれた。",
+"src": []
+}
+},
+"disco>britfunk": {
+"r": {
+"t": "大太鼓を一定に踏み、裏拍でハイハットを開くディスコの踊りやすい型が、ブリットファンクの一部に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アメリカのディスコがもっていた電子機器による制作を引き継ぎ、ドラムマシンや電子音のベースを使った。80年代半ばの世代では、シンセサイザーの音がさらに目立った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Britfunk",
+"ウィキペディア（英語）「Britfunk」"
+],
+[
+"https://www.udiscovermusic.com/stories/best-britfunk-incognito-loose-ends-soul-ii-soul-feature/",
+"udiscovermusic.com「Britfunk: 20 UK Acts That Defined A UK D」"
+]
+]
+},
+"c": {
+"t": "ディスコやクラブで踊る若者の場と、おしゃれな装いの見せ方がブリットファンクに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Britfunk",
+"ウィキペディア（英語）「Britfunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Brit_funk",
+"ウィキペディア（英語）「Brit funk」"
+]
+]
+}
+},
+"soul>disco": {
+"r": {
+"t": "モータウンのジェームス・ジェマーソンらの引き締まったリズム隊は、踊れる音を求めるディスコの音楽家をひきつけた。フィリーソウルの楽団MFSBで、アール・ヤングがたたいた大太鼓と16ビートのハイハットは、サルソウルのディスコサウンドの源となった。",
+"src": [
+[
+"https://www.local802afm.org/allegro/articles/without-strings-there-is-no-disco/",
+"local802afm.org"
+],
+[
+"https://ja.wikipedia.org/wiki/ディスコ_(音楽)",
+"ウィキペディア（日本語）「ディスコ (音楽)」"
+]
+]
+},
+"i": {
+"t": "弦楽器や管楽器を重ねた滑らかなソウルの伴奏の響きが、ディスコに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Philadelphia_soul",
+"ウィキペディア（英語）「Philadelphia soul」"
+],
+[
+"https://www.local802afm.org/allegro/articles/without-strings-there-is-no-disco/",
+"local802afm.org"
+],
+[
+"https://ja.wikipedia.org/wiki/ディスコ_(音楽)",
+"ウィキペディア（日本語）「ディスコ (音楽)」"
+]
+]
+},
+"v": {
+"t": "ゴスペルに根ざした伸びやかで力強い歌い方が、ディスコの歌姫たちの歌に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "黒人音楽が幅広い客に踊られ、楽しまれる流れが、ソウルからディスコのクラブへと続いた。",
+"src": [
+[
+"https://www.britannica.com/art/disco",
+"ブリタニカ"
+],
+[
+"https://ja.wikipedia.org/wiki/ディスコ_(音楽)",
+"ウィキペディア（日本語）「ディスコ (音楽)」"
+]
+]
+}
+},
+"disco>soul": {
+"i": {
+"t": "弦楽器を重ねた華やかで磨かれた伴奏が、ディスコ期のソウルの録音にも使われた。",
+"src": []
+},
+"c": {
+"t": "ディスコの大流行で、ソウルの歌手も踊るクラブ向けの曲を出すようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+}
+},
+"old_school_hiphop>disco": {
+"c": {
+"t": "1979年、ディスコのファットバック・バンドは、ニューヨークのブロンクスで広がっていたラップに触れ、ディスコのアルバムにラップの曲「King Tim III (Personality Jock)」を入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/King_Tim_III_(Personality_Jock)",
+"ウィキペディア（英語）「King Tim III (Personality Jock)」"
+],
+[
+"https://nerdtorious.com/2016/07/06/fatback-and-raps-first-release-wbill-curtis/",
+"nerdtorious.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rapper's_Delight",
+"ウィキペディア（英語）「Rapper's Delight」"
+],
+[
+"https://en.wikipedia.org/wiki/Fatback_Band",
+"ウィキペディア（英語）「Fatback Band」"
+],
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip-hop",
+"ウィキペディア（英語）「Old-school hip-hop」"
+]
+]
+}
+},
+"disco>old_school_hiphop": {
+"r": {
+"t": "ブレイクを長く延ばす手法は主にファンク曲を使って始まったが、ディスコ曲も多く使われた。シックの「Good Times」のブレイクは、「Rapper's Delight」でスタジオのバンドが再現した。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://content.ucpress.edu/chapters/12846.ch01.pdf",
+"content.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+]
+]
+},
+"i": {
+"t": "初期のヒップホップは、シックの「Good Times」などのディスコ曲を素材にした。「Rapper's Delight」では、その曲のドラム、ベース、手拍子の部分をスタジオのバンドが再現している。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+],
+[
+"https://content.ucpress.edu/chapters/12846.ch01.pdf",
+"content.ucpress.edu"
+]
+]
+},
+"v": {
+"t": "ディスコのDJがリズムに乗せて客をあおる語りが、ラップの語り口の元の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://content.ucpress.edu/chapters/12846.ch01.pdf",
+"content.ucpress.edu"
+]
+]
+},
+"c": {
+"t": "DJが曲をかけ続けて客を踊らせるパーティーの形が、ヒップホップの場に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://www.bbc.co.uk/programmes/articles/23hgH64c0cvLlwYjfmzcztJ/6-ways-disco-changed-the-world",
+"bbc.co.uk"
+],
+[
+"https://content.ucpress.edu/chapters/12846.ch01.pdf",
+"content.ucpress.edu"
+]
+]
+}
+},
+"disco>city_pop": {
+"r": {
+"t": "4つ打ちの大太鼓や裏拍のハイハットなど、踊れるディスコの型がシティポップの曲に使われた。",
+"src": []
+},
+"h": {
+"t": "7度の音などを重ねた洒落た和音を繰り返す、都会らしいディスコの曲作りがシティポップにも生きた。",
+"src": []
+},
+"i": {
+"t": "弦楽器や管楽器の華やかな重なり、よく動くベース、刻むギターの音が使われた。",
+"src": []
+},
+"c": {
+"t": "都会の夜遊びや華やかな消費生活の気分が、都市の暮らしを描くシティポップにつながった。",
+"src": [
+[
+"https://www.vice.com/en/article/city-pop-guide-history-interview/",
+"vice.com「The Guide to Getting Into City Pop, Toky」"
+],
+[
+"https://en.wikipedia.org/wiki/City_pop",
+"ウィキペディア（英語）「City pop」"
+]
+]
+}
+},
+"disco>french_house": {
+"r": {
+"t": "70年代ディスコの2小節ほどのフレーズを切り取って繰り返し、4拍子の4つ打ちに乗せて、ディスコのグルーヴを受け継いだ。",
+"src": [
+[
+"https://www.masterclass.com/articles/french-touch-music-guide",
+"masterclass.com"
+],
+[
+"https://djnajade.com/what-is-french-house/",
+"djnajade.com"
+]
+]
+},
+"i": {
+"t": "70〜80年代のディスコの録音を切り取り、高い音や低い音を削ったり戻したりするフィルター加工をして使った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+],
+[
+"https://djnajade.com/what-is-french-house/",
+"djnajade.com"
+]
+]
+},
+"v": {
+"t": "ユーロディスコ風の歌声を重んじた。イタロディスコから受け継いだ、声にフィルターやフェイザー（響きをうねらせる機器）をかける加工も使い、ボコーダーを通した声も現れる。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+],
+[
+"https://www.masterclass.com/articles/french-touch-music-guide",
+"masterclass.com"
+]
+]
+},
+"c": {
+"t": "古いディスコのレコードを掘り起こしてかけるDJ文化が、フレンチハウスの土台になった。",
+"src": [
+[
+"https://www.masterclass.com/articles/french-touch-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+],
+[
+"https://djnajade.com/what-is-french-house/",
+"djnajade.com"
+]
+]
+}
+},
+"disco>post_disco": {
+"r": {
+"t": "踊れる反復のビートは残しつつ、ディスコの重い4つ打ちを弱め、隙間のあるノリにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+},
+"i": {
+"t": "ディスコの前に出るベースや手拍子を引き継ぎ、弦や管楽器の代わりにシンセサイザーを多く使った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+],
+[
+"https://major9.nl/en/blogs/musicology/boogie-post-disco",
+"major9.nl"
+]
+]
+},
+"v": {
+"t": "ディスコで目立ったソウルフルな女性の歌声は、ポストディスコでも中心であり続けた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"c": {
+"t": "ディスコへの反発が起きた後も、クラブで踊る場とDJ向けの長い版を作る習慣が受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+}
+},
+"disco>nu_disco": {
+"r": {
+"t": "シックなどに代表される、1拍ごとに大太鼓を踏む4つ打ちと裏拍のハイハットを受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu-disco",
+"ウィキペディア（英語）「Nu-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"i": {
+"t": "刻むギター、よく動くベース、弦楽器風の音を、今の録音技術で鳴らした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu-disco",
+"ウィキペディア（英語）「Nu-disco」"
+]
+]
+},
+"c": {
+"t": "70年代のディスコや80年代ヨーロッパのダンス音楽への関心が再び高まったことが、ニューディスコと結びついている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu-disco",
+"ウィキペディア（英語）「Nu-disco」"
+]
+]
+}
+},
+"disco>dance_punk": {
+"r": {
+"t": "大太鼓の4つ打ちと裏拍で開くハイハットのディスコの型を、バンドの生演奏で速く激しくたたいた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"v": {
+"t": "ダンス色の強いバンドは、ディスコの耳に残る決まり文句に由来する、繰り返しの言い回しを歌に使う。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+}
+},
+"disco>balearic_beat": {
+"r": {
+"t": "ディスコのレコードを、遅めのテンポに落として使う。イタリアのDJは曲を90〜110BPMに落とし、45回転盤を33回転で回すこともあった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Balearic_beat",
+"ウィキペディア（英語）「Balearic beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Cosmic_disco",
+"ウィキペディア（英語）「Cosmic disco」"
+],
+[
+"https://www.dirtydiscoradio.com/balearic-music/",
+"dirtydiscoradio.com「Balearic Music (Balearic Beat): Meaning,」"
+],
+[
+"https://djmag.com/features/state-of-mind-story-of-balearic-beat",
+"djmag.com「State of mind: the story of Balearic bea」"
+],
+[
+"https://en.wikipedia.org/wiki/Alfredo_Fiorito",
+"ウィキペディア（英語）「Alfredo Fiorito」"
+],
+[
+"https://theshfl.com/guide/The-Balearic-Aesthetic",
+"theshfl.com"
+],
+[
+"https://timeline.carnegiehall.org/genres/disco",
+"timeline.carnegiehall.org"
+]
+]
+},
+"c": {
+"t": "ハウス登場前の1980年代には、多くのクラブDJがディスコ、ファンク、ソウルなどを自由に混ぜてかけた。この流儀が、後にバレアリックと呼ばれた。",
+"src": [
+[
+"https://djhistory.com/read/what-is-balearic/",
+"djhistory.com「What is Balearic?」"
+],
+[
+"https://www.dirtydiscoradio.com/balearic-music/",
+"dirtydiscoradio.com「Balearic Music (Balearic Beat): Meaning,」"
+]
+]
+}
+},
+"disco>zouk": {
+"r": {
+"t": "カッサーヴはアンティルの伝統リズムに、ファンクやディスコなどを意図して混ぜ合わせた。初期のアルバムにはディスコやブギーの影響が見られる。",
+"src": [
+[
+"https://www.afropop.org/articles/best-of-the-beat-on-afropop-zouk-part-two-the-magic-of-kassav",
+"afropop.org「Best of The Beat on Afropop: Zouk, Part 」"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/12/zouk-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.britannica.com/art/zouk",
+"ブリタニカ"
+],
+[
+"https://splice.com/sounds/packs/splice-sessions/ss_senegalese_zouk/story",
+"splice.com"
+]
+]
+}
+},
+"philly_soul>disco": {
+"r": {
+"t": "大太鼓を1拍ごとに打ち、裏拍でハイハットを開くドラムの型が、フィラデルフィアの録音からディスコの定番になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Earl_Young_(drummer)",
+"ウィキペディア（英語）「Earl Young (drummer)」"
+],
+[
+"https://xpn.org/ten-disco-essentials-from-philadelphia/",
+"xpn.org"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"h": {
+"t": "7度の音などを加えた滑らかで豊かな和音の進行が、ディスコの曲作りに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Philadelphia_soul",
+"ウィキペディア（英語）「Philadelphia soul」"
+],
+[
+"https://soulfuss.com/philly-soul-guide/",
+"soulfuss.com"
+]
+]
+},
+"i": {
+"t": "大編成の弦楽器と管楽器を重ねた華やかな響きが、ディスコの音の手本になった。",
+"src": [
+[
+"https://xpn.org/ten-disco-essentials-from-philadelphia/",
+"xpn.org"
+],
+[
+"https://en.wikipedia.org/wiki/Philadelphia_International_Records",
+"ウィキペディア（英語）「Philadelphia International Records」"
+],
+[
+"https://magazine.waxpoetics.com/article/gamble-and-huff-the-main-ingredient/",
+"magazine.waxpoetics.com"
+]
+]
+},
+"c": {
+"t": "黒人音楽を洗練された上品な装いで幅広い客に届ける姿勢が、ディスコの華やかな場につながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Philadelphia_soul",
+"ウィキペディア（英語）「Philadelphia soul」"
+],
+[
+"https://www.grammy.com/news/the-sound-of-philadelphia-explained-in-10-songs/",
+"grammy.com"
+],
+[
+"https://magazine.waxpoetics.com/article/gamble-and-huff-the-main-ingredient/",
+"magazine.waxpoetics.com"
+],
+[
+"https://philadelphiaencyclopedia.org/essays/tsop-the-sound-of-philadelphia/",
+"philadelphiaencyclopedia.org"
+]
+]
+}
+},
+"disco>boogie_genre": {
+"r": {
+"t": "踊り続けるための一定の反復ビートを受け継ぎ、テンポを落として2拍目と4拍目を強調する形に変えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://major9.nl/en/blogs/musicology/boogie-post-disco",
+"major9.nl"
+]
+]
+},
+"i": {
+"t": "ディスコの前に出るベースと手拍子の音を引き継ぎ、次第にシンセサイザーの比重を高めた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://major9.nl/en/blogs/musicology/boogie-post-disco",
+"major9.nl"
+]
+]
+},
+"c": {
+"t": "ブギーはディスコ後のクラブとDJの文化の中で広まった。ニューヨークの独立系レーベルはDJ向けの12インチ盤を中心に出し、ロンドンでもクラブやDJを軸にしたアンダーグラウンドの場で支持された。",
+"src": [
+[
+"https://major9.nl/en/blogs/musicology/boogie-post-disco",
+"major9.nl"
+],
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+}
+},
+"disco>space_disco": {
+"r": {
+"t": "1拍ごとに大太鼓を踏むディスコの4つ打ちが、スペースディスコの土台になった。",
+"src": []
+},
+"i": {
+"t": "ディスコの中で使われたシンセサイザーの反復する低音や、空間に響く効果音が受け継がれ、前面に出された。",
+"src": [
+[
+"https://pitchfork.com/features/article/6252-space-disco/",
+"Pitchfork「Space Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+]
+]
+},
+"c": {
+"t": "70年代後半のディスコの曲名や歌詞、ジャケットに現れた宇宙、ロボット、未来といったSFの題材が、スペースディスコの起こりといわれる。DJが自由に選曲し、曲を再編集する伝統も受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+],
+[
+"https://pitchfork.com/features/article/6252-space-disco/",
+"Pitchfork「Space Disco」"
+]
+]
+}
+},
+"disco>europop": {
+"r": {
+"t": "1拍ごとに大太鼓を踏む踊りやすいディスコの型が、70年代後半のユーロポップの曲に使われた。",
+"src": []
+},
+"i": {
+"t": "弦楽器やシンセサイザーを重ねた華やかな伴奏が取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ディスコで踊る流行がヨーロッパに広がり、踊れて覚えやすいポップスが求められた。",
+"src": []
+}
+},
+"disco>future_funk": {
+"r": {
+"t": "大太鼓の4つ打ち、裏拍の手拍子とハイハットという踊れる型を受け継ぎ、短い部分を繰り返して使う。",
+"src": []
+},
+"i": {
+"t": "ディスコの華やかな弦楽器や刻むギターの音を、サンプリングや加工を通して鳴らす。",
+"src": []
+},
+"c": {
+"t": "70〜80年代のダンスフロアのきらびやかな雰囲気を、懐かしいあこがれとして描く。",
+"src": []
+}
+},
+"disco>post_punk": {
+"r": {
+"t": "ダンスパンクと呼ばれる流れでは、陽気で踊れるディスコのリズムがポストパンクに取り入れられ、速めたディスコビートが使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+},
+"i": {
+"t": "スタジオを楽器のように使うディスコの制作手法が受け継がれ、PiLの『メタル・ボックス』はこれを全面的に採り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "ポストパンクはディスコの要素を積極的に試した。ニューヨークのノー・ウェイブ周辺ではヒップホップ、ディスコ、パンクがぶつかり合って遊び心のある感覚が生まれ、コンピレーション盤『Mutant Disco』（1981年）がそれを示した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"disco>synth_pop": {
+"r": {
+"t": "モロダーが手がけた「アイ・フィール・ラブ」（1977年）の打ち込みのビートは、後のシンセポップの音に大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+]
+]
+},
+"i": {
+"t": "シーケンサーで鳴らす、脈打つようなシンセのベースの音を受け継いだ。ドナ・サマー「アイ・フィール・ラヴ」（1977年）のこの音を、ヒューマン・リーグなどのバンドが取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+],
+[
+"https://pitchfork.com/features/article/song-from-the-future-the-story-of-donna-summer-and-giorgio-moroders-i-feel-love/",
+"Pitchfork"
+],
+[
+"https://www.udiscovermusic.com/stories/donna-summer-i-feel-love-feature/",
+"udiscovermusic.com"
+],
+[
+"https://www.classicpopmag.com/features/birth-of-synth-pop/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"c": {
+"t": "シンセポップはパンクの「本物らしさ」へのこだわりを捨て、ディスコやグラムロックのような軽んじられた音楽に学びながら、意図した作り物らしさを追った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+}
+},
+"disco>new_wave": {
+"r": {
+"t": "ブロンディの「ハート・オブ・グラス」はディスコの要素を取り入れた曲で、初期の試作はより素直なディスコのビートだった。完成版ではドラムマシンを軸にした電子音主体の形に作り替えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Heart_of_Glass_(song)",
+"ウィキペディア（英語）「Heart of Glass (song)」"
+],
+[
+"https://www.theguardian.com/music/2013/apr/29/how-we-made-heart-glass",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "ディスコは末期に電子音の色合いを強め、それがニューウェイブへの足がかりになった。ブロンディの「ハート・オブ・グラス」でも、ドラムマシンやシンセサイザーが使われている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Heart_of_Glass_(song)",
+"ウィキペディア（英語）「Heart of Glass (song)」"
+]
+]
+}
+},
+"disco>eurodance": {
+"r": {
+"t": "1拍ごとに大太鼓を踏む4つ打ちが、速いテンポのユーロダンスに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+],
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_disco",
+"ウィキペディア（英語）「History of disco」"
+]
+]
+},
+"i": {
+"t": "モロダーが先駆けた、シーケンサーでオクターブを行き来するシンセベースが、ハイエナジーを経てユーロダンスに伝わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+}
+},
+"disco>acid_jazz": {
+"r": {
+"t": "大太鼓を一定に打ち、裏拍でハイハットを鳴らす踊りやすい型が、アシッドジャズの曲に使われることがある。",
+"src": []
+},
+"c": {
+"t": "クラブでDJがレコードをかけて踊らせる文化が、アシッドジャズを育てる場になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Acid_jazz",
+"ウィキペディア（英語）「Acid jazz」"
+],
+[
+"https://www.knkx.org/jazz/djs-and-musicians-of-the-80s-and-90s-mixed-it-up-with-acid-jazz",
+"knkx.org"
+],
+[
+"https://wdet.org/2020/08/28/the-progressive-undergrounds-primer-to-acid-jazz/",
+"wdet.org「The Progressive Underground's Primer to 」"
+]
+]
+}
+},
+"disco>hiphop": {
+"r": {
+"t": "ディスコの曲の踊れるドラムとベースの部分を繰り返し、ラップを乗せるビートにした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip_hop_music",
+"ウィキペディア（英語）「Hip hop music」"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip-hop",
+"ウィキペディア（英語）「Old-school hip-hop」"
+]
+]
+},
+"i": {
+"t": "シックの「グッド・タイムス」は「ラッパーズ・ディライト」の下敷きとなった。弦楽器の音は原盤からサンプリングされ、ベースラインは生のバンドが弾き直している。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Rapper's_Delight",
+"ウィキペディア（英語）「Rapper's Delight」"
+],
+[
+"https://en.wikipedia.org/wiki/Good_Times_(Chic_song)",
+"ウィキペディア（英語）「Good Times (Chic song)」"
+]
+]
+},
+"v": {
+"t": "ディスコのDJが曲間に入れた客への掛け声は、ヒップホップのDJが客に向けて断続的にラップする習慣に引き継がれた。初期の様式は「ディスコ・ラップ」と呼ばれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+]
+]
+},
+"c": {
+"t": "DJが客を踊らせ、声で盛り上げるクラブやパーティーの文化がヒップホップに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Hip_hop_music",
+"ウィキペディア（英語）「Hip hop music」"
+]
+]
+}
+},
+"disco>detroit_techno": {
+"r": {
+"t": "ディスコが広めた、1拍ごとに大太鼓を踏む4つ打ちがデトロイトテクノの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+]
+]
+},
+"i": {
+"t": "モロダーのユーロディスコのような、シーケンサーで反復するシンセサイザーの音が手本の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+]
+]
+},
+"c": {
+"t": "DJが曲を切れ目なくつないで踊らせる黒人の若者のパーティー文化が、テクノが育つ場になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+],
+[
+"https://timeline.carnegiehall.org/genres/detroit-techno",
+"timeline.carnegiehall.org"
+]
+]
+}
+},
+"disco>ebm": {
+"r": {
+"t": "モロダー流の、機械が正確に刻む反復と4つ打ちの型がEBMのビートにつながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+],
+[
+"https://www.factmag.com/2012/05/24/a-beginners-guide-to-ebm/",
+"factmag.com「A Beginner’s Guide to EBM」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+]
+]
+},
+"i": {
+"t": "シーケンサーで16分音符を刻むシンセベースの音が、EBMの中心の音になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+]
+]
+}
+},
+"disco>deep_house": {
+"h": {
+"t": "初期のディスコやソウルにある、7度や9度の音を重ねた豊かな和音が、ディープハウスに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+]
+]
+},
+"v": {
+"t": "ゴスペルやソウルに根ざした感情豊かな歌声が、ディープハウスの歌ものに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+]
+]
+},
+"c": {
+"t": "ニューヨークやニュージャージーのディスコ後の世代のDJや制作者が、ソウル寄りの曲作りを進めた。曲をゆっくり重ねてつなぐディスコのDJの手法も受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+}
+},
+"disco>bollywood": {
+"r": {
+"t": "大太鼓を1拍ごとに打つ4つ打ちのビートが、80年代前後の映画の踊りの曲に使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bappi_Lahiri",
+"ウィキペディア（英語）「Bappi Lahiri」"
+],
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"i": {
+"t": "シンセサイザー、電子打楽器、華やかな弦楽器の音が、映画音楽に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bappi_Lahiri",
+"ウィキペディア（英語）「Bappi Lahiri」"
+],
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Disco_Dancer",
+"ウィキペディア（英語）「Disco Dancer」"
+]
+]
+},
+"c": {
+"t": "ディスコはインドでも大流行し、レコード店にはヒット曲や海賊盤が並んだ。この流行はボリウッドの映画音楽の扱い方を変え、踊りの振り付けもディスコから着想を得た。",
+"src": [
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Hindi_dance_music",
+"ウィキペディア（英語）「Hindi dance music」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+}
+},
+"disco>bhangra": {
+"r": {
+"t": "大太鼓を一定に打つディスコの4拍子の型が、バングラの打楽器のリズムと重ねて使われた。",
+"src": [
+[
+"https://www.theguardian.com/music/2007/oct/14/urban",
+"ガーディアン"
+]
+]
+}
+},
+"disco>urban_contemporary": {
+"r": {
+"t": "ディスコの流れをくむ踊りやすい一定のビートが、R&Bを軸にした曲に取り入れられた。",
+"src": [
+[
+"https://www1.udel.edu/nero/Radio/readings/urban.html",
+"www1.udel.edu「Urban Contemporary/Black」"
+],
+[
+"https://en.wikipedia.org/wiki/Urban_contemporary_music",
+"ウィキペディア（英語）「Urban contemporary music」"
+]
+]
+},
+"c": {
+"t": "フランキー・クロッカーは1974年、ラジオ局WBLSでR&Bとディスコを混ぜた編成を作り、「アーバンコンテンポラリー」と呼んだ。ディスコの人気により、この局の聴き手は黒人以外にも広がった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Urban_contemporary_music",
+"ウィキペディア（英語）「Urban contemporary music」"
+],
+[
+"https://www1.udel.edu/nero/Radio/readings/urban.html",
+"www1.udel.edu「Urban Contemporary/Black」"
+],
+[
+"https://en.wikipedia.org/wiki/Frankie_Crocker",
+"ウィキペディア（英語）「Frankie Crocker」"
+]
+]
+}
+},
+"psychedelic_soul>disco": {
+"r": {
+"t": "ワウをかけたギターの16分音符の刻みと、細かいハイハットを保つ長い反復の型が、ディスコにつながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Theme_from_Shaft",
+"ウィキペディア（英語）「Theme from Shaft」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_disco",
+"ウィキペディア（英語）「History of disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+]
+]
+},
+"i": {
+"t": "アイザック・ヘイズらの、弦楽器と管楽器を重ねた映画音楽のような響きとワウギターがディスコに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+],
+[
+"https://www.theguardian.com/music/2018/feb/20/i-didnt-give-a-damn-if-it-didnt-sell-how-isaac-hayes-helped-create-psychedelic-soul",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_disco",
+"ウィキペディア（英語）「History of disco」"
+]
+]
+}
+},
+"disco>schlager": {
+"r": {
+"t": "1拍ごとに大太鼓を踏むディスコの型が、1970年代後半のシュラーガーに使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Schlager_music",
+"ウィキペディア（英語）「Schlager music」"
+],
+[
+"https://de.wikipedia.org/wiki/Schlager",
+"de.wikipedia.org「Schlager」"
+],
+[
+"https://en.wikipedia.org/wiki/Disco",
+"ウィキペディア（英語）「Disco」"
+]
+]
+},
+"i": {
+"t": "ディスコブームの後、シュラーガーの伴奏は、楽団による凝った編曲から、シンセサイザーが全体を担う簡素な形へと変わった。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Schlager",
+"de.wikipedia.org「Schlager」"
+]
+]
+},
+"c": {
+"t": "ディスコブームでドイツの音楽の好みが変わり、1975年から1981年にかけてシュラーガーはディスコに寄って主流のディスコと混ざり合った。マリアンヌ・ローゼンベルクは両方の分野でヒットを出した。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Schlager",
+"de.wikipedia.org「Schlager」"
+],
+[
+"https://en.wikipedia.org/wiki/Schlager_music",
+"ウィキペディア（英語）「Schlager music」"
+]
+]
+}
+},
+"disco>no_wave": {
+"r": {
+"t": "ディスコの一定に刻むビートを、不協和な演奏の下で使うバンドが現れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Mutant_disco",
+"ウィキペディア（英語）「Mutant disco」"
+],
+[
+"https://www.pastemagazine.com/music/dance-with-somebody-infectious-influential-no-wave",
+"pastemagazine.com"
+]
+]
+},
+"c": {
+"t": "ニューヨークの前衛芸術の場で、ロック以外の踊りの音楽も材料にして、ロックの常識を壊そうとした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+],
+[
+"https://www.pastemagazine.com/music/dance-with-somebody-infectious-influential-no-wave",
+"pastemagazine.com"
+]
+]
+}
+},
+"disco>contemporary_rnb": {
+"r": {
+"t": "踊れる一定のビートを保つディスコの感覚が、コンテンポラリーR&Bの踊る曲に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーの低音や華やかな伴奏など、ディスコ後に広まった音作りが引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+}
+},
+"disco>parapara_eurobeat": {
+"c": {
+"t": "パラパラの起こりには、原宿の竹の子族が路上でディスコ曲に合わせて決まった振り付けを踊ったという説や、1980年代半ばに歌舞伎町のディスコビルで生まれたという説があり、定まっていない。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Para_Para",
+"ウィキペディア（英語）「Para Para」"
+],
+[
+"https://ja.wikipedia.org/wiki/パラパラ",
+"ウィキペディア（日本語）「パラパラ」"
+]
+]
+}
+},
+"disco>edm": {
+"r": {
+"t": "モロダーのディスコにある、機械が刻む4つ打ちと反復する低音が、EDMのビートにつながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_dance_music",
+"ウィキペディア（英語）「Electronic dance music」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーとシーケンサーを曲の中心に置く音作りが、EDMに受け継がれた。",
+"src": [
+[
+"https://www.openculture.com/2021/02/how-giorgio-moroder-donna-summers-i-feel-love-created-the-blueprint-for-all-electronic-dance-music-today-1977.html",
+"openculture.com"
+],
+[
+"https://en.wikipedia.org/wiki/I_Feel_Love",
+"ウィキペディア（英語）「I Feel Love」"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_dance_music",
+"ウィキペディア（英語）「Electronic dance music」"
+]
+]
+}
 }
 }
