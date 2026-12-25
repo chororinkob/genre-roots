@@ -556,6 +556,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .sp-pt-label.out { background: linear-gradient(145deg, #23935f, #57d197); }
 .sp-pt-label.mutual { background: linear-gradient(145deg, #7e4bc0, #c9a6ff); }
 .sp-pt-dir { display: block; font-size: 10px; color: #8a8aa0; }
+.sp-pt-rows { display: block; }
+.sp-pt-row + .sp-pt-row { margin-top: 4px; }
 
 /* 音楽用語のツールチップ。ホバー/フォーカス時だけ表示する仕組みで、
    常時動くアニメーションではない。当初はCSSのhover/focusだけで中央揃え
@@ -1717,7 +1719,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v331.0</span>
+  <span id="version-info">v331.1</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -97346,7 +97348,14 @@ document.addEventListener('focusout', (e) => {
   if (term) _hideGlossTip(term);
 });
 
-function _scoreMeterHtml(l, dirClass) {
+// 相互のカードでの札の色（2026-12-25）：両方の向き＝紫（相互）、このジャンル→相手だけ＝緑（与えた）、相手→このジャンルだけ＝青（受けた）
+function _chipDirClass(l, key, 相手id) {
+  if (!l.mutual || !l.scoreDir || !相手id) return 'mutual';
+  const 自分 = l.s === 相手id ? l.t : l.s;
+  const 出 = (l.scoreDir[自分 + '>' + 相手id] || {})[key], 入 = (l.scoreDir[相手id + '>' + 自分] || {})[key];
+  return 出 && 入 ? 'mutual' : (出 ? 'out' : 'in');
+}
+function _scoreMeterHtml(l, dirClass, 相手id) {
   // 以前は score の無い線にパーセントの帯を出していたが、その元になる w は
   // 感覚で付けた値で意味を持たないため、データごと削除した（2026-08-19）。
   // 影響度は「影響Lv1〜5」だけで表す。
@@ -97355,7 +97364,8 @@ function _scoreMeterHtml(l, dirClass) {
   const chips = SCORE_DIMS.map((d, idx) => {
     const isOn = !!l.score[d.key];
     if (!isOn) return `<span class="sp-chip">${d.label}</span>`;
-    return `<span class="sp-chip on ${dirClass} sp-chip-anim slot-${slots[idx]}" style="--chip-on-bg:${CHIP_ON_BG[dirClass]}">${d.label}</span>`;
+    const 色 = dirClass === 'mutual' ? _chipDirClass(l, d.key, 相手id) : dirClass;
+    return `<span class="sp-chip on ${色} sp-chip-anim slot-${slots[idx]}" style="--chip-on-bg:${CHIP_ON_BG[色]}">${d.label}</span>`;
   }).join('');
   // 「与えた」(out)は、光るレールも右から左に流れるようにする
   // （受けた=左から右、与えた=右から左、という向きの違いをレール自体にも
@@ -97385,8 +97395,8 @@ function spInfluenceCardHtml(l, 向き, 相手id, 追加クラス) {
     <div class="sp-card-names-row">
       <a href="#" class="sp-genre-link sp-card-name" data-id="${相手id}">${名}</a>${_influenceLvHtml(l)}
     </div>
-    <div class="sp-card-score-row">${_scoreMeterHtml(l, 向き)}</div>
-    <div class="sp-card-desc" data-lk="${l.s}>${l.t}" data-dir="${向き}">${_linkDescHtml(l, 向き)}</div>
+    <div class="sp-card-score-row">${_scoreMeterHtml(l, 向き, 相手id)}</div>
+    <div class="sp-card-desc" data-lk="${l.s}>${l.t}" data-dir="${向き}" data-other="${相手id}">${_linkDescHtml(l, 向き, 相手id)}</div>
   </div>`;
 }
 // 【線の説明：札ごとの中身】2026-12-24 試し → 2026-12-25 形を確定（チョロさん）
@@ -97398,23 +97408,25 @@ function spInfluenceCardHtml(l, 向き, 相手id, 追加クラス) {
 //   ・出典は、ほかの欄と同じく「出典」の欄にまとめる（「ジャンル同士の影響」の項目）。行の終わりに［番号］が付き、押すと出典へ飛ぶ
 //   ・相互のカードは2本の線を1枚にまとめているので、両方の向きの行を並べ、向きを札の横に小さく書く
 // 中身のファイルが届く前に描いたカードは、届いた時点で入れ替える。
-function _linkDescHtml(l, 向き) {
+function _linkDescHtml(l, 向き, 相手id) {
   const 全 = window.LINK_PTS || {};
   const 向きの組 = l.mutual ? [[l.s, l.t], [l.t, l.s]] : [[l.s, l.t]];
   const 名 = id => (nodeMap[id] && nodeMap[id].label ? nodeMap[id].label : id).replace("\n", " ");
-  const 出典 = [];
-  const 行 = 向きの組.map(([a, b]) => {
-    const Q = 全[a + '>' + b];
-    if (!Q) return '';
-    const 線 = (a === l.s && b === l.t) ? l : LINKS.find(x => x.s === a && x.t === b);
-    if (!線 || !線.score) return '';
-    const 注 = l.mutual ? `<span class="sp-pt-dir">${名(a)} → ${名(b)}</span>` : '';
-    return SCORE_DIMS.filter(d => Q[d.key] && 線.score[d.key]).map(d => {
-      const q = Q[d.key];
+  // 札ごとにまとめる（2026-12-25 チョロさん）：札のラベルは1回だけ。相互のときは、その下に向きごとの行を並べる
+  const 行 = SCORE_DIMS.map(d => {
+    const 段 = 向きの組.map(([a, b]) => {
+      const q = (全[a + '>' + b] || {})[d.key];
+      const sc = l.scoreDir ? (l.scoreDir[a + '>' + b] || {}) : (l.score || {});
+      if (!q || !sc[d.key]) return '';
       const 文 = typeof q === 'string' ? q : (q.t || '');
-      const 源 = (q && q.src && q.src.length) ? ` data-pt-src="${a}>${b}|${d.key}"` : '';
-      return 文 ? `<li${源}><span class="sp-pt-label ${向き}">${d.label}</span><span class="sp-pt-body">${注}${_applyGlossary(文)}</span></li>` : '';
+      if (!文) return '';
+      const 源 = (q.src && q.src.length) ? ` data-pt-src="${a}>${b}|${d.key}"` : '';
+      const 注 = l.mutual ? `<span class="sp-pt-dir">${名(a)} → ${名(b)}</span>` : '';
+      return `<div class="sp-pt-row"${源}>${注}<span class="sp-pt-body">${_applyGlossary(文)}</span></div>`;
     }).join('');
+    if (!段) return '';
+    const 色 = 向き === 'mutual' ? _chipDirClass(l, d.key, 相手id) : 向き;
+    return `<li><span class="sp-pt-label ${色}">${d.label}</span><span class="sp-pt-rows">${段}</span></li>`;
   }).join('');
   if (!行) return _applyGlossary(l.desc || '');
   return `<ul class="sp-card-pts">${行}</ul>`;
@@ -97428,7 +97440,7 @@ function _linkDescHtml(l, 向き) {
       const [s, t] = el.dataset.lk.split('>');
       if (!P[s + '>' + t] && !P[t + '>' + s]) return;
       const l = linkData.find(x => x.s === s && x.t === t) || LINKS.find(x => x.s === s && x.t === t);
-      if (l) el.innerHTML = _linkDescHtml(l, el.dataset.dir);
+      if (l) el.innerHTML = _linkDescHtml(l, el.dataset.dir, el.dataset.other);
     });
     return P;
   }).catch(() => null);
@@ -97653,9 +97665,17 @@ function rebuildLinkData() {
     if (pairSet.has(l.t + '|' + l.s)) mutualPairs.add(l.t + '|' + l.s);
     pairSet.add(l.s + '|' + l.t);
   });
+  // 【2026-12-25 チョロさんの指示】相互の線は、2本の札を合わせる。
+  //   以前は残した片方の向きの札だけを使っていたため、もう片方の向きの札が見えず、影響Lvも線の太さも小さく出ていた
+  //   （例：ファンク↔ヒップホップは、ファンク→ヒップホップに4つ光っているのに、文化背景1つ・Lv1と出ていた）。
+  //   score＝どちらかの向きで光っている札（影響Lv・線の太さに使う）。scoreDir に向きごとの札を残し、札の色分けに使う。
+  const 札 = {}; LINKS.forEach(l => { 札[l.s + '|' + l.t] = l.score || {}; });
   const fresh = LINKS.filter(l => !mutualPairs.has(l.s + '|' + l.t)).map(l => {
     const isMutual = mutualPairs.has(l.t + '|' + l.s);
-    return {...l, source: l.s, target: l.t, mutual: isMutual};
+    if (!isMutual) return {...l, source: l.s, target: l.t, mutual: false};
+    const ab = 札[l.s + '|' + l.t] || {}, ba = 札[l.t + '|' + l.s] || {};
+    const 合 = {}; SCORE_DIMS.forEach(d => { 合[d.key] = (ab[d.key] || ba[d.key]) ? 1 : 0; });
+    return {...l, source: l.s, target: l.t, mutual: true, score: 合, scoreDir: {[l.s + '>' + l.t]: ab, [l.t + '>' + l.s]: ba}};
   });
   linkData.length = 0;
   fresh.forEach(x => linkData.push(x));
@@ -99965,7 +99985,7 @@ node.on("click", (e, d) => {
       if (items.length) html += '<details class="src-g"><summary>名手が使った楽器（資料' + cnt.size + '件）</summary>' + items.join('') + '</details>';
       // 【2026-12-25】ジャンル同士の影響（線の説明の札ごとの行）の出典。カードの並び順（受けた→与えた→相互）で通し番号を振る。
       const 線items = []; const 線cnt = new Set(); const 全P = window.LINK_PTS || {};
-      document.querySelectorAll('#sp-in li[data-pt-src], #sp-out li[data-pt-src], #sp-mutual li[data-pt-src]').forEach(li => {
+      document.querySelectorAll('#sp-in [data-pt-src], #sp-out [data-pt-src], #sp-mutual [data-pt-src]').forEach(li => {
         const [ab, key] = li.dataset.ptSrc.split('|'); const q = (全P[ab] || {})[key];
         if (!q || !q.src || !q.src.length) return;
         const [a, b] = ab.split('>'); const 名 = id => (nodeMap[id] && nodeMap[id].label ? nodeMap[id].label : id).replace('\n', ' ');
