@@ -4805,5 +4805,685 @@
 "t": "唱歌が歌い継いできた、故郷や自然への愛着を込めた叙情豊かな世界観が、演歌の望郷をテーマにした世界観の土台の一つになっている。",
 "src": []
 }
+},
+"jpop>anime_music": {
+"h": {
+"t": "J-POPで磨かれた、転調やサビで盛り上がるコード進行が、アニメの主題歌にそのまま持ち込まれた。",
+"src": []
+},
+"c": {
+"t": "ヒット曲を主題歌に当てはめるタイアップの発想が広がり、アニメソングという枠組みがJ-POPの商業の仕組みに組み込まれていった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://www.nippon.com/ja/articles/-/4989",
+"nippon.com"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/46613",
+"mikiki.tokyo.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/jaspmpms/26/0/26_3/_pdf/-char/ja",
+"jstage.jst.go.jp"
+]
+]
+}
+},
+"jpop>kpop": {
+"c": {
+"t": "ジャニーズ事務所が確立した、練習生を育てて男性アイドルグループを送り出す仕組みが、韓国の芸能事務所による練習生制度の初期モデルとして参照された。",
+"src": [
+[
+"https://www.scmp.com/magazines/style/people-events/article/2160822/how-k-pops-hit-factories-are-helping-j-pops-waning",
+"scmp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Korean_idol",
+"ウィキペディア（英語）「Korean idol」"
+],
+[
+"https://www.kk-bestsellers.com/articles/-/10900/2/",
+"kk-bestsellers.com"
+],
+[
+"https://www.hannan-u.ac.jp/doctor/m_management/oku/llinfi00000jbutv.html",
+"hannan-u.ac.jp"
+],
+[
+"https://www.npr.org/2019/01/08/683339743/why-the-blueprint-for-k-pop-actually-came-from-japan",
+"npr.org"
+]
+]
+}
+},
+"jpop>vocaloid_music": {
+"h": {
+"t": "J-POPで広く使われる、サビに向けて盛り上がっていくコード進行や転調の手法が、ボーカロイド曲の作曲にも取り入れられた。",
+"src": []
+}
+},
+"jpop>mandopop": {
+"h": {
+"t": "原曲のコード進行やメロディーラインをほぼそのまま用いるカバーが多く、J-POPの曲の骨格がマンドポップにそのまま持ち込まれた。",
+"src": [
+[
+"https://www.jstage.jst.go.jp/article/jaspmpms1997/8/0/8_0_17/_article/-char/ja/",
+"jstage.jst.go.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/jaspmpms1997/8/0/8_0_17/_pdf/-char/ja",
+"jstage.jst.go.jp"
+],
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーや打ち込みを多用するJ-POPのデジタルなサウンドメイクが、マンドポップのアレンジにも取り入れられた。",
+"src": []
+}
+},
+"city_pop>jpop": {
+"h": {
+"t": "山下達郎らシティポップの作り手が多用したメジャーセブンスなどのセブンスコードが、1980年代に日本の音楽シーン全体へ浸透した。",
+"src": [
+[
+"https://reminder.top/786362697/",
+"reminder.top"
+],
+[
+"https://member.jp.yamaha.com/topics/myujin/2023/wm-72956",
+"member.jp.yamaha.com"
+],
+[
+"https://ja.wikipedia.org/wiki/シティ・ポップ",
+"ウィキペディア（日本語）「シティ・ポップ」"
+]
+]
+}
+},
+"dance_pop>jpop": {
+"r": {
+"t": "ユーロビートの速いテンポで刻む4つ打ちのビートが、安室奈美恵の初期楽曲『TRY ME』『太陽のSEASON』に取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ユーロビート",
+"ウィキペディア（日本語）「ユーロビート」"
+],
+[
+"https://www.fujitv.co.jp/TKMC/BACK/TALK/amuro.html",
+"fujitv.co.jp"
+],
+[
+"https://listen.style/p/ijichi_music_sharelounge/7rskslil",
+"listen.style"
+],
+[
+"https://hominis.media/category/musician/post903/",
+"hominis.media"
+]
+]
+},
+"c": {
+"t": "エイベックスが商業化したユーロビートの踊り『パラパラ』の振り付けが、安室奈美恵やMAXなどJ-POPの楽曲にも取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://ja.wikipedia.org/wiki/パラパラ",
+"ウィキペディア（日本語）「パラパラ」"
+],
+[
+"https://ja.wikipedia.org/wiki/ユーロビート",
+"ウィキペディア（日本語）「ユーロビート」"
+]
+]
+}
+},
+"vocaloid_music>jpop": {
+"h": {
+"t": "ボーカロイド曲に多いサビでの転調が、ボカロP出身の米津玄師やYOASOBIらを通じてJ-POPに持ち込まれ、展開や転調の多い作風の特徴になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ボカロ_(音楽ジャンル)",
+"ウィキペディア（日本語）「ボカロ (音楽ジャンル)」"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/41354",
+"mikiki.tokyo.jp"
+]
+]
+},
+"v": {
+"t": "ボーカロイドの機械的な高速発声を人が歌って再現する、音数の多い早口な譜割りの歌い方がJ-POP歌手にも広がった。",
+"src": []
+}
+},
+"kpop>jpop": {
+"c": {
+"t": "ソニーミュージックとJYPが合同で行ったオーディション『Nizi Project』では、選ばれた13人が韓国式の育成方法で6か月間、歌とダンスを仕込まれた。",
+"src": [
+[
+"https://www.jri.co.jp/page.jsp?id=37578",
+"jri.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/Nizi_Project",
+"ウィキペディア（日本語）「Nizi Project」"
+],
+[
+"https://en.wikipedia.org/wiki/K-pop",
+"ウィキペディア（英語）「K-pop」"
+]
+]
+}
+},
+"jpop>j_pop_idol": {
+"h": {
+"t": "歌謡曲よりも洋楽ポップス寄りで、コード進行が複雑でメロディアスなJ-POPの作曲手法が、アイドル歌手の楽曲にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "1990年代、歌謡曲を歌うアイドルだった女性タレントの一部が、篠原涼子のようにJ-POPを歌うアーティストとして活動するようになった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アイドル",
+"ウィキペディア（日本語）「アイドル」"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
+},
+"shibuya_kei>jpop": {
+"c": {
+"t": "ソフトロックやラウンジ、フレンチポップなど様々な洋楽を折衷して引用する渋谷系のおしゃれな感覚が、Puffyやマイ・リトル・ラバーなど主流のJ-POPアーティストの楽曲にも浸透した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Shibuya-kei",
+"ウィキペディア（英語）「Shibuya-kei」"
+],
+[
+"https://ja.wikipedia.org/wiki/渋谷系",
+"ウィキペディア（日本語）「渋谷系」"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/43417",
+"mikiki.tokyo.jp"
+],
+[
+"https://natalie.mu/music/column/318703",
+"natalie.mu「平成と共に育った音楽ジャンル“J-POP”の始まり」"
+]
+]
+}
+},
+"kayokyoku>jpop": {
+"v": {
+"t": "小林武史ら歌謡曲との連続性を保とうとした作家を通じて、情感を込めてメロディーを歌い上げる歌謡曲特有の歌い回しが、一部のJ-POPのバラード歌手に引き継がれた。",
+"src": []
+}
+},
+"pop_music>jpop": {
+"r": {
+"t": "8ビートや16ビートを基調とする洋楽ポップスのドラムパターンが、J-POPのリズムの基礎になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+]
+]
+},
+"h": {
+"t": "洋楽の影響を受けたコード進行がJ-POPの特徴になり、1990年代初頭のヒット曲の多くは『カノン進行』と呼ばれる進行を使った。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+]
+]
+},
+"i": {
+"t": "エレキギターやシンセサイザーを中心とする洋楽ポップスの楽器編成が、J-POPのサウンドメイクに取り入れられた。",
+"src": [
+[
+"http://www.bgm.or.jp/work/essay046.html",
+"bgm.or.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://en.wikipedia.org/wiki/Pop_music",
+"ウィキペディア（英語）「Pop music」"
+]
+]
+},
+"c": {
+"t": "ラジオ局のJ-WAVEが、洋楽と並べて聴ける邦楽を指す言葉として『J-POP』という呼び名を作った。洋楽の影響を強く受けた音作りと、若者の感性に合った歌詞が、それ以前の歌謡曲との違いになった。",
+"src": [
+[
+"https://natalie.mu/music/column/318703",
+"natalie.mu「平成と共に育った音楽ジャンル“J-POP”の始まり」"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
+},
+"jpop>denpa_song": {
+"h": {
+"t": "明るいメジャーキーで展開するJ-POPのポップなコード進行が、電波ソングの作曲の土台になっている。",
+"src": []
+}
+},
+"christmas_music>jpop": {
+"i": {
+"t": "鐘の音やストリングス、ベルの音色といった欧米クリスマスソング特有の装飾的なサウンドが、J-POPのクリスマスソングにも取り入れられた。",
+"src": []
+}
+},
+"japanese_folk>jpop": {
+"h": {
+"t": "アコースティックギターの弾き語りに適した、シンプルなコード進行を軸にした作曲のスタイルが、ニューミュージックを経てJ-POPのシンガーソングライターに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "声を張り上げず語りかけるように歌うフォーク特有の自然体の歌唱スタイルが、J-POPのシンガーソングライターに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "歌い手自身が作詞・作曲し、自分自身の言葉や体験を歌にして届けるというシンガーソングライターの在り方が、J-POPに受け継がれた。",
+"src": [
+[
+"https://showamild.com/blog/121/",
+"showamild.com"
+],
+[
+"https://ja.wikipedia.org/wiki/フォークソング",
+"ウィキペディア（日本語）「フォークソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+}
+},
+"new_music>jpop": {
+"h": {
+"t": "フォークより洋楽寄りで都会調の響きを持つ、セブンスコードやテンションコードを使ったコード進行が、J-POPに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+},
+"i": {
+"t": "バンドサウンドにストリングスやシンセサイザーを重ねる、洗練されたアレンジの音作りがJ-POPに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://soundfuji.kingrecords.co.jp/column/5325/",
+"soundfuji.kingrecords.co.jp"
+]
+]
+},
+"v": {
+"t": "その時々の心情や情景を自分の言葉で繊細に歌う表現方法が、J-POPのシンガーソングライターに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://showamild.com/blog/121/",
+"showamild.com"
+]
+]
+},
+"c": {
+"t": "自分自身の内面や心象風景を歌にして表現するというシンガーソングライターの姿勢が、J-POPに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://showamild.com/blog/121/",
+"showamild.com"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
+},
+"tsugaru_jamisen>jpop": {
+"i": {
+"t": "太い棹を使った津軽三味線の、速いパッセージを力強く弾く撥音の音色が、吉田兄弟や上妻宏光の活躍を通じてJ-POPの編曲に取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/津軽三味線",
+"ウィキペディア（日本語）「津軽三味線」"
+],
+[
+"https://ja.wikipedia.org/wiki/吉田兄弟",
+"ウィキペディア（日本語）「吉田兄弟」"
+],
+[
+"https://performingarts.jpf.go.jp/article/6860/",
+"performingarts.jpf.go.jp"
+]
+]
+},
+"c": {
+"t": "伝統的な和楽器を現代的なポップスの編曲に溶け込ませるという和楽器ブームの流れが、J-POPに取り入れられた。",
+"src": []
+}
+},
+"okinawan_music>jpop": {
+"h": {
+"t": "ドミファソシドという沖縄音階特有の音の並びが生むメロディーや和声感覚が、喜納昌吉やTHE BOOMのヒットを通じてJ-POPに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/琉球音楽",
+"ウィキペディア（日本語）「琉球音楽」"
+],
+[
+"https://ja.wikipedia.org/wiki/沖縄音楽",
+"ウィキペディア（日本語）「沖縄音楽」"
+],
+[
+"https://ja.wikipedia.org/wiki/島唄_(THE_BOOM)",
+"ウィキペディア（日本語）「島唄 (THE BOOM)」"
+],
+[
+"https://newsdig.tbs.co.jp/articles/rbc/158321?page=2",
+"newsdig.tbs.co.jp"
+],
+[
+"https://realsound.jp/2023/02/post-1268140_2.html",
+"realsound.jp"
+]
+]
+},
+"i": {
+"t": "三線のつまびくような独特の音色が、沖縄音階を踏まえたJ-POP楽曲のアレンジに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/島唄_(THE_BOOM)",
+"ウィキペディア（日本語）「島唄 (THE BOOM)」"
+],
+[
+"https://ja.wikipedia.org/wiki/沖縄音楽",
+"ウィキペディア（日本語）「沖縄音楽」"
+],
+[
+"https://ja.wikipedia.org/wiki/琉球音楽",
+"ウィキペディア（日本語）「琉球音楽」"
+]
+]
+},
+"c": {
+"t": "沖縄戦の悲劇と平和への願いを描いた『島唄』をきっかけに起きた1990年代の沖縄ブームによって、琉球音階や三線を取り入れたポップスが全国に広まった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/島唄_(THE_BOOM)",
+"ウィキペディア（日本語）「島唄 (THE BOOM)」"
+],
+[
+"https://ja.wikipedia.org/wiki/沖縄音楽",
+"ウィキペディア（日本語）「沖縄音楽」"
+],
+[
+"https://newsdig.tbs.co.jp/articles/rbc/158321?page=2",
+"newsdig.tbs.co.jp"
+],
+[
+"https://www.bs-tvtokyo.co.jp/anotoshi/45.html",
+"bs-tvtokyo.co.jp"
+]
+]
+}
+},
+"shonan_sound>jpop": {
+"r": {
+"t": "サーフロック由来の軽快で弾むようなビート感が、サザンオールスターズやTUBEのヒット曲を通じてJ-POPに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "加山雄三らエレキサウンドに由来する明快なコード進行が、湘南サウンド系のJ-POPに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "夏の海や湘南を舞台にした開放感のある世界観が、J-POPの定番の歌詞テーマとして取り入れられた。",
+"src": [
+[
+"https://san-tatsu.jp/articles/121731/",
+"san-tatsu.jp「「湘南サウンド」とは何なのか。裕次郎？ TUBE？ サザン？ バブル前夜の音楽は」"
+],
+[
+"https://san-tatsu.jp/articles/121674/",
+"san-tatsu.jp「音楽評論家・宮治淳一にきく、加山雄三とサザンを生んだ音楽の街・茅ケ崎と「湘南サウ」"
+],
+[
+"https://ja.wikipedia.org/wiki/湘南サウンド",
+"ウィキペディア（日本語）「湘南サウンド」"
+]
+]
+}
+},
+"jpop>kawaii_metal": {
+"v": {
+"t": "高く可愛らしく歌うJ-POPアイドルの歌唱スタイルが、カワイイメタルの激しいギターサウンドの上に乗せられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Kawaii_metal",
+"ウィキペディア（英語）「Kawaii metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Babymetal",
+"ウィキペディア（英語）「Babymetal」"
+],
+[
+"https://ja.wikipedia.org/wiki/カワイイメタル",
+"ウィキペディア（日本語）「カワイイメタル」"
+]
+]
+},
+"c": {
+"t": "J-POPのアイドル文化にあるアイドル美学や振付、『かわいい』歌詞テーマが、ヘヴィメタルと組み合わされてカワイイメタルを生んだ。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/カワイイメタル",
+"ウィキペディア（日本語）「カワイイメタル」"
+],
+[
+"https://en.wikipedia.org/wiki/Kawaii_metal",
+"ウィキペディア（英語）「Kawaii metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Babymetal",
+"ウィキペディア（英語）「Babymetal」"
+],
+[
+"http://www.beyondthestagemagazine.com/the-unpredictable-rise-of-kawaiicore/",
+"beyondthestagemagazine.com"
+]
+]
+}
+},
+"jpop>hyper_techno": {
+"i": {
+"t": "trfのアルバム楽曲をベースにリミックスされた、ディスコ向けのシンセサイザーの音色が、ハイパーテクノのサウンドの組み立ての元になった。",
+"src": []
+},
+"v": {
+"t": "小室系J-POPのボーカルパートが素材として取り込まれ、ハイパーテクノのサンプリングの元になった。",
+"src": []
+}
+},
+"jpop>japanese_reggae": {
+"v": {
+"t": "ラガのDJスタイルよりもメロディーを大事に歌い上げる、J-POPに通じる歌い方が、湘南乃風やケツメイシのジャパレゲに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "恋愛や日常を親しみやすく歌うJ-POPの歌詞世界が、レゲエのリディムと組み合わされて大衆的なジャパレゲという音楽を作った。",
+"src": []
+}
+},
+"japanese_reggae>jpop": {
+"r": {
+"t": "拍の裏を強調するレゲエ特有のオフビートのリズムと、ゆったりとしたグルーヴ感が、J-POPに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "語りかけるように抑揚をつけて歌うレゲエのトースティングの歌唱法が、J-POPに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "レゲエが持つ、のんびりとしてのびやかな雰囲気と夏を思わせる世界観が、J-POPに取り入れられた。",
+"src": []
+}
+},
+"japanese_ska>jpop": {
+"h": {
+"t": "明るいメジャーキーで展開するスカ特有のコード進行とホーンアレンジの和声感が、東京スカパラダイスオーケストラを通じてJ-POPに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "トランペットやサックスなどブラスセクションの音色が、東京スカパラダイスオーケストラの活躍を通じてJ-POPのアレンジに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "歌がなくインストゥルメンタルのままでもテレビや音楽祭で幅広い人気を得られるという東京スカパラダイスオーケストラの在り方が、J-POPのバンド文化に影響を与えた。",
+"src": []
+}
+},
+"shima_uta>jpop": {
+"h": {
+"t": "奄美民謡特有の旋法に基づくメロディーの作りが、元ちとせや中孝介の活躍を通じてJ-POPに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "グィンと呼ばれる独特の裏声の発声と、ファルセットを多用する島唄特有の歌唱技法が、元ちとせや中孝介を通じてJ-POPに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/島唄",
+"ウィキペディア（日本語）「島唄」"
+],
+[
+"https://news.livedoor.com/article/detail/12198018/",
+"news.livedoor.com"
+],
+[
+"https://news.livedoor.com/article/detail/11078209/",
+"news.livedoor.com"
+],
+[
+"https://www.ele-king.net/columns/007283/",
+"ele-king.net"
+]
+]
+},
+"c": {
+"t": "奄美の民謡大会から見出された元ちとせや中孝介は、島唄の技法を生かしたエスニックな歌謡曲の歌手として全国デビューした。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/島唄",
+"ウィキペディア（日本語）「島唄」"
+],
+[
+"https://ja.wikipedia.org/wiki/中孝介",
+"ウィキペディア（日本語）「中孝介」"
+],
+[
+"https://www.office-augusta.com/hajime/profile/index.html",
+"office-augusta.com"
+]
+]
+}
+},
+"jpop>a_pop": {
+"c": {
+"t": "アニメ・ゲームの歌手がJ-POPの仕組みに取り込まれていく動きに対し、J-POPの既存の仕組みを使わずにアニソンや声優CDなどの市場を広げようとする動きとして、エーポップという呼び方が生まれた。",
+"src": [
+[
+"https://web.archive.org/web/2008/http://akiba.keizai.biz/column/13/",
+"web.archive.org"
+],
+[
+"https://ja.wikipedia.org/wiki/A-POP",
+"ウィキペディア（日本語）「A-POP」"
+],
+[
+"https://ja.wikipedia.org/wiki/金杉はじめ",
+"ウィキペディア（日本語）「金杉はじめ」"
+]
+]
+}
+},
+"jpop>hyperpop": {
+"v": {
+"t": "アニメソングやJ-POPに由来する、高く甘いキュートな声で歌う歌唱スタイルが、ピッチ補正を極端にかけるハイパーポップの誇張されたボーカル表現の参照点になった。",
+"src": []
+},
+"c": {
+"t": "PC Musicの中心人物A.G.クックは、日本や韓国のポップ音楽とギャル文化を自身の音楽の影響源に挙げ、そのかわいらしさの感覚をハイパーポップの美学に組み込んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/PC_Music",
+"ウィキペディア（英語）「PC Music」"
+],
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+],
+[
+"https://articles.roland.com/label-to-genre-what-is-pc-music/",
+"articles.roland.com"
+]
+]
+}
 }
 }
