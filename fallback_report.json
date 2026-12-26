@@ -1,22 +1,22 @@
 {
- "実行日": "2026-12-25 12:23",
- "件数": 5,
+ "実行日": "2026-12-26 12:03",
+ "件数": 4,
  "内容": [
+  {
+   "種類": "同じ曲の別の動画に差し替え",
+   "ジャンル": "Funk",
+   "id": "funk",
+   "曲名": "Give It Up or Turnit a Loose (James Brown)",
+   "消えた動画": "921kqkHOHDo",
+   "新しい動画": "k5xF2GJ1U08"
+  },
   {
    "種類": "差し替え待ち",
    "ジャンル": "Drone Metal",
    "id": "drone_metal",
    "曲名": "Things Viral (Khanate)",
-   "消えた動画": "2CmIEyo2LXA, 2CmIEyo2LXA",
+   "消えた動画": "2CmIEyo2LXA",
    "新しい動画": ""
-  },
-  {
-   "種類": "同じ曲の別の動画に差し替え",
-   "ジャンル": "Spiritual Jazz",
-   "id": "spiritual_jazz",
-   "曲名": "Harvest Time (Pharoah Sanders)",
-   "消えた動画": "P8sN5cwBGHM",
-   "新しい動画": "ii63fKLTSuU"
   },
   {
    "種類": "差し替え待ち",
@@ -33,15 +33,7 @@
    "曲名": "水宮歌「虎が降りてくる」(パク・ドンジン)",
    "消えた動画": "81ccKyNy7SM",
    "新しい動画": ""
-  },
-  {
-   "種類": "メイン動画の選び直し",
-   "ジャンル": "Spiritual Jazz",
-   "id": "spiritual_jazz",
-   "曲名": "Harvest Time (Pharoah Sanders)",
-   "消えた動画": "jOkBpSItuP8, TQtEFdyhgdE",
-   "新しい動画": "ii63fKLTSuU, jOkBpSItuP8"
   }
  ],
- "コミットの題名": "feat: 差し替え待ち3件・同じ曲の別の動画に差し替え1件・メイン動画の選び直し1件 を追加 (2026年12月25日)"
+ "コミットの題名": "feat: 同じ曲の別の動画に差し替え1件・差し替え待ち3件 を追加 (2026年12月26日)"
 }
