@@ -28393,5 +28393,435 @@
 "t": "ディープハウスのジャズ・ソウル的な7thや9thのコード、メロウなコード進行が、メロディックテクノの感情的で浮遊感のあるコード展開に受け継がれた。",
 "src": []
 }
+},
+"dark_ambient>ritual_ambient": {
+"r": {
+"t": "ダークアンビエントの、はっきりした拍を置かずドローンで時間を進める感覚を土台に、儀式用の太鼓によるゆっくりとした反復のリズムが重ねられ、リチュアルアンビエントの進行を形づくった。",
+"src": []
+},
+"i": {
+"t": "ダークアンビエントの低く沈み込むドローンの音色が、リチュアルアンビエントの土台となる音として受け継がれた。",
+"src": []
+},
+"v": {
+"t": "旋律を追わず低く呟くダークアンビエントの発声が、リチュアルアンビエントのシャーマンを思わせる詠唱や呪文めいた声に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ダークアンビエントが呼び起こす闇や恐怖、超自然の気配という世界観が、リチュアルアンビエントでは儀式や呪術の場の空気として受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/dark-ritual-ambient-music-list",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"gothic_rock>gothic_metal": {
+"h": {
+"t": "ゴシックロックの陰鬱なマイナーキーを基調とした、旋律を伴うコード進行が、ゴシックメタルの重いリフの組み立てに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ゴシックロックで使われていた冷ややかに反響するシンセサイザーの音色と幻想的で不気味な質感が、ゴシックメタルの重厚なディストーションサウンドと組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-metal-ma0000011855",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_metal",
+"ウィキペディア（英語）「Gothic metal」"
+]
+]
+},
+"c": {
+"t": "ゴシックロックが持つメロドラマ的で芝居がかった感覚と、宗教やホラーへの歌詞上のこだわりが、ゴシックメタルの歌詞や佇まいに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-metal-ma0000011855",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_metal",
+"ウィキペディア（英語）「Gothic metal」"
+]
+]
+}
+},
+"gothic_rock>deathrock": {
+"r": {
+"t": "ゴシックロックのタムを多用し反響を強く効かせたドラムパターンが、デスロックのリズムにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ゴシックロックの耽美で芝居がかった視覚表現が、デスロックにおいてホラー映画を思わせる扮装や美意識と結びついた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deathrock",
+"ウィキペディア（英語）「Deathrock」"
+]
+]
+}
+},
+"dream_pop>ethereal_wave": {
+"c": {
+"t": "ドリームポップの夢見るように内省を深めた雰囲気が、エセリアル・ウェイヴの浮遊感に満ちた謎めいた世界観と結びついた。",
+"src": []
+}
+},
+"ethereal_wave>dream_pop": {
+"i": {
+"t": "エセリアル・ウェイヴのコーラスやリバーブを強くかけた浮遊感のあるギターの音色が、ドリームポップのサウンドに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/dream-pop-ma0000012303",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Dream_pop",
+"ウィキペディア（英語）「Dream pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"v": {
+"t": "エセリアル・ウェイヴの、歌詞の聞き取りにくい天使を思わせる女性ボーカルの歌い方が、ドリームポップのボーカルに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/dream-pop-ma0000012303",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Dream_pop",
+"ウィキペディア（英語）「Dream pop」"
+]
+]
+},
+"c": {
+"t": "エセリアル・ウェイヴの神秘的で浮遊感のある世界観が、ドリームポップの幻想に満ちた雰囲気に取り入れられた。",
+"src": []
+}
+},
+"ethereal_wave>shoegaze": {
+"i": {
+"t": "エセリアル・ウェイヴで聴かれる、リバーブやコーラスを深くかけて輪郭をぼかしたギターの音色が、シューゲイザーの音の壁を作るギターサウンドに大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"v": {
+"t": "エセリアル・ウェイヴの、ボーカルを低くミックスして歌詞を聞き取りにくくする歌い方が、シューゲイザーにおいてボーカルを楽器の音に溶け込ませる扱いの先例となった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+}
+},
+"deathrock>gothic_rock": {
+"r": {
+"t": "デスロックの、パンクに根ざした速いテンポで疾走するリズムが、ゴシックロックの演奏にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "デスロックのホラー映画やB級ホラーを思わせる扮装、墓地を思わせるイメージが、ゴシックロックの視覚表現の一部として取り入れられた。",
+"src": []
+}
+},
+"gothic_rock>visual_kei": {
+"c": {
+"t": "ゴシックロックの、黒を基調とした耽美さと退廃の香りをまとう衣装や化粧、芝居がかった佇まいが、ビジュアル系の視覚表現の要素の一つとして取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Visual_kei",
+"ウィキペディア（英語）「Visual kei」"
+],
+[
+"https://ja.wikipedia.org/wiki/ヴィジュアル系",
+"ウィキペディア（日本語）「ヴィジュアル系」"
+]
+]
+}
+},
+"noise>harsh_noise": {
+"i": {
+"t": "ノイズ音楽のフィードバックやディストーションを多用する音響処理が、ハーシュ・ノイズでは飽和した壁のような爆音というさらに極端な音色として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+},
+"v": {
+"t": "ノイズ音楽で使われていた、絶叫や呻き声をディストーションで加工し言葉としての意味を失わせる発声が、ハーシュ・ノイズでも音の壁の一部として受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ノイズ音楽が持つ、既存の音楽の枠組みを拒むアンダーグラウンドな姿勢が、ハーシュ・ノイズにも受け継がれた。聴きづらく商業性に乏しいこの性格は、1980年代にカセットを介したアンダーグラウンドな流通の中で保たれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"field_recording>dark_ambient": {
+"i": {
+"t": "フィールド録音による洞窟や納骨堂などの反響音や環境音が、ダークアンビエントの音づくりの素材として取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/dark-ritual-ambient-music-list",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Lustmord",
+"ウィキペディア（英語）「Lustmord」"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"japanoise>harsh_noise": {
+"i": {
+"t": "ジャパノイズにおけるメルツバウらの、フィードバックや自作機材を用いた密度の高いノイズの壁という音色が、ハーシュ・ノイズの様式として確立された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+]
+]
+},
+"c": {
+"t": "ジャパノイズの、爆音を浴びせ続ける過激で身体に迫るパフォーマンス文化が、ハーシュ・ノイズという様式の確立に寄与した。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/10/birth-of-noise-in-japan-feature",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+]
+]
+}
+},
+"gothic_rock>ethereal_wave": {
+"h": {
+"t": "ゴシックロックの陰鬱なマイナーキーを基調とした和声が、エセリアル・ウェイヴにおいてさらに浮遊感を増した響きの土台となった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+]
+]
+},
+"i": {
+"t": "ゴシックロックで使われていたコーラス・エフェクトのギターやシンセサイザーの音色が、エセリアル・ウェイヴでさらにリバーブを重ねた浮遊感のあるサウンドへと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"c": {
+"t": "ゴシックロックの耽美で陰鬱な世界観が、エセリアル・ウェイヴにおいてより夢見るような、謎めいた雰囲気へと発展した。",
+"src": [
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+}
+},
+"gothic_rock>dream_pop": {
+"i": {
+"t": "ゴシックロックで用いられていたリバーブやコーラスを深くかけたギターの音色が、ドリームポップでより柔らかく浮遊感のあるサウンドへと受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/dream-pop-ma0000012303",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Dream_pop",
+"ウィキペディア（英語）「Dream pop」"
+]
+]
+},
+"c": {
+"t": "ゴシックロックの内省的で陰鬱な雰囲気が、レーベル4ADを介してドリームポップのより夢見るような幻想の世界観へと受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Dream_pop",
+"ウィキペディア（英語）「Dream pop」"
+]
+]
+}
+},
+"gothic_rock>witch_house": {
+"c": {
+"t": "ゴシックロックが持つ、死や宗教にまつわる象徴を帯びた暗い世界観が、ウィッチハウスの不穏で呪術めいた雰囲気の一部として取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Witch_house",
+"ウィキペディア（英語）「Witch house」"
+]
+]
+}
+},
+"ethereal_wave>witch_house": {
+"i": {
+"t": "エセリアル・ウェイヴの深いリバーブに包まれた浮遊感のある音色が、ウィッチハウスの引き延ばされた不穏なサウンドの要素として取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Witch_house",
+"ウィキペディア（英語）「Witch house」"
+]
+]
+}
+},
+"dark_ambient>darkstep": {
+"i": {
+"t": "ダークアンビエントの重く沈み込むドローンの音色が、ダークステップの楽曲全体を覆う暗い音の層として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"glam_rock>gothic_rock": {
+"i": {
+"t": "グラムロックの中でもイーノに見られたシンセサイザーや抽象的な楽器の使い方が、ゴシックロックの音づくりに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+]
+]
+},
+"v": {
+"t": "グラムロックを代表するデヴィッド・ボウイの、深みのある芝居がかった声質が、ゴシックロックの多くの歌手によってさらに低い音域の歌い方として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+]
+]
+},
+"c": {
+"t": "グラムロックの、性別の境を越えた派手な化粧や衣装、芝居がかった自己演出の文化が、ゴシックロックの耽美で退廃の香りをまとう美学に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+]
+]
+}
+},
+"gothic_rock>dark_country": {
+"h": {
+"t": "ゴシックロックの陰鬱なマイナーキーを基調としたコード進行が、ダークカントリーの重苦しい響きの一部として取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ゴシックロックの、低く響く重厚でドラマティックなバリトンの歌い方が、ダークカントリーの陰鬱な語りに近いボーカルスタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ゴシックロックやポストパンクが持つ暗い題材への惹かれが、ダークカントリーの暗く重い世界観の下地となった。",
+"src": [
+[
+"https://www.treblezine.com/a-beginners-guide-to-the-music-of-david-eugene-edwards/",
+"treblezine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_country",
+"ウィキペディア（英語）「Gothic country」"
+]
+]
+}
 }
 }
