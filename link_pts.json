@@ -7061,5 +7061,1222 @@
 ]
 ]
 }
+},
+"rock>pop_music": {
+"h": {
+"t": "ロックのブルースに由来するI-IV-Vを基本としたコード進行や、パワーコードによるシンプルな和音の重ね方が、ポップスの曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ロックバンド編成のエレキギターやエレキベース、ドラムセットの音が、ポップスの演奏・録音に定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_music",
+"ウィキペディア（英語）「Pop music」"
+]
+]
+},
+"c": {
+"t": "ロックンロールとそこから生まれた若者向けのスタイルが、1950〜60年代のポップスに取り込まれ、ロックとソウルは欧米のティーンに支持される若者の音楽の象徴になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_music",
+"ウィキペディア（英語）「Pop music」"
+],
+[
+"https://www.britannica.com/art/popular-music",
+"ブリタニカ"
+]
+]
+}
+},
+"soul>pop_music": {
+"v": {
+"t": "ソウルのゴスペルに由来するメリスマ(一つの音節を細かく上下させながら伸ばして歌う、飾りの多い節回し)や、シャウトするような感情表現が、ポップスの歌手の歌唱技術に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/soul-music",
+"ブリタニカ"
+],
+[
+"https://www.bbc.com/news/magazine-17039208",
+"bbc.com"
+],
+[
+"https://www.dw.com/en/how-whitney-houston-popularized-melisma-through-her-songs/a-60723626",
+"dw.com"
+],
+[
+"https://www.voicescience.org/lexicon/melisma/",
+"voicescience.org"
+]
+]
+},
+"c": {
+"t": "ソウルが持つ率直な感情表現と民族の誇りを重んじる姿勢が、公民権運動とも結びつきながら、ポップスの世界観に影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/art/soul-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Soul_music",
+"ウィキペディア（英語）「Soul music」"
+]
+]
+}
+},
+"pop_music>dance_pop": {
+"r": {
+"t": "ポップスの一定で分かりやすいビートが土台になり、ダンスポップではそれをさらに強調した四つ打ちのダンスビートへと発展した。",
+"src": []
+},
+"h": {
+"t": "ポップスの分かりやすい曲構成とキャッチーな旋律が、ダンスポップの楽曲作りに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+]
+]
+}
+},
+"pop_music>art_pop": {
+"h": {
+"t": "ポップスのサビを中心にしたキャッチーな曲構成が、アートポップでもイメージや様式を際立たせるための土台として使われている。",
+"src": []
+},
+"i": {
+"t": "ポップスの録音にフィル・スペクターやブライアン・ウィルソンが持ち込んだ擬似交響的な質感や、シンセサイザーを使った音作りが、アートポップの音響に引き継がれている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Art_pop",
+"ウィキペディア（英語）「Art pop」"
+]
+]
+},
+"c": {
+"t": "ポップスが持つ、大衆に広がる活気やファッションの華やかさが、ファインアートや前衛の表現と組み合わされ、アートポップの様式の土台になっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Art_pop",
+"ウィキペディア（英語）「Art pop」"
+],
+[
+"https://www.theguardian.com/music/2018/feb/01/bryan-ferry-roxy-music-invented-new-pop-game-for-anything",
+"ガーディアン"
+]
+]
+}
+},
+"pop_music>operatic_pop": {
+"h": {
+"t": "ポップスのキャッチーなメロディーラインとサビ中心の曲構成が、オペラティックポップの楽曲の骨格として使われている。",
+"src": []
+},
+"i": {
+"t": "ポップスでよく見られるオーケストラを使った編曲が、オペラティックポップの伴奏にも組み合わされている。",
+"src": [
+[
+"https://www.operavivra.com/guides/popera-and-classical-crossover/",
+"operavivra.com"
+],
+[
+"https://en.wikipedia.org/wiki/Operatic_pop",
+"ウィキペディア（英語）「Operatic pop」"
+]
+]
+},
+"v": {
+"t": "ポップスで定着したマイクを通して歌う親密な発声が、オペラティックポップでは声楽の訓練を積んだ発声技術と組み合わさって使われている。",
+"src": [
+[
+"https://www.operavivra.com/guides/popera-and-classical-crossover/",
+"operavivra.com"
+],
+[
+"https://www.britannica.com/art/popular-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "増幅された大規模なコンサートやテレビ、録音を通じて届けるというポップスの流通・上演の形が、オペラティックポップの見せ方の土台になった。",
+"src": [
+[
+"https://www.operavivra.com/guides/popera-and-classical-crossover/",
+"operavivra.com"
+]
+]
+}
+},
+"pop_music>pop_rap": {
+"h": {
+"t": "ポップスのサビ中心の曲構成とキャッチーなメロディーが、ポップラップの歌唱パートに取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+]
+]
+},
+"i": {
+"t": "ポップスで培われたシンセサイザーを多用した豪華な音作りや、有名曲をサンプリングする手法が、ポップラップのプロダクションに取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+]
+]
+},
+"v": {
+"t": "ポップスの覚えやすいフックを歌うメロディックな歌唱スタイルが、ポップラップのラップと交互になるサビ部分の歌い方に取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+],
+[
+"https://www.researchgate.net/publication/352008210_Song_Form_and_the_Mainstreaming_of_Hip-Hop_Music",
+"researchgate.net"
+]
+]
+},
+"c": {
+"t": "ポップスで好まれる愛や恋愛をテーマにした、攻撃性の低い歌詞の作り方が、ポップラップの歌詞の主題に取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+],
+[
+"https://www.researchgate.net/publication/352008210_Song_Form_and_the_Mainstreaming_of_Hip-Hop_Music",
+"researchgate.net"
+]
+]
+}
+},
+"pop_music>baroque_pop": {
+"h": {
+"t": "ポップスのキャッチーなメロディーラインと親しみやすい曲構成が、バロックポップの楽曲の骨格として使われている。",
+"src": []
+},
+"i": {
+"t": "ポップスの制作で培われたスタジオでの緻密なオーケストレーションの技術が、バロック音楽風のストリングスやハープシコードの装飾をまとったバロックポップの音作りに生かされている。",
+"src": [
+[
+"https://www.bostonglobe.com/arts/music/2016/01/21/via-spector-and-serendipity-harpsichord-invaded-pop/gZDq2y9nf2IbvOKIOJx82O/story.html",
+"bostonglobe.com"
+],
+[
+"https://en.wikipedia.org/wiki/Baroque_pop",
+"ウィキペディア（英語）「Baroque pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Pop_music",
+"ウィキペディア（英語）「Pop music」"
+]
+]
+},
+"c": {
+"t": "ポップスターが社交界に出入りしながら新しさを追い求めた1960年代なかばの風潮が、バロックポップのスタジオ実験を後押ししたとみられている。",
+"src": [
+[
+"https://www.theguardian.com/music/2007/sep/21/popandrock1",
+"ガーディアン"
+]
+]
+}
+},
+"pop_music>adult_contemporary": {
+"r": {
+"t": "ポップスの聴きやすいビートが、アダルト・コンテンポラリーでは、ゆったりとしたテンポのバラード調のリズムとして現れている。",
+"src": [
+[
+"https://www.masterclass.com/articles/adult-contemporary-music",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Adult_contemporary_music",
+"ウィキペディア（英語）「Adult contemporary music」"
+]
+]
+},
+"h": {
+"t": "ポップスのキャッチーなメロディーラインとサビ主体の曲構成が、アダルト・コンテンポラリーの楽曲にそのまま使われている。",
+"src": []
+},
+"i": {
+"t": "ポップスのスタジオで磨き上げられた、歪みの少ない滑らかな音作り(アコースティックギターややわらかい鍵盤、1980年代以降はシンセサイザーやドラムマシン)が、アダルト・コンテンポラリーの穏やかなサウンドに受け継がれている。",
+"src": [
+[
+"https://www.masterclass.com/articles/adult-contemporary-music",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Adult_contemporary_music",
+"ウィキペディア（英語）「Adult contemporary music」"
+]
+]
+},
+"c": {
+"t": "若者向けの流行への対抗軸として位置づけられてきたアダルト・コンテンポラリーは、1990年代以降、同時代のポップスの要素をより多く取り込むようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Adult_contemporary_music",
+"ウィキペディア（英語）「Adult contemporary music」"
+],
+[
+"https://www.masterclass.com/articles/adult-contemporary-music",
+"masterclass.com"
+]
+]
+}
+},
+"pop_music>easy_listening": {
+"h": {
+"t": "ポップスのヒット曲のキャッチーなメロディーラインが、イージーリスニングのインストゥルメンタル編曲の題材として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Easy_listening",
+"ウィキペディア（英語）「Easy listening」"
+],
+[
+"https://www.museum.tv/portfolio-2/easy-listening/beautiful-music-format",
+"museum.tv"
+]
+]
+},
+"i": {
+"t": "ポップスのヒット曲が、イージーリスニングの軽やかな管弦楽の響きにアレンジし直されて演奏されるようになった。",
+"src": [
+[
+"https://www.museum.tv/portfolio-2/easy-listening/beautiful-music-format",
+"museum.tv"
+],
+[
+"https://en.wikipedia.org/wiki/Easy_listening",
+"ウィキペディア（英語）「Easy listening」"
+]
+]
+},
+"c": {
+"t": "ポップスの中でも穏やかな曲調のヒット曲を選んで届けるという姿勢が、イージーリスニングの放送文化の土台になった。",
+"src": [
+[
+"https://www.museum.tv/portfolio-2/easy-listening/beautiful-music-format",
+"museum.tv"
+]
+]
+}
+},
+"pop_music>rock": {
+"h": {
+"t": "1950〜60年代のポップスのキャッチーなメロディーラインやシンプルなコード進行が、同時代のロックの楽曲にもそのまま使われていた。",
+"src": []
+},
+"i": {
+"t": "ポップスの洗練されたスタジオ制作の技術が、同時代のロックの録音にも共通して使われていた。",
+"src": [
+[
+"https://www.britannica.com/art/rock-music/Rock-in-the-1960s",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Pop_music",
+"ウィキペディア（英語）「Pop music」"
+]
+]
+}
+},
+"hiphop>pop_music": {
+"v": {
+"t": "ヒップホップのラップ、すなわちビートに乗せて語るように言葉を刻む発声法が、ポップスの楽曲の一部に取り入れられた。",
+"src": [
+[
+"https://news.gatech.edu/features/2023/07/hip-hop-influences-everything",
+"news.gatech.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+]
+]
+},
+"c": {
+"t": "ヒップホップの持つストリートカルチャーやファッション、価値観が、ポップスの世界観やアーティストのイメージ作りに取り入れられた。",
+"src": []
+}
+},
+"pop_music>hiphop": {
+"h": {
+"t": "ポップスのサビ中心のキャッチーな曲構成が、ヒップホップの楽曲にもフックとして取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+],
+[
+"https://libraetd.lib.virginia.edu/public_view/m039k510c",
+"libraetd.lib.virginia.edu"
+]
+]
+},
+"i": {
+"t": "ポップスの過去のヒット曲をサンプリングして新曲に取り込む手法が、1990年代末のヒップホップの制作に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Pop_rap(ウィキペディアのみ)",
+"ウィキペディア（英語）「Pop rap(ウィキペディアのみ)」"
+]
+]
+},
+"v": {
+"t": "ポップスの覚えやすいメロディーを歌う歌唱スタイルが、ヒップホップのラップパートの合間に挟むサビの歌い方として取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hip-hop",
+"ウィキペディア（英語）「Hip-hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Pop_rap",
+"ウィキペディア（英語）「Pop rap」"
+]
+]
+},
+"c": {
+"t": "トップ40ラジオで流れることを意識した編成方針が、ヒップホップの作り方を変え、ポップ寄りのラップと本来のラップを分ける価値観の対立も生んだ。",
+"src": [
+[
+"https://libraetd.lib.virginia.edu/public_view/m039k510c",
+"libraetd.lib.virginia.edu"
+]
+]
+}
+},
+"pop_rap>pop_music": {
+"r": {
+"t": "ポップラップのラップに由来する、言葉をビートに合わせて刻むようなリズム感が、ポップスの楽曲制作に取り入れられるようになった。",
+"src": []
+},
+"h": {
+"t": "ラップのパートとメロディックなサビを組み合わせる曲作りの手法が、ポップスの楽曲構成にも取り入れられるようになった。",
+"src": []
+}
+},
+"pop_music>hyperpop": {
+"r": {
+"t": "ブリトニー・スピアーズの2011年の楽曲に見られるような力強く打ち鳴らすビートや、トップ40のポップスで培われたドラムの手法が、ハイパーポップでは加速された形のビートとして使われている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop(ウィキペディアのみ。上の評は",
+"ウィキペディア（英語）「Hyperpop(ウィキペディアのみ。上の評は」"
+]
+]
+},
+"h": {
+"t": "ポップスのキャッチーなメロディーラインの構造が、ハイパーポップでは極端に誇張された形で使われている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"i": {
+"t": "ポップスのシンセサイザーやドラムマシンによる打ち込みのサウンドが、ハイパーポップでは過度な圧縮やディストーションを重ねた誇張されたサウンドへと変化している。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"v": {
+"t": "ケシャの半ば語るように歌うボーカルスタイルが、ハイパーポップではオートチューンを強くかけた耳に残るボーカル表現として受け継がれている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop(ウィキペディアのみ)",
+"ウィキペディア（英語）「Hyperpop(ウィキペディアのみ)」"
+]
+]
+}
+},
+"pop_music>glam_rock": {
+"h": {
+"t": "バブルガムポップに見られるポップスの単純な曲構造が、グラムロックの楽曲に取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Glam_rock",
+"ウィキペディア（英語）「Glam rock」"
+],
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ポップスの音作りのスタイルが、ハードロックのヘヴィなギターサウンドと組み合わさって、グラムロックの音の核を形づくった。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"pop_music>cantopop": {
+"h": {
+"t": "西洋ポップスのキャッチーなメロディーラインと曲構成が、カントポップの楽曲作りの基礎として取り入れられた。",
+"src": [
+[
+"https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/mus-characteristics-sam-hui-e.pdf",
+"edb.gov.hk"
+],
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+],
+[
+"https://www.grammy.com/news/cantopop-guide-essential-artists-anita-mui-four-heavenly-kings-mirror-videos/",
+"grammy.com"
+]
+]
+},
+"i": {
+"t": "ドラムセットやエレキギター、ベース、キーボードといった西洋式のバンド編成が、カントポップで箏や二胡などの伝統楽器に代わって取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+],
+[
+"https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/mus-characteristics-sam-hui-e.pdf",
+"edb.gov.hk"
+]
+]
+}
+},
+"pop_music>turkish_pop": {
+"h": {
+"t": "欧米ポップスの親しみやすいコード進行や曲構成が、トルコ語でカバーされることを通じてトルコポップの楽曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エレキギターといった欧米ポップスの楽器の音が、1950年代末のロックンロールのカバーを通じてトルコポップの楽器編成に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Anatolian_rock",
+"ウィキペディア（英語）「Anatolian rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Turkish_pop_music(ウィキペディアのみ)",
+"ウィキペディア（英語）「Turkish pop music(ウィキペディアのみ)」"
+]
+]
+}
+},
+"pop_music>indian_pop": {
+"r": {
+"t": "ディスコ時代の力強いビートとベースラインが、インドの映画音楽家を通じてインディアンポップのリズムに取り入れられ、その後も保たれ続けた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Indian_pop",
+"ウィキペディア（英語）「Indian pop」"
+]
+]
+},
+"h": {
+"t": "西洋のディスコやジャズ系ポップスのコード進行や曲構成が、プロデューサーのビドゥらを通じてインディアンポップの楽曲制作に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーやドラムマシンといった西洋ポップス・ディスコの音作りが、R.D.バーマンやバッピ・ラヒリ、チャランジット・シンらを通じてインディアンポップのサウンドに取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Indian_pop",
+"ウィキペディア（英語）「Indian pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Biddu",
+"ウィキペディア（英語）「Biddu」"
+]
+]
+},
+"c": {
+"t": "1970年代にインドへ広まったディスコの音楽文化が、デシ・ディスコとして、ボリウッド映画における音楽の使われ方そのものを変えた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/775-disco-goes-to-bollywood-a-rough-guide/",
+"Pitchfork"
+]
+]
+}
+},
+"pop_music>kayokyoku": {
+"r": {
+"t": "外資系レコード会社の進出とともに入ってきたジャズのリズムが歌謡曲に取り入れられ、戦後もブギウギやロックンロールが入るたびに、そのリズムを基調にした歌謡曲が作られた。",
+"src": [
+[
+"https://kotobank.jp/word/歌謡曲-47002",
+"コトバンク「歌謡曲」"
+]
+]
+},
+"h": {
+"t": "ティン・パン・アレイ式の標準化された楽曲の形式や、フルバンドによる編曲の技法が、歌謡曲の楽曲作りに取り入れられた。",
+"src": [
+[
+"https://kangaeruhito.jp/article/733431",
+"kangaeruhito.jp"
+],
+[
+"https://kotobank.jp/word/歌謡曲-47002",
+"コトバンク「歌謡曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/流行歌",
+"ウィキペディア（日本語）「流行歌」"
+]
+]
+},
+"i": {
+"t": "蓄音機・レコードを通じて伝わった西洋式のオーケストラ伴奏(ピアノや管弦楽器)の響きが、歌謡曲の編曲に取り入れられた。",
+"src": [
+[
+"https://www.cdij.org/shikohin/forum/data_14/special_talk_chikata_ogawa.pdf",
+"cdij.org"
+],
+[
+"https://kangaeruhito.jp/article/733431",
+"kangaeruhito.jp"
+]
+]
+},
+"c": {
+"t": "西洋大衆音楽とともに広まったレコード産業や流行歌という娯楽の形が、歌謡曲という日本のポピュラー音楽のあり方を形づくった。",
+"src": [
+[
+"https://kangaeruhito.jp/article/733431",
+"kangaeruhito.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/流行歌",
+"ウィキペディア（日本語）「流行歌」"
+],
+[
+"https://ja.wikipedia.org/wiki/歌謡曲",
+"ウィキペディア（日本語）「歌謡曲」"
+]
+]
+}
+},
+"pop_music>blue_eyed_soul": {
+"h": {
+"t": "ポップスのキャッチーなメロディーラインとサビ中心の曲構成が、ブルーアイドソウルの楽曲にも使われている。",
+"src": []
+},
+"i": {
+"t": "ポップスのバンド編成やスタジオでの洗練された音作りが、ブルーアイドソウルの演奏・録音に取り入れられている。",
+"src": []
+}
+},
+"pop_music>schlager": {
+"h": {
+"t": "ポップスのキャッチーなメロディーラインと親しみやすい曲構成が、1950年代以降のシュラーガーの楽曲作りに取り入れられた。",
+"src": []
+}
+},
+"pop_music>latin_pop": {
+"r": {
+"t": "ポップスの規則的で分かりやすいリズムが、ラテンポップの楽曲の土台になっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Latin_pop",
+"ウィキペディア（英語）「Latin pop」"
+]
+]
+},
+"h": {
+"t": "ポップスの親しみやすいメロディーラインとサビ中心の曲構成が、ラテンポップの楽曲の骨格として使われている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Latin_pop",
+"ウィキペディア（英語）「Latin pop」"
+]
+]
+},
+"i": {
+"t": "ポップスの電気楽器を使った編成が、ラテンポップの制作の土台になっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Latin_pop",
+"ウィキペディア（英語）「Latin pop」"
+]
+]
+},
+"v": {
+"t": "ポップスの覚えやすいフックを歌う歌唱スタイルが、ラテンポップの歌唱にも使われている。",
+"src": []
+},
+"c": {
+"t": "幅広い聴き手に届けることを重んじる、ポップスの商業の仕組みが、ラテンポップの音楽の作り方の基盤になっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Latin_pop",
+"ウィキペディア（英語）「Latin pop」"
+]
+]
+}
+},
+"latin_pop>pop_music": {
+"r": {
+"t": "ラテンポップに見られるサルサやスカに由来するラテンパーカッションのリズムが、1990年代末のラテンポップブームを通じて主流のポップスの楽曲にも取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Livin'_la_Vida_Loca",
+"ウィキペディア（英語）「Livin' la Vida Loca」"
+],
+[
+"https://en.wikipedia.org/wiki/Latin_pop",
+"ウィキペディア（英語）「Latin pop」"
+]
+]
+},
+"h": {
+"t": "ラテン音楽由来のマイナー調を基調にした哀愁のあるコード進行が、ラテンポップブームを通じてポップスの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "コンガやティンバレスといったラテンパーカッション、そしてホーンセクションの音が、ラテンポップのヒットを通じてポップスの制作に取り入れられた。",
+"src": [
+[
+"https://time.com/archive/6735437/latin-music-pops/",
+"time.com"
+],
+[
+"https://en.wikipedia.org/wiki/Livin'_la_Vida_Loca",
+"ウィキペディア（英語）「Livin' la Vida Loca」"
+]
+]
+},
+"v": {
+"t": "ラテンポップ歌手のスペイン語訛りの発音や巻き舌を交えた歌い回しが、ポップスの歌唱表現にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ラテン系でない歌手もスペイン語版を録音するようになり、制作側が英語曲にラテンらしさをどう加えるかを意識するようになるなど、1999年前後のラテンポップの流行がポップスの作り方に影響した。",
+"src": [
+[
+"https://www.grammy.com/news/1999-year-latin-pop-conquered-america/",
+"grammy.com"
+],
+[
+"https://www.npr.org/2021/09/28/1041340876/90s-latin-explosion-ricky-martin-crossover-hits",
+"npr.org"
+]
+]
+}
+},
+"chanson>pop_music": {
+"h": {
+"t": "フランスのシャンソン『コム・ダビチュード』の旋律が、ポール・アンカの手による新しい英語詞とともに、『マイ・ウェイ』という英語圏ポップスの楽曲に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/My_Way",
+"ウィキペディア（英語）「My Way」"
+],
+[
+"https://www.cbc.ca/arts/q/something-happened-spiritually-paul-anka-on-writing-my-way-9.7019320",
+"cbc.ca"
+]
+]
+},
+"i": {
+"t": "アコーディオンや弦楽器を用いたシャンソンの伴奏の響きが、ポップスのバラード系楽曲の編曲に取り入れられている。",
+"src": []
+},
+"v": {
+"t": "歌詞を語るように聴かせるシャンソンのルバート気味の歌い回しや抑揚のつけ方が、ポップスのバラード歌唱に取り入れられている。",
+"src": []
+}
+},
+"pop_music>europop": {
+"r": {
+"t": "ポップスのダンスビートが、1970年代のディスコとともに、ユーロポップのダンサブルなリズムの基礎になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Europop",
+"ウィキペディア（英語）「Europop」"
+],
+[
+"https://thesoundatlas.org/discover/europop",
+"thesoundatlas.org"
+]
+]
+},
+"h": {
+"t": "ポップスのキャッチーなメロディーラインとサビ中心の曲構成が、ユーロポップの楽曲作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Europop",
+"ウィキペディア（英語）「Europop」"
+],
+[
+"https://www.britannica.com/EBchecked/topic/196550/Europop",
+"ブリタニカ"
+]
+]
+}
+},
+"europop>pop_music": {
+"r": {
+"t": "マックス・マーティンらケイロン・スタジオ出身のプロデューサーが磨いた、ダンスミュージック由来の打ち込みビートが、2000年前後の主流ポップスのリズムトラックに取り入れられた。",
+"src": [
+[
+"https://slate.com/culture/2015/10/denniz-pop-max-martin-and-cheiron-studios-the-man-who-invented-modern-pop.html",
+"slate.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cheiron_Studios",
+"ウィキペディア（英語）「Cheiron Studios」"
+]
+]
+},
+"h": {
+"t": "ケイロン・スタジオのソングライターたちが磨いた、シンプルで覚えやすいサビ中心のコード進行の作り方が、2000年前後のポップスの楽曲制作の手法として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cheiron_Studios",
+"ウィキペディア（英語）「Cheiron Studios」"
+],
+[
+"https://en.wikipedia.org/wiki/Max_Martin",
+"ウィキペディア（英語）「Max Martin」"
+],
+[
+"https://slate.com/culture/2015/10/denniz-pop-max-martin-and-cheiron-studios-the-man-who-invented-modern-pop.html",
+"slate.com"
+]
+]
+},
+"i": {
+"t": "ユーロポップのシンセサイザーを多用した打ち込みサウンドが、マックス・マーティンらを通じて主流ポップスの制作に取り入れられた。",
+"src": [
+[
+"https://slate.com/culture/2015/10/denniz-pop-max-martin-and-cheiron-studios-the-man-who-invented-modern-pop.html",
+"slate.com"
+]
+]
+},
+"c": {
+"t": "エイス・オブ・ベイスがアメリカの主流市場に受け入れられたことが、デニス・ポップのケイロンに代表される、ヨーロッパ発のチームで量産するヒット曲の作り方を、世界中のポップスの一部にする足がかりになった。",
+"src": [
+[
+"https://slate.com/culture/2015/10/denniz-pop-max-martin-and-cheiron-studios-the-man-who-invented-modern-pop.html",
+"slate.com"
+],
+[
+"https://en.wikipedia.org/wiki/Max_Martin",
+"ウィキペディア（英語）「Max Martin」"
+],
+[
+"https://www.wnyc.org/story/hit-factory-explained/",
+"wnyc.org"
+]
+]
+}
+},
+"pop_music>a_cappella": {
+"r": {
+"t": "ポップスのヒット曲の一定なビートが、ア・カペラでは1人が声でリズミカルなベースラインを担当するパートに置き換えられて再現されている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"h": {
+"t": "ポップスのヒット曲のコード進行やメロディーラインが、ア・カペラでは複数の声部による和声のパートに編曲し直されて使われている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーやドラムといったポップスの楽器の音が、ア・カペラでは声だけで模倣する擬似楽器の音として置き換えられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"v": {
+"t": "ポップスのリードボーカルの歌い方が、ア・カペラでもリード旋律を歌うパートにそのまま取り入れられている。",
+"src": []
+}
+},
+"polka>pop_music": {
+"r": {
+"t": "ポルカ特有の跳ねるような2拍子のリズムが、『ビア・バレル・ポルカ』などのヒットを通じてアメリカの大衆歌謡の中に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "宴会を祝う歌詞やコミカルな歌詞といったポルカの、陽気で親しみやすい性格が、アメリカの大衆歌謡文化の一部になった。",
+"src": []
+}
+},
+"pop_music>musical_theatre": {
+"r": {
+"t": "ポップスの親しみやすいビートが、1980年代以降のメガミュージカルの楽曲のリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ポップスのキャッチーなメロディーラインとサビを中心にした曲構成が、メガミュージカルのスコアに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Megamusical",
+"ウィキペディア（英語）「Megamusical」"
+],
+[
+"https://www.eurekalert.org/news-releases/929801",
+"eurekalert.org"
+]
+]
+},
+"i": {
+"t": "シンセサイザーなどポップスの制作で使われる楽器の音が、メガミュージカルのオーケストレーションに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ポップスやロックのマイクを通した力強い歌い方が、メガミュージカルの歌唱に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ポップスが持つ、大衆に広く届けることを重んじる商業性の強い性格が、1980年代以降のメガミュージカルという大規模な商業演劇のあり方に取り入れられた。",
+"src": []
+}
+},
+"musical_theatre>pop_music": {
+"h": {
+"t": "ブロードウェイのミュージカル向けに書かれた楽曲が、スタンダードナンバーとして、シナトラやクロスビーらポップス歌手のレパートリーに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/The-Great-American-Songbook",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Great_American_Songbook",
+"ウィキペディア（英語）「Great American Songbook」"
+]
+]
+},
+"i": {
+"t": "ミュージカルのオーケストラ伴奏の響きが、ビング・クロスビーらポップス歌手の録音の編曲に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ミュージカルの楽曲を歌う際に重視される、歌詞の物語や感情を演技のように伝える歌い方が、ポップス歌手がスタンダードナンバーを歌う際の解釈を重視した歌唱に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ブロードウェイミュージカルの楽曲を日常的に聴いて楽しむという文化が、ポップスにおけるスタンダードナンバーというレパートリーの考え方を形づくった。",
+"src": [
+[
+"https://www.britannica.com/topic/The-Great-American-Songbook",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Great_American_Songbook",
+"ウィキペディア（英語）「Great American Songbook」"
+]
+]
+}
+},
+"electronic_music>pop_music": {
+"r": {
+"t": "プログラム可能なドラムマシンによる打ち込みのリズムが、1980年代初めのポップスの楽曲制作に取り入れられた。",
+"src": [
+[
+"https://www.classicpopmag.com/features/synth-pop-the-rise-of-the-machines/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://www.britannica.com/art/Linn-Drum",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "シンセサイザーの音色が、1980年代初めのポップスの制作で前面に出るようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://www.classicpopmag.com/features/synth-pop-the-rise-of-the-machines/",
+"classicpopmag.com"
+]
+]
+},
+"v": {
+"t": "ボコーダーによる声の加工が、1980年代初めのポップスの歌唱表現に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Vocoder",
+"ウィキペディア（英語）「Vocoder」"
+],
+[
+"https://reverb.com/news/the-vocoders-cyborg-flights-in-electronic-music-and-hip-hop",
+"reverb.com"
+]
+]
+},
+"c": {
+"t": "電子楽器を使って楽曲を一から組み立てるという制作文化が、1980年代初めのポップスの制作のあり方を変えた。",
+"src": [
+[
+"https://www.classicpopmag.com/features/synth-pop-the-rise-of-the-machines/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+}
+},
+"pop_music>christmas_music": {
+"r": {
+"t": "ポップスの親しみやすいビートが、宗教色を抑えたクリスマス曲のリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "1940〜50年代のポップ曲でよく使われたAABA形式の曲構成が、『フロスティ・ザ・スノーマン』や『ルドルフ』のような、宗教色を抑えたクリスマス曲の楽曲作りに取り入れられ、マライア・キャリーの曲にも受け継がれている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/White_Christmas_(song)",
+"ウィキペディア（英語）「White Christmas (song)」"
+],
+[
+"https://time.com/5708874/all-i-want-for-christmas-is-you-mariah-carey/",
+"time.com"
+]
+]
+},
+"i": {
+"t": "フィル・スペクターが生み出したウォール・オブ・サウンドの制作技術が、1963年のクリスマスアルバムを通じてクリスマス曲の録音に取り入れられ、マライア・キャリーの曲にもその音作りが受け継がれている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You",
+"ウィキペディア（英語）「All I Want for Christmas Is You」"
+],
+[
+"https://time.com/5708874/all-i-want-for-christmas-is-you-mariah-carey/",
+"time.com"
+]
+]
+},
+"v": {
+"t": "マライア・キャリーのようなポップス歌手の歌唱スタイルが、クリスマス曲の歌い方に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You",
+"ウィキペディア（英語）「All I Want for Christmas Is You」"
+]
+]
+},
+"c": {
+"t": "大恐慌期以降に広まった、宗教色を抑えた娯楽としてのポップスのあり方が、同時期の宗教色を抑えたクリスマス曲の性格を形づくった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+],
+[
+"https://www.smithsonianmag.com/smithsonian-institution/is-white-christmas-the-best-popular-song-ever-written-165989545/",
+"smithsonianmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/White_Christmas_(song)",
+"ウィキペディア（英語）「White Christmas (song)」"
+]
+]
+}
+},
+"christmas_music>pop_music": {
+"r": {
+"t": "キャロル由来の、ワルツ調の3拍子のゆったりとしたリズム(『きよしこの夜』などに見られる)が、ポップスのクリスマスソングのリズムの型として取り入れられている。",
+"src": []
+},
+"h": {
+"t": "教会音楽・キャロルの讃美歌調のシンプルな和声進行や、複数の声部を重ねるコラール風の和音の使い方が、ポップスのクリスマスソングの和声に取り入れられている。",
+"src": []
+},
+"i": {
+"t": "教会の鐘やそりの鈴、ハンドベルといったキャロル演奏で使われてきた音が、ポップスのクリスマスソングを彩る定番の効果音として取り入れられている。",
+"src": []
+},
+"v": {
+"t": "教会やキャロリングでの、複数の声部を重ねる合唱の歌い方が、ポップスのクリスマスソングのコーラスパートに取り入れられている。",
+"src": []
+},
+"c": {
+"t": "家族や地域で集まってキャロルを歌うという季節の習わしが、ポップス歌手が毎年クリスマス向けの曲を発表する業界の慣行の土台になった。",
+"src": []
+}
+},
+"moombahton>pop_music": {
+"r": {
+"t": "ムームバートン特有の、レゲトンのデンボウに由来する跳ねるようなグルーヴとハウスよりもやや遅いテンポ感が、ポップスのヒット曲に取り入れられた。",
+"src": [
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+],
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+]
+]
+},
+"i": {
+"t": "ムンバートンのデンボウに由来するグルーヴや、シンセサイザーのリフの音が、ジャスティン・ビーバーの楽曲などポップスのヒット曲の制作に取り入れられた。",
+"src": [
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+],
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+]
+]
+},
+"v": {
+"t": "ムンバートンに由来する、ボーカルを細切れに加工する手法が、ジャスティン・ビーバーの楽曲などポップスのヒット曲の歌唱表現に取り入れられた。",
+"src": [
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+]
+]
+},
+"c": {
+"t": "ラテン系の文化に根ざしたムンバートンの音楽性が、レゲトンやダンスホールとともに、米国の主流のダンス・ポップスの文化に取り入れられた。",
+"src": [
+[
+"https://remezcla.com/features/music/on-major-lazer-moombahton-latinos-and-americas-dance-music-future/",
+"remezcla.com"
+],
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+]
+]
+}
+},
+"pop_music>arabic_pop": {
+"h": {
+"t": "西洋ポップスのメロディーが、昔ながらの中東の楽器編成と融合して、アラビックポップという商業ジャンルの音楽作りの土台になった。",
+"src": [
+[
+"https://scalar.usc.edu/works/music-in-global-america/american-arabic-popular-music-fusions",
+"scalar.usc.edu"
+]
+]
+},
+"c": {
+"t": "欧米のポップスが世界に広めた流行歌のあり方が、1970年代にアラビックポップという地域のポピュラー音楽の成立につながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Arabic_pop",
+"ウィキペディア（英語）「Arabic pop」"
+],
+[
+"https://scalar.usc.edu/works/music-in-global-america/american-arabic-popular-music-fusions",
+"scalar.usc.edu"
+]
+]
+}
+},
+"pop_music>motown": {
+"i": {
+"t": "ポップスの制作で培われたオーケストラの弦楽セクションや譜面に書かれたホーンセクションといった洗練されたアレンジの手法が、モータウンのサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Motown",
+"ウィキペディア（英語）「Motown」"
+],
+[
+"https://curriculum.teachrock.org/lessons/motown-records-detroits-sound-of-success",
+"curriculum.teachrock.org"
+]
+]
+},
+"c": {
+"t": "ポップスとしての幅広い受けを狙うという制作姿勢が、モータウンのレーベルとしての音楽作りの方針の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Motown",
+"ウィキペディア（英語）「Motown」"
+],
+[
+"https://curriculum.teachrock.org/lessons/motown-records-detroits-sound-of-success",
+"curriculum.teachrock.org"
+]
+]
+}
+},
+"pop_music>pop_punk": {
+"h": {
+"t": "ビートルズやキンクス、ビーチ・ボーイズといった1960年代ポップのバンドの、覚えやすいメロディーラインとコーラスワークを重視した曲作りが、ポップパンクの楽曲に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"v": {
+"t": "1960年代ポップのバンドに見られる、ハーモニーを重ねたコーラスワークの歌い方が、ポップパンクの歌唱に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"c": {
+"t": "ポップのソングライティングの伝統と技を尊重する姿勢が、ポップパンクというジャンルの性格を形づくっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+}
 }
 }
