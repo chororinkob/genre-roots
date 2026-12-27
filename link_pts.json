@@ -16762,5 +16762,1843 @@
 ]
 ]
 }
+},
+"punk>post_punk": {
+"i": {
+"t": "ギターが刻んでいた主役の役割をベースが担うようになり、ギタリストは角張った音づくりや、ダブ・ディスコ由来の制作技法を使った音の実験に向かった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "パンクのDIY精神と反体制的な態度を引き継ぎながら、より知的で内省的、芸術的な方向性を追求する姿勢に発展した。",
+"src": [
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"punk>industrial": {
+"c": {
+"t": "パンクへの反応として生まれ、政治的なスローガンで若者をまとめる方法ではなく、聴き手一人ひとりの意識を変えることを目指した。Throbbing Gristleが自主レーベルのIndustrial Recordsを興したように、自主制作の気風もパンクから引き継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+]
+]
+}
+},
+"rock_n_roll>punk": {
+"h": {
+"t": "ロックンロールのI-IV-Vを基本とした単純な3コード進行が、パンクのシンプルな楽曲構成にそのまま受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/The-Ramones",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Rock_and_roll",
+"ウィキペディア（英語）「Rock and roll」"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock",
+"ウィキペディア（英語）「Punk rock」"
+]
+]
+},
+"i": {
+"t": "ロックンロールのエレキギター中心の荒々しい音作りが、パンクの歪んだギターサウンドの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Rock_and_roll",
+"ウィキペディア（英語）「Rock and roll」"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock",
+"ウィキペディア（英語）「Punk rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "ロックンロールが持っていた若者の衝動性と既存の権威への反抗という姿勢が、肥大化した70年代ロックへの反動としてパンクに引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/rock-music/Challenges-to-mainstream-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rock-and-roll-early-style-of-rock-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock",
+"ウィキペディア（英語）「Punk rock」"
+]
+]
+}
+},
+"punk>alt_rock": {
+"h": {
+"t": "パンクのシンプルな3コード進行を基礎に、不協和音やノイズを交えたより自由なコード運用へと広げられた。",
+"src": []
+},
+"i": {
+"t": "パンクの荒々しさへの敬愛を土台に、歪んだギターを基調とする音作りが広がった。",
+"src": [
+[
+"https://www.britannica.com/art/alternative-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"c": {
+"t": "パンクの自主制作・自主流通のDIY精神が、オルタナティブロックのインディーレーベル文化やメジャーと距離を置く姿勢に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/alternative-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rock-music/Challenges-to-mainstream-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Alternative_rock",
+"ウィキペディア（英語）「Alternative rock」"
+]
+]
+}
+},
+"punk>indie_rock": {
+"c": {
+"t": "パンクの自主制作・自主流通のDIY精神が、インディーロックの独立レーベルでの活動やアマチュア精神あふれる姿勢として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_rock",
+"ウィキペディア（英語）「Indie rock」"
+]
+]
+}
+},
+"punk>oi_punk": {
+"r": {
+"t": "パンクの速く攻撃的なビートを受け継ぎ、より無骨でタフな音へと磨き上げた。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/01639625.2024.2380738",
+"tandfonline.com"
+]
+]
+},
+"v": {
+"t": "パンクの直接的でぶっきらぼうな歌い方から、観客が声を合わせやすいシンガロング向けの合唱パート(ギャングボーカル)を多用する歌い方が強調された。",
+"src": [
+[
+"https://www.theguardian.com/music/2010/mar/18/oi-cockney-rejects-garry-bushell-interview",
+"ガーディアン「Misunderstood or hateful? Oi!'s rise and」"
+],
+[
+"https://en.wikipedia.org/wiki/Street_punk",
+"ウィキペディア（英語）「Street punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Sham_69",
+"ウィキペディア（英語）「Sham 69」"
+]
+]
+},
+"c": {
+"t": "パンクの反体制的な姿勢を、より労働者階級やストリートの日常に引き寄せ、サッカー場やパブに近い一体感のあるコミュニティ性を前面に出した。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/01639625.2024.2380738",
+"tandfonline.com"
+],
+[
+"https://www.theguardian.com/music/2010/mar/18/oi-cockney-rejects-garry-bushell-interview",
+"ガーディアン「Misunderstood or hateful? Oi!'s rise and」"
+],
+[
+"https://en.wikipedia.org/wiki/Oi!",
+"ウィキペディア（英語）「Oi!」"
+]
+]
+}
+},
+"punk>mathcore": {
+"r": {
+"t": "ハードコアパンクの性急で単調なビートに、変拍子や急激なテンポチェンジを組み込んだ複雑なリズム構成が加えられた。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"h": {
+"t": "ハードコアシーンのRorschachやDeadguyらが持っていた不協和な金属的スタイルが、初期マスコアのほぼ無調で不協和音を重ねる和声に発展した。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだギターサウンドを土台に、不協和音を多用した技巧的なリフが加えられた。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"c": {
+"t": "ハードコアシーンから生まれ、ストレートエッジなどハードコアの思想を受け継ぐバンドがいた一方で、そのシーンの閉鎖性や教条的な主張を風刺するバンドも現れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+}
+},
+"punk>crust_punk": {
+"r": {
+"t": "ディスチャージが生んだDビートを取り入れることもありながら、ドラムは通常高速で、初期は主にミッドテンポだった。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターサウンドに、ヘヴィメタル由来の重く低いリフが組み合わされ、より重厚でノイジーな音作りになった。",
+"src": [
+[
+"https://oaktrust.library.tamu.edu/bitstreams/c99c373f-3dae-48c5-a969-535826effe36/download",
+"oaktrust.library.tamu.edu"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"c": {
+"t": "パンクのDIY精神とアナーコパンクの無政府主義的な姿勢を土台に、エコロジーや反戦といった政治色がさらに強められた。",
+"src": [
+[
+"https://oaktrust.library.tamu.edu/bitstreams/c99c373f-3dae-48c5-a969-535826effe36/download",
+"oaktrust.library.tamu.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+}
+},
+"punk>pop_punk": {
+"r": {
+"t": "パンクの高速でストレートなビートが、ポップパンクでもほぼそのまま用いられ、勢いのあるノリが保たれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"h": {
+"t": "パンクの単純な3コード進行を踏襲しつつ、サビで分かりやすく展開するポップス的なコード運びが加えられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock",
+"ウィキペディア（英語）「Punk rock」"
+]
+]
+},
+"v": {
+"t": "パンクのシャウトに近い歌い方から、音程をはっきり取る明瞭でキャッチーな歌い方とコーラスワークへ変化した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"c": {
+"t": "パンクが体現していたティーンの反抗と疎外というテーマが、ポップパンクでは思春期や郊外での生活の鬱屈を描く歌詞として引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Green-Day",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+}
+},
+"punk>emo": {
+"h": {
+"t": "ハードコアパンクの決まったヴァース・コーラス形式を離れ、よりメロディを重んじ、構成をゆるめた曲作りに発展した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Emo_(music)",
+"ウィキペディア（英語）「Emo (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Midwest_emo",
+"ウィキペディア（英語）「Midwest emo」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだギターサウンドを保ちながら、アルペジオやクリーントーンを交えた繊細な音作りが取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Emo_(music)",
+"ウィキペディア（英語）「Emo (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Midwest_emo",
+"ウィキペディア（英語）「Midwest emo」"
+]
+]
+},
+"v": {
+"t": "ハードコアパンクの叫ぶような歌い方を離れ、息の混じった頭声で旋律を歌い、音域の上を張り詰めて歌う告白的な歌い方に変わった。",
+"src": [
+[
+"https://www.britannica.com/art/emo",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Emo_(music)",
+"ウィキペディア（英語）「Emo (music)」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの反体制的な姿勢から離れ、個人の感情や人間関係を掘り下げる内省的な世界観に向かった。",
+"src": [
+[
+"https://www.britannica.com/art/emo",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>psychobilly": {
+"r": {
+"t": "パンクの速く性急なビートが、サイコビリーにおいてロカビリーのシャッフル的なノリと組み合わされた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/jul/30/big-quiffs-zombies-and-dead-crows-the-wild-world-of-psychobilly",
+"ガーディアン"
+],
+[
+"https://faroutmagazine.co.uk/how-did-psychobilly-get-its-name/",
+"faroutmagazine.co.uk"
+],
+[
+"https://www.allmusic.com/style/psychobilly-ma0000002801",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "パンクのシンプルなコード弾きと、ロカビリー風の弾き方を行き来するギタースタイルになった。",
+"src": [
+[
+"https://www.punktuationmag.com/going-psycho-psychobilly-and-the-dark-side-of-punk/",
+"punktuationmag.com"
+]
+]
+},
+"i": {
+"t": "パンクの荒々しいギターの音に、ロカビリー由来のアップライトベースのスラップ奏法が組み合わされた。",
+"src": [
+[
+"https://www.punktuationmag.com/going-psycho-psychobilly-and-the-dark-side-of-punk/",
+"punktuationmag.com"
+],
+[
+"https://www.theguardian.com/music/2021/jul/30/big-quiffs-zombies-and-dead-crows-the-wild-world-of-psychobilly",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+},
+"v": {
+"t": "パンクの歌い方を土台に、うなるような不気味な発声が加わった。",
+"src": [
+[
+"https://www.punktuationmag.com/going-psycho-psychobilly-and-the-dark-side-of-punk/",
+"punktuationmag.com"
+]
+]
+},
+"c": {
+"t": "パンクの騒々しい姿勢に、ホラー映画やB級映画的なモチーフを題材にした世界観が加えられた。",
+"src": [
+[
+"https://www.allmusic.com/style/psychobilly-ma0000002801",
+"AllMusic"
+],
+[
+"https://www.theguardian.com/music/2021/jul/30/big-quiffs-zombies-and-dead-crows-the-wild-world-of-psychobilly",
+"ガーディアン"
+],
+[
+"https://faroutmagazine.co.uk/how-did-psychobilly-get-its-name/",
+"faroutmagazine.co.uk"
+]
+]
+}
+},
+"punk>melodic_hardcore": {
+"r": {
+"t": "パンクの高速なビートがそのまま土台になり、勢いのある疾走感が保たれた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Skate_punk",
+"ウィキペディア（英語）「Skate punk」"
+]
+]
+},
+"h": {
+"t": "パンクの単純な3コード進行に、メロディを重視したハーモニーやコード展開が加えられた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/punk-new-wave-ma0000011872",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Melodic_hardcore",
+"ウィキペディア（英語）「Melodic hardcore」"
+]
+]
+},
+"v": {
+"t": "ハードコアパンクのバンド、アドレセンツが使っていたスリーパート・ハーモニーにバッド・レリジョンが倣い、コーラスを重ねる歌い方がメロディックハードコアの特徴になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bad_Religion",
+"ウィキペディア（英語）「Bad Religion」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの下位ジャンルとして、1980年代半ばのハードコア・サブカルチャー「ユースクルー」と結びつき、政治的・知的な傾向を持つ歌詞を特徴とした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_hardcore",
+"ウィキペディア（英語）「Melodic hardcore」"
+]
+]
+}
+},
+"punk>grindcore": {
+"r": {
+"t": "ハードコアパンクの高速ビートが、さらに極端化されブラストビートと呼ばれる超高速の連打に発展した。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Napalm_Death",
+"ウィキペディア（英語）「Napalm Death」"
+]
+]
+},
+"h": {
+"t": "ハードコアパンクの、曲が短くリフが単純という形式が、グラインドコアでさらに極端に切り詰められた曲として引き継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだギターサウンドに、ヘヴィメタルの重いリフとデチューンしたギターの音が組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/grindcore-ma0000004452",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+]
+]
+},
+"v": {
+"t": "ハードコアパンクの叫ぶ・怒鳴るような発声を土台に、デスメタルの影響も加わりながら、グラインドコアの高音のシュリークや低いグロウルへと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/grindcore-ma0000004452",
+"AllMusic"
+],
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+]
+]
+},
+"c": {
+"t": "アナーコパンクの政治性と、テープを交換して広めるDIYの流通のあり方を引き継ぎ、抗議の音楽としての性格を強めた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Napalm_Death",
+"ウィキペディア（英語）「Napalm Death」"
+]
+]
+}
+},
+"punk>garage_rock_revival": {
+"i": {
+"t": "ラモーンズの飾らない直接的な録音のやり方が、ストロークスにおいてドラムを3本のマイクで録る簡素な手法や、ギターのアンプ音にEQをかけない録り方として受け継がれた。",
+"src": [
+[
+"https://sonicscoop.com/the-strokes-still-rule-the-decade-is-this-it-explained-by-gordon-raphael/",
+"sonicscoop.com"
+],
+[
+"https://en.wikipedia.org/wiki/Is_This_It",
+"ウィキペディア（英語）「Is This It」"
+]
+]
+},
+"c": {
+"t": "パンクの衝動的で飾らない演奏姿勢が、ガレージロックリバイバルの原点回帰的な態度に受け継がれた。",
+"src": [
+[
+"https://sonicscoop.com/the-strokes-still-rule-the-decade-is-this-it-explained-by-gordon-raphael/",
+"sonicscoop.com"
+],
+[
+"https://en.wikipedia.org/wiki/Is_This_It",
+"ウィキペディア（英語）「Is This It」"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock_revival",
+"ウィキペディア（英語）「Garage rock revival」"
+]
+]
+}
+},
+"punk>new_wave": {
+"c": {
+"t": "パンクのエネルギーと反抗的な態度が、ニューウェーブのシンセサイザーを用いたポップな作風の中に引き継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/new-wave-ma0000002750",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/new-wave-music",
+"ブリタニカ"
+]
+]
+}
+},
+"oi_punk>punk": {
+"v": {
+"t": "オイ!パンクのシンガロング向けの合唱パートが、後続のストリートパンクやアメリカのパンクバンドの歌い方に取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/oi!-ma0000002761",
+"AllMusic"
+],
+[
+"https://www.theguardian.com/music/2010/mar/18/oi-cockney-rejects-garry-bushell-interview",
+"ガーディアン「Misunderstood or hateful? Oi!'s rise and」"
+],
+[
+"https://en.wikipedia.org/wiki/Street_punk",
+"ウィキペディア（英語）「Street punk」"
+],
+[
+"https://en.wikipedia.org/wiki/Oi!",
+"ウィキペディア（英語）「Oi!」"
+]
+]
+},
+"c": {
+"t": "オイ!パンクの労働者階級・ストリート志向のアイデンティティが、後続のパンクシーンに受け継がれた。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/01639625.2024.2380738",
+"tandfonline.com"
+],
+[
+"https://www.theguardian.com/music/2010/mar/18/oi-cockney-rejects-garry-bushell-interview",
+"ガーディアン「Misunderstood or hateful? Oi!'s rise and」"
+],
+[
+"https://en.wikipedia.org/wiki/Oi!",
+"ウィキペディア（英語）「Oi!」"
+]
+]
+}
+},
+"heavy_metal>punk": {
+"r": {
+"t": "NWOBHM、特にモーターヘッドの絶え間なく重いドラムビートが、英国ハードコアに取り入れられた。",
+"src": [
+[
+"https://www.popmatters.com/second-wave-british-punk-essay-2640936428.html",
+"popmatters.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"i": {
+"t": "モーターヘッドやアイアン・メイデンらNWOBHMの重く歪んだギター音が、英国ハードコアのバンドに取り入れられ、モーターヘッドの汚れた力強いノイズと共通する音作りになった。",
+"src": [
+[
+"https://www.popmatters.com/second-wave-british-punk-essay-2640936428.html",
+"popmatters.com"
+],
+[
+"https://www.loudersound.com/features/anarchy-in-the-uk-the-chaotic-story-of-the-80s-punk-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+}
+},
+"punk>heavy_metal": {
+"r": {
+"t": "パンクの高速なビートが、後のスラッシュメタルなどヘヴィメタルの速いテンポ感に取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/features/anarchy-in-the-uk-the-chaotic-story-of-the-80s-punk-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Crossover_thrash",
+"ウィキペディア（英語）「Crossover thrash」"
+]
+]
+},
+"h": {
+"t": "ラモーンズのデビュー作にあった3コードのスラッシュ的なギター奏法が、スラッシュメタルに持ち込まれ、NWOBHMでもバラードを避けて短い曲を作る方向に働いた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_of_British_heavy_metal",
+"ウィキペディア（英語）「New wave of British heavy metal」"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターの粗さと直接的な音作りが、ヘヴィメタルのシンプルで攻撃的なリフの一部に影響した。",
+"src": [
+[
+"https://www.loudersound.com/features/anarchy-in-the-uk-the-chaotic-story-of-the-80s-punk-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://www.premierguitar.com/gear/maximum-energy-the-gear-of-the-original-punks",
+"premierguitar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_of_British_heavy_metal",
+"ウィキペディア（英語）「New wave of British heavy metal」"
+]
+]
+},
+"c": {
+"t": "パンクの反抗的でDIY的な姿勢が、ヘヴィメタルの一部のシーンにおける反主流的な態度に受け継がれた。",
+"src": [
+[
+"https://www.loudersound.com/features/anarchy-in-the-uk-the-chaotic-story-of-the-80s-punk-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_of_British_heavy_metal",
+"ウィキペディア（英語）「New wave of British heavy metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+}
+},
+"punk>digital_hardcore": {
+"r": {
+"t": "ハードコアパンクの高速ビートが、デジタルハードコアにおいて電子音楽のブレイクビートやガバ由来のキックと組み合わされた。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターの音が、生演奏だけでなくサンプリングでも使われ、シンセやドラムマシンと組み合わされた。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの反体制的で過激な姿勢が、デジタルハードコアの政治的で挑発的なメッセージ性に受け継がれた。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://www.masterclass.com/articles/digital-hardcore-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+}
+},
+"punk>noise_rock": {
+"i": {
+"t": "パンクの歪んだギターサウンドが、ノイズロックにおいて不協和音やフィードバックノイズを多用した実験的な音作りに発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/noise-rock-ma0000004455",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/artist/sonic-youth-mn0000755156",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"c": {
+"t": "パンクの攻撃的な姿勢とDIY精神が、ノイズロックの既存のロックの語法を壊すような実験的な態度に受け継がれた。",
+"src": [
+[
+"https://thequietus.com/opinion-and-essays/anniversary/noise-rock-1986-big-black-sonic-youth-butthole-surfers/",
+"thequietus.com"
+],
+[
+"https://www.allmusic.com/style/noise-rock-ma0000004455",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+}
+},
+"garage_rock>punk": {
+"i": {
+"t": "ガレージロックの粗く歪んだギターサウンドと簡素な演奏スタイルが、1972年の編集盤『Nuggets』を介してパンクのギターサウンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://www.npr.org/2022/10/09/1127728187/lenny-kayes-groundbreaking-punk-album-nuggets-turns-50",
+"npr.org"
+],
+[
+"https://www.popmatters.com/punk-hybrids-garage-2641590308.html",
+"popmatters.com"
+]
+]
+},
+"c": {
+"t": "ガレージロックのアマチュア的で飾らない姿勢が、パンクのDIY精神の源流の一つになった。",
+"src": [
+[
+"https://www.popmatters.com/punk-hybrids-garage-2641590308.html",
+"popmatters.com"
+],
+[
+"https://www.guitarplayer.com/music/if-i-had-thought-this-is-going-to-be-discussed-a-half-century-later-i-wouldve-screwed-it-up-simple-as-that-lenny-kaye-on-nuggets-his-1972-grab-bag-of-lost-rock-tracks-that-unintentionally-predicted-the-future-of-punk",
+"guitarplayer.com"
+]
+]
+}
+},
+"glam_rock>punk": {
+"i": {
+"t": "グラムロックのシンプルで歯切れのよいギターリフが、パンクのギターサウンドに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/proto-punk-ma0000005021",
+"AllMusic"
+],
+[
+"https://www.popmatters.com/punk-hybrids-glam-punk-2645145180.html",
+"popmatters.com"
+]
+]
+},
+"v": {
+"t": "グラムロックの英国訛りをそのまま生かして歌う姿勢が、のちのパンクの歌い方に影響を与えた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/proto-punk-ma0000005021",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "グラムロックの突飛なスタイル感覚や、ボウイ、ロキシー・ミュージックの独特なイメージが、のちに英国パンクを率いる世代に影響を与えた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/proto-punk-ma0000005021",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/glam-rock-ma0000002619",
+"AllMusic"
+]
+]
+}
+},
+"proto_punk>punk": {
+"r": {
+"t": "プロトパンクの単調で性急なビートが、パンクの高速で直線的なリズムの原型になった。",
+"src": []
+},
+"h": {
+"t": "プロトパンクの単純な3コード進行が、パンクの基本的なコード構成にそのまま引き継がれた。",
+"src": [
+[
+"https://www.saturdayeveningpost.com/2019/08/the-stooges-set-the-stage-for-punk-50-years-ago/",
+"saturdayeveningpost.com"
+],
+[
+"https://www.allmusic.com/genre/punk-ma0000002806",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "プロトパンクの粗く歪んだギターサウンドが、パンクの簡素で荒々しいギターの音作りの土台になった。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Velvet-Underground",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/subgenre/proto-punk-ma0000005021",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "プロトパンクの反体制的で挑発的な姿勢が、パンクの反抗的な態度やDIY精神として先取りされていた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/proto-punk-ma0000005021",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Iggy-and-the-Stooges",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>metalcore": {
+"r": {
+"t": "ニューヨーク・ハードコアのモッシュを促す重いパート(ブレイクダウン)が、メタルコアにおいてテンポを落として重く刻むリズムとして取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだギターサウンドに、ヘヴィメタルの重いリフが組み合わされた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "パンクやメタルのアンダーグラウンドで広まった叫び・怒鳴りの発声が組み合わさり、初期メタルコアのシュリークと叫びを混ぜた歌い方になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの攻撃的でDIY的な姿勢が、メタルコアのシーンの反商業的な気質に受け継がれた。",
+"src": []
+}
+},
+"punk>crossover_thrash": {
+"r": {
+"t": "ハードコアパンクの高速ビートが、クロスオーバースラッシュのスラッシュメタル的な疾走感に取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/punk-metal-ma0000012022",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "ハードコアパンクのシンプルな曲構成が、クロスオーバースラッシュにおいてもスラッシュメタルほど複雑にならない単純なリフや構成として残った。",
+"src": [
+[
+"https://www.allmusic.com/style/punk-metal-ma0000012022",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだギターサウンドが、スラッシュメタルの重く速いリフと組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/punk-metal-ma0000012022",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>alt_country": {
+"i": {
+"t": "パンクの荒くローファイな音が、アウトロー・カントリーの詩的な歌と組み合わされた。",
+"src": [
+[
+"https://nodepression.org/alt-country-where-did-it-come-from-and-where-is-it-going/",
+"nodepression.org"
+]
+]
+},
+"c": {
+"t": "パンクの反骨的でDIY的な姿勢が、オルタナティブ・カントリーにおけるナッシュビルの主流カントリーへの反発的な立ち位置に受け継がれた。",
+"src": [
+[
+"https://nodepression.org/alt-country-where-did-it-come-from-and-where-is-it-going/",
+"nodepression.org"
+]
+]
+}
+},
+"ska>punk": {
+"r": {
+"t": "スカやレゲエのオフビートを強調するリズムが、初期のパンクバンドに取り込まれ、2トーンスカとしての融合が進んだ。",
+"src": [
+[
+"https://www.altpress.com/ska-reggae-punk-influence/",
+"altpress.com"
+],
+[
+"https://www.britannica.com/art/rock-music/Challenges-to-mainstream-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Two-Tone-Movement-1688309",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>post_hardcore": {
+"r": {
+"t": "ハードコアパンクの「速くて大きい」という決まりを離れ、演奏を止めては再開するストップ・アンド・スタートのダイナミクスを持つリズムへと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Fugazi",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ハードコアパンクの単純な3コードの構成から離れ、より多くのコードを使って緊張を築き、それを解放するコード展開へと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+]
+]
+},
+"v": {
+"t": "ハードコアパンクの怒鳴り声やギャングボーカルを土台にしながら、ささやくような歌い方も取り入れるようになった。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.treblezine.com/the-90-minute-guide-post-hardcore/",
+"treblezine.com"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの強度や過激さを保ちながら、よりメロディックで実験的な表現を志向する姿勢に発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.treblezine.com/the-90-minute-guide-post-hardcore/",
+"treblezine.com"
+]
+]
+}
+},
+"punk>screamo": {
+"v": {
+"t": "ハードコアパンクの荒々しい声を引き継ぎながら、情感を込めて歌う部分と絶叫を交互に使う対比のある歌い方に発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/emo-ma0000004447",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "パンクの衝動的でDIY的な姿勢が、スクリーモの感情をむき出しにする内省的な表現と組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/emo-ma0000004447",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+]
+]
+}
+},
+"punk>riot_grrrl": {
+"c": {
+"t": "パンクのDIY精神やジン(自主制作の小冊子)文化を土台に、その男性中心的で排他的な文化へ異議を唱えるフェミニズム的な音楽運動が生まれた。",
+"src": [
+[
+"https://www.britannica.com/topic/riot-grrrl-movement",
+"ブリタニカ"
+],
+[
+"https://www.ebsco.com/research-starters/music/riot-grrrl/",
+"ebsco.com"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>ska_punk": {
+"r": {
+"t": "パンクの速いテンポが、スカパンクにおいてスカ由来のオフビートのリズムと組み合わされた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/operation-ivy-energy-in-defense-of-ska-book-aaron-carnes-1162048/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ska_punk",
+"ウィキペディア（英語）「Ska punk」"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターサウンドに、ホーンセクションの音色が組み合わされた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/operation-ivy-energy-in-defense-of-ska-book-aaron-carnes-1162048/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ska_punk",
+"ウィキペディア（英語）「Ska punk」"
+]
+]
+},
+"c": {
+"t": "Operation Ivyはスカのショーでなくパンクのショーだけに出演し、スカをパンクの文脈に置き直した。Gilmanの会場が体現した姿勢・エネルギー・政治性・既存の規範への挑戦も受け継いだ。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/operation-ivy-energy-in-defense-of-ska-book-aaron-carnes-1162048/",
+"rollingstone.com"
+]
+]
+}
+},
+"punk>powerviolence": {
+"r": {
+"t": "パンクの高速で攻撃的なビートが、パワーバイオレンスにおいて超高速パートとスラウなダージパートを急激に切り替える、極端なテンポの緩急を伴うさらに過激な形に発展した。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.19.25.1/mto.19.25.1.pearson.pdf",
+"mtosmt.org"
+],
+[
+"https://en.wikipedia.org/wiki/Powerviolence",
+"ウィキペディア（英語）「Powerviolence」"
+]
+]
+},
+"c": {
+"t": "アナーキスト・パンクやクラスト・パンクの政治性を受け継ぎ、動物の権利や反軍国主義を掲げながら、その主張のために従来のパンク以上の激しい音楽的強度を追い求めた。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.19.25.1/mto.19.25.1.pearson.pdf",
+"mtosmt.org"
+],
+[
+"https://en.wikipedia.org/wiki/Powerviolence",
+"ウィキペディア（英語）「Powerviolence」"
+]
+]
+}
+},
+"punk>rage_beat": {
+"c": {
+"t": "怒りをパンクのイメージや人格を借りて表現し、モッシュピットを想定した曲作りやライブの熱量に、パンクの空気が持ち込まれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/trippie-redd-travis-scott-kid-cudi-commodification-of-rage-in-rap/",
+"Pitchfork"
+],
+[
+"https://pitchfork.com/features/ken-carson-tour-interview/",
+"Pitchfork"
+]
+]
+}
+},
+"punk>cowpunk": {
+"r": {
+"t": "パンクの速く性急なビートが、カウパンクにおいてカントリー的な楽器編成と組み合わされた。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/in-depth/cowpunk-america-80s-meeting-of-punk-and-country-albums/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+]
+]
+},
+"i": {
+"t": "パンクの荒いギターサウンドに、ビリビリと鳴るギターやバンジョー、フィドル、スティールギターといったカントリー由来の音色が組み合わされた。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/in-depth/cowpunk-america-80s-meeting-of-punk-and-country-albums/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+]
+]
+},
+"c": {
+"t": "パンクの不敬な姿勢や反商業主義、ざらついた作りが持ち込まれ、カントリー音楽の商業的な洗練を標的にした、敬意のないブラックユーモアのある演奏へとつながった。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/in-depth/cowpunk-america-80s-meeting-of-punk-and-country-albums/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+]
+]
+}
+},
+"punk>anti_folk": {
+"r": {
+"t": "ラモーンズに煽られるように、伝統的なフォークの曲を大きく速く演奏するリズムになった。",
+"src": [
+[
+"https://dailykemp.com/2018/12/30/antifolk-injects-punks-energy-into-woody-guthries-protest-tradition/",
+"dailykemp.com「Folk You! (The Early Days of Antifolk)」"
+]
+]
+},
+"h": {
+"t": "セックス・ピストルズを思わせる超高速のコードチェンジや、3コードを勢いよく鳴らす弾き方が取り入れられた。",
+"src": [
+[
+"https://dailykemp.com/2018/12/30/antifolk-injects-punks-energy-into-woody-guthries-protest-tradition/",
+"dailykemp.com「Folk You! (The Early Days of Antifolk)」"
+]
+]
+},
+"i": {
+"t": "伝統的なフォークの音に、騒がしいポストパンクの音が混ざり合い、パンクロック風にやり直した曲やハードコアを思わせる勢いが加わった。",
+"src": [
+[
+"https://dailykemp.com/2018/12/30/antifolk-injects-punks-energy-into-woody-guthries-protest-tradition/",
+"dailykemp.com「Folk You! (The Early Days of Antifolk)」"
+]
+]
+},
+"c": {
+"t": "パンクの「自分たちでシーンを作る」という姿勢が、既存のフォーク界への反発として引き継がれた。中心人物のLachは自らの原点をパンクに置きながらも、ガスリーやディランらのプロテスト・フォークの系譜には敬意を保ち続けた。",
+"src": [
+[
+"https://www.antifolk.com/lach-interview/",
+"antifolk.com「Lach interview」"
+],
+[
+"https://dailykemp.com/2018/12/30/antifolk-injects-punks-energy-into-woody-guthries-protest-tradition/",
+"dailykemp.com「Folk You! (The Early Days of Antifolk)」"
+]
+]
+}
+},
+"punk>lofi_rock": {
+"i": {
+"t": "パンクの、制作の決まりに届かない音への愛着が、安価で粗い録音とアマチュアらしさを良しとする態度として受け継がれ、テープヒスを残した音作りに表れた。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/03007766.2025.2490447",
+"tandfonline.com"
+],
+[
+"https://en.wikipedia.org/wiki/Lo-fi_music",
+"ウィキペディア（英語）「Lo-fi music」"
+]
+]
+},
+"c": {
+"t": "パンクが広めたDIY精神が、ローファイロックの自分で録音し発表する文化に受け継がれた。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/03007766.2025.2490447",
+"tandfonline.com"
+],
+[
+"https://en.wikipedia.org/wiki/Lo-fi_music",
+"ウィキペディア（英語）「Lo-fi music」"
+]
+]
+}
+},
+"punk>two_tone_ska": {
+"r": {
+"t": "パンクの勢いのあるエネルギーが、スカやロックステディの踊れるリズムと組み合わされた。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/The_Specials",
+"ウィキペディア（英語）「The Specials」"
+]
+]
+},
+"i": {
+"t": "パンクの攻撃的なギターコードの音色が、2トーンスカのホーンセクションを含むサウンドの中に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "パンクの直接的でぶっきらぼうな歌い方が、2トーンスカのメッセージ性の強い歌詞の表現に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "パンクが切り開いた、政治的な主張を音楽で発言できるという土壌の上に、2トーンスカの政治的なメッセージ性が成り立った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/The_Specials",
+"ウィキペディア（英語）「The Specials」"
+],
+[
+"https://en.wikipedia.org/wiki/Two-tone_(music_genre)",
+"ウィキペディア（英語）「Two-tone (music genre)」"
+]
+]
+}
+},
+"punk>hardcore_punk": {
+"r": {
+"t": "パンクのビートが、ハードコアパンクにおいてさらに速いテンポに切り詰められた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Black-Flag",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://mtosmt.org/issues/mto.19.25.1/mto.19.25.1.pearson.pdf",
+"mtosmt.org"
+]
+]
+},
+"h": {
+"t": "パンクのシンプルなコード感覚が、ハードコアパンクにおいてパワーコードを連ねたリフを中心に組み立て、提示部と対比部の2つに分かれる構成として引き継がれた。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.15.21.1/mto.15.21.1.easley.html",
+"mtosmt.org"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターサウンドが、ハードコアパンクにおいてパワーコードを多用したより硬質で攻撃的な音作りに発展した。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"v": {
+"t": "パンクの直接的な歌い方が、ハードコアパンクにおいてシャウトに近い荒々しいボーカルに発展した。",
+"src": [
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"c": {
+"t": "パンクの反体制的な姿勢が、南カリフォルニアやサンフランシスコのシーンを起点に、より過激で性急な態度に発展した。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+}
+},
+"punk>no_wave": {
+"r": {
+"t": "パンクの性急なビートを土台にしながら、拍節をあえて崩すような不規則なリズムへと展開した。",
+"src": []
+},
+"v": {
+"t": "パンクの荒々しい歌い方から、悲鳴に近い発声やスポークンワード的な歌い方に発展した。",
+"src": []
+},
+"c": {
+"t": "パンクの反体制的な姿勢を土台にしながら、ニューヨークのCBGBを接点としてロックの伝統的な語法そのものを拒否する姿勢に発展した。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://www.factmag.com/2014/03/10/a-beginners-guide-to-no-wave/",
+"factmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"punk>beat_rock": {
+"r": {
+"t": "パンクロックの速いビートが、サンハウスの柴山俊之から受けた影響と組み合わされ、めんたいロック・ビートロックの疾走感のあるリズムになった。",
+"src": [
+[
+"https://nasse.com/fukuoka/fukuoka-machi/4316.html",
+"nasse.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+]
+]
+},
+"i": {
+"t": "パンクの荒々しいギターサウンドが、ビートロックにおいてカッティング奏法を多用したギターと固いスネアドラムの音を強調するサウンドに発展した。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+]
+]
+},
+"v": {
+"t": "パンクのシャウトに近い勢いのある歌い方が、ビートロックの荒々しくエネルギッシュな歌い方に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "パンクムーブメントの熱気が、福岡を拠点にしたTHE MODSらに刺激を与え、のちにBOØWYらによって確立されるビートロックのシーンの土台になった。",
+"src": [
+[
+"https://nasse.com/fukuoka/fukuoka-machi/4316.html",
+"nasse.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+],
+[
+"https://ja.wikipedia.org/wiki/THE_MODS",
+"ウィキペディア（日本語）「THE MODS」"
+]
+]
+}
+},
+"punk>japanese_hardcore": {
+"r": {
+"t": "1970年代後半の英米のパンクや、ディスチャージ・GBHら英国ハードコアの高速ビートが、ジャパニーズ・ハードコアのリズムの土台になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2025/dec/25/japan-hardcore-punk-scene-society-lip-cream-nurse",
+"ガーディアン"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"i": {
+"t": "英米パンク・ハードコアの歪んだギターサウンドが、ジャパニーズ・ハードコアの攻撃的な音作りに取り入れられた。",
+"src": [
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"c": {
+"t": "英米パンクやハードコアの社会への反発心と「自分たちでやる」という精神が、日本のバンドにも受け継がれた。Death Sideのように反抗の姿勢を貫きながら、自主レーベルを興すなど自主制作の動きを生んだ。",
+"src": [
+[
+"https://www.theguardian.com/music/2025/dec/25/japan-hardcore-punk-scene-society-lip-cream-nurse",
+"ガーディアン"
+],
+[
+"https://ja.wikipedia.org/wiki/ザ・スターリン",
+"ウィキペディア（日本語）「ザ・スターリン」"
+]
+]
+}
+},
+"punk>grunge": {
+"i": {
+"t": "アメリカのハードコアパンクの生々しくローファイな音作りが、ヘヴィメタルの要素とともにグランジのサウンドに取り込まれた。",
+"src": [
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"c": {
+"t": "パンクの不器用で未熟な演奏スタイルを良しとする姿勢とDIY精神が、グランジの飾らない態度に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+}
+},
+"punk>thrash_metal": {
+"r": {
+"t": "パンクの高速なビートが、スラッシュメタルの疾走感のあるリズムの土台になった。",
+"src": [
+[
+"http://www.metroactive.com/features/Bay-Area-Metal.html",
+"metroactive.com"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"h": {
+"t": "ラモーンズのデビュー作に見られる3コードのスラッシュ的なギタースタイルが、スラッシュメタルのリフの組み立てに影響した。",
+"src": [
+[
+"https://faroutmagazine.co.uk/james-hetfield-six-favourite-guitarists/",
+"faroutmagazine.co.uk"
+],
+[
+"https://www.guitarworld.com/artists/bands/50-years-of-the-ramones",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"i": {
+"t": "パンクの歪んだギターサウンドが、スラッシュメタルの重く速いリフに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ハードコアパンクの叫ぶような歌い方が、脅すような唸り声で批判や皮肉を歌う発声として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Screaming_in_music",
+"ウィキペディア（英語）「Screaming in music」"
+]
+]
+},
+"c": {
+"t": "モッシュやステージダイブといった観客の振る舞いが、パンク・ハードコアの文化からスラッシュメタルのライブシーンに取り入れられた。",
+"src": [
+[
+"http://www.metroactive.com/features/Bay-Area-Metal.html",
+"metroactive.com"
+],
+[
+"https://www.loudersound.com/features/bonded-by-blood-the-birth-of-the-bay-area-thrash-scene",
+"loudersound.com"
+],
+[
+"https://www.popmatters.com/punk-metal-frenemies-for-life",
+"popmatters.com"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>coldwave": {
+"c": {
+"t": "パンクの第一波が落ち着いた時期に現れ、ギターを減らしアナログ機材の実験を増やすという制作の方向性とともに、徹底したDIYの姿勢を受け継いだ。",
+"src": [
+[
+"https://crackmagazine.net/article/lists/20-definitive-cold-wave-artists/",
+"crackmagazine.net「20 Definitive Cold Wave Artists」"
+],
+[
+"https://www.britannica.com/art/punk",
+"ブリタニカ"
+]
+]
+}
+},
+"punk>britpop": {
+"c": {
+"t": "パンクの反抗的な姿勢やファッションが、ブリットポップのバンドの音楽性・態度・服装に表れ、イラスティカがワイアーなどアート系パンクを好んだように、具体的なバンドの嗜好にもその影響が見られた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/elastica-s-anxiety-of-influence-1613582.html",
+"independent.co.uk"
+],
+[
+"https://www.avclub.com/elastica-s-debut-stole-from-the-best-embodying-britpop-1798237216",
+"avclub.com"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+}
+},
+"punk>indie_pop": {
+"c": {
+"t": "パンクのDIY精神に触発され、インディーポップのバンドは自分たちで録音・発表するという姿勢のもとで結成された。",
+"src": [
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_pop",
+"ウィキペディア（英語）「Indie pop」"
+]
+]
+}
+},
+"heartland_rock>punk": {
+"c": {
+"t": "ブルース・スプリングスティーンらハートランドロックが描いたアメリカの労働者階級や小さな町の生活という世界観が、一部のパンクバンドに取り入れられ、「ハートランドパンク」と呼ばれる潮流を生んだ。",
+"src": [
+[
+"https://www.kerrang.com/heartland-punk-whats-a-heartland-punk",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Heartland_rock",
+"ウィキペディア（英語）「Heartland rock」"
+]
+]
+}
+},
+"punk>electroclash": {
+"i": {
+"t": "パンクロックの荒々しい断片が、シンセポップやエレクトロ、ディスコ、ハイNRGの音と溶接され、荒削りでパンキーな縁を持つサウンドになった。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://www.theguardian.com/music/2025/sep/17/the-epitome-of-amazingness-how-electroclash-brought-glamour-filth-and-fun-back-to-00s-music",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "パンクの反抗的な姿勢とDIY精神が、エレクトロクラッシュに引き継がれた。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://www.theguardian.com/music/2025/sep/17/the-epitome-of-amazingness-how-electroclash-brought-glamour-filth-and-fun-back-to-00s-music",
+"ガーディアン"
+]
+]
+}
+},
+"punk>visual_kei": {
+"i": {
+"t": "パンクロックの歪んだギターサウンドが、グラムロックやヘヴィメタル、ゴシックロックの音色とともにヴィジュアル系の音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "パンクの怒りと反抗の気質が、グラムやメタルの要素と並んで取り入れられ、ゴシックやニューロマンティックの装いとも融合した。初期の一部のバンドは、ハードコアパンクから発展したサウンドを土台にしていた。",
+"src": [
+[
+"https://www.stampthewax.com/2021/10/28/a-brief-history-of-japanese-visual-kei-music/",
+"stampthewax.com"
+],
+[
+"https://en.wikipedia.org/wiki/Visual_kei",
+"ウィキペディア（英語）「Visual kei」"
+],
+[
+"https://ja.wikipedia.org/wiki/ヴィジュアル系",
+"ウィキペディア（日本語）「ヴィジュアル系」"
+]
+]
+}
+},
+"punk>deathrock": {
+"r": {
+"t": "パンクロックの速いビートが、デスロックの性急なリズムの土台になった。",
+"src": [
+[
+"https://souciant.media/2012/04/deathrock-a-brief-history-part-i/",
+"souciant.media"
+],
+[
+"https://web.archive.org/web/20140324095555/http://www.alicebag.com/dinahcancerinterview.html",
+"web.archive.org"
+]
+]
+},
+"i": {
+"t": "パンクロックの荒々しいギター主体の音が、デスロックにおいてシンプルなコードやエフェクトを効かせたリードギター、コーラスエフェクトを使った音作りに受け継がれた。",
+"src": [
+[
+"https://souciant.media/2012/04/deathrock-a-brief-history-part-i/",
+"souciant.media"
+],
+[
+"https://en.wikipedia.org/wiki/Deathrock",
+"ウィキペディア（英語）「Deathrock」"
+]
+]
+},
+"c": {
+"t": "パンクの気質が、古い撮影所や古着屋に残る衰えたハリウッドの華やかさや、ホラー映画のアイコンと結びつき、グラムロックの意匠やショックロックの演劇性とも混ざり合った。",
+"src": [
+[
+"https://souciant.media/2012/04/deathrock-a-brief-history-part-i/",
+"souciant.media"
+],
+[
+"https://dove-plantain-kbcs.squarespace.com/s/Lethal-Amounts-An-Interview-with-Mikey-Bean-of-Phantoms-The-Rise-of-Deathrock-from-the-LA-Punk-Scene.pdf",
+"dove-plantain-kbcs.squarespace.com"
+],
+[
+"https://web.archive.org/web/20140324095555/http://www.alicebag.com/dinahcancerinterview.html",
+"web.archive.org"
+]
+]
+}
 }
 }
