@@ -5645,5 +5645,218 @@
 ]
 ]
 }
+},
+"rock_n_roll>jpop": {
+"h": {
+"t": "ロックンロールの単純な三和音進行、I-IV-Vを柱とする12小節のブルース進行が、日本語ロックを経てJ-POPの和音進行の土台になった。",
+"src": []
+},
+"i": {
+"t": "エレキギター、エレキベース、ドラムスが鳴らすバンド編成の音が、ロカビリー系の流れを受けたグループ・サウンズを通じて確立し、J-POPの様式の土台の一つになった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+],
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/100685/jhms_21_137.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+}
+},
+"soul>jpop": {
+"v": {
+"t": "ゴスペルに通じる感情を込めた歌い方や、ブラック・コンテンポラリー系の歌唱法が、DREAMS COME TRUE、スターダスト・レビュー、ラッツ&スターらを通じてJ-POPの歌唱に取り入れられた。",
+"src": [
+[
+"https://otonanoweb.jp/s/magazine/diary/detail/7971",
+"otonanoweb.jp"
+]
+]
+}
+},
+"synth_pop>jpop": {
+"r": {
+"t": "ドラムマシンが刻む均一で機械的な正確さを持つビートパターンが、日本のテクノポップを経てJ-POPの打ち込みリズムの土台になった。",
+"src": []
+},
+"i": {
+"t": "アコースティック感のない電子音、いわゆるピコピコ音を中心にした音づくりが、2007年以降のテクノポップブームでJ-POPに数多く取り入れられた。Perfumeと中田ヤスタカは、1980年代のシンセポップにチップチューンやエレクトロハウスを組み合わせ、新しい音色を作り出した。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+},
+"c": {
+"t": "機械と人間が融合したような近未来の都市を思わせる世界観が、日本のテクノポップを経てJ-POPの電子音楽を使った表現の土壌になった。",
+"src": []
+}
+},
+"techno_kayo>jpop": {
+"v": {
+"t": "ボコーダーやオートチューンで声を加工し、伴奏の音になじませる手法が、Perfumeを手がけた中田ヤスタカによってJ-POPのボーカル表現に取り入れられ、声のピッチを加工した歌い方が広く使われるようになった。VOCALOIDの登場で合成の声を使う曲も増え、同じ流れの音楽が日本のDTM制作者の間で数多く作られた。",
+"src": [
+[
+"https://realsound.jp/2019/05/post-362554_2.html",
+"realsound.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/テクノポップ",
+"ウィキペディア（日本語）「テクノポップ」"
+]
+]
+},
+"c": {
+"t": "アイドル文化とテクノロジーを結びつけたカワイイ世界観が、Perfumeらを通じて2010年代のJ-POPの一側面として定着した。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/テクノポップ",
+"ウィキペディア（日本語）「テクノポップ」"
+],
+[
+"https://ja.wikipedia.org/wiki/中田ヤスタカ",
+"ウィキペディア（日本語）「中田ヤスタカ」"
+],
+[
+"https://kompass.cinra.net/article/202202-nakatayasutaka",
+"kompass.cinra.net"
+]
+]
+}
+},
+"jpop>techno_kayo": {
+"c": {
+"t": "渋谷系に根差したおしゃれで都会的な感覚が、2000年代のPerfumeらによる「第二世代」のテクノポップに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/テクノポップ",
+"ウィキペディア（日本語）「テクノポップ」"
+],
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+]
+]
+}
+},
+"eurobeat>jpop": {
+"r": {
+"t": "4つ打ちで毎分140〜150拍前後の速いテンポを刻むダンスビートが、安室奈美恵やMAX、V6らの楽曲のアレンジに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ユーロビート",
+"ウィキペディア（日本語）「ユーロビート」"
+],
+[
+"https://daily.bandcamp.com/lifetime-achievement/dave-rodgers-lifetime-achievement",
+"daily.bandcamp.com"
+]
+]
+},
+"i": {
+"t": "きらびやかなシンセブラスやデジタルシンセサイザーによる派手な音が、ユーロビート調のアレンジを通じてJ-POPに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+],
+[
+"https://ja.wikipedia.org/wiki/ユーロビート",
+"ウィキペディア（日本語）「ユーロビート」"
+],
+[
+"https://daily.bandcamp.com/lifetime-achievement/dave-rodgers-lifetime-achievement",
+"daily.bandcamp.com"
+]
+]
+},
+"c": {
+"t": "パラパラという振り付け文化とともに広まった、クラブやディスコで踊って楽しむ音楽という位置づけが、J-POPのダンスナンバーに受け継がれた。",
+"src": [
+[
+"https://avex.com/jp/ja/contents/super-euro-beat-250/",
+"avex.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ユーロビート",
+"ウィキペディア（日本語）「ユーロビート」"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
+},
+"jpop>j_eurobeat": {
+"h": {
+"t": "元のJ-POP楽曲が持つメロディと和音進行がそのまま土台として使われ、イタリアの制作者によってユーロビート調のアレンジが施された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+],
+[
+"https://ja.wikipedia.org/wiki/SUPER_EUROBEAT",
+"ウィキペディア（日本語）「SUPER EUROBEAT」"
+],
+[
+"https://en.wikipedia.org/wiki/J-Euro_Non-Stop_Best",
+"ウィキペディア（英語）「J-Euro Non-Stop Best」"
+]
+]
+},
+"v": {
+"t": "原曲の日本語歌詞による歌唱がボーカルトラックとしてそのまま生かされ、テンポを上げたインストに乗せられる形でJ-Euroの歌唱スタイルになった。",
+"src": []
+}
+},
+"rock>jpop": {
+"h": {
+"t": "ビートルズの「抱きしめたい」やローリング・ストーンズの「サティスファクション」の曲の終わりに使われる長2度の音の動きが、欧米ロックの影響を受けたグループ・サウンズを通じて日本のポップスの和音づくりに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+]
+]
+},
+"i": {
+"t": "エレキギター、エレキベース、ドラムスによる演奏編成の音が、ベンチャーズやビートルズ、ローリング・ストーンズらの影響を受けたグループ・サウンズによって定着し、J-POPの様式の起源の一つになった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://en.wikipedia.org/wiki/J-pop",
+"ウィキペディア（英語）「J-pop」"
+]
+]
+},
+"c": {
+"t": "1980年代後半から90年代初頭のバンドブームによるロックの主流化と、ライブハウスや楽器店といった音楽インフラの広がりが、90年代前半のJ-POPが隆盛する流れを作った。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/100685/jhms_21_137.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/J-POP",
+"ウィキペディア（日本語）「J-POP」"
+]
+]
+}
 }
 }
