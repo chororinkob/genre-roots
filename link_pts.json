@@ -28823,5 +28823,406 @@
 ]
 ]
 }
+},
+"gothic_rock>darkwave": {
+"h": {
+"t": "ゴシックロックが好んだマイナー調中心の重く沈んだコード進行を、ダークウェーブがそのまま受け継いだ。",
+"src": []
+},
+"i": {
+"t": "冷たい響きのシンセサイザーと加工を効かせたギターの音づくりというゴシックロックの特徴を土台に、ダークウェーブはシンセサイザーとドラムマシンの比重をさらに増やし、機械的な音色を強めた。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/the-story-of-goth-in-33-songs/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+},
+"v": {
+"t": "声を張らず低い声域で抑揚を抑えて歌うゴシックロックの歌い方が、ダークウェーブの陰鬱な歌い方に引き継がれた。",
+"src": []
+},
+"c": {
+"t": "黒を基調にした服装や、死と退廃を見つめる耽美な世界観といったゴシックロックのサブカルチャーが、ダークウェーブにそのまま受け継がれた。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+]
+]
+}
+},
+"darkwave>ethereal_wave": {
+"h": {
+"t": "ダークウェーブで中心だったマイナー調の和声が、エセリアルウェーブにもそのまま受け継がれた。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"i": {
+"t": "コーラスやディレイで残響を強めたダークウェーブのギターの音づくりがそのまま受け継がれ、音の輪郭をぼかした幻想的な音響へと発展した。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"v": {
+"t": "抑えた歌い方のダークウェーブから一転し、エセリアルウェーブでは高音域の女性ボーカルが宙に浮くように歌う歌唱法が確立された。",
+"src": [
+[
+"https://www.masterclass.com/articles/ethereal-wave-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"c": {
+"t": "死や退廃を見つめる耽美な世界観というダークウェーブの文化が、エセリアルウェーブでは神秘的で夢のような雰囲気へと受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/ethereal-wave-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+}
+},
+"ebm>aggrotech": {
+"r": {
+"t": "EBMの核となっていた4/4のドラムマシンによるビートは、エレクトロ・インダストリアルを経てさらに硬いビートへと変化し、アグロテックの攻撃的なリズムの土台となった。",
+"src": [
+[
+"https://www.masterclass.com/articles/aggrotech-music-guide",
+"masterclass.com"
+],
+[
+"https://www.masterclass.com/articles/ebm-music",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro-industrial",
+"ウィキペディア（英語）「Electro-industrial」"
+]
+]
+},
+"v": {
+"t": "叫んだり吠えたりする命令口調で歌うEBMの歌い方が、アグロテックではざらついて歪んだ声や叫び声として受け継がれた。",
+"src": [
+[
+"https://www.coldwarnightlife.com/guide-to-electronic-body-music/",
+"coldwarnightlife.com"
+],
+[
+"https://www.masterclass.com/articles/ebm-music",
+"masterclass.com"
+],
+[
+"https://www.masterclass.com/articles/aggrotech-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro-industrial",
+"ウィキペディア（英語）「Electro-industrial」"
+]
+]
+},
+"c": {
+"t": "EBMとエレクトロ・インダストリアルのシーンから生まれたリベットヘッドと呼ばれる文化が、パンクやフェティッシュ風、軍服風の服装といった外見としてアグロテックに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/aggrotech-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rivethead",
+"ウィキペディア（英語）「Rivethead」"
+]
+]
+}
+},
+"ebm>futurepop": {
+"r": {
+"t": "EBMの硬質な4つ打ちのシーケンサーリズムが、フューチャーポップではトランス由来の疾走感あるビートと組み合わさって受け継がれた。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+]
+]
+},
+"h": {
+"t": "EBMのシンプルなマイナー調の反復進行を土台に、フューチャーポップではより起伏のあるメロディアスなコード展開が加わった。",
+"src": []
+},
+"i": {
+"t": "EBM由来の力強いベースの音づくりが、フューチャーポップにそのまま受け継がれた。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+],
+[
+"https://en.wikipedia.org/wiki/Futurepop",
+"ウィキペディア（英語）「Futurepop」"
+]
+]
+},
+"c": {
+"t": "EBMのクラブカルチャーから、フューチャーポップはエレクトロ・インダストリアルを経て生まれ、ゴスやインダストリアル系のクラブで流れるサイバーゴス層の音楽として受け継がれた。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+],
+[
+"https://en.wikipedia.org/wiki/Futurepop",
+"ウィキペディア（英語）「Futurepop」"
+]
+]
+}
+},
+"ebm>industrial_techno": {
+"r": {
+"t": "EBMの硬質なシーケンサーによる反復ビートが、インダストリアルテクノの疾走感あるキックとベースラインに引き継がれた。",
+"src": [
+[
+"https://djmag.com/content/unstoppable-influence-ebm",
+"djmag.com「The unstoppable influence of EBM」"
+]
+]
+},
+"i": {
+"t": "EBMのアナログシンセによる無機質で冷たい音色が、インダストリアルテクノの荒々しい工業的なサウンドに取り入れられた。",
+"src": [
+[
+"https://djmag.com/content/unstoppable-influence-ebm",
+"djmag.com「The unstoppable influence of EBM」"
+]
+]
+}
+},
+"ebm>power_noise": {
+"r": {
+"t": "EBMの反復的な機械的ビートパターンが、パワーノイズのよりミニマルで荒々しいリズムの土台となった。",
+"src": []
+},
+"i": {
+"t": "EBMの歪んだシンセベースや工業的なノイズ処理が、パワーノイズの重く圧迫感のある音響に引き継がれた。",
+"src": []
+}
+},
+"ebm>ndh": {
+"r": {
+"t": "NDHの先駆けとなったDie KruppsやOomph!は、EBM由来のビートを土台に据えた。",
+"src": [
+[
+"https://www.janherbst.net/publications/articles/Herbst_2021_Politics.pdf",
+"janherbst.net"
+]
+]
+},
+"i": {
+"t": "EBMの打ち込みによる電子的なシーケンサー音が、ノイエ・ドイチェ・ヘルテのギターサウンドに重ねる電子レイヤーとして取り入れられた。",
+"src": [
+[
+"https://www.janherbst.net/publications/articles/Herbst_2021_Politics.pdf",
+"janherbst.net"
+]
+]
+}
+},
+"darkwave>witch_house": {
+"h": {
+"t": "ダークウェーブの陰鬱なマイナー調の和声が、ウィッチハウスの重く沈んだ響きの土台となった。",
+"src": []
+}
+},
+"ebm>new_beat": {
+"r": {
+"t": "EBMのレコードを本来より遅い回転数でかけたことがきっかけとなり、重く沈んだテンポ感のニュービートのビートが生まれた。",
+"src": [
+[
+"https://www.poesienoire.com/mirrors/www.robotnik.com-synthesis/nation.html",
+"poesienoire.com"
+],
+[
+"https://www.attackmagazine.com/features/long-read/records-that-sound-good-at-the-wrong-speed-part-2/",
+"attackmagazine.com「Wrong-Speeding: A Brief History Of Recor」"
+],
+[
+"https://en.wikipedia.org/wiki/New_beat",
+"ウィキペディア（英語）「New beat」"
+]
+]
+},
+"i": {
+"t": "回転数を落として再生されたEBMの無機質なシンセやドラムマシンの音が、ニュービート特有の重く沈んだ音色につながった。",
+"src": [
+[
+"https://www.poesienoire.com/mirrors/www.robotnik.com-synthesis/nation.html",
+"poesienoire.com"
+],
+[
+"https://www.attackmagazine.com/features/long-read/records-that-sound-good-at-the-wrong-speed-part-2/",
+"attackmagazine.com「Wrong-Speeding: A Brief History Of Recor」"
+]
+]
+}
+},
+"ebm>techno": {
+"r": {
+"t": "EBMの刺々しいリズムが、ヨーロッパのテクノが生まれる先駆けとなった。",
+"src": [
+[
+"https://djmag.com/content/unstoppable-influence-ebm",
+"djmag.com「The unstoppable influence of EBM」"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "EBMのアナログシンセやドラムマシンによる冷たく無機質な音色が、テクノの機械的なサウンドに取り入れられた。",
+"src": [
+[
+"https://djmag.com/content/unstoppable-influence-ebm",
+"djmag.com「The unstoppable influence of EBM」"
+],
+[
+"https://thequietus.com/culture/books/body-to-body-ten-tracks-that-tell-the-story-of-electronic-body-music/",
+"thequietus.com"
+]
+]
+},
+"c": {
+"t": "EBMの工業的で反骨的なクラブカルチャーが、ヨーロッパのテクノシーンが育つ土壌の一つとなった。",
+"src": [
+[
+"https://djmag.com/content/unstoppable-influence-ebm",
+"djmag.com「The unstoppable influence of EBM」"
+],
+[
+"https://thequietus.com/culture/books/body-to-body-ten-tracks-that-tell-the-story-of-electronic-body-music/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+]
+]
+}
+},
+"ebm>industrial_metal": {
+"i": {
+"t": "EBM特有の反復するシーケンサーのベースラインを、北米のバンドがハードコアパンクやスラッシュメタルの荒々しさと組み合わせ、インダストリアルメタルの音づくりを生み出した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+}
+},
+"ebm>trance": {
+"r": {
+"t": "EBMの反復的な4つ打ちビートが、フランクフルトのトランスにおける疾走感のあるリズムの土台の一つとなった。",
+"src": []
+},
+"i": {
+"t": "EBMのアナログシンセによる反復的なシーケンスパターンが、トランスの高揚感あるシンセラインの元になった。",
+"src": []
+},
+"c": {
+"t": "EBMのアンダーグラウンドなクラブシーンが、フランクフルトのトランスシーンが育つ土壌の一つとなった。",
+"src": [
+[
+"https://thequietus.com/culture/books/body-to-body-ten-tracks-that-tell-the-story-of-electronic-body-music/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+}
+},
+"ebm>goa_trance": {
+"r": {
+"t": "ゴアのDJがEBMを本来より遅い回転数でかけていたことが、ゴアトランス特有の重く沈んだグルーヴの形成につながった。",
+"src": []
+},
+"c": {
+"t": "1980年代、ゴアのDJたちはビーチパーティーでEBMやインダストリアルのレコードを選曲に取り入れており、この土壌からゴアトランスのシーンが育っていった。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/view/333/329",
+"dj.dancecult.net"
+],
+[
+"https://djtechtools.com/2015/02/12/history-of-raves-anjuna-beach-goa-trance/",
+"djtechtools.com"
+],
+[
+"https://en.wikipedia.org/wiki/Goa_trance",
+"ウィキペディア（英語）「Goa trance」"
+]
+]
+}
+},
+"ebm>darksynth": {
+"i": {
+"t": "ダークシンスはEBMなどの影響を受けて進化しており、アーティストが新曲をDAFやFront 242のような往年のEBMに着想を得て作るなど、EBMのループを取り入れた音づくりが受け継がれている。",
+"src": [
+[
+"https://www.invisibleoranges.com/gost-james-lollar-interview",
+"invisibleoranges.com"
+],
+[
+"https://daily.bandcamp.com/features/perturbator-new-model-interview",
+"daily.bandcamp.com"
+],
+[
+"https://regenmag.com/news/perturbator-takes-inspiration-from-old-school-ebm-on-new-single-and-music-video-from-forthcoming-album/",
+"regenmag.com"
+]
+]
+}
 }
 }
