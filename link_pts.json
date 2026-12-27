@@ -19530,5 +19530,500 @@
 ]
 ]
 }
+},
+"musique_concrete>experimental_elec": {
+"i": {
+"t": "録音した具体音をテープで切り貼りする、逆再生する、速度を変えるといった加工の手法が、シンセサイザーによる音響合成だけでなく、録音音響そのものを素材として扱う実験的エレクトロニックの制作方法に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music/Tape-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+]
+]
+},
+"c": {
+"t": "スタジオを作曲の場として音を加工するという制作のあり方が、電子音楽にも持ち込まれた。コンクレートが偶然性を重んじたのに対し、電子音楽では音の要素を数列で厳密に統制する方向へと発展した。",
+"src": [
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Konkrete_Etüde",
+"ウィキペディア（英語）「Konkrete Etüde」"
+]
+]
+}
+},
+"darkwave>neoclassical_dw": {
+"h": {
+"t": "ダークウェーブの短調を基調とした陰鬱なコード進行が、ネオクラシカル・ダークウェーブの荘厳で物悲しい和声の土台になった。",
+"src": []
+},
+"i": {
+"t": "ダークウェーブで使われたシンセサイザーとサンプラーという機材が、ネオクラシカル・ダークウェーブでは弦や金管などオーケストラの音を鳴らすシンセやサンプル、あるいは生楽器と組み合わされるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+],
+[
+"https://fr.wikipedia.org/wiki/Dark_wave_néo-classique",
+"fr.wikipedia.org「Dark wave néo-classique」"
+]
+]
+}
+},
+"musique_concrete>harsh_noise": {
+"i": {
+"t": "録音した音を素材として加工し、音楽として提示するという発想が受け継がれ、初期のハーシュノイズではカセットテープの再生停止ボタンを使った切り貼りで音を組み立てる手法として取り入れられた。その後、この加工はエフェクターや自作の電子回路で歪みを作る手段へと広がっていった。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+]
+]
+},
+"c": {
+"t": "既存の楽音の枠を超えた音響そのものを芸術の対象として扱う前衛的な姿勢が引き継がれた。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"neoclassical_dw>darkwave": {
+"h": {
+"t": "ネオクラシカル・ダークウェーブが用いた、クラシック音楽由来の荘厳な和声進行が、のちのダークウェーブの楽曲制作にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クラシックのストリングスをサンプリングして重ねるという音色の作り方が、ダークウェーブのシンセサウンドの中に逆輸入された。",
+"src": []
+}
+},
+"experimental_elec>musique_concrete": {
+"i": {
+"t": "シンセサイザーによる電子音の音響合成という手法が、テープ編集を中心としていたミュジック・コンクレートの制作にも取り入れられ、具体音と電子音を組み合わせる手法が広がった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music/Tape-music",
+"ブリタニカ"
+],
+[
+"https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf",
+"sites.music.columbia.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+]
+]
+},
+"c": {
+"t": "音響そのものを実験・探求の対象とする制作態度が共有され、両者の垣根を越えたスタジオでの実験文化が形成された。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music/Tape-music",
+"ブリタニカ"
+],
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+]
+]
+}
+},
+"musique_concrete>contemporary_classical": {
+"r": {
+"t": "ミュジック・コンクレートのスタジオでは、テープを使うことで人間の演奏者には出せない複雑なリズムを数学的に厳密に組み立てられるようになった。この発想が現代音楽の作曲家にも取り入れられ、精密なリズム構成を追求する作品が生まれた。",
+"src": [
+[
+"http://www.ems-network.org/ems08/papers/murray.pdf",
+"ems-network.org"
+]
+]
+},
+"i": {
+"t": "録音した音をテープで加工・編集して音楽素材にする手法が、現代音楽の作曲家による、音響そのものを構成要素とする実験的な作曲技法に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+]
+]
+},
+"c": {
+"t": "音を偶然に委ねて受け入れるという向き合い方や、作曲家と演奏者という役割を前提としない制作のあり方が、現代音楽における偶然性を取り入れた作曲家たちに影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/biography/Pierre-Schaeffer",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+]
+]
+}
+},
+"musique_concrete>serialism": {
+"r": {
+"t": "音の持続時間を数列で厳密に組織化するという発想自体はセリアリズムに元々あったが、それを現実の音として厳密に実現する手段を、ミュジック・コンクレートのテープ操作が与えた。シュトックハウゼンの作品では、音の長さがテープの長さの単位で決められるようになった。",
+"src": [
+[
+"http://www.ems-network.org/ems08/papers/murray.pdf",
+"ems-network.org"
+],
+[
+"https://en.wikipedia.org/wiki/Konkrete_Etüde",
+"ウィキペディア（英語）「Konkrete Etüde」"
+]
+]
+},
+"i": {
+"t": "テープの速度を変えて音の高さを変える、逆再生するといった加工の技法が、セリアリズムの作曲家による電子音楽の制作にも取り入れられ、音作りに使われた。",
+"src": [
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf",
+"sites.music.columbia.edu"
+]
+]
+},
+"v": {
+"t": "少年の声を録音し、その音を移調したり電子音と合成したりして加工するという手法が、ミュジック・コンクレートの録音加工の技法を発展させる形で、セリアリズムの声の扱い方に取り入れられた。",
+"src": [
+[
+"https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf",
+"sites.music.columbia.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Gesang_der_Jünglinge",
+"ウィキペディア（英語）「Gesang der Jünglinge」"
+]
+]
+},
+"c": {
+"t": "スタジオという場での作曲は、セリアリズムの作曲家たちにも共有された。ただし、録音物をそのまま偶然的に用いるコンクレートのやり方には否定的な立場もあり、音の要素を数列で厳密に統制する方向に発展した。",
+"src": [
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+]
+]
+}
+},
+"serialism>musique_concrete": {
+"r": {
+"t": "音の持続時間までも数列で規則的に決めるという音列技法の考え方が、パーカッションの音や水の音を録音したテープループ、プリペアド・ピアノの音の長さや間隔の配置に適用された。",
+"src": [
+[
+"http://www.ems-network.org/ems08/papers/murray.pdf",
+"ems-network.org"
+],
+[
+"https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf",
+"sites.music.columbia.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Konkrete_Etüde",
+"ウィキペディア（英語）「Konkrete Etüde」"
+]
+]
+},
+"h": {
+"t": "音の高さを数列によって機械的に組織化する音列技法の考え方が、具体音の音高的な配列に適用された。",
+"src": [
+[
+"https://digital.library.unt.edu/ark:/67531/metadc1707329/m2/1/high_res_d/HUFF-DISSERTATION-2020.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Konkrete_Etüde",
+"ウィキペディア（英語）「Konkrete Etüde」"
+]
+]
+},
+"i": {
+"t": "音のパラメータを数列で組織化する音列技法の考え方が、パーカッション系の音を複数の音色の群に分け、持続時間ごとに別の音色を割り当てて順列で並べるという、具体音の音色操作に適用された。",
+"src": [
+[
+"http://www.ems-network.org/ems08/papers/murray.pdf",
+"ems-network.org"
+],
+[
+"https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf",
+"sites.music.columbia.edu"
+]
+]
+},
+"c": {
+"t": "音の要素を厳格な規則で統制するという作曲上の態度が、具体音を扱うスタジオ作業の中にも持ち込まれた。",
+"src": [
+[
+"http://www.ems-network.org/ems08/papers/murray.pdf",
+"ems-network.org"
+],
+[
+"https://en.wikipedia.org/wiki/Konkrete_Etüde",
+"ウィキペディア（英語）「Konkrete Etüde」"
+]
+]
+}
+},
+"musique_concrete>noise": {
+"i": {
+"t": "テープの速度操作や逆再生、録音した音のコラージュといった加工技法が、ノイズ音楽における音響コラージュやサンプリングの手法のもとになった。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+},
+"c": {
+"t": "既存の楽音の枠を超えた音響そのものを素材として扱う前衛的な姿勢が引き継がれた。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"musique_concrete>field_recording": {
+"i": {
+"t": "録音した音を素材として扱うという技法そのものは受け継がれたが、音の出どころを隠して抽象的に聴かせるミュジック・コンクレートの加工から離れ、録音した音の出どころがそのまま分かるように提示する手法に変わった。",
+"src": [
+[
+"https://openaccess.city.ac.uk/16284/8/OSRennie_Revised2.pdf",
+"openaccess.city.ac.uk"
+],
+[
+"https://econtact.ca/3_4/SoundscapeComposition.htm",
+"econtact.ca"
+]
+]
+},
+"c": {
+"t": "日常の環境音を芸術の対象として聴き、記録するという関心が引き継がれた。",
+"src": [
+[
+"https://openaccess.city.ac.uk/16284/8/OSRennie_Revised2.pdf",
+"openaccess.city.ac.uk"
+],
+[
+"https://www.frieze.com/article/music-22",
+"frieze.com"
+],
+[
+"https://en.wikipedia.org/wiki/Field_recording",
+"ウィキペディア（英語）「Field recording」"
+]
+]
+}
+},
+"musique_concrete>electronic_music": {
+"i": {
+"t": "録音した具体音をテープで編集・反復・逆再生して作る加工の型が、電子音楽のスタジオ制作における音の組み立て方の基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music/Tape-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "スタジオそのものを作曲の場とし、録音物を素材として音楽を組み立てるという制作文化が引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://www.ism.org/news/origins-of-sampling-and-musique-concrete/",
+"ism.org"
+]
+]
+}
+},
+"musique_concrete>japanoise": {
+"i": {
+"t": "録音した音を素材として加工するという発想が、ミュジック・コンクレートの要素を取り入れたグループ音楽を経て、楽器と掃除機やラジオなどの日用品の音を組み合わせ、テープの速度を操作して音を作るというジャパノイズの手法に受け継がれた。",
+"src": [
+[
+"https://www.barbican.org.uk/read-watch-listen/japanese-innovators-pioneers-in-experimental-sounds",
+"barbican.org.uk"
+],
+[
+"https://www.hhv-mag.com/feature/merzbow-und-der-wert-des-krachs/?lang=en",
+"hhv-mag.com"
+],
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://post.moma.org/the-john-cage-shock-is-a-fiction-interview-with-tone-yasunao-1/",
+"post.moma.org"
+],
+[
+"https://en.wikipedia.org/wiki/Japanoise",
+"ウィキペディア（英語）「Japanoise」"
+]
+]
+},
+"c": {
+"t": "音を録音物という対象として扱い、既成の音楽の枠を超えて実験するという関心が引き継がれた。",
+"src": [
+[
+"https://theses.gla.ac.uk/1249/",
+"theses.gla.ac.uk"
+],
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://www.hhv-mag.com/feature/merzbow-und-der-wert-des-krachs/?lang=en",
+"hhv-mag.com"
+]
+]
+}
+},
+"medieval>neoclassical_dw": {
+"r": {
+"t": "安定した拍を置かずに拍節感を薄くするという、中世音楽に見られるリズムの作り方が、ネオクラシカル・ダークウェーブの楽曲にも取り入れられた。",
+"src": [
+[
+"https://scholars.wlu.ca/cgi/viewcontent.cgi?article=1010&context=musi_faculty",
+"scholars.wlu.ca"
+]
+]
+},
+"h": {
+"t": "平行五度を重ねるオルガヌム風の進行や、下げた第7音と導音を避ける中世の旋法、2声から3声によるポリフォニーといった中世音楽の書法が、ネオクラシカル・ダークウェーブの和声や曲の構成に取り入れられた。",
+"src": [
+[
+"https://scholars.wlu.ca/cgi/viewcontent.cgi?article=1010&context=musi_faculty",
+"scholars.wlu.ca"
+]
+]
+},
+"i": {
+"t": "教会の鐘やオルガンのドローン、プサルテリー、ハーディ・ガーディといった中世の楽器や音が、ネオクラシカル・ダークウェーブの音作りに取り入れられ、デジタルリバーブによって大聖堂を思わせる残響が加えられた。",
+"src": [
+[
+"https://scholars.wlu.ca/cgi/viewcontent.cgi?article=1010&context=musi_faculty",
+"scholars.wlu.ca"
+]
+]
+},
+"v": {
+"t": "単旋律やユニゾンで歌う、問いかけと応答を繰り返す応唱形式、狭い音域の中で音を順に進める、曲の終わりを装飾のない直線的な声で結ぶといった、グレゴリオ聖歌に見られる歌い方の型が、ネオクラシカル・ダークウェーブの歌唱に取り入れられた。",
+"src": [
+[
+"https://scholars.wlu.ca/cgi/viewcontent.cgi?article=1010&context=musi_faculty",
+"scholars.wlu.ca"
+]
+]
+},
+"c": {
+"t": "中世ヨーロッパの宗教的な象徴性や、大聖堂を思わせる荘厳な世界観が受け継がれた。",
+"src": [
+[
+"https://scholars.wlu.ca/cgi/viewcontent.cgi?article=1010&context=musi_faculty",
+"scholars.wlu.ca"
+]
+]
+}
+},
+"musique_concrete>krautrock": {
+"i": {
+"t": "録音した音をテープで切り貼りしてコラージュする手法が、ファウストのデビュー作などクラウトロックの楽曲制作に取り入れられ、テープそのものを楽器のように使う音作りへと発展した。また、カンのメンバーはこの技法を学び、2トラックの録音をテープ編集で1曲に仕立てる手法を用いた。",
+"src": [
+[
+"https://flagpole.com/music/music-features/2016/03/23/in-the-eye-of-a-cyclone-fausts-experimental-krautrock-endures/",
+"flagpole.com"
+],
+[
+"https://www.hhv-mag.com/feature/how-faust-became-the-most-important-casting-band-in-germany/?lang=en",
+"hhv-mag.com「How Faust became the most important cast」"
+],
+[
+"https://www.npr.org/sections/therecord/2017/09/06/548955213/mapping-the-vast-influence-of-holger-czukay-alchemist-of-krautrock-legends-can",
+"npr.org"
+],
+[
+"https://www.fidelity-magazine.com/kraftwerk-autobahn/",
+"fidelity-magazine.com"
+],
+[
+"https://www.britannica.com/topic/Kraftwerk",
+"ブリタニカ"
+]
+]
+}
+},
+"musique_concrete>psychedelic_rock": {
+"i": {
+"t": "テープループで同じ音を反復させる、再生速度を変える、テープを逆回転させるといった加工技法が、ビートルズをはじめとするサイケデリックロックの録音に取り入れられた。",
+"src": [
+[
+"https://www.faber.co.uk/journal/long-read-paul-mccartney-on-delia-derbyshire-tape-loops-stockhausen/",
+"faber.co.uk"
+],
+[
+"https://www.hhv-mag.com/feature/how-faust-became-the-most-important-casting-band-in-germany/?lang=en",
+"hhv-mag.com「How Faust became the most important cast」"
+],
+[
+"https://www.britannica.com/art/electronic-music/Tape-music",
+"ブリタニカ"
+]
+]
+}
 }
 }
