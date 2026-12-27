@@ -20575,5 +20575,269 @@
 ]
 ]
 }
+},
+"ebm>detroit_techno": {
+"r": {
+"t": "EBMがシーケンサーで打ち込んだ硬く反復するビートが、ジェフ・ミルズらデトロイトテクノの作り手のリズムの型に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ジェフ・ミルズは、自身のグループFinal Cutで、フロント242やナイツァー・エブに通じる、とても暗い電子音を鳴らしていた。デリック・メイらデトロイトの年長の作り手も、この音を強く取り入れた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/interviews/jeff-mills-interview-by-derek-walmsley",
+"thewire.co.uk"
+],
+[
+"https://tonyfwilson.wordpress.com/wp-content/uploads/2011/06/owtl_jeffmills6.pdf",
+"tonyfwilson.wordpress.com"
+]
+]
+},
+"c": {
+"t": "デトロイトでは、テクノとEBM・インダストリアルの客層がMusic Instituteで共に踊り、ナイツァー・エブのデトロイト公演にもデトロイトテクノの関係者が集まった。こうした交流を経て、デトロイトのクラブの状況は変わっていった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/interviews/jeff-mills-interview-by-derek-walmsley",
+"thewire.co.uk"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-jeff-mills/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+}
+},
+"detroit_techno>techno": {
+"r": {
+"t": "デトロイトテクノは、4/4拍子のベースラインに別のリズムパターンを重ねる複雑なビートの型を作り、この型がテクノ全体のリズムの基本になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://timeline.carnegiehall.org/genres/detroit-techno",
+"timeline.carnegiehall.org"
+]
+]
+},
+"i": {
+"t": "デトロイトテクノの、氷のように冴えたシンセの旋律が夢見るような優雅さを漂わせる音作りが、テクノというジャンルのシンセサウンドの基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "デトロイトの中流の黒人の若者たちが、ヨーロッパの電子ダンス音楽に惹かれながらファンクを核にして育んだ文化が、テクノという文化全体の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.theguardian.com/music/article/2024/aug/07/techno-godfather-juan-atkins-michigan-british-raves",
+"ガーディアン"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-juan-atkins/",
+"daily.redbullmusicacademy.com"
+]
+]
+}
+},
+"electro>detroit_techno": {
+"r": {
+"t": "エレクトロは、ファンクのリズムをドラムマシンで組み直し、124から136BPMのダンス向きのテンポを作った。このリズムの型が、デトロイトテクノへと進化していく重要な前身になった。",
+"src": [
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+],
+[
+"https://toneglow.substack.com/p/tone-glow-151-juan-atkins",
+"toneglow.substack.com"
+],
+[
+"https://www.theshfl.com/guide/Synthesised-Soul--Futurist-Funk-A-Journey-Through-Detroit-Techno",
+"theshfl.com"
+]
+]
+},
+"i": {
+"t": "Cybotronは、TR-808からPro Oneのシーケンスを鳴らす機材の組み方で『Clear』や『Cosmic Cars』の音を作った。この808を軸にした電子音の作り方が、デトロイトテクノの音作りに取り入れられた。",
+"src": [
+[
+"https://reverb.com/news/interview-juan-atkins",
+"reverb.com"
+]
+]
+},
+"c": {
+"t": "クラフトワークの影響を受けたエレクトロの、宇宙やロボットを思わせる世界観が、デトロイトテクノの未来志向のイメージの土台になった。",
+"src": [
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+],
+[
+"https://www.theshfl.com/guide/Synthesised-Soul--Futurist-Funk-A-Journey-Through-Detroit-Techno",
+"theshfl.com"
+],
+[
+"https://reverb.com/news/interview-juan-atkins",
+"reverb.com"
+]
+]
+}
+},
+"electro_funk>detroit_techno": {
+"r": {
+"t": "エレクトロファンクがドラムマシンで打ち込んだビートが、デトロイトテクノのリズムプログラミングの手本になった。",
+"src": [
+[
+"https://www.theshfl.com/guide/Synthesised-Soul--Futurist-Funk-A-Journey-Through-Detroit-Techno",
+"theshfl.com"
+],
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+]
+]
+},
+"i": {
+"t": "ドラムマシンとシンセベースによる電子的な音作りが、デトロイトテクノの機械的なシンセサウンドができる前段階になった。",
+"src": [
+[
+"https://www.theshfl.com/guide/Synthesised-Soul--Futurist-Funk-A-Journey-Through-Detroit-Techno",
+"theshfl.com"
+],
+[
+"https://reverb.com/news/interview-juan-atkins",
+"reverb.com"
+]
+]
+},
+"c": {
+"t": "バンバータやNewcleus、Warp 9らの初期80年代エレクトロファンクは、未来的でミニマルな美学を持ち、デトロイトテクノの重要な前身となった。この音楽は、デトロイトのラジオDJエレクトリファイング・モージョの選曲を通じて、デトロイトの若者に聴かれていた。",
+"src": [
+[
+"https://www.theshfl.com/guide/Synthesised-Soul--Futurist-Funk-A-Journey-Through-Detroit-Techno",
+"theshfl.com"
+]
+]
+}
+},
+"synth_pop>detroit_techno": {
+"i": {
+"t": "デリック・メイは、ゲイリー・ニューマンのシンセサイザーの音色を、自身の音作りに吸収していった。",
+"src": [
+[
+"https://toneglow.substack.com/p/tone-glow-151-juan-atkins",
+"toneglow.substack.com"
+],
+[
+"https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/may-derrick",
+"detroithistorical.org"
+],
+[
+"https://www.theguardian.com/music/article/2024/aug/07/techno-godfather-juan-atkins-michigan-british-raves",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "シンセポップの冷ややかで未来的なニューウェイヴの世界観が、デトロイトテクノが生まれる様式的な出発点になった。",
+"src": [
+[
+"http://reynoldsretro.blogspot.com/2017/09/techno-details.html",
+"reynoldsretro.blogspot.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-juan-atkins/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+]
+]
+}
+},
+"detroit_techno>minimal_techno": {
+"r": {
+"t": "ロバート・フッドは、ジェフ・ミルズらデトロイトテクノの作り手の仕事や、ファンクのブレイクを引き延ばす手法を、自身のミニマルテクノの反復するビートの先行例にした。",
+"src": [
+[
+"https://djmag.com/features/how-robert-hoods-minimal-nation-became-defining-work-minimal-techno",
+"djmag.com"
+]
+]
+},
+"c": {
+"t": "デトロイトのアンダーグラウンドなクラブ文化は、1991年にベルリンでTresorが開店すると、多くのデトロイトの先駆者がそこへ出演する形でベルリンに伝わった。マーク・エルネストゥスのHard Waxも、デトロイトの音をベルリンへ持ち込む役割を果たした。",
+"src": [
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/mad-mike-banks-tresor-berlin-detroit-lecture/",
+"redbullmusicacademy.com"
+]
+]
+}
+},
+"detroit_techno>dub_techno": {
+"r": {
+"t": "デトロイトテクノの反復する四つ打ちのビートが、ベーシック・チャンネルのダブテクノのリズムの土台になった。",
+"src": [
+[
+"https://ondarock.com/monographs/basic-channel/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dub_techno",
+"ウィキペディア（英語）「Dub techno」"
+]
+]
+},
+"i": {
+"t": "ベーシック・チャンネルは、デトロイトテクノのSF的な厳格さとローランドのドラムマシンの音を、ダブのミキサーとテープによるエコー処理の手法と組み合わせて音を作った。",
+"src": [
+[
+"https://ondarock.com/monographs/basic-channel/",
+"ondarock.com"
+]
+]
+},
+"c": {
+"t": "エルネストゥスとフォン・オスヴァルトは、1988年から89年ごろにデトロイトのアトキンスとマイク・バンクスの元を訪ね、機材を買い付けた。この行き来が、ダブテクノの舞台を整えるベルリンとデトロイトの交流の一つになり、エルネストゥスはその後もバンクスやミルズを通じたデトロイトとの橋渡し役を続けた。",
+"src": [
+[
+"https://crackmagazine.net/article/long-reads/decoding-juan-atkins/",
+"crackmagazine.net"
+],
+[
+"https://ondarock.com/monographs/basic-channel/",
+"ondarock.com"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/mad-mike-banks-tresor-berlin-detroit-lecture/",
+"redbullmusicacademy.com"
+],
+[
+"https://crackmagazine.net/article/long-reads/borderland-cross-cultural-bond-two-techno-pioneers/",
+"crackmagazine.net"
+]
+]
+}
 }
 }
