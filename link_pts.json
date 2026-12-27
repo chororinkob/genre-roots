@@ -28239,5 +28239,159 @@
 ]
 ]
 }
+},
+"deep_house>techno": {
+"h": {
+"t": "ディープハウスのジャズ的な7thや9thのコードやソウルフルなコード進行が、テクノの一部、特にメロディックテクノやディープテクノの浮遊感のあるコード展開に取り入れられた。",
+"src": []
+}
+},
+"techno>deep_house": {
+"c": {
+"t": "テクノの拠点として知られたドイツで、ディープハウスとテクノの境目があいまいになった。Innervisions系のアーティストは、テクノの発祥地デトロイトとハウスの発祥地シカゴの双方を自らの出自として示し、ディープハウスの場にテクノの文化とのつながりを持ち込んだ。",
+"src": [
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+]
+]
+}
+},
+"deep_house>amapiano": {
+"h": {
+"t": "ディープハウスのジャズやソウルに根ざした柔らかいコード進行が、アマピアノのピアノを中心とした浮遊感のあるコードワークに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "アマピアノの中心人物であるKabza De Smallは、ディープハウスのリミックスで名を上げたのちにアマピアノへ軸足を移した。ディープハウスの場で培われた担い手が、そのままアマピアノの担い手として引き継がれた。",
+"src": [
+[
+"https://gq.co.za/culture/entertainment/2024-05-13-an-amapiano-evolution-according-to-its-king-kabza-de-small/",
+"gq.co.za"
+],
+[
+"https://mg.co.za/friday/2022-09-19-the-evolution-of-amapiano/",
+"mg.co.za"
+]
+]
+}
+},
+"deep_house>tropical_house": {
+"r": {
+"t": "ディープハウスの落ち着いた四つ打ちとゆったりしたテンポ感が、トロピカルハウスのリラックスしたビートの土台になった。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-news/life-is-beachy-inside-tropical-house-edms-sound-of-the-summer-55125/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Tropical_house",
+"ウィキペディア（英語）「Tropical house」"
+]
+]
+},
+"h": {
+"t": "ディープハウスのジャズ・ソウル寄りの柔らかいコード進行が、トロピカルハウスのメロウなコード展開に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ディープハウスのシンセを中心に据えた音づくりの発想が、トロピカルハウスの編成にも引き継がれた。そこにスティールパーカッションやマリンバ、フルート、サックスといった南国の楽器が加わり、独自の質感が作られている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Tropical_house",
+"ウィキペディア（英語）「Tropical house」"
+]
+]
+}
+},
+"deep_house>afro_house": {
+"r": {
+"t": "ハウス系統に共通する四つ打ちのビートが土台となり、そこに南アフリカのパーカッションのリズムが組み合わさって、アフロハウス特有のグルーヴが形づくられた。",
+"src": [
+[
+"https://djmag.com/features/inside-uk-afro-house-renaissance",
+"djmag.com"
+],
+[
+"https://www.theguardian.com/music/2020/dec/21/south-africa-dance-music-afrohouse-gqom-amapiano",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Afro_house",
+"ウィキペディア（英語）「Afro house」"
+]
+]
+},
+"h": {
+"t": "ディープハウスのジャジーで柔らかいコード進行が、アフロハウスの和声面に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "南アフリカのハウスの場面は、米国から入ってきたハウスを受け入れることで立ち上がり、ディープハウス文化の発祥地とされるプレトリアを中心に育った。アフロハウスは、こうしたディープハウスと場やレーベルを共有しながら生まれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/1290-a-brief-guide-to-south-african-house-music-from-one-of-its-rising-stars-black-coffee/",
+"Pitchfork"
+],
+[
+"https://djmag.com/features/gauteng-style-history-house-music-south-africa",
+"djmag.com「Gauteng style: a history of house music 」"
+]
+]
+}
+},
+"boogie_genre>deep_house": {
+"r": {
+"t": "ブギーのシンコペーションの効いたベースライン主導のグルーヴが、ハウス全般のダンサブルなリズムの土台の一部になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+},
+"i": {
+"t": "ブギーは1980年代に重い低音を前面に出し、やがてベースの音色をスラップベースからシンセベースへと移した。この流れがハウスの低音の土台を先取りし、ディープハウスのミュート気味のシンセベースにもつながっている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+]
+]
+}
+},
+"deep_house>tech_house": {
+"h": {
+"t": "ディープハウスのジャズ的な響きを持つコード進行の要素が、テックハウスにも部分的に受け継がれたが、多くはテクノ的なミニマルな音に置き換えられている。",
+"src": []
+},
+"i": {
+"t": "テックハウスの作り手であるDario D'Attisは、作り込んだパーカッションループに、ディープハウスの温かみのあるパッドや音の広がりを組み合わせた。ディープハウスの音色は、こうしてテックハウスの音づくりに取り入れられた。",
+"src": [
+[
+"https://www.beatportal.com/articles/60692-beatports-definitive-history-of-tech-house",
+"beatportal.com「Beatport’s Definitive History of Tech Ho」"
+]
+]
+},
+"c": {
+"t": "1990年代の英国のテックハウスの場面は、米国からの影響を強く受けていた。Charles Websterは「アメリカ風」と評される曲を出し、Mood II Swingの「Do It Again」のようなディープハウスの曲が同じ場でよくかかっていた。",
+"src": [
+[
+"https://www.beatportal.com/articles/60692-beatports-definitive-history-of-tech-house",
+"beatportal.com「Beatport’s Definitive History of Tech Ho」"
+]
+]
+}
+},
+"deep_house>melodic_techno": {
+"h": {
+"t": "ディープハウスのジャズ・ソウル的な7thや9thのコード、メロウなコード進行が、メロディックテクノの感情的で浮遊感のあるコード展開に受け継がれた。",
+"src": []
+}
 }
 }
