@@ -3170,6 +3170,41 @@
 "ブリタニカ"
 ]
 ]
+},
+"h": {
+"t": "ブルースのブルーノートを使った音使いが、デルタブルースの旋律にも表れている。ただし和音の進行やフレーズの長さは、典型的な12小節の構造から外れることも多かった。",
+"src": [
+[
+"https://www.britannica.com/art/Mississippi-Delta-blues",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ブルース全般に見られる裏声を交える歌い方が、デルタブルースの歌にも使われた。デルタブルースの歌は、内省的でソウルフルなものから、情熱的で激しいものまで幅があった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Delta_blues",
+"ウィキペディア（英語）「Delta blues」"
+],
+[
+"https://www.britannica.com/art/Mississippi-Delta-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/blues-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ミシシッピ川下流域の綿花農園で働く黒人労働者の暮らしが、デルタブルースの生まれた場所になった。代表的な奏者チャーリー・パットンも、綿花農園の元労働者で、演奏の場は農園のジューク・ジョイントだった。",
+"src": [
+[
+"https://www.britannica.com/art/Mississippi-Delta-blues",
+"ブリタニカ"
+]
+]
 }
 },
 "blues>piano_blues": {
@@ -3663,6 +3698,19 @@
 [
 "https://en.wikipedia.org/wiki/Spiritual_(music)",
 "ウィキペディア（英語）「Spiritual (music)」"
+]
+]
+},
+"v": {
+"t": "フィールド・ホラー（野良の叫び歌）に始まったコール＆レスポンスの歌い方は、スピリチュアルズを経て、ブルースの歌唱に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Spiritual_(music)",
+"ウィキペディア（英語）「Spiritual (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Origins_of_the_blues",
+"ウィキペディア（英語）「Origins of the blues」"
 ]
 ]
 }
@@ -4595,6 +4643,19 @@
 [
 "https://www.gachon.ac.kr/bbs/asiaculture/398/120809/download.do",
 "gachon.ac.kr"
+]
+]
+},
+"h": {
+"t": "義太夫節の影響が強い浪曲の関西節が、歌謡浪曲を通じて和の旋律やマイナー音階を歌謡曲に広め、それが演歌の旋律につながった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/浪曲",
+"ウィキペディア（日本語）「浪曲」"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/shamisen/other/roukyoku/index.html",
+"www2.ntj.jac.go.jp"
 ]
 ]
 }
