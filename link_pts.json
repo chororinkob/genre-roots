@@ -31574,5 +31574,651 @@
 "t": "ユーロダンスの明快でポップな4つ打ちのダンスビートが、ハードトランスの硬いリズムと組み合わさって、ユーロトランスの踊りやすい四つ打ちビートの形成に取り入れられた。",
 "src": []
 }
+},
+"techno>hard_techno": {
+"r": {
+"t": "テクノの四つ打ちの反復ビートを土台にしながら、テンポを速め、キックの連打を前面に押し出すリズムにした。",
+"src": [
+[
+"https://grayarea.co/magazine/let-s-talk-about-hard-techno",
+"grayarea.co"
+],
+[
+"https://www.beatportal.com/articles/381960-why-techno-is-harder-faster-and-angrier-than-ever",
+"beatportal.com"
+]
+]
+}
+},
+"techno>minimal_techno": {
+"r": {
+"t": "四つ打ちの反復ビートから装飾的な要素を取り除き、少数の音だけを淡々と繰り返すリズムにした。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2019/05/robert-hood-minimal-nation-track-by-track/",
+"daily.redbullmusicacademy.com「The Making of Minimal Nation, Robert Hoo」"
+],
+[
+"https://djmag.com/features/how-robert-hoods-minimal-nation-became-defining-work-minimal-techno",
+"djmag.com"
+]
+]
+},
+"h": {
+"t": "デトロイト・テクノの旋律性を抑え、余計な音を省いて曲の構造を単純にした。足し算ではなく引き算で、曲の形を作った。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2019/05/robert-hood-minimal-nation-track-by-track/",
+"daily.redbullmusicacademy.com「The Making of Minimal Nation, Robert Hoo」"
+]
+]
+},
+"c": {
+"t": "90年代初頭、テンポが上がりサンプルに偏ったレイヴ的なテクノへの反動として生まれた。人間味をテクノに取り戻そうとする姿勢を受け継いだ。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2019/05/robert-hood-minimal-nation-track-by-track/",
+"daily.redbullmusicacademy.com「The Making of Minimal Nation, Robert Hoo」"
+]
+]
+}
+},
+"techno>industrial_techno": {
+"r": {
+"t": "テクノの四つ打ちの反復ビートを土台にした。",
+"src": [
+[
+"https://www.factmag.com/2010/06/09/regis-blood-into-gold/",
+"factmag.com"
+],
+[
+"https://thequietus.com/interviews/regis-karl-o-connor-interview/",
+"thequietus.com"
+]
+]
+},
+"c": {
+"t": "デトロイトのジェフ・ミルズらが1989年の「Final Cut」で、インダストリアル音楽の美学とデトロイト・テクノを融合させた。これが、テクノをインダストリアルの世界観に取り込んだ最初期の例になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Industrial_techno",
+"ウィキペディア（英語）「Industrial techno」"
+]
+]
+}
+},
+"techno>schranz": {
+"r": {
+"t": "四つ打ちビートのテンポを140〜160BPM程度まで押し上げた。",
+"src": [
+[
+"https://grayarea.co/magazine/let-s-talk-about-hard-techno",
+"grayarea.co"
+],
+[
+"https://technoforlife.com/en/academy/14-hard-techno-schranz/",
+"technoforlife.com"
+],
+[
+"https://soundbridge.io/en/schranz",
+"soundbridge.io「Schranz」"
+]
+]
+},
+"i": {
+"t": "歪んだキックと硬いパーカッションの音を重ねたループを主体にした。",
+"src": [
+[
+"https://technoforlife.com/en/academy/14-hard-techno-schranz/",
+"technoforlife.com"
+],
+[
+"https://soundbridge.io/en/schranz",
+"soundbridge.io「Schranz」"
+],
+[
+"https://www.hardcultr.com/guides/hard-techno-vs-schranz-explained-2026/",
+"hardcultr.com「Schranz vs Hard Techno: What Is Schranz?」"
+]
+]
+}
+},
+"minimalism_classical>techno": {
+"r": {
+"t": "短いフレーズを少しずつずらしながら重ねていく反復の手法が、ホウトゥンやニコライ、竹村ら一部のテクノ作家に引き継がれた。ブリンクマンは、この位相をずらす手法をさらに推し進めた。",
+"src": [
+[
+"https://www.artforum.com/columns/steve-reich-201198/",
+"artforum.com"
+],
+[
+"https://newmusicusa.org/nmbx/the-influence-engine-steve-reich-and-pop-music/",
+"newmusicusa.org"
+],
+[
+"http://freshgoodminimal.ro/?p=733",
+"freshgoodminimal.ro"
+],
+[
+"https://en.wikipedia.org/wiki/Minimal_music",
+"ウィキペディア（英語）「Minimal music」"
+]
+]
+},
+"h": {
+"t": "音の型をゆっくり移り変わらせる進行そのものではなく、和声の発展を反復に置き換えるという発想が受け継がれた。少ない音の型を組み合わせ、微細な変化を少しずつ進行させていく構成が生まれた。",
+"src": [
+[
+"https://www.artforum.com/columns/steve-reich-201198/",
+"artforum.com"
+],
+[
+"http://freshgoodminimal.ro/?p=733",
+"freshgoodminimal.ro"
+],
+[
+"https://newmusicusa.org/nmbx/the-influence-engine-steve-reich-and-pop-music/",
+"newmusicusa.org"
+]
+]
+},
+"i": {
+"t": "テープを使った音の加工や、反復させるスタジオ技法を早くから切り開いた。この手法によるダブ的な反復の効果は、現代のダンス音楽の音作りに欠かせない手法として受け継がれた。",
+"src": [
+[
+"https://www.artforum.com/columns/steve-reich-201198/",
+"artforum.com"
+],
+[
+"http://freshgoodminimal.ro/?p=733",
+"freshgoodminimal.ro"
+]
+]
+},
+"v": {
+"t": "声を断片にして反復させ、位相を少しずつずらすことで意味を薄め、音そのものを前面に出す手法が、ダンス音楽でボーカルをループさせる技法に受け継がれた。",
+"src": [
+[
+"http://freshgoodminimal.ro/?p=733",
+"freshgoodminimal.ro"
+],
+[
+"https://www.artforum.com/columns/steve-reich-201198/",
+"artforum.com"
+]
+]
+},
+"c": {
+"t": "反復を突き詰める手法は、ミニマル・テクノにとって、機械的な自動化の美学を裏づけるものになった。ホウトゥンは、この執着に通じる姿勢で、単一のリズムの案に集中する作品群を作った。",
+"src": [
+[
+"https://newmusicusa.org/nmbx/the-influence-engine-steve-reich-and-pop-music/",
+"newmusicusa.org"
+]
+]
+}
+},
+"minimal_techno>techno": {
+"r": {
+"t": "要素を削ぎ落として少数の音だけを反復させる引き算のビートメイクが、テクノ全体のビート作りの手法として取り入れられた。",
+"src": [
+[
+"https://djmag.com/features/how-robert-hoods-minimal-nation-became-defining-work-minimal-techno",
+"djmag.com"
+]
+]
+}
+},
+"hard_techno>techno": {
+"r": {
+"t": "音圧の強いキックを連打する速いテンポのビートの型が、テクノの四つ打ちビート作りに取り入れられた。",
+"src": [
+[
+"https://www.beatportal.com/articles/381960-why-techno-is-harder-faster-and-angrier-than-ever",
+"beatportal.com"
+]
+]
+},
+"i": {
+"t": "歪みをかけた攻撃的なキックドラムの音色が、テクノのビートメイクに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ハードテクノの速いテンポが広がったことで、観客が期待するテンポも上がった。パークは、以前は速いと感じられた自分の134〜135BPMの曲が、セットの冒頭で使われるようになったと述べている。DJ同士でテンポを競い合う風潮も生まれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/381960-why-techno-is-harder-faster-and-angrier-than-ever",
+"beatportal.com"
+]
+]
+}
+},
+"techno>neurofunk": {
+"r": {
+"t": "機械的に量子化された正確なドラムの質感が、ニューロファンクの硬質なドラムプログラミングの一面として取り入れられた。この面は、脆く、スタッカートで、催眠的ではないテクノの変種と評された。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://en.wikipedia.org/wiki/Neurofunk",
+"ウィキペディア（英語）「Neurofunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+},
+"i": {
+"t": "サンダーソンがデトロイト・テクノの曲の中で、位相歪み方式のシンセを使って作った低く唸るベース音が、ニューロファンクのベースサウンドに取り入れられた。レイ・キースが1994年の「Terrorist」でこの音を使い、以後の定番になった。",
+"src": [
+[
+"https://www.attackmagazine.com/features/interview/kevin-saunderson-2/4/",
+"attackmagazine.com"
+],
+[
+"https://musictech.com/news/music/kevin-saunderson-reese-bassline-paradise-garage/",
+"musictech.com"
+],
+[
+"https://splice.com/blog/reese-bass-history/",
+"splice.com"
+],
+[
+"https://djmag.com/longreads/how-renegades-terrorist-created-blueprint-jungle",
+"djmag.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+},
+"c": {
+"t": "ニューロファンクの前身であるテックステップは、テクノとSF的な世界観を共有した。ディリンジャのアルバム「Cybotron」は、テクノのユニット、サイボトロンへの敬意を込めた題名である。",
+"src": [
+[
+"https://i-d.co/article/detroit-techno-and-the-genepool-of-jungle/",
+"i-d.co"
+],
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+}
+},
+"techno>techstep": {
+"r": {
+"t": "機械的に正確に刻まれる反復ビートのパターンが、テックステップの硬質なドラムプログラミングに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ドラムマシンのような硬質な質感の音や冷ややかな合成音が、テックステップの音作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+}
+},
+"techno>tech_house": {
+"r": {
+"t": "基本の四つ打ちの構造はハウスと同じだが、テクノからは、硬質な鋼のようなビートの質感と、細かく刻むハイハットのパターンが取り入れられた。",
+"src": [
+[
+"https://www.beatportal.com/articles/60692-beatports-definitive-history-of-tech-house",
+"beatportal.com「Beatport’s Definitive History of Tech Ho」"
+],
+[
+"https://en.wikipedia.org/wiki/Tech_house",
+"ウィキペディア（英語）「Tech house」"
+]
+]
+},
+"i": {
+"t": "ハウスの生っぽい音や重いキックの代わりに、テクノ由来の短く歪んだキックの音や、TB-303系のシンセの音色が取り入れられた。途切れずに続くテクノ的なベースラインの音も、定番の型として組み込まれた。",
+"src": [
+[
+"https://articles.roland.com/the-tech-house-story/",
+"articles.roland.com「The Tech House Story」"
+],
+[
+"https://en.wikipedia.org/wiki/Tech_house",
+"ウィキペディア（英語）「Tech house」"
+]
+]
+},
+"c": {
+"t": "テックハウスは1990年代前半のロンドンで、ハウスとテクノの間をつなぐ曲をかけるDJの姿勢から生まれた。デトロイトのテクノ・レーベルの旧譜が多くかけられたほか、2000年代半ばにはミニマルテクノの冷めた距離感と抑制的な空気も持ち込まれた。",
+"src": [
+[
+"https://articles.roland.com/the-tech-house-story/",
+"articles.roland.com「The Tech House Story」"
+],
+[
+"https://www.beatportal.com/articles/60692-beatports-definitive-history-of-tech-house",
+"beatportal.com「Beatport’s Definitive History of Tech Ho」"
+]
+]
+}
+},
+"techno>melodic_techno": {
+"r": {
+"t": "四つ打ちの反復するビート構造が、メロディックテクノでメロディックなシンセラインを乗せる土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_techno",
+"ウィキペディア（英語）「Melodic techno」"
+]
+]
+}
+},
+"techno>progressive_techno": {
+"r": {
+"t": "四つ打ちの反復するビート構造が、プログレッシブテクノの音作りの土台になった。",
+"src": []
+},
+"i": {
+"t": "クリーンでミニマルな打ち込みの音作りが、プログレッシブテクノに取り入れられた。",
+"src": []
+}
+},
+"techno>idm": {
+"r": {
+"t": "デトロイト・テクノの反復するダンスビートの発想が、IDMの変則的で実験的なビート構成の出発点の一つになった。初期のIDMには、四つ打ちだけでなく、ブレイクビートを使うテクノの流れも取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/jul/03/artificial-intelligence-compilation-album-warp-records-idm-intelligent-dance-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Intelligent_dance_music",
+"ウィキペディア（英語）「Intelligent dance music」"
+]
+]
+},
+"i": {
+"t": "アシッドハウスのTB-303系の酸味のある音色やアンビエントテクノの浮遊感のある電子音が、IDMの音作りに取り込まれた。",
+"src": []
+},
+"c": {
+"t": "80年代後半のデトロイト・テクノが持ち込んだ洗練されたメロディの感覚が、家で聴くための電子音楽という発想の先例になった。90年代半ばには、テクノの分派として、アルバム単位でじっくり聴くための実験的な電子音楽が生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/jul/03/artificial-intelligence-compilation-album-warp-records-idm-intelligent-dance-music",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+}
+},
+"techno>deconstructed_club": {
+"r": {
+"t": "四つ打ちビートの型が素材として解体され、デコンストラクテッド・クラブの不規則で急な展開をもつリズム構成に取り込まれた。",
+"src": []
+},
+"i": {
+"t": "ハウスやインダストリアル音楽の質感とともに、テクノの音の質感が、デコンストラクテッド・クラブが混ぜ合わせる素材の一つとして取り込まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deconstructed_club",
+"ウィキペディア（英語）「Deconstructed club」"
+]
+]
+}
+},
+"electronic_music>techno": {
+"r": {
+"t": "クラフトヴェルクなどの機械的で正確な反復リズムの発想が、デトロイト・テクノの打ち込みビートに引き継がれた。",
+"src": [
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://www.britannica.com/topic/Kraftwerk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "TR-808やTR-909などのドラムマシンによる電子的な音色が、テクノの音作りに引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+]
+]
+},
+"c": {
+"t": "クラフトヴェルクの機械的な音響観は、ジュアン・アトキンスらにとって音楽面で最大の影響の一つになった。この感性が、衰退する工業都市デトロイトの環境や、未来を描いたSF作品への関心とも結びつき、SF的な未来像を描くテクノの文化的な背景になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2026/nov/03/juan-atkins-cybernetic-future-detroit-techno",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+]
+]
+}
+},
+"techno>hyper_techno": {
+"r": {
+"t": "ベルギー系テクノの強いキックによる高揚感のあるビートパターンが、ハイパーテクノに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "強いキックドラムの音圧を押し出す音色が、ハイパーテクノに引き継がれた。",
+"src": []
+},
+"c": {
+"t": "高揚感を追求するレイヴ的なクラブの空気が、ハイパーテクノに引き継がれた。",
+"src": []
+}
+},
+"techno>nerdcore_techno": {
+"i": {
+"t": "アニメや映画などを大量にサンプリングして音を組み立てる手法を、テクノ系のアーティストである電気グルーヴが1990年の「662 BPM BY DG」で生み出した。この手法がナードコア・テクノに取り入れられた。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+},
+"c": {
+"t": "ハードコア・テクノ（ガバ）のようなアングラなクラブシーンの空気と、アニメや映画などのサブカルチャーを愛好する感性が結びつき、ナードコア・テクノの文化的な背景になった。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+}
+},
+"techno>electroclash": {
+"r": {
+"t": "テクノやハウスに見られる、長く脈打つように続くビートの区間を土台にし、ロックやニューウェーブの荒っぽいエネルギーと組み合わせて、エレクトロクラッシュのリズムを作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electroclash",
+"ウィキペディア（英語）「Electroclash」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーやドラムマシンによる電子的な音色が、シンセポップやパンクの要素と組み合わされ、エレクトロクラッシュの音作りの一部になった。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electroclash",
+"ウィキペディア（英語）「Electroclash」"
+]
+]
+},
+"c": {
+"t": "ザ・ハッカーは、自分の音楽の二大ルーツの一つを、レイヴ的なテクノの空気だと述べている。テクノが真面目で規模の大きいものになりすぎたことへの反動として、エレクトロクラッシュが現れたともされる。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+]
+]
+}
+},
+"techno>minimal_house": {
+"r": {
+"t": "1990年代テクノの反復するグルーヴ感のあるビートパターンが、ミニマルハウスの音作りに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/microhouse-ma0000012279",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Microhouse",
+"ウィキペディア（英語）「Microhouse」"
+]
+]
+}
+},
+"techno>eurodance": {
+"r": {
+"t": "四つ打ちの反復するビートパターンが、ディスコやハイエナジーの要素とともにユーロダンスに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーやドラムマシンによる電子的な音色が、ユーロダンスの音作りに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/euro-dance-ma0000005013",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+}
+},
+"techno>dnb": {
+"i": {
+"t": "ケヴィン・サンダーソンがデトロイト・テクノの曲で作った低く唸るベース音が、ドラムンベースの音作りに取り込まれた。レイ・キースが1994年の「Terrorist」でこの音を引用し、以後の定番音になった。",
+"src": [
+[
+"https://i-d.co/article/detroit-techno-and-the-genepool-of-jungle/",
+"i-d.co"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"c": {
+"t": "デトロイトとロンドンのクラブシーンは互いに影響し合った。テクノのSF的な世界観は、ドラムンベースのテックステップに共通するものとして受け継がれた。ディリンジャの2001年のアルバム「Cybotron」は、テクノのユニット、サイボトロンの名を題名に取っている。",
+"src": [
+[
+"https://i-d.co/article/detroit-techno-and-the-genepool-of-jungle/",
+"i-d.co"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"techno>nu_jazz": {
+"r": {
+"t": "カール・クレイグのインナーゾーン・オーケストラが、打ち込みのビートにジャズの生バンドやドラマーを組み合わせた。これが、シネマティック・オーケストラなどニュージャズの先駆けになった。",
+"src": [
+[
+"https://www.clashmusic.com/features/carl-craig-and-innerzone-orchestra/",
+"clashmusic.com"
+],
+[
+"https://www.avclub.com/innerzone-orchestra-programmed-1798193465",
+"avclub.com"
+],
+[
+"https://www.jazztimes.com/features/profiles/jazztronica-a-brief-history-of-the-future-of-jazz/",
+"jazztimes.com"
+]
+]
+},
+"i": {
+"t": "テクノのシンセサイザーやドラムマシンによる電子的な音色が、ジャズの生演奏と組み合わされ、ニュージャズの音作りに取り入れられた。",
+"src": [
+[
+"https://www.clashmusic.com/features/carl-craig-and-innerzone-orchestra/",
+"clashmusic.com"
+],
+[
+"https://www.avclub.com/innerzone-orchestra-programmed-1798193465",
+"avclub.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_jazz",
+"ウィキペディア（英語）「Nu jazz」"
+]
+]
+},
+"c": {
+"t": "デトロイトのテクノの担い手たちは、以前からテクノとジャズの親和性を語っていた。この考え方のもとで、カール・クレイグがインナーゾーン・オーケストラで、家で聴くジャズのような音楽をいち早く形にし、ニュージャズ系の楽団への道を開いた。",
+"src": [
+[
+"https://www.redbull.com/au-en/5-albums-that-showcase-carl-craigs-versatility",
+"redbull.com"
+],
+[
+"https://www.clashmusic.com/features/carl-craig-and-innerzone-orchestra/",
+"clashmusic.com"
+]
+]
+}
+},
+"techno>parapara_eurobeat": {
+"c": {
+"t": "テクノの機械的で高揚感のある四つ打ちのビートが、パラパラの振り付け文化と結びつき、テクノの楽曲に特化した「テクパラ」という流れをパラパラの中に生み出した。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/パラパラ",
+"ウィキペディア（日本語）「パラパラ」"
+],
+[
+"https://en.wikipedia.org/wiki/Para_Para",
+"ウィキペディア（英語）「Para Para」"
+]
+]
+}
 }
 }
