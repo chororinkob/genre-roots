@@ -12211,5 +12211,772 @@
 "t": "サンプリングされた重いドラムブレイクの音を加工して使う音色が、ボルチモア・クラブの中心的な音になった。",
 "src": []
 }
+},
+"post_punk>coldwave": {
+"i": {
+"t": "プロデューサーのマーティン・ハネットが示した、硬く反響するギターの音とスタジオで作り込んだドラムの音を手本にした。ただしシンセサイザーを中心に据えるようになり、ギターの比重は軽くなった。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2009/jul/13/cold-wave-wierd-records",
+"ガーディアン"
+],
+[
+"https://crackmagazine.net/article/long-reads/20-definitive-cold-wave-artists/",
+"crackmagazine.net"
+]
+]
+},
+"c": {
+"t": "感情を表に出さず相手を突き放すような冷ややかな態度と、距離を置いた歌詞の調子が受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2009/jul/13/cold-wave-wierd-records",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Cold_wave_(music)",
+"ウィキペディア（英語）「Cold wave (music)」"
+]
+]
+}
+},
+"post_punk>darkwave": {
+"h": {
+"t": "短調を基調にした重く沈んだコード進行が土台になり、音域を低く沈めた、霊妙な響きの進行へと変化した。",
+"src": [
+[
+"https://www.allmusic.com/genre/darkwave-ma0000012108",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+},
+"c": {
+"t": "内省的で陰鬱なトーンに、ゴシック風の耽美趣味が結びつき、ダークウェーブの世界観が形づくられた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+}
+},
+"post_punk>industrial": {
+"i": {
+"t": "キリング・ジョークが示した、金属的で冷ややかに歪み、小刻みに刻むギターの音が、後年のインダストリアル・ロックに取り入れられた。",
+"src": [
+[
+"https://www.revolvermag.com/music/killing-joke-weird-wild-story-revered-cult-industrial-pioneers/",
+"revolvermag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Killing_Joke",
+"ウィキペディア（英語）「Killing Joke」"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_rock",
+"ウィキペディア（英語）「Industrial rock」"
+]
+]
+},
+"c": {
+"t": "管理社会や体制への不信感、攻撃的で冷ややかな世界観が引き継がれた。",
+"src": [
+[
+"https://www.revolvermag.com/music/killing-joke-weird-wild-story-revered-cult-industrial-pioneers/",
+"revolvermag.com"
+],
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+]
+]
+}
+},
+"post_punk>new_wave": {
+"i": {
+"t": "ポストパンクで培われた実験的な機材の使い方が、より親しみやすい音楽性と結びつき、シンセサイザーとドラムマシンを多用した明るい音作りの『ニューポップ』に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/New_pop",
+"ウィキペディア（英語）「New pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_music",
+"ウィキペディア（英語）「New wave music」"
+]
+]
+},
+"c": {
+"t": "体制批判的な発想をポップスの主流に持ち込もうとする姿勢が引き継がれた。",
+"src": [
+[
+"http://reynoldsretro.blogspot.com/2018/02/post-punk-lubricate-your-living-room.html",
+"reynoldsretro.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/New_pop",
+"ウィキペディア（英語）「New pop」"
+]
+]
+}
+},
+"industrial>post_punk": {
+"i": {
+"t": "キャバレー・ヴォルテールのテープ・ループや自作の電子機器を使った音作りから、ギターに頼らずに曲を作れるという発想を得て、ポストパンクのミュージシャンに取り入れられた。",
+"src": [
+[
+"http://reynoldsretro.blogspot.com/2018/02/post-punk-lubricate-your-living-room.html",
+"reynoldsretro.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+"ウィキペディア（英語）「Cabaret Voltaire (band)」"
+]
+]
+},
+"c": {
+"t": "既存のロックの様式にとらわれず、機材や電子音を前面に出す姿勢がポストパンクに持ち込まれた。",
+"src": []
+}
+},
+"post_punk>gothic_rock": {
+"h": {
+"t": "短調の和音をいっそう強め、憂いを帯びた旋律を際立たせることで、ゴシックロックの陰鬱な色合いへと移っていった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"i": {
+"t": "冷ややかに響くシンセサイザーの音と、残響や歪みを加工したギターの音が、ゴシックロックの壮大で陰鬱な音風景の土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+]
+]
+},
+"v": {
+"t": "デヴィッド・ボウイのドラマチックな声をさらに低く沈め、単調に伸ばして響かせるドローンのような歌い方へと変えた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_rock",
+"ウィキペディア（英語）「Gothic rock」"
+]
+]
+},
+"c": {
+"t": "不吉さや悲痛さを前面に出す世界観、暗く耽美的な美意識が受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-rock-ma0000002623",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"post_punk>dance_punk": {
+"r": {
+"t": "ファンクの角張ったシンコペーションと、加速させたディスコのビートやグルーヴが取り入れられ、踊れるリズムの土台になった。",
+"src": [
+[
+"https://www.britannica.com/topic/Gang-of-Four-band",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+},
+"i": {
+"t": "金属的に歪んだ、旋律よりも質感を重視するギターの音と、旋律的に動くベースラインが引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Gang-of-Four-band",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+},
+"v": {
+"t": "陰気な調子を帯びた男性ボーカルの歌い方が、ダンスパンクに引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+}
+},
+"post_punk>post_punk_revival": {
+"r": {
+"t": "ポストパンクの影響を受けたニューヨークのバンドが持っていた、ディスコを思わせるリズム隊の感覚が、のちのポストパンクリバイバルに引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+]
+]
+},
+"i": {
+"t": "ワイヤーやギャング・オブ・フォーのような、角張って引っかかるギターのカッティングと硬質なリズム隊の音が受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Gang-of-Four-band",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+]
+]
+},
+"c": {
+"t": "装飾を削ぎ落とした、原点回帰のそっけない態度を手本にし、商業主義への反動としてロックの本物らしさを重んじる姿勢へと引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+]
+]
+}
+},
+"no_wave>post_punk": {
+"r": {
+"t": "拍を規則的に刻まず、ノイズ的に分断されたビートの組み方が取り入れられた。",
+"src": []
+},
+"h": {
+"t": "機能和声から外れた不協和音や無調に近いギターのフレーズが取り入れられた。",
+"src": []
+},
+"i": {
+"t": "歪みとノイズを強調した、金属的で粗いギターの質感が引き継がれた。",
+"src": []
+},
+"v": {
+"t": "抑揚を抑えて喋るような発声や、叫ぶように歌う歌唱法が取り入れられた。",
+"src": []
+},
+"c": {
+"t": "商業性よりも実験性と過激さを優先する姿勢が、2010年代の新しい世代のポストパンクに引き継がれた。",
+"src": []
+}
+},
+"post_punk>nagoya_kei": {
+"r": {
+"t": "定型的なロックのビートから外れた、変則的な拍の取り方が様式的な起源の一つになった。",
+"src": []
+},
+"h": {
+"t": "短調を基調にした重苦しいコード進行が下敷きになった。",
+"src": []
+}
+},
+"post_punk>neo_acoustic": {
+"h": {
+"t": "緊張感のある複雑なコード進行から離れ、明るく簡潔なフォークやギターポップ風の進行へ転換した。",
+"src": []
+},
+"i": {
+"t": "歪んだエレキギターに代わって、アコースティックギターを中心とした軽やかな音作りが取り入れられた。",
+"src": []
+},
+"v": {
+"t": "張り詰めた発声から離れ、素直で柔らかい歌い方へ変化した。",
+"src": []
+},
+"c": {
+"t": "DIY精神を引き継ぎながら、深刻さや苦悩に対する反動として、軽やかに生を肯定する響きを求める世界観へ転換した。",
+"src": [
+[
+"https://www.theguardian.com/music/2008/nov/10/postcard-label-love",
+"ガーディアン「Label of love: Postcard Records」"
+],
+[
+"https://theses.gla.ac.uk/6459/1/2015andersonphd.pdf",
+"theses.gla.ac.uk"
+]
+]
+}
+},
+"krautrock>post_punk": {
+"r": {
+"t": "カンやノイ!が作り出した、ブルース由来のヴァース＆コーラス型に代わる、途切れず続く開かれたリズムの型が、ジョイ・ディヴィジョンなどポストパンクのバンドに取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2017/jan/23/can-jaki-liebezeit-drummer-krautrock",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "カンやノイ!、ファウストが示した反復的なリズムトラックと、コニー・プランクやクラフトワークによる電子的な制作技法が、ポストパンクの録音技法に取り入れられた。",
+"src": [
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-krautrock/krautrock-and-british-postpunk/F3E4EE8B0100BE9799D9BC9EC6DA5B8E",
+"cambridge.org"
+],
+[
+"https://www.theguardian.com/music/musicblog/2017/jan/23/can-jaki-liebezeit-drummer-krautrock",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "ロックの定型から離れ、機械的な反復や実験性を重視する姿勢が引き継がれた。",
+"src": [
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-krautrock/krautrock-and-british-postpunk/F3E4EE8B0100BE9799D9BC9EC6DA5B8E",
+"cambridge.org"
+],
+[
+"https://www.theguardian.com/music/musicblog/2017/jan/23/can-jaki-liebezeit-drummer-krautrock",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"art_rock>post_punk": {
+"i": {
+"t": "ヴェルヴェット・アンダーグラウンドが持ち込んだ、ドローンや歪み、無調のフィードバックといった前衛的なギターの奏法と、ブライアン・イーノが示したテープエコーやディレイを使ったアンビエントで実験的な音響処理が取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Velvet-Underground",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Brian-Eno",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "ロックを知的で実験的な表現手段として捉える、アートスクール出身者らしい姿勢が引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"post_punk>neo_psychedelia": {
+"c": {
+"t": "既存のロックの型にとらわれず実験を志向する姿勢を土台に、60年代サイケデリックの風変わりな音を新たな源泉とする、奇抜で型破りな世界観へ発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/neo-psychedelia-ma0000012252",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Neo-psychedelia",
+"ウィキペディア（英語）「Neo-psychedelia」"
+]
+]
+}
+},
+"post_punk>jangle_pop": {
+"c": {
+"t": "大手レーベルに頼らず自主で活動するDIYの気風が、ポストパンクのシーンから出たインディペンデント系のバンドに引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jangle_pop",
+"ウィキペディア（英語）「Jangle pop」"
+]
+]
+}
+},
+"post_punk>indie_pop": {
+"c": {
+"t": "ファンジンやレーベル、クラブを自分たちで運営するDIYの気風と、商業的な成功よりも仲間内の表現を優先する姿勢が引き継がれた。",
+"src": [
+[
+"https://journal.equinoxpub.com/PMH/article/view/13691",
+"journal.equinoxpub.com"
+],
+[
+"https://www.theguardian.com/music/2008/nov/10/postcard-label-love",
+"ガーディアン「Label of love: Postcard Records」"
+],
+[
+"https://theses.gla.ac.uk/6459/1/2015andersonphd.pdf",
+"theses.gla.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_pop",
+"ウィキペディア（英語）「Indie pop」"
+]
+]
+}
+},
+"post_punk>shoegaze": {
+"c": {
+"t": "内省的で曖昧な雰囲気を重んじる姿勢が、コクトー・ツインズらのエセリアル・ウェイヴを経て、シューゲイザーの様式的な起源の一つに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/lists-and-guides/the-30-best-dream-pop-albums/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+}
+},
+"post_punk>ethereal_wave": {
+"r": {
+"t": "小刻みに動くベースラインのリズムと、シンセサイザーやドラムマシンによる機械的なリズムの使い方が、エセリアル・ウェイヴに引き継がれた。",
+"src": [
+[
+"https://ondarock.com/monographs/cocteautwins/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+]
+]
+},
+"c": {
+"t": "内省的で曖昧な雰囲気を重んじる姿勢が、ドリームポップやシューゲイザーとともにエセリアル・ウェイヴの幻想的な世界観に引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/postpunk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Ethereal_wave",
+"ウィキペディア（英語）「Ethereal wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"post_punk>synth_pop": {
+"h": {
+"t": "緊張感のある進行から離れ、電子音楽らしいシンプルで反復的なコード展開へ変化した。",
+"src": []
+},
+"v": {
+"t": "感情を抑えた平板な歌い方が、シンセポップの無機質な歌唱に引き継がれた。",
+"src": []
+}
+},
+"post_punk>ebm": {
+"r": {
+"t": "DAFが、ポストパンクで培った実験的な音作りを出発点に、反復するベースラインとシーケンサーによる機械的なリズムへと絞り込んでいき、それがEBMのリズムの型の核になった。",
+"src": [
+[
+"https://www.coldwarnightlife.com/guide-to-electronic-body-music/",
+"coldwarnightlife.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+},
+"i": {
+"t": "ザ・ノーマルやDAF、ディー・クルップスが示した、電子的でリズムを強調した硬質な音作りがEBMの音色の土台になった。",
+"src": [
+[
+"https://www.coldwarnightlife.com/guide-to-electronic-body-music/",
+"coldwarnightlife.com"
+],
+[
+"https://www.theguardian.com/music/2024/dec/17/music-80s-ebm-electronic-body-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+},
+"c": {
+"t": "ダンスフロアを志向する実験精神が引き継がれ、冷ややかさよりも屈強で肉体的、軍事的な世界観へと変化した。",
+"src": [
+[
+"https://www.theguardian.com/music/2024/dec/17/music-80s-ebm-electronic-body-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+}
+},
+"post_punk>indie_rock": {
+"r": {
+"t": "ギャング・オブ・フォーのアンディ・ギルによる、ギターソロの代わりに間を生かす、リズムを前面に出した弾き方が、R.E.M.やパイロンなどインディーロックのバンドに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/remembering-gang-of-fours-andy-gill-who-ripped-punk-to-shreds/",
+"Pitchfork"
+]
+]
+},
+"i": {
+"t": "ギャング・オブ・フォーのアンディ・ギルによる、ジャギーで隙間の多い硬質なギターの音が、R.E.M.やパイロンなどインディーロックのバンドに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/remembering-gang-of-fours-andy-gill-who-ripped-punk-to-shreds/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_rock",
+"ウィキペディア（英語）「Indie rock」"
+]
+]
+},
+"c": {
+"t": "大手レーベルに頼らず自主的に活動するDIYの気風がインディーロックの土台になった。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_rock",
+"ウィキペディア（英語）「Indie rock」"
+]
+]
+}
+},
+"glam_rock>post_punk": {
+"r": {
+"t": "ボウイの『Low』『Heroes』やイギー・ポップの『The Idiot』『Lust for Life』が手本にした、クラフトワークやノイ!のモータリックなリズムによる冷たく制御された音作りが、ポストパンクに強い影響を与えた。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+]
+]
+},
+"i": {
+"t": "デヴィッド・ボウイのベルリン三部作やロキシー・ミュージックが示した、シンセサイザーや実験的な音響処理を取り入れる制作姿勢が引き継がれた。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"c": {
+"t": "美術学校的な伝統と、知的でアート寄りの側面が引き継がれ、ハイカルチャーとローカルチャーの境界を拒む横断的な姿勢へとつながった。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"avant_garde>post_punk": {
+"h": {
+"t": "ロック以外の様式を取り入れながら、ノイズや不協和音、無調を試す姿勢が、ニューヨークのノー・ウェイブを通じてポストパンクに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+},
+"i": {
+"t": "電子音やノイズ、ジャズやクラシックの前衛的な手法が取り込まれ、コラージュやカットアップの技法も音作りに移し込まれた。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+]
+]
+},
+"c": {
+"t": "不協和音や非伝統的な構造を恐れない前衛芸術の美学が、従来のロックの感覚を捨てたポストパンクの作家たちに取り入れられた。",
+"src": [
+[
+"https://static1.squarespace.com/static/50e79ec7e4b07dba60068e4d/t/57bb8fc0725e25f9d00496e4/1471909824559/17+Reynolds+-+Rip+It+Up+And+Start+Again+Excerpts.pdf",
+"static1.squarespace.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk",
+"ウィキペディア（英語）「Post-punk」"
+]
+]
+}
+},
+"post_punk>post_hardcore": {
+"r": {
+"t": "ギャング・オブ・フォーのリズムを前面に出したギターの弾き方が、フガジなどポストハードコアのバンドに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/remembering-gang-of-fours-andy-gill-who-ripped-punk-to-shreds/",
+"Pitchfork"
+],
+[
+"https://www.britannica.com/topic/Fugazi",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "不協和音を含む緊張感のある複雑なコード進行が引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ギャング・オブ・フォーに代表される、ぎざぎざと鋭いミニマルなギターの音作りが、旋律よりも質感を重視する形でポストハードコアに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/remembering-gang-of-fours-andy-gill-who-ripped-punk-to-shreds/",
+"Pitchfork"
+],
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+]
+]
+},
+"v": {
+"t": "感情を爆発させて叫ぶ歌唱と、抑えた語りを交互に使う歌い方が引き継がれた。",
+"src": []
+}
+},
+"post_punk>grindcore": {
+"i": {
+"t": "キリング・ジョークやアメビックスの、重く歪んだギターと攻撃的なリズム隊の音作りが、グラインドコア初期のサウンドに取り入れられた。",
+"src": [
+[
+"https://thequietus.com/interviews/bakers-dozen/shane-embury-napalm-death-bakers-dozen-favourite-albums/12/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Napalm_Death",
+"ウィキペディア（英語）「Napalm Death」"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+}
+},
+"post_punk>dark_country": {
+"i": {
+"t": "冷ややかで不穏な響きのギターや、エコーを効かせた陰鬱な音作りがダークカントリーの音色に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "陰鬱で不吉な世界観が、カントリーやフォークの語り口と結びついた。",
+"src": [
+[
+"https://www.treblezine.com/a-beginners-guide-to-the-music-of-david-eugene-edwards/",
+"treblezine.com"
+],
+[
+"https://www.cpr.org/2015/01/29/yes-there-is-a-denver-sound-and-heres-a-brief-history/",
+"cpr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_country",
+"ウィキペディア（英語）「Gothic country」"
+]
+]
+}
+},
+"post_punk>neofolk": {
+"r": {
+"t": "初期のデス・イン・ジューンが、ジョイ・ディヴィジョン流のポストパンクに重い軍隊調のドラムのリズムを加え、その打楽器の方向性がのちの民俗的な作風にも持ち越された。",
+"src": [
+[
+"https://ondarock.com/monographs/death-in-june/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Death_in_June",
+"ウィキペディア（英語）「Death in June」"
+]
+]
+},
+"i": {
+"t": "デス・イン・ジューンは、電子音と軍隊調のドラミングを使うポストパンク寄りの音から、シンセ中心のフォーク、さらにアコースティックギター中心の音へと移っていった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death_in_June",
+"ウィキペディア（英語）「Death in June」"
+]
+]
+}
 }
 }
