@@ -29224,5 +29224,251 @@
 ]
 ]
 }
+},
+"progressive_house>trance": {
+"h": {
+"t": "プログレッシブハウスが持ち込んだ、じわじわと感情を高めていくコード進行と長い展開構成が、トランスのサビに向かって盛り上がるメロディーラインの作り方に生かされた。",
+"src": []
+},
+"i": {
+"t": "プログレッシブハウスで多用されたフィルターのかかったシンセパッドやアルペジオの音色が、トランスの浮遊感のある透明なシンセサウンドの形成に取り入れられた。",
+"src": []
+}
+},
+"progressive_house>progressive_trance": {
+"i": {
+"t": "プログレッシブハウスのフィルターで少しずつ質感を変えていくシンセパッドと、音を重ねて厚みを作る音作りが、プログレッシブトランスの滑らかに展開するシンセサウンドに受け継がれた。",
+"src": []
+}
+},
+"trance>progressive_house": {
+"h": {
+"t": "トランスのサビに向かって高揚感を積み上げていくメロディーラインと和音進行が、プログレッシブハウスのじわじわと展開するグルーヴの中に、抑えた形で取り入れられた。",
+"src": []
+}
+},
+"french_house>electro_house": {
+"i": {
+"t": "フレンチハウスの音作りの様式を土台にして、エレクトロハウスは欧州で広がっていたより攻撃的な音を組み合わせ、独自の音色を作り上げた。",
+"src": [
+[
+"https://dmy.co/features/justice",
+"dmy.co"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+},
+"c": {
+"t": "フレンチハウスが持っていた、様々な要素を組み合わせる折衷的で騒々しいアプローチを土台に、エド・バンガー・レコードやジャスティスがエレクトロハウスを作り上げた。エド・バンガーは、ダフト・パンクのマネージャーが2003年に設立したレーベルである。",
+"src": [
+[
+"https://www.musicradar.com/news/everything-you-need-to-know-about-french-touch",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+}
+},
+"french_house>nu_disco": {
+"i": {
+"t": "フレンチハウスがフィルターやフェイザーで強調したディスコ由来のベースラインやストリングスの質感への嗜好が、打ち込みや生演奏で同様のディスコサウンドを再構築するニューディスコの音色選びに引き継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/french-touch-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu-disco",
+"ウィキペディア（英語）「Nu-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+}
+},
+"progressive_house>melodic_techno": {
+"h": {
+"t": "プログレッシブハウスの、じわじわと感情を高めていくコード進行と長いブレイクダウンの構成が、メロディックテクノの陶酔感のあるメロディー展開に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_techno",
+"ウィキペディア（英語）「Melodic techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Styles_of_house_music",
+"ウィキペディア（英語）「Styles of house music」"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_house",
+"ウィキペディア（英語）「Progressive house」"
+]
+]
+},
+"i": {
+"t": "プログレッシブハウスのフィルターをかけたパッドやアルペジオの音色が、メロディックテクノの深く反復的なシンセサウンドの形成に影響した。",
+"src": []
+}
+},
+"progressive_house>progressive_techno": {
+"i": {
+"t": "プログレッシブハウスの、フィルターで少しずつ質感を変えていくシンセと、音を重ねて厚みを作る音作りが、プログレッシブテクノの催眠的に反復するミニマルなシンセサウンドに取り入れられた。",
+"src": []
+}
+},
+"french_house>future_funk": {
+"r": {
+"t": "フレンチハウスのディスコサンプルを細かく刻んで繰り返すエディットの手法が、フューチャーファンクのファンキーなベースラインを刻み直して反復させるリズムの作り方に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "フレンチハウスで多用されたフィルターやフェイザーをかけたディスコサンプルの音色が、フューチャーファンクのきらびやかに加工されたサンプリングサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Future_funk",
+"ウィキペディア（英語）「Future funk」"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+}
+},
+"space_disco>french_house": {
+"i": {
+"t": "ダフト・パンクは、セローンのSF的なディスコ曲の音をサンプリングして取り込んだ。ヨーロッパのディスコ音源にフィルターやフェイザーをかけるフレンチハウスの音色づくりは、このようなスペースディスコの影響を強く受けている。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/cerrones-french-touch-disco-album-guide",
+"daily.bandcamp.com"
+],
+[
+"https://www.masterclass.com/articles/french-touch-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+},
+"c": {
+"t": "セローンはフレンチタッチの創始者的な存在とされ、フレンチハウス自身もディスコの系譜を引く音楽だと位置づけてきた。フランスのダンスミュージック文化は、こうしたスペースディスコの系譜の上に育っていった。",
+"src": [
+[
+"https://recordcollectormag.com/articles/cerrone",
+"recordcollectormag.com"
+],
+[
+"https://daily.bandcamp.com/lists/cerrones-french-touch-disco-album-guide",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+}
+},
+"techno>progressive_house": {
+"i": {
+"t": "テクノの洗練された音の要素を、ファンキーなハウスのビートの上に重ねてループさせることで、プログレッシブハウスは音数を絞った空間的な音色づくりを進めた。",
+"src": [
+[
+"https://www.progressivehouseclassics.com/post/defining-moments-dom-phillips",
+"progressivehouseclassics.com"
+],
+[
+"https://www.allmusic.com/style/progressive-house-ma0000005002",
+"AllMusic"
+],
+[
+"http://www.decodedmagazine.com/what-is-progressive-house-2/",
+"decodedmagazine.com"
+]
+]
+},
+"c": {
+"t": "テクノは、シカゴ・ハウスとともにイビサのレイヴ文化の土台となった。プログレッシブハウスは、このレイヴ文化の安っぽさへの反動として、曲を長くしてDJが滑らかにつなげていく構成を育てた。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.progressivehouseclassics.com/post/defining-moments-dom-phillips",
+"progressivehouseclassics.com"
+],
+[
+"http://www.decodedmagazine.com/what-is-progressive-house-2/",
+"decodedmagazine.com"
+]
+]
+}
+},
+"ambient_house>progressive_house": {
+"i": {
+"t": "アンビエントハウスの、広がりのあるパッドサウンドや浮遊感のあるシンセの音色が、プログレッシブハウスの空間的な質感を持つサウンドづくりに取り入れられた。",
+"src": []
+}
+},
+"progressive_house>big_room": {
+"r": {
+"t": "2000年代後半以降のプログレッシブハウスで現れた、ビルドアップとブレイクを重ねる曲の構成と、四つ打ちで126から130BPM前後のテンポ帯が、ビッグルームハウスのリズムの土台として受け継がれた。",
+"src": [
+[
+"https://studenttheses.uu.nl/bitstream/handle/20.500.12932/30029/Hamhuis",
+"studenttheses.uu.nl"
+],
+[
+"https://en.wikipedia.org/wiki/Big_room_house",
+"ウィキペディア（英語）「Big room house」"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_house",
+"ウィキペディア（英語）「Progressive house」"
+]
+]
+},
+"c": {
+"t": "プログレッシブハウスのクラブ文化は、Swedish House Mafiaらによる商業化を経て、Tomorrowlandやウルトラのような大規模フェスティバルのメインステージを一斉に盛り上げるビッグルームハウスの演出文化へと進化した。",
+"src": [
+[
+"https://studenttheses.uu.nl/bitstream/handle/20.500.12932/30029/Hamhuis",
+"studenttheses.uu.nl"
+],
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-progressive-house/",
+"insomniac.com"
+]
+]
+}
+},
+"eurodance>progressive_house": {
+"r": {
+"t": "1990年代のユーロダンスで使われていた速いテンポの四つ打ちビートが、よりゆったりとグルーヴを刻むプログレッシブハウスのリズムへと変化していった。",
+"src": []
+},
+"c": {
+"t": "ユーロダンスをかけていたDJたちがプログレッシブハウスのシーンに入り込み、2000年代初頭には、ユーロダンス的な大衆向けのサウンドへと性格を変えていった。",
+"src": [
+[
+"http://www.decodedmagazine.com/what-is-progressive-house-2/",
+"decodedmagazine.com"
+],
+[
+"https://www.meer.com/en/4944-interview-with-dave-seaman",
+"meer.com"
+]
+]
+}
 }
 }
