@@ -26240,5 +26240,361 @@
 ]
 ]
 }
+},
+"new_wave>coldwave": {
+"h": {
+"t": "ニューウェーブのマイナーキーによる単純な反復コード進行が、コールドウェーブではさらに切り詰められ、同じコードを淡々と繰り返す硬質な進行になった。",
+"src": []
+},
+"i": {
+"t": "ニューウェーブのシンセサイザーやドラムマシン、乾いたギターの音色が、コールドウェーブではより冷たく無機質な質感として引き継がれた。",
+"src": []
+}
+},
+"darkwave>coldwave": {
+"h": {
+"t": "ダークウェーブの陰鬱なマイナーコードの反復進行が、コールドウェーブではさらに単調で硬質な進行として引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ダークウェーブのバンドが使った、持ち運びやすく手に入りやすいシンセサイザー(コルグMS-20など)や電子楽器の音色が、コールドウェーブの音づくりの出発点になった。",
+"src": [
+[
+"https://crackmagazine.net/article/lists/20-definitive-cold-wave-artists/",
+"crackmagazine.net「20 Definitive Cold Wave Artists」"
+],
+[
+"https://en.wikipedia.org/wiki/Cold_wave_(music)",
+"ウィキペディア（英語）「Cold wave (music)」"
+]
+]
+}
+},
+"coldwave>darkwave": {
+"h": {
+"t": "コールドウェーブの切り詰められた反復コード進行が、ダークウェーブの楽曲にも取り入れられ、単調で陰鬱な響きを強めた。",
+"src": []
+},
+"i": {
+"t": "コールドウェーブのミニマルで硬質なシンセサイザーの音色が、ダークウェーブのサウンドにも取り入れられ、冷ややかな質感を加えた。",
+"src": []
+}
+},
+"electropop>dance_pop": {
+"h": {
+"t": "エレクトロポップのシンプルでキャッチーなシンセサイザーのコード進行が、ダンスポップの楽曲づくりに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エレクトロポップの打ち込みシンセサイザーやきらびやかなシンセフックの音色が、ダンスポップのサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Electropop",
+"ウィキペディア（英語）「Electropop」"
+]
+]
+}
+},
+"dance_pop>electropop": {
+"h": {
+"t": "ダンスポップの明るいメジャーキーで展開するキャッチーなフック中心のコード進行が、のちのエレクトロポップにも取り入れられた。",
+"src": []
+}
+},
+"techno_kayo>new_wave": {
+"i": {
+"t": "テクノポップのYMOがリズムマシンTR-808をポピュラー音楽に取り入れたことが、ゲイリー・ニューマンやヒューマン・リーグ、OMD、デペッシュ・モードなど初期の英国シンセポップの音づくりに大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_music",
+"ウィキペディア（英語）「New wave music」"
+]
+]
+},
+"c": {
+"t": "テクノポップのYMOは、人の動きよりも電子機器を前面に出すライブの見せ方を広め、デュラン・デュランやジャパンなどニューロマンティック系のバンドの舞台表現にも影響した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_music",
+"ウィキペディア（英語）「New wave music」"
+]
+]
+}
+},
+"new_wave>techno_kayo": {
+"h": {
+"t": "ニューウェーブのミニマルなシンセサイザーのコード進行と反復するフレーズが、テクノ歌謡の楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューウェーブのシンセサイザーやドラムマシンの音色は、YMOの2作目『ソリッド・ステイト・サヴァイヴァー』(1979年)以降のテクノ歌謡のサウンドに取り入れられた。",
+"src": [
+[
+"https://artsandculture.google.com/story/how-one-band-shaped-the-sounds-of-japan-and-beyond/wAWBPNHykGcOkA?hl=en",
+"artsandculture.google.com"
+],
+[
+"https://ja.wikipedia.org/wiki/テクノポップ",
+"ウィキペディア（日本語）「テクノポップ」"
+]
+]
+},
+"c": {
+"t": "ニューウェーブの無機質で未来を見すえた美学が、テクノ歌謡が描く近未来のイメージづくりに影響した。",
+"src": []
+}
+},
+"electropop>vocaloid_music": {
+"i": {
+"t": "中田ヤスタカが手がけたエレクトロポップのきらびやかなシンセサイザーサウンドとハイトーンのシンセベースが、ボーカロイド楽曲の音色に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "Perfumeなどに見られる、オートチューンやボコーダーで加工した無機質な声の質感が、ボーカロイド楽曲の声の作り方にも通じるものとして取り入れられた。",
+"src": []
+}
+},
+"electropop>hyperpop": {
+"i": {
+"t": "エレクトロポップのきらびやかなシンセサイザーサウンドが、ハイパーポップではビットクラッシュや歪みを加えたさらに誇張した音色として発展した。",
+"src": []
+},
+"v": {
+"t": "エレクトロポップで使われたオートチューンやボコーダーによる声の加工が、ハイパーポップでは極端なピッチシフトでチップマンク化した声として先鋭化した。",
+"src": []
+}
+},
+"glam_rock>new_wave": {
+"h": {
+"t": "ロキシー・ミュージックやスパークスに見られる、ふつうのロックンロールから外れたひねりの効いたコード展開と凝った曲構成が、ニューウェーブのソングライティングに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "グラムロックの影響を受けたロキシー・ミュージックが見せた、作り込んだ外見と様式が、多くのニューウェーブのバンドにとって手本になった。",
+"src": [
+[
+"https://www.britannica.com/art/new-wave-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Roxy_Music",
+"ウィキペディア（英語）「Roxy Music」"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_rock",
+"ウィキペディア（英語）「Glam rock」"
+],
+[
+"https://en.wikipedia.org/wiki/New_wave_music",
+"ウィキペディア（英語）「New wave music」"
+]
+]
+}
+},
+"new_wave>beat_rock": {
+"r": {
+"t": "ニューウェーブのバンドが持ち込んだ2トーン・スカやファンク・ビートなどのリズム、ギターを打楽器のように鳴らす高速カッティング奏法が、BOØWYをはじめとするビート・ロックの楽曲づくりに取り入れられた。",
+"src": [
+[
+"https://qetic.jp/music/boowy-pickup/257420/2/",
+"qetic.jp"
+]
+]
+},
+"h": {
+"t": "ニューウェーブのメロディアスで分かりやすいコード進行が、BOØWYをはじめとするビート・ロックの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューウェーブのウルトラヴォックスやデペッシュ・モードに見られるゲートリバーブで引き締めたドラムの音と、XTCのアンディ・パートリッジのギター奏法が、ビート・ロックのサウンドに取り入れられた。",
+"src": [
+[
+"https://qetic.jp/music/boowy-pickup/257420/2/",
+"qetic.jp"
+],
+[
+"https://reminder.top/557909692/",
+"reminder.top"
+]
+]
+},
+"c": {
+"t": "ニューウェーブの影響を受け、BOØWYは1981年のライブ『CHANGE COSTUME』を境に衣装がカラフルになり、風貌もニューウェーブ風に変わった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/BOØWY",
+"ウィキペディア（日本語）「BOØWY」"
+]
+]
+}
+},
+"electropop>akishibu_kei": {
+"r": {
+"t": "エレクトロポップの四つ打ちのダンスビートが、アキシブ系の楽曲のリズムに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エレクトロポップの打ち込みシンセサイザーの音色が、アニメやアイドルの曲をトランスやテクノ調にアレンジするアキシブ系の音づくりに取り入れられた。",
+"src": [
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+],
+[
+"https://ja.wikipedia.org/wiki/アキシブ系",
+"ウィキペディア（日本語）「アキシブ系」"
+]
+]
+}
+},
+"electropop>chillwave": {
+"i": {
+"t": "エレクトロポップのレトロなシンセサイザーの音色が、チルウェーブではテープのように滲ませてぼかされ、夢見心地の質感に変えられた。",
+"src": [
+[
+"https://pitchfork.com/features/article/2010s-chillwave-best-coast-washed-out-neon-indian/",
+"Pitchfork「How Chillwave’s Brief Moment in the Sun 」"
+],
+[
+"https://www.theguardian.com/music/2010/oct/16/neon-india-psychic-chasms-cd-review",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Chillwave",
+"ウィキペディア（英語）「Chillwave」"
+]
+]
+}
+},
+"new_wave>synthwave": {
+"i": {
+"t": "ニューウェーブのアナログシンセサイザーやドラムマシンの音色が、シンセウェーブのレトロなサウンドの土台になった。",
+"src": [
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+],
+[
+"https://www.britannica.com/art/new-wave-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+},
+"c": {
+"t": "ニューウェーブのヒューマン・リーグやゲイリー・ニューマンなどの楽曲が、のちのゲーム作品の劇中ラジオで使われたことを通じて、シンセウェーブのレトロフューチャーな美意識を形づくる土台になった。",
+"src": [
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+}
+},
+"new_wave>darkwave": {
+"r": {
+"t": "ニューウェーブのテンポが、ダークウェーブではより遅く引き伸ばされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+},
+"i": {
+"t": "ニューウェーブのシンセサイザーの音色が、ダークウェーブではより強調され、ゴシック・ロックの中でもシンセサイザーの使用を際立たせるサブジャンルの音づくりの中心になった。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+},
+"c": {
+"t": "ニューウェーブは、より陰鬱で憂いを帯びた方向へ変化し、ゴシック風の服装や、暗く単色の映像イメージを特徴とするダークウェーブになった。",
+"src": [
+[
+"https://www.side-line.com/how-new-wave-and-post-punk-gave-birth-to-darkwave/",
+"side-line.com"
+],
+[
+"https://www.britannica.com/art/new-wave-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+}
+},
+"new_wave>new_beat": {
+"i": {
+"t": "ニューウェーブのシンセサイザーの音色が、EBMやハイエナジーと組み合わされ、ニュービートの重厚な音色の一部になった。",
+"src": [
+[
+"https://www.kcrw.com/stories/curses-guide-to-new-beat-ebm",
+"kcrw.com"
+],
+[
+"https://en.wikipedia.org/wiki/New_beat",
+"ウィキペディア（英語）「New beat」"
+]
+]
+}
+},
+"electropop>edm": {
+"i": {
+"t": "クラフトワークやYMOによるエレクトロポップの反復するシンセサイザーのフレーズが、のちのEDMの電子音響の原型になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Kraftwerk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+]
+]
+}
 }
 }
