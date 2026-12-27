@@ -27912,5 +27912,332 @@
 ]
 ]
 }
+},
+"hi_nrg>eurodance": {
+"r": {
+"t": "ハイエナジーの速いテンポで刻む四つ打ちのダンスビートが、ユーロダンスの基本的なリズムとして受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/euro-dance-ma0000005013",
+"AllMusic"
+],
+[
+"https://www.classicpopmag.com/features/popscene-hi-nrg/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"i": {
+"t": "ハイエナジーのシンセサイザーとドラムマシンを中心とした打ち込みの音作りが、ユーロダンスのサウンドの土台として受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/euro-dance-ma0000005013",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"v": {
+"t": "ハイエナジーの、ダンスフロア向けに伸びやかで力強く歌う歌唱スタイルが、ユーロダンスのキャッチーなサビを歌うボーカルに受け継がれた。",
+"src": []
+}
+},
+"italo_disco>eurobeat": {
+"r": {
+"t": "イタロディスコの軽快な四つ打ちのダンスビートが、ユーロビートの基本リズムとして受け継がれた。",
+"src": []
+},
+"h": {
+"t": "イタロディスコに多い、哀愁を帯びた短調の分かりやすいコード進行が、ユーロビートの曲作りの型として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "イタロディスコのシンセサイザーによるベースラインと旋律の音作りが、ユーロビートのシンセを多用したサウンドの基本となった。",
+"src": [
+[
+"https://www.musicradar.com/news/beginners-guide-italo-disco",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+]
+]
+},
+"c": {
+"t": "イタロディスコが持っていたヨーロッパ発のダンスミュージックという性格が、日本のディスコ・クラブ市場向けに作り変えられ、ユーロビートという独自の文化を生み出した。",
+"src": [
+[
+"https://daily.bandcamp.com/lifetime-achievement/dave-rodgers-lifetime-achievement",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+]
+]
+}
+},
+"italo_disco>eurodance": {
+"i": {
+"t": "イタロディスコのアナログシンセサイザーによるダンサブルな音作りが、ユーロダンスのトラック制作の基礎として受け継がれた。",
+"src": []
+},
+"v": {
+"t": "イタロディスコの分かりやすい旋律を歌うポップな歌唱スタイルが、ユーロダンスのキャッチーな歌もののサビの歌い方に受け継がれた。",
+"src": []
+}
+},
+"hi_nrg>eurobeat": {
+"r": {
+"t": "ハイエナジーの速いテンポの四つ打ちビートが、ユーロビートの基本リズムとして受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lifetime-achievement/dave-rodgers-lifetime-achievement",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+],
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+]
+]
+},
+"i": {
+"t": "ハイエナジーのオクターブを跳ねるシンセベースの音色が、ユーロビートのサウンドに受け継がれた。",
+"src": [
+[
+"https://www.classicpopmag.com/features/popscene-hi-nrg/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurobeat",
+"ウィキペディア（英語）「Eurobeat」"
+]
+]
+}
+},
+"hi_nrg>freestyle_genre": {
+"c": {
+"t": "ハイエナジーが育んだダンスフロア中心のクラブ文化のあり方が、フリースタイルのクラブシーンの土台の一つとして受け継がれた。",
+"src": []
+}
+},
+"space_disco>italo_disco": {
+"i": {
+"t": "スペースディスコのバンドSpaceが作り出した、宇宙を思わせる反復的なシンセサイザーの旋律が、イタロディスコのシンセサウンドの源流の一つとなった。",
+"src": [
+[
+"https://djmag.com/features/italo-disco-eternal-evolution",
+"djmag.com「Italo disco’s eternal evolution」"
+],
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Space_disco",
+"ウィキペディア（英語）「Space disco」"
+]
+]
+},
+"c": {
+"t": "スペースディスコが示した宇宙的・未来志向の世界観が、イタロディスコの宇宙や未来をテーマにした作品の方向性に受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/italo-disco-guide",
+"masterclass.com"
+],
+[
+"https://djmag.com/features/italo-disco-eternal-evolution",
+"djmag.com「Italo disco’s eternal evolution」"
+]
+]
+}
+},
+"hi_nrg>europop": {
+"r": {
+"t": "ハイエナジーの速いテンポの四つ打ちのダンスビートが、ユーロポップのダンサブルな楽曲のリズムに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハイエナジーのシンセサイザーを多用した打ち込み主体のサウンドが、ユーロポップの音作りに取り入れられた。",
+"src": []
+}
+},
+"italo_disco>europop": {
+"h": {
+"t": "イタロディスコに多い、哀愁を帯びた短調中心の分かりやすいコード進行が、ユーロポップの曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "イタロディスコのアナログシンセサイザーによる音作りが、ユーロポップのサウンドに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "イタロディスコの分かりやすい旋律を歌うポップな歌唱スタイルが、ユーロポップの歌唱に取り入れられた。",
+"src": []
+}
+},
+"europop>italo_disco": {
+"h": {
+"t": "ユーロポップの明るい長調中心のキャッチーなコード進行が、イタロディスコの曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ユーロポップの、歌謡曲に通じる親しみやすいポップスのサウンドが、イタロディスコの音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ユーロポップの明るくポップな歌唱スタイルが、イタロディスコのボーカルの歌い方に取り入れられた。",
+"src": []
+}
+},
+"hi_nrg>italo_disco": {
+"r": {
+"t": "ハイエナジーの機械的で正確な四つ打ちのビートが、イタロディスコのリズムの基礎として取り入れられた。",
+"src": [
+[
+"https://www.masterclass.com/articles/italo-disco-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "ハイエナジーの脈打つように刻まれるベースラインの音色が、イタロディスコのシンセサウンドに強い影響を与えた。",
+"src": [
+[
+"https://www.masterclass.com/articles/italo-disco-guide",
+"masterclass.com"
+],
+[
+"https://djmag.com/features/italo-disco-eternal-evolution",
+"djmag.com「Italo disco’s eternal evolution」"
+]
+]
+}
+},
+"italo_disco>electroclash": {
+"i": {
+"t": "イタロディスコの精密なアルペジオのベースラインの音色が、エレクトロクラッシュのサウンドのルーツとなった。",
+"src": [
+[
+"https://herbsundays.substack.com/p/herb-sundays-191-italo-disco-2-rites",
+"herbsundays.substack.com"
+],
+[
+"https://www.classicpopmag.com/features/popscene-electroclash/",
+"classicpopmag.com「Popscene: Electroclash」"
+]
+]
+}
+},
+"italo_disco>vaporwave": {
+"i": {
+"t": "イタロディスコなど80年代のダンス曲を遅くし、反復させ、深いリバーブをかける音の加工が、ヴェイパーウェイヴのレトロフューチャーを思わせるサウンドのルーツとなった。",
+"src": [
+[
+"https://pitchfork.com/features/electric-fling/9603-let-me-be-your-radio-the-bizarro-universe-of-italo-disco/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+}
+},
+"italo_disco>techno": {
+"r": {
+"t": "デトロイトのDJたちがイタロディスコの曲「Holly Dolly」を2枚使いしてまばらなイントロを繰り返し、サビを2倍にした手法が、最初期のテクノ曲「Sharevari」の構成に取り入れられた。",
+"src": [
+[
+"https://cdm.link/future-shock-the-emergence-of-detroit-techno-told-by-wax-poetics/",
+"cdm.link"
+]
+]
+},
+"i": {
+"t": "イタロディスコの音作りが、クラフトワークやYMOと並ぶ重みで、初期テクノのサウンド形成に取り入れられた。",
+"src": [
+[
+"https://cdm.link/future-shock-the-emergence-of-detroit-techno-told-by-wax-poetics/",
+"cdm.link"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-juan-atkins/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"c": {
+"t": "デトロイトの高校生のパーティー文化で人気だったイタロディスコが、ダンスフロア向けの機械の音楽という発想を生み、テクノの土壌となった。デリック・メイがシカゴで聴いたイタロディスコのレコードをデトロイトに持ち込みDJセットに取り入れたことも、この形成を後押しした。",
+"src": [
+[
+"https://cdm.link/future-shock-the-emergence-of-detroit-techno-told-by-wax-poetics/",
+"cdm.link"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.redbull.com/za-en/quickfire-history-of-detroit-techno",
+"redbull.com"
+]
+]
+}
+},
+"hi_nrg>techno": {
+"r": {
+"t": "ハイエナジーの機械的なビートを、テクノのビートが発展させて受け継いだ。",
+"src": [
+[
+"https://www.allmusic.com/style/hi-nrg-ma0000012074",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ハイエナジーのシンセサイザーを多用したミニマルなサウンドが、テクノの音色に受け継がれた。",
+"src": []
+}
+},
+"hi_nrg>new_beat": {
+"i": {
+"t": "ハイエナジーのシンセサイザーとドラムマシンの音が、ニュービートにテンポを落として取り入れられた。",
+"src": [
+[
+"https://www.kcrw.com/stories/curses-guide-to-new-beat-ebm",
+"kcrw.com"
+]
+]
+}
 }
 }
