@@ -22200,5 +22200,60 @@
 ]
 ]
 }
+},
+"dub_techno>minimal_techno": {
+"r": {
+"t": "ベーシック・チャンネルらのダブテクノが示した、無駄な要素を削ぎ落とした四つ打ちの反復ビートが、リッチー・ホウティンらのミニマルテクノの引き算の発想によるリズム構造へと受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ダブテクノのディレイとリバーブによる深い残響処理と、音の余白を生かした空間の質感が、ミニマルテクノの音響づくりに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ベーシック・チャンネルが確立したレーベル運営のやり方が、後にコンパクトなどミニマルテクノ系レーベルの手本になった。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/12081-bcd-2/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Minimal_techno",
+"ウィキペディア（英語）「Minimal techno」"
+]
+]
+}
+},
+"techno>dub_techno": {
+"r": {
+"t": "デトロイトテクノに由来する、機械的なキックとハイハットが規則正しく反復する四つ打ちのビート構造が、ダブテクノの土台になった。",
+"src": [
+[
+"https://ra.co/reviews/24143",
+"ra.co"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1251/1083/5059",
+"dj.dancecult.net"
+]
+]
+},
+"c": {
+"t": "ベーシック・チャンネルの二人はデトロイトテクノの熱心な聴き手で、本場デトロイトを訪れてジェフ・ミルズやカール・クレイグと交流した経験が、彼らのダブテクノの土台になった。",
+"src": [
+[
+"https://ra.co/reviews/24143",
+"ra.co"
+],
+[
+"https://thequietus.com/articles/24494-basic-channel-review-anniversary",
+"thequietus.com"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1251/1083/5059",
+"dj.dancecult.net"
+]
+]
+}
 }
 }
