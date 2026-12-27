@@ -29838,5 +29838,196 @@
 "t": "アシッドハウスのTB-303によるベースラインを歪ませ加速させたような音色は、ニッチョノットの重く攻撃的なアシッドサウンドの元になった。",
 "src": []
 }
+},
+"rave>techno": {
+"i": {
+"t": "テクノは、ヨーロッパのレイヴで定番として広まる中で、白人プロデューサーの手によってより硬質な音へと作り替えられた。夢見るような優雅な音色は、攻撃的なリフとドラッグを連想させるサンプルの質感に置き換えられた。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "レイヴは、倉庫や野外を使って夜通し踊り続ける大規模なパーティー文化としてヨーロッパ各地に広まった。デトロイトのクラブ発祥だったテクノは、この文化の中に置かれることで、ドラッグを伴う若者のユースムーブメントを支える音楽という新しい社会的な位置づけを得た。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+}
+},
+"techno>rave": {
+"r": {
+"t": "テクノは、キックドラムを規則的に打ち続けるビートを特徴とした。この規則的なキックは、ハウスのビートとともに、レイヴで何時間も踊り続けるための基本のリズムの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+]
+]
+}
+},
+"rave>breakbeat_hardcore": {
+"r": {
+"t": "レイヴでは、テンポが約125BPMから150BPM以上へと引き上げられていった。この流れの中でブレイクビートハードコアは、速いテンポの四つ打ちのキックに、ヒップホップを経由したファンクやソウルのドラムブレイクをサンプリングして重ねるリズムを生み出した。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://acm.ac.uk/a-london-sound-the-evolution-of-jungle-music/",
+"acm.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"c": {
+"t": "倉庫や野外で行われたレイヴの、熱狂的でアンダーグラウンドな雰囲気は、ブレイクビートハードコアの土壌になった。そこから生まれた世界観は、荒々しく過激な面と、ピアノのリフや高揚感のあるボーカルが生む祝祭的な面の両方を併せ持った。",
+"src": [
+[
+"https://acm.ac.uk/a-london-sound-the-evolution-of-jungle-music/",
+"acm.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+}
+},
+"rave>jungle": {
+"r": {
+"t": "レイヴでは、ハウスやテクノの安定したキックに、ファンク由来のドラムブレイクを混ぜる試みが生まれた。この試みの中からジャングルが分かれ、テンポも約125BPMから150〜160BPM台へと引き上げられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+]
+]
+},
+"i": {
+"t": "ジャングルは、レイヴで使われていた鋭く刺すようなシンセの音や、ピアノの音をサンプルとして取り込んだ。",
+"src": [
+[
+"https://acm.ac.uk/a-london-sound-the-evolution-of-jungle-music/",
+"acm.ac.uk"
+]
+]
+},
+"c": {
+"t": "レイヴは、違法な倉庫パーティーからクラブへと移っていったイギリスの大規模ダンスイベント文化だった。この文化に、ジャマイカ系移民が持ち込んだサウンドシステムの文化が混ざり合い、ジャングル独自の文化的土壌が形作られた。",
+"src": [
+[
+"https://acm.ac.uk/a-london-sound-the-evolution-of-jungle-music/",
+"acm.ac.uk"
+],
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+]
+]
+}
+},
+"rave>dnb": {
+"r": {
+"t": "レイヴの中でテンポが引き上げられたハードコアは、さらに加速したブレイクビートを生み出した。このブレイクビートの上にジャマイカ系の音楽の約2倍の速さのベースラインを載せる手法が、ドラムンベースの基本のリズムになった。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+]
+]
+},
+"c": {
+"t": "レイヴは、1980年代末のイギリスで広がった大規模な野外・倉庫ダンスパーティー文化だった。この熱狂的で高速なダンスフロアの空気が、ドラムンベースが育つ母体となり、その文化的な性格を形作った。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"rave>happy_hardcore": {
+"r": {
+"t": "ハウスやテクノの安定したキックに、ファンク由来のドラムブレイクを混ぜる流れの中で、レイヴのテンポは約125BPMから150BPM以上へと引き上げられた。ハッピーハードコアは、この流れからより明るい方向へ進んだビートを作り出した。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+]
+]
+},
+"c": {
+"t": "レイヴには、エクスタシーによる高揚感を全員で分かち合う多幸的な空気があった。この空気が、ハッピーハードコアの明るくポジティブな世界観の土台になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+]
+]
+}
+},
+"rave>edm": {
+"c": {
+"t": "レイヴは、違法な倉庫や野外で若者が夜通し踊った草の根の文化だった。この文化は、2000年代以降、商業化された大規模フェスティバルやメインストリームのクラブで楽しまれるEDMという文化へと形を変えて受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/aug/02/how-rave-music-conquered-america",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_dance_music",
+"ウィキペディア（英語）「Electronic dance music」"
+],
+[
+"https://en.wikipedia.org/wiki/Rave",
+"ウィキペディア（英語）「Rave」"
+]
+]
+}
 }
 }
