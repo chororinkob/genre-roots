@@ -20839,5 +20839,1366 @@
 ]
 ]
 }
+},
+"classical>neoclassical_dw": {
+"h": {
+"t": "クラシック音楽に受け継がれてきた楽曲の形式が、Dead Can DanceやIn the Nurseryの作風に取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/darkwave-ma0000012108",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "オーケストラ的なシンセサンプル音源や、室内管弦楽の弦楽器・金管楽器、オーケストラの打楽器に通じる音色が、ネオクラシカルダークウェーブに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_wave",
+"ウィキペディア（英語）「Dark wave」"
+]
+]
+}
+},
+"classical>power_metal": {
+"h": {
+"t": "バロック期のバッハやヴィヴァルディに由来する和音進行や音型が、ネオクラシカルメタルのギタリストたちを経てパワーメタルに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+},
+"i": {
+"t": "クラシックのオーケストラを模したキーボードの音色が、1990年代末以降のシンフォニック系パワーメタルのアレンジに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+}
+},
+"classical>tango": {
+"h": {
+"t": "ピアソラがブーランジェに師事して学んだ対位法の書法が、複数の声部が絡み合うフーガ的な書き方としてタンゴの編曲に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Astor-Piazzolla",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Astor_Piazzolla",
+"ウィキペディア（英語）「Astor Piazzolla」"
+]
+]
+},
+"i": {
+"t": "ピアソラの八重奏団(オクテート・ブエノスアイレス)は、バンドネオン2・ヴァイオリン2・チェロ・コントラバス・ピアノ・エレキギターの編成で歌手を置かず、クラシックの室内楽に通じる新しい響きをタンゴにもたらした。",
+"src": [
+[
+"https://outhere-music.com/en/albums/le-grand-tango",
+"outhere-music.com"
+],
+[
+"https://en.wikipedia.org/wiki/Astor_Piazzolla",
+"ウィキペディア（英語）「Astor Piazzolla」"
+],
+[
+"https://en.wikipedia.org/wiki/Octeto_Buenos_Aires",
+"ウィキペディア（英語）「Octeto Buenos Aires」"
+]
+]
+},
+"c": {
+"t": "ピアソラはパリでブーランジェに師事し、「自分のタンゴを続けよ」との勧めを受けて、クラシックとジャズの要素を混ぜた新しいタンゴを作った。",
+"src": [
+[
+"https://www.britannica.com/biography/Astor-Piazzolla",
+"ブリタニカ"
+],
+[
+"https://outhere-music.com/en/albums/le-grand-tango",
+"outhere-music.com"
+]
+]
+}
+},
+"classical>baroque": {
+"h": {
+"t": "中世からルネサンスにかけて用いられた教会旋法が、17世紀のうちに長調・短調による調性の体系へ置き換わり、バロック音楽の和声の基盤になった。ルネサンス以来の多声的な書き方は、宗教音楽の様式として並行して残った。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/The-tonal-era-and-after-1600-to-the-present",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Baroque-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ルネサンス期から使われていたオルガンやチェンバロなどの鍵盤楽器が、バロック音楽の通奏低音を支える楽器として引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/musical-performance/The-17th-and-18th-centuries",
+"ブリタニカ"
+],
+[
+"https://www.metmuseum.org/essays/music-in-the-renaissance",
+"metmuseum.org"
+]
+]
+},
+"c": {
+"t": "教会と宮廷に仕える作曲家という、それ以前からの西洋音楽の制度的な枠組みが引き継がれ、バロック期には宗教音楽と宮廷音楽の両方が発展する土壌になった。",
+"src": [
+[
+"https://www.metmuseum.org/essays/music-in-the-renaissance",
+"metmuseum.org"
+],
+[
+"https://www.britannica.com/art/orchestra-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Baroque-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>romantic": {
+"h": {
+"t": "古典派までに確立された機能和声の語法を拡張し、半音階的な進行や遠隔調への大胆な転調を用いることで、ロマン派特有の劇的で情感豊かな響きが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/Establishment-of-the-Romantic-idiom",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/harmony-music/Classical-Western-harmony",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "古典派で2本が基本だった木管楽器は19世紀に3~4本に増え、金管楽器にも第3トランペットや第3・第4ホルン、トロンボーンが加わって、ロマン派のオーケストラ編成は拡大した。強弱の表現もpppからfffの範囲まで広がり、大規模で劇的な響きが可能になった。",
+"src": [
+[
+"https://www.britannica.com/art/orchestra-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Dynamics_(music)",
+"ウィキペディア（英語）「Dynamics (music)」"
+]
+]
+},
+"c": {
+"t": "古典派とロマン派をつなぐ存在であったベートーヴェンが、パトロンに縛られない自由な芸術家を自任したことが、個性や主観、感情表現を重んじるロマン派作曲家の基準になった。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/Establishment-of-the-Romantic-idiom",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>minimalism_classical": {
+"r": {
+"t": "複雑化していたクラシックのセリー音楽の様式から離れ、短い音型を規則的に反復させる単純な律動を追求したことが、ミニマリズム特有の拍節感を形作った。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/nov/24/minimalism-at-50",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/biography/Steve-Reich",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ライヒやグラスは、20世紀半ばのクラシックで用いられていた複雑な和声や調性を退け、単一の和音や短いモチーフといった最小限の素材を長く反復する協和的な和声を用いた。ライリーの《In C》は、Cの持続和音を土台にしている。",
+"src": [
+[
+"https://www.britannica.com/biography/Steve-Reich",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/harmony-music/Avant-garde-conceptions-of-harmony",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "初期のライリーやライヒ、グラスは、セリー主義などヨーロッパのモダニズムが置き去りにしてきた旋律や旋法、リズムへ音楽を戻そうとした。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/nov/24/minimalism-at-50",
+"ガーディアン"
+]
+]
+}
+},
+"classical>neoclassicism_music": {
+"h": {
+"t": "ロマン派の濃厚な半音階的和声への反動として、新古典主義では調性に基づく和声が更新・拡張される形で用いられた。ストラヴィンスキーは18世紀ふうの明快な和音を使いながら、それを本来の機能から切り離して自由につなぐ書き方をした。",
+"src": [
+[
+"https://www.britannica.com/biography/Which-features-of-past-European-music-did-Igor-Stravinsky-adapt-in-his-Neoclassical-works",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/musical-composition/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassicism_(music)",
+"ウィキペディア（英語）「Neoclassicism (music)」"
+]
+]
+},
+"i": {
+"t": "新古典主義の作曲家は、大編成のオーケストラを離れて室内楽的な編成を選び、管弦楽法でも楽器セクションの区別を明確にすることで、古典派の明晰な響きを再現しようとした。ヒンデミットの楽器法は、ロマン派よりもモーツァルトに近いとされる。",
+"src": [
+[
+"https://www.britannica.com/art/instrumentation-music/Post-Romanticism-in-the-20th-century-and-beyond",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "新古典主義は、1920年頃にロマン派の感情過多への意図的な反動として現れ、感情の抑制や形式の明晰さといった18世紀後半の美学への回帰を目指した。ストラヴィンスキーがスカルラッティの様式を模倣したことは、その一例である。",
+"src": [
+[
+"https://www.britannica.com/art/musical-composition/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-Neoclassical-composers-react-against-Romantic-and-Impressionist-styles",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>impressionism_music": {
+"h": {
+"t": "機能和声の枠組みから離れ、全音音階や教会旋法、並行和音を用いることで、曖昧で色彩的な響きを特徴とする印象主義音楽の和声語法が形作られた。",
+"src": [
+[
+"https://www.britannica.com/art/harmony-music/Classical-Western-harmony",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-musical-Impressionism-depart-from-traditional-harmonic-relationships",
+"ブリタニカ"
+],
+[
+"https://musictheory.pugetsound.edu/mt21c/Impressionism.html",
+"musictheory.pugetsound.edu"
+]
+]
+},
+"i": {
+"t": "ドビュッシーは、クラシックの管弦楽法を用いて光と影を描くような色彩的な響きを生み出した。楽器の音色の移ろいによる「色彩」のきらめきは、印象主義音楽の特徴になった。",
+"src": [
+[
+"https://www.britannica.com/art/instrumentation-music/Post-Romanticism-in-the-20th-century-and-beyond",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Impressionism-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "印象主義は、感情を雄弁に語ろうとするロマン派の修辞的な姿勢への反動とみなせる。",
+"src": [
+[
+"https://www.britannica.com/art/Impressionism-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>choral": {
+"h": {
+"t": "バッハに代表されるコラールの四声体和声化の書法が、合唱における和声づけの基本的な方法として定着した。",
+"src": []
+},
+"v": {
+"t": "ソプラノ・アルト・テノール・バスの声域に分けて歌うSATBの編成が、カンタータやオラトリオから世俗曲まで、合唱で一般的な声部の配分として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/SATB",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "修道院や大聖堂、教区教会、宮廷礼拝堂といった教会の各機関が、豊かになるにつれて合唱団の壮麗さや完成度を競い合い、合唱の活動と作曲を大きく押し上げた。",
+"src": [
+[
+"https://www.britannica.com/art/choral-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>baroque_pop": {
+"h": {
+"t": "バロック音楽の対位的な旋律の絡み合いが、ロックと融合したバロックポップの楽曲構成に部分的に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Baroque_pop",
+"ウィキペディア（英語）「Baroque pop」"
+]
+]
+},
+"i": {
+"t": "ハープシコードやオーボエ、フレンチホルン、弦楽四重奏といったバロック様式の楽器の音色が、バロックポップのアレンジに取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2007/sep/21/popandrock1",
+"ガーディアン"
+],
+[
+"https://www.allmusic.com/subgenre/baroque-pop-ma0000012101",
+"AllMusic"
+],
+[
+"https://www.charlottesvilleclassical.org/posts/baroque-pop-breakfast",
+"charlottesvilleclassical.org"
+],
+[
+"https://en.wikipedia.org/wiki/Baroque_pop",
+"ウィキペディア（英語）「Baroque pop」"
+]
+]
+},
+"c": {
+"t": "ロックにクラシックの要素を注ぎ込み、荘厳なオーケストラ的なサウンドと劇的な強度を狙う発想が、ロックの初期の荒々しく原始的な姿から離れたバロックポップを生んだ。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/baroque-pop-ma0000012101",
+"AllMusic"
+]
+]
+}
+},
+"classical>opera": {
+"r": {
+"t": "モノディ様式のレチタティーヴォは、自然な話し言葉のリズムを映す独唱として、それまでのポリフォニーの重なりに代わり、言葉の抑揚に沿った拍の運びを取った。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-the-development-of-monody-help-make-opera-possible",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "通奏低音による和声づけの技法が、初期オペラのレチタティーヴォやアリアの伴奏を支える基盤になった。",
+"src": [
+[
+"https://www.britannica.com/art/monody",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-the-development-of-monody-help-make-opera-possible",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "モノディ様式の独唱にチェンバロやリュートなどの通奏低音楽器を伴う響きから、やがてオーケストラ伴奏を伴う大規模な響きへとオペラの音色が発展した。",
+"src": [
+[
+"https://courses.lumenlearning.com/vccs-tcc-music-rford/chapter/monteverdi-orfeo/",
+"courses.lumenlearning.com"
+],
+[
+"http://www.haymarketopera.org/orchestral-players-on-historical-instruments-for-peris-euridice",
+"haymarketopera.org"
+],
+[
+"https://www.britannica.com/art/opera-music/Italy-in-the-first-half-of-the-19th-century",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "言葉の抑揚を重視したモノディ様式のレチタティーヴォの歌い方が確立され、旋律美を追求するベルカント唱法とともにオペラの歌唱の基本になった。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-the-development-of-monody-help-make-opera-possible",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/bel-canto",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "フィレンツェのカメラータに集った人文主義者が、古代ギリシア劇の力を取り戻そうとしたことが、オペラ誕生の動機になった。人文主義の気風と、メディチ家の宮廷音楽劇(インテルメディオ)の伝統が合わさって、オペラが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/monody",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/opera-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>waltz": {
+"r": {
+"t": "クラシックの作曲家たちが演奏会用の作品としてワルツを数多く手がけたことで、4分の3拍子の舞曲のリズムが演奏会用の音楽形式としても発展した。",
+"src": [
+[
+"https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=4169&context=etd",
+"researchrepository.wvu.edu"
+],
+[
+"https://www.britannica.com/art/waltz",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ベルリオーズによるウェーバー《舞踏への勧誘》の管弦楽編曲や、リストの《メフィスト・ワルツ》、ラヴェルの《高雅で感傷的なワルツ》など、クラシックの作曲家が手がけた演奏会用の管弦楽ワルツが、ワルツに舞踏会の楽団とは異なる響きをもたらした。",
+"src": [
+[
+"https://johann-strauss.org.uk/strauss.php/membership?id=121",
+"johann-strauss.org.uk"
+],
+[
+"https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=4169&context=etd",
+"researchrepository.wvu.edu"
+]
+]
+},
+"c": {
+"t": "ウェーバーの《舞踏への勧誘》(1819年)が、ワルツを舞踏場から演奏会の舞台へ移した。ショパンは、ワルツをサロン向けの様式化された作品に仕上げた。",
+"src": [
+[
+"https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=4169&context=etd",
+"researchrepository.wvu.edu"
+],
+[
+"https://www.britannica.com/art/Western-dance/Dance-in-colonial-America",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>symphonic_metal": {
+"h": {
+"t": "管弦楽曲の構成に影響を受けた長い楽曲や、バロック期の和声に通じるネオクラシカルなギター演奏が、シンフォニックメタルの壮大な曲調に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+},
+"i": {
+"t": "クラシックのオーケストラや、それを模したキーボードの音色が、シンフォニックメタルの編成に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+},
+"v": {
+"t": "クラシックの声楽訓練を受けたオペラ的なソプラノの歌唱が、シンフォニックメタルのボーカルスタイルに取り入れられた。ティーヤ・トゥルネンは、そうした声楽訓練を受けたソプラノとして、このジャンルの典型的な声を作った。",
+"src": [
+[
+"https://tarjaturunen.com/short-bio/",
+"tarjaturunen.com"
+],
+[
+"https://www.loudersound.com/bands-artists/interviews/the-whole-thing-was-such-a-shock-everything-was-shaking-and-we-were-crying-for-two-weeks-the-inspiring-sad-and-triumphant-story-of-the-girl-next-door-opera-singer-whod-become-a-heavy-metal-icon",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+}
+},
+"tango>classical": {
+"r": {
+"t": "20世紀のクラシックの作曲家が書いた「コンサート・タンゴ」には、タンゴに特有のリズムの揺れを、踊れるほど残すものがある。ストラヴィンスキーの《タンゴ》(1940年)は、きっぱりと切れるリズムを持つ。",
+"src": [
+[
+"https://www.theabsolutesound.com/articles/tango-for-ears/",
+"theabsolutesound.com"
+]
+]
+},
+"h": {
+"t": "タンゴの和声の骨格である三和音の響きが、サティやストラヴィンスキー、ミヨー、ヒンデミットらによる「コンサート・タンゴ」の一部の系統に保たれた。",
+"src": [
+[
+"https://www.theabsolutesound.com/articles/tango-for-ears/",
+"theabsolutesound.com"
+],
+[
+"https://www.runyanprogramnotes.com/program_note/tango-d-op-165-no-2/",
+"runyanprogramnotes.com"
+]
+]
+},
+"i": {
+"t": "タンゴの主役楽器であるバンドネオンの哀愁を帯びた響きは、クルト・ヴァイルが20世紀前半に、その後は武満徹やカーゲル、バラーダらが、クラシックの作品の楽器編成に取り入れた。",
+"src": [
+[
+"https://www.henrydoktorski.com/free-reed/history/bandoneon.html",
+"henrydoktorski.com"
+],
+[
+"https://kids.britannica.com/students/article/Astor-Piazzolla/312970",
+"kids.britannica.com"
+]
+]
+},
+"c": {
+"t": "タンゴがパリに伝わると、前衛的な作曲家が真っ先に魅了された。19世紀のワルツと同じように、タンゴを書くことは20世紀のクラシックの作曲家にとって標準的な課題になった。",
+"src": [
+[
+"https://www.theabsolutesound.com/articles/tango-for-ears/",
+"theabsolutesound.com"
+]
+]
+}
+},
+"classical>neoclassical_metal": {
+"h": {
+"t": "減七和音やハーモニックマイナースケールといった、バロック期に由来する和声・音階が、ネオクラシカルメタルのギターソロの和声進行に取り入れられた。",
+"src": [
+[
+"https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.4324/9781315742816-5&type=chapterpdf",
+"api.taylorfrancis.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+]
+]
+},
+"i": {
+"t": "ギターでヴァイオリンの音色や奏法の質感(「ヴァイオリン・ノート」)を模したことや、マルムスティーンが合成ハープシコードの音色を使ったことが、ネオクラシカルメタルのギターの音色に取り入れられた。",
+"src": [
+[
+"https://api.taylorfrancis.com/content/chapters/oa-edit/download?identifierName=doi&identifierValue=10.4324/9781315742816-5&type=chapterpdf",
+"api.taylorfrancis.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+]
+]
+}
+},
+"classical>contemporary_classical": {
+"h": {
+"t": "十二音技法や総音列主義によって調性から離れる一方、クラシック音楽が培ってきた対位法や形式構成の書法が、現代音楽の作曲技法の基盤として引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/12-tone-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Arnold-Schoenberg",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>film_score": {
+"r": {
+"t": "オペラ出身のコルンゴルトは、音楽のリズムを話し言葉のリズムに合わせるという手法を、映画音楽に持ち込んだ。",
+"src": [
+[
+"https://www.britannica.com/biography/Erich-Wolfgang-Korngold",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ワーグナーが広めた、人物や概念ごとに主題を割り当てるライトモティーフの手法を、コルンゴルトが最初に映画音楽へ応用した。ジョン・ウィリアムズの『スター・ウォーズ』も、同じ技法を使っている。",
+"src": [
+[
+"https://www.britannica.com/biography/Erich-Wolfgang-Korngold",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Star-Wars-film-score-by-Williams",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "大編成オーケストラによる管弦楽法の響きが、映画音楽のスコアリングにおける音色として取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Star-Wars-film-score-by-Williams",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/film-music",
+"ブリタニカ"
+],
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+]
+]
+},
+"c": {
+"t": "映画音楽は、19世紀末から20世紀初頭の標題音楽(オペラ、バレエ、交響詩)の流れをくむ「オペラ的な」理解から生まれた。ヨーロッパの作曲家が米国へ移ったことが、1930~40年代のハリウッド・サウンドを作った。",
+"src": [
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+],
+[
+"https://www.britannica.com/biography/Erich-Wolfgang-Korngold",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>vgm": {
+"h": {
+"t": "『ドラゴンクエスト』の杉山浩一は、クラシック風のスコアを書き、反復するモチーフや「序曲」「間奏曲」といったクラシック音楽の曲の形を、ゲーム音楽の作曲に取り入れた。",
+"src": [
+[
+"https://www.museumofplay.org/blog/video-games-rock-classical-music/",
+"museumofplay.org"
+]
+]
+},
+"i": {
+"t": "セガの『Carnival』(1980年)がローサスの「Over the Waves」を、コナミの『Gyruss』(1983年)がバッハの《トッカータとフーガ ニ短調》を、それぞれ電子音源で再現するなど、クラシック曲の音がゲーム音楽に取り入れられた。杉山浩一は、1986年に『ドラゴンクエスト』の交響組曲CDを東京ストリングス・アンサンブルの生演奏で制作し、オーケストラによる録音の先駆けになった。",
+"src": [
+[
+"https://www.museumofplay.org/blog/video-games-rock-classical-music/",
+"museumofplay.org"
+],
+[
+"https://en.wikipedia.org/wiki/Video_game_music",
+"ウィキペディア（英語）「Video game music」"
+]
+]
+},
+"c": {
+"t": "杉山浩一は、1987年に「ファミリークラシックコンサート」を開き、ゲーム音楽をクラシックの演奏会のような形でオーケストラに演奏させる試みの先鞭をつけ、以後ほぼ毎年続けた。作曲家の側にもクラシックの影響があり、下村陽子はベートーヴェンやラヴェルから影響を受けた。",
+"src": [
+[
+"https://www.museumofplay.org/blog/video-games-rock-classical-music/",
+"museumofplay.org"
+],
+[
+"https://en.wikipedia.org/wiki/Video_game_music",
+"ウィキペディア（英語）「Video game music」"
+]
+]
+}
+},
+"classical>flamenco": {
+"h": {
+"t": "クラシックギターの和音を伴うアルペジオ奏法が、フラメンコギターの伴奏に和声的な厚みを加える形で取り入れられたとされる。",
+"src": []
+},
+"i": {
+"t": "タレガやリョベートに由来するトレモロ奏法が、フラメンコギターの装飾的な音の震えとして取り入れられたとされる。",
+"src": []
+},
+"c": {
+"t": "演奏会で聴かせる独奏楽器というクラシックギターの位置づけが、フラメンコギターが伴奏楽器から独奏楽器としても扱われるようになる流れに影響したとされる。",
+"src": []
+}
+},
+"flamenco>classical": {
+"r": {
+"t": "『スペインの庭の夜』にみられるアンダルシア地方の民俗音楽やフラメンコに由来する舞曲的なリズムが、ファリャの管弦楽作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Nights-in-the-Gardens-of-Spain",
+"ブリタニカ"
+],
+[
+"https://www.athena-publishing.com/series/atssh/icadce-22/articles/113/view",
+"athena-publishing.com"
+]
+]
+},
+"h": {
+"t": "フラメンコの装飾的な歌い回しや半音階的な動きに由来する響きが、ファリャの旋律や和声の着想源になった。",
+"src": []
+},
+"i": {
+"t": "フラメンコギターに特有の不協和な響きが、ファリャの楽器法や音の重ね方に影響を与えた。",
+"src": [
+[
+"https://classicalguitarmagazine.com/manuel-de-falla-and-his-love-of-the-guitar/",
+"classicalguitarmagazine.com"
+],
+[
+"https://www.athena-publishing.com/series/atssh/icadce-22/articles/113/view",
+"athena-publishing.com"
+]
+]
+},
+"v": {
+"t": "『恋は魔術師』の歌の部分は、アンダルシア地方の民謡(カンテ・ホンド系)に由来する。胸声を使った喉にかかるスペイン民謡特有の歌い方で歌われる。",
+"src": [
+[
+"http://www.classicalnotes.net/classics/falla.html",
+"classicalnotes.net"
+],
+[
+"https://www.hollywoodbowl.com/works/el-amor-brujo",
+"hollywoodbowl.com"
+]
+]
+},
+"c": {
+"t": "アンダルシア地方のフラメンコの世界観や民俗性への関心が、ファリャの『恋は魔術師』をはじめとする作品の題材や雰囲気の着想源になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Manuel-de-Falla",
+"ブリタニカ"
+],
+[
+"https://www.hollywoodbowl.com/works/el-amor-brujo",
+"hollywoodbowl.com"
+],
+[
+"https://www.britannica.com/art/flamenco",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>third_stream": {
+"r": {
+"t": "クラシック音楽の拍節的に規則正しいリズム構造が、ジャズの即興的なスウィング感と並置される形でサードストリームの楽曲に組み込まれた。",
+"src": []
+},
+"h": {
+"t": "十二音技法に代表されるクラシックの和声・音組織の手法が、ジャズの和声進行と組み合わされる形でサードストリームに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Gunther-Schuller",
+"ブリタニカ"
+],
+[
+"https://ethaniverson.com/interview-with-gunther-schuller-part-1/",
+"ethaniverson.com"
+],
+[
+"https://www.jazztimes.com/archives/gunther-schuller-third-stream-from-the-source/",
+"jazztimes.com「Gunther Schuller: Third Stream from the 」"
+]
+]
+},
+"i": {
+"t": "弦楽四重奏などクラシックの室内楽編成の楽器の音色が、ジャズの即興演奏の編成と組み合わされてサードストリームに取り入れられた。",
+"src": [
+[
+"https://ethaniverson.com/interview-with-gunther-schuller-part-1/",
+"ethaniverson.com"
+],
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+]
+]
+},
+"c": {
+"t": "演奏会で聴かせる芸術音楽としてのクラシックの位置づけが、ジャズを即興演奏の娯楽音楽から芸術音楽として扱おうとするサードストリームの考え方の背景になった。",
+"src": [
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+],
+[
+"https://www.britannica.com/biography/Gunther-Schuller",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>chamber_music": {
+"r": {
+"t": "メヌエットとトリオに代表される舞曲由来の3拍子の律動が、古典派の4楽章構成の中の一つの楽章の型として室内楽に定着した。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/Sonata-form",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Historical-development",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-the-Classical-string-quartet-arrange-its-four-movements",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ソナタ形式における主題の提示・展開・再現という調性の配置が、室内楽の楽曲構成の基本型になった。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/Sonata-form",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Historical-development",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "弦楽四重奏における4つの弦楽器が対等に掛け合う書法が、室内楽特有の音の重なり方として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/Historical-development",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/Sonata-form",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "家庭の広間や宮殿の一室といった親密な場で演奏するという室内楽の性格は、15世紀半ばからの西洋音楽の伝統に由来する。クラシックの古典派の時代(1750年ごろから)には、弦楽四重奏が室内楽の中心的な編成になり、今日につながる室内楽の姿が確立した。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/Sonata-form",
+"ブリタニカ"
+]
+]
+}
+},
+"polka>classical": {
+"r": {
+"t": "ポルカに特有の2拍子の軽快で跳ねるような舞曲のリズムが、スメタナやドヴォルジャークらの管弦楽作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/polka",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Slavonic-Dances-by-Dvorak",
+"ブリタニカ"
+],
+[
+"https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68062",
+"hyperion-records.co.uk"
+]
+]
+},
+"h": {
+"t": "ポルカの民俗舞曲らしい単純で明快な和声進行が、クラシックの作曲家による編曲作品の響きの土台になった。",
+"src": []
+},
+"i": {
+"t": "民俗舞踊で親しまれてきたポルカの軽快な音の質感が、オーケストラ編成に移し替えられる形でクラシック作品に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ボヘミアの農村の祭りや舞踏会に根ざしたポルカの民俗性が、スメタナやドヴォルジャークの民族色豊かな作品の着想源になった。",
+"src": [
+[
+"https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68062",
+"hyperion-records.co.uk"
+],
+[
+"https://www.laphil.com/works/the-bartered-bride-overture-three-dances",
+"laphil.com"
+],
+[
+"https://www.britannica.com/topic/Slavonic-Dances-by-Dvorak",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>christmas_music": {
+"h": {
+"t": "バロック期のカンタータに由来する、複数の声部が絡み合う対位法の書き方や和声づけが、クリスマス音楽の作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "教会音楽に由来するオルガンや合唱、弦楽器の響きが、クリスマス・カンタータやモテットの音色として取り入れられた。",
+"src": []
+},
+"v": {
+"t": "モテットに代表される多声の合唱様式の歌い方が、クリスマス音楽の歌唱に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "教会暦に沿って降誕を祝うキリスト教の典礼文化が、クリスマス音楽が作られ続ける背景になった。",
+"src": [
+[
+"https://www.alfred.com/blogs/alfred-music-blog/history-christmas-carol",
+"alfred.com"
+],
+[
+"https://www.britannica.com/topic/Christmas-Oratorio-by-Bach",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>shinkyoku": {
+"r": {
+"t": "拍節感の明晰さといったクラシック音楽の律動の枠組みが、新日本音楽の曲づくりに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Traditional-styles",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Koto-music",
+"ブリタニカ"
+],
+[
+"https://ja.wikipedia.org/wiki/宮城道雄",
+"ウィキペディア（日本語）「宮城道雄」"
+]
+]
+},
+"h": {
+"t": "洋楽の和声をそのまま当てはめず、日本音楽に適した独自の和声を模索する姿勢が、宮城道雄の作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クラシックの熱心な愛好家だった宮城道雄は、箏の音楽にハーモニーを求め、洋楽と同じ七音音階を奏でられる低音用の箏として十七絃を考案した。",
+"src": [
+[
+"https://www.gllc.or.jp/llm/magazine/wagakki/wagakki-07/",
+"gllc.or.jp"
+],
+[
+"https://miyagikai.gr.jp/about/",
+"miyagikai.gr.jp「宮城道雄について」"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Traditional-styles",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "独奏楽器とオーケストラを組み合わせる協奏曲の演奏会形式が、『神仙調協奏曲』など新日本音楽の作品形式の着想源になった。",
+"src": [
+[
+"http://www7b.biglobe.ne.jp/~andomasateru/renzoku3.html",
+"www7b.biglobe.ne.jp「安藤政輝 宮城道雄全作品連続演奏会」"
+],
+[
+"https://recogei.ontomo-mag.com/article/special-column/p-36387/",
+"recogei.ontomo-mag.com"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Traditional-styles",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>artcore": {
+"h": {
+"t": "クラシック音楽に通じる叙情的で旋律重視の和声進行が、感傷的なメロディを特徴とするアートコアの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アコースティックなピアノや弦楽器の響きが、高速ドラムンベースやEDMのビートと組み合わされる形でアートコアに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アートコア",
+"ウィキペディア（日本語）「アートコア」"
+]
+]
+}
+},
+"classical>shoka": {
+"h": {
+"t": "欧米の旋律に日本語の歌詞を当て、西洋式の和声づけで教えるという書法が、唱歌の作曲に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+],
+[
+"http://www.tsugane.jp/meiji/tenji/tenji_hin/organ_syoka.html",
+"tsugane.jp"
+],
+[
+"https://lab.ndl.go.jp/dl/book/1121219?page=9",
+"lab.ndl.go.jp"
+]
+]
+},
+"i": {
+"t": "西洋楽器であるリードオルガン(足踏みオルガン)の響きが、明治20年の公立学校への正式導入を経て、唱歌の伴奏の音色として取り入れられた。",
+"src": [
+[
+"http://www.tsugane.jp/meiji/tenji/tenji_hin/organ_syoka.html",
+"tsugane.jp"
+],
+[
+"https://lab.ndl.go.jp/dl/book/1121219?page=9",
+"lab.ndl.go.jp"
+]
+]
+},
+"v": {
+"t": "メーソンが関わった学校音楽では、西洋式の歌唱指導と合唱の使用が教育の基本になり、唱歌の歌い方として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ドイツやアメリカの学校教育で歌われていた唱歌の旋律やその教育観が、日本の学校教育における唱歌の手本として取り入れられた。",
+"src": [
+[
+"https://www.ritsumei.ac.jp/acd/re/k-rsc/lcs/kiyou/pdf_26-1/RitsIILCS_26.1pp.63-70HOWE.pdf",
+"ritsumei.ac.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>gunka": {
+"r": {
+"t": "行進曲に由来する2分の4拍子の規則正しい歩調のリズムが、明治から昭和の軍歌を通じて基本的な拍子として取り入れられた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"h": {
+"t": "西洋式の吹奏楽の和声づけの書法が、軍歌の伴奏編曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "トランペットやトロンボーン、ティンパニ、クラリネットといった西洋式の楽器の音色が、軍歌の演奏に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+],
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://en.wikipedia.org/wiki/Gunka",
+"ウィキペディア（英語）「Gunka」"
+]
+]
+},
+"c": {
+"t": "軍歌は、西洋式の軍隊と軍楽隊の導入によって生まれた。軍楽隊の指導は英仏独の楽長やお雇い外国人が担い、西洋式の行進曲や愛国的な曲が軍楽の中心的な演目になった。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+]
+]
+}
+},
+"medieval>classical": {
+"r": {
+"t": "12世紀の多声音楽では、記譜上の音の組み合わせ(リガチュア)が短い反復パターン(リズム・モード)を表すようになった。1260年ごろにフランコ・フォン・ケルンが音価を整理したことが、13世紀後半から15世紀の定量記譜法の土台になり、現代の2対1の音価関係や拍子記号の一部に受け継がれている。",
+"src": [
+[
+"https://www.britannica.com/art/musical-notation/Evolution-of-Western-staff-notation",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "聖歌の旋律をカントゥス・フィルムス(既存の旋律)として使い、その上に別の旋律を重ねる書法が、西洋の多声音楽の出発点になった。オルガヌムでは聖歌に4度や5度で第2の声部が加えられ、のちに13世紀のモテットでは、聖歌をテノール(低い声部)が保持する形に発展した。",
+"src": [
+[
+"https://www.britannica.com/art/cantus-firmus",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/The-Middle-Ages",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "グレゴリオ聖歌に代表される単旋律の斉唱から、声部を重ねて歌うオルガヌムの多声の歌い方へと発展したことが、クラシック音楽の歌唱法の基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/The-Middle-Ages",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/cantus-firmus",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "教会の典礼のために音楽が記譜・保存されるという営みが、クラシック音楽が記譜によって継承される文化の出発点になった。",
+"src": [
+[
+"https://www.britannica.com/art/musical-notation/Evolution-of-Western-staff-notation",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Guido-dArezzo-Italian-musician",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/musical-notation",
+"ブリタニカ"
+]
+]
+}
+},
+"choral>classical": {
+"h": {
+"t": "コラールの四声体和声化の技法が、クラシック音楽における和声づけの規範の一部になった。",
+"src": [
+[
+"https://www.britannica.com/art/chorale",
+"ブリタニカ"
+],
+[
+"https://www.music.ox.ac.uk/files/choraleharmonisationinstructionspdf",
+"music.ox.ac.uk"
+]
+]
+},
+"c": {
+"t": "宗教的な合唱音楽が記譜された音楽の中心だったルネサンス期の営みが、クラシック音楽の伝統の基盤になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Giovanni-Pierluigi-da-Palestrina/Music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/counterpoint-music/The-Classical-period",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/Vocal-music-in-the-16th-century",
+"ブリタニカ"
+]
+]
+}
+},
+"baroque>classical": {
+"h": {
+"t": "バロック時代に確立された共通慣行の調性(機能和声)の体系が、その後の西洋クラシック音楽やポピュラー音楽でも広く使われ続けている。",
+"src": [
+[
+"https://www.britannica.com/art/harmony-music/Classical-Western-harmony",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/The-tonal-era-and-after-1600-to-the-present",
+"ブリタニカ"
+]
+]
+}
+},
+"waltz>classical": {
+"r": {
+"t": "ワルツに特有の4分の3拍子の舞曲のリズムが、ショパンやチャイコフスキー、シュトラウス父子らクラシックの作曲家の作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/waltz",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>euphoric_trance": {
+"h": {
+"t": "クラシック音楽に通じる弦楽的な和声や旋律のパターンが、ユーフォリックトランスに取り入れられている。ブレイクダウンの部分は、弦楽器の和声と旋律を土台に作られることが多い。",
+"src": [
+[
+"https://www.armadamusic.com/news/trance-music",
+"armadamusic.com"
+],
+[
+"https://online.ucpress.edu/jpms/article/33/2/99/117121/Falling-UpAscent-in-Electronic-Dance-Music",
+"online.ucpress.edu"
+]
+]
+},
+"i": {
+"t": "ストリングスを模したシンセサウンドなど、オーケストラの響きを思わせる音色が、ユーフォリックトランスのアレンジに取り入れられた。",
+"src": [
+[
+"https://www.armadamusic.com/news/trance-music",
+"armadamusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+}
+},
+"classical>heavy_metal": {
+"h": {
+"t": "バッハやヴィヴァルディに代表されるバロック期の和声進行や高速なパッセージが、リッチー・ブラックモアやイングヴェイ・マルムスティーンらのギターソロに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://www.furious.com/perfect/ritchieblackmore.html",
+"furious.com"
+],
+[
+"https://www.classical-music.com/articles/classical-music-heavy-metal",
+"classical-music.com"
+]
+]
+},
+"c": {
+"t": "1980年代のヘヴィメタルは、バッハやヴィヴァルディらバロックの音楽を手本に、技巧を極めた名人芸(ヴィルトゥオーゾ)を理想とする考え方を取り入れた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>prog_rock": {
+"r": {
+"t": "ストラヴィンスキーやヒナステラら、東欧出身や20世紀のモダニズムの作曲家によるリズムと和声が、一部のプログレッシブロックのバンドで引き合いに出された。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.14.20.3/mto.14.20.3.lundberg.html",
+"mtosmt.org"
+]
+]
+},
+"h": {
+"t": "19世紀クラシック音楽の半音階的な和声進行や転調の手法が、プログレッシブロックの和音の言葉づかいに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クラシックの管弦楽やキーボード音楽の響きが、クラシック作品の編曲やそこから着想を得た楽曲を通じてプログレッシブロックに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Emerson-Lake-and-Palmer",
+"ブリタニカ"
+],
+[
+"https://mtosmt.org/issues/mto.14.20.3/mto.14.20.3.lundberg.html",
+"mtosmt.org"
+]
+]
+},
+"c": {
+"t": "プログレッシブロックのバンドがクラシックの要素を取り入れたのは、文化的な権威や正統性を得ようとする意図によるものとみる解釈がある。これに対し、既成の文化に異議を唱えるカウンターカルチャーの側面から取り入れたとみる見方もある。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.14.20.3/mto.14.20.3.lundberg.html",
+"mtosmt.org"
+],
+[
+"https://www.britannica.com/topic/Emerson-Lake-and-Palmer",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>bossa_nova": {
+"h": {
+"t": "ドビュッシーら印象主義音楽にみられる非機能和声の色彩的な響きが、ボサノヴァに特徴的なテンションを含む和声進行の着想源の一つになったとされる。",
+"src": [
+[
+"https://www.allaboutjazz.com/musicians/antonio-carlos-jobim/",
+"allaboutjazz.com"
+]
+]
+}
+},
+"ragtime>classical": {
+"r": {
+"t": "ラグタイムに特有のシンコペーションを多用する軽快なリズムが、サティやドビュッシー、ストラヴィンスキーら20世紀初頭のヨーロッパの作曲家の作品に取り入れられた。",
+"src": [
+[
+"https://interlude.hk/stravinsky-meets-modern/",
+"interlude.hk"
+],
+[
+"https://interlude.hk/satie-discovers-ragtime/",
+"interlude.hk"
+],
+[
+"https://interlude.hk/paris-does-the-ragtime-debussy-satie-antheil-and-stravinsky/",
+"interlude.hk"
+]
+]
+},
+"c": {
+"t": "1900年のパリ万博でのスーザ楽団の演奏をきっかけに、パリでケークウォークやラグタイムが流行した。ドビュッシーの《ゴリウォーグのケークウォーク》やサティの《パラード》は、その流行を取り込んだ作品である。",
+"src": [
+[
+"https://interlude.hk/paris-does-the-ragtime-debussy-satie-antheil-and-stravinsky/",
+"interlude.hk"
+]
+]
+}
 }
 }
