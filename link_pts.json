@@ -30819,5 +30819,443 @@
 ]
 ]
 }
+},
+"uk_garage>two_step": {
+"r": {
+"t": "UKガラージの四つ打ちのキックパターンから、各小節の2拍目と4拍目のキックを抜き3拍目のキックをずらすことで、2ステップ特有の跳ねるビート構造が生まれた。",
+"src": [
+[
+"https://ora.ox.ac.uk/objects/uuid:ebbd17f6-ba39-43ae-992f-3f16737e9a9e/files/dr207tq128",
+"ora.ox.ac.uk"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+},
+"i": {
+"t": "UKガラージで使われていたシンセサウンドやベースラインの質感が、2ステップにも引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"v": {
+"t": "UKガラージのクラブで定着していたMCを起用するスタイルが、2ステップにも引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"c": {
+"t": "UKガラージを流していたロンドンの海賊ラジオ局という同じ場で、2ステップの文化が育った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+}
+},
+"uk_garage>uk_bass": {
+"r": {
+"t": "UKガラージから分かれた2ステップの、打楽器が前に出てベースが引っぱるリズムが、ダブステップやポストダブステップ、フューチャーガラージを経て、UKベースのリズムの下地になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/UK_bass",
+"ウィキペディア（英語）「UK bass」"
+]
+]
+},
+"i": {
+"t": "UKガラージで強調されていた低音のサブベースの鳴らし方が、UKベースにおける重心の低い太いベースラインの音作りへと受け継がれた。",
+"src": []
+}
+},
+"uk_garage>afroswing": {
+"r": {
+"t": "UKガラージのシンコペーションを効かせたシャッフル感のあるビートの刻み方が、アフロスウィングではダンスホールやアフロビーツ由来のパーカッションのリズムと混ざり合う形で受け継がれた。",
+"src": []
+}
+},
+"uk_garage>grime": {
+"r": {
+"t": "UKガラージのシンコペーションを効かせたシャッフルのリズムは、グライムではテンポを上げた重いキックのリズムに置き換わった。",
+"src": [
+[
+"https://www.theguardian.com/music/2018/jun/01/inside-grime-true-history-dan-hancox-dj-target-wiley-dizzee-rascal-stormzy",
+"ガーディアン"
+],
+[
+"https://ora.ox.ac.uk/objects/uuid:ebbd17f6-ba39-43ae-992f-3f16737e9a9e/files/dr207tq128",
+"ora.ox.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Grime_music",
+"ウィキペディア（英語）「Grime music」"
+]
+]
+},
+"i": {
+"t": "UKガラージの歪んだ重いベースラインの音作りが、グライムの陰のある音づくりへと変化していった。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-garage-pop-craig-david",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2018/jun/01/inside-grime-true-history-dan-hancox-dj-target-wiley-dizzee-rascal-stormzy",
+"ガーディアン"
+]
+]
+},
+"v": {
+"t": "UKガラージのクラブでMCが合いの手を入れていたボーカルスタイルが、グライムでは言葉数の多い攻撃的なラップのスタイルへと発展した。",
+"src": [
+[
+"https://www.theguardian.com/music/2018/jun/01/inside-grime-true-history-dan-hancox-dj-target-wiley-dizzee-rascal-stormzy",
+"ガーディアン"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+]
+]
+},
+"c": {
+"t": "UKガラージのクラブやレイヴを中心とした享楽的な文化が、グライムでは若者がストリートの現実を語る硬派な文化へと変わった。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-garage-pop-craig-david",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2018/jun/01/inside-grime-true-history-dan-hancox-dj-target-wiley-dizzee-rascal-stormzy",
+"ガーディアン"
+]
+]
+}
+},
+"two_step>uk_garage": {
+"r": {
+"t": "2ステップで確立された、キックを間引いて空白を作りスネアを跳ねるように配置するビート構造が、その後のUKガラージ全体で標準的なリズムパターンとして定着した。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-garage-pop-craig-david",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2019/aug/16/is-aj-tracey-ushering-in-a-uk-garage-revival",
+"ガーディアン"
+]
+]
+}
+},
+"speed_garage>uk_garage": {
+"r": {
+"t": "スピードガラージで使われていたスピンバックやリバースさせたドラムの音作りが、UKガラージのビート作りにも引き継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-garage-pop-craig-david",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+},
+"i": {
+"t": "スピードガラージの太く強調したサブベースの鳴らし方が、UKガラージのベースラインの音作りに取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/culture/2019/may/16/the-best-uk-garage-tracks-ranked",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_garage",
+"ウィキペディア（英語）「Speed garage」"
+]
+]
+},
+"v": {
+"t": "スピードガラージで使われたジャマイカのラガ(ダンスホール)由来のボーカルスタイルが、UKガラージのボーカルトラックにも取り入れられた。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+}
+},
+"jungle>uk_garage": {
+"r": {
+"t": "ジャングルの、ブレイクビートを細かく刻んで配置する手法が、UKガラージのビートの刻み方に取り入れられた。",
+"src": [
+[
+"https://ora.ox.ac.uk/objects/uuid:ebbd17f6-ba39-43ae-992f-3f16737e9a9e/files/dr207tq128",
+"ora.ox.ac.uk"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://www.tandfonline.com/doi/abs/10.1080/03007766.2024.2320584",
+"tandfonline.com"
+]
+]
+},
+"i": {
+"t": "ジャングルの重く低いベースラインの音作りが、UKガラージの低音の鳴らし方に引き継がれた。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_garage",
+"ウィキペディア（英語）「Speed garage」"
+]
+]
+},
+"v": {
+"t": "ジャングルで使われたラガチャット(ジャマイカ由来の語りかけるようなボーカルスタイル)が、UKガラージのボーカルトラックにも取り入れられた。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://www.theguardian.com/culture/2019/may/16/the-best-uk-garage-tracks-ranked",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"c": {
+"t": "UKガラージは、ジャングルのレイヴの別室で流れる音楽として育ち、そこから独立した文化を築いた。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-garage-pop-craig-david",
+"ガーディアン"
+],
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://www.theguardian.com/culture/2019/may/16/the-best-uk-garage-tracks-ranked",
+"ガーディアン"
+]
+]
+}
+},
+"uk_garage>future_garage": {
+"r": {
+"t": "UKガラージの2ステップに由来する跳ねるビートの感覚が、フューチャーガラージのビート作りに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/why-burials-untrue-is-the-most-important-electronic-album-of-the-century-so-far/",
+"Pitchfork「Why Burial’s Untrue Is the Most Importan」"
+],
+[
+"https://pitchfork.com/reviews/albums/10877-untrue/",
+"Pitchfork"
+],
+[
+"https://www.factmag.com/2012/07/01/burial-interview/",
+"factmag.com"
+],
+[
+"https://www.theguardian.com/music/2011/aug/13/herve-electronic-music-genres-moombahton",
+"ガーディアン「Moombahton, Nu-Jungle, Future Garage? Le」"
+],
+[
+"https://en.wikipedia.org/wiki/Future_garage",
+"ウィキペディア（英語）「Future garage」"
+]
+]
+},
+"v": {
+"t": "UKガラージで多用されたピッチを上げた女性ボーカルの使い方が、フューチャーガラージではボーカルを切り貼りして加工する手法へと変形された。",
+"src": [
+[
+"https://www.factmag.com/2012/07/01/burial-interview/",
+"factmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Future_garage",
+"ウィキペディア（英語）「Future garage」"
+]
+]
+},
+"c": {
+"t": "UKガラージやレイヴの古い曲が下敷きとなり、その世界観がフューチャーガラージの音楽文化に引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/grime-dubstep/7767-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://www.factmag.com/2012/07/01/burial-interview/",
+"factmag.com"
+]
+]
+}
+},
+"uk_garage>uk_funky": {
+"r": {
+"t": "UKガラージのシンコペーションしたビートの感覚が、UKファンキーではソカ的なビートやカリブ・アフリカ系のパーカッションのリズムと組み合わされた。",
+"src": [
+[
+"https://web.archive.org/web/20140424092849/http://www.theguardian.com/music/musicblog/2008/aug/18/brokenbeatmeetstribalhousenowthatswhaticallfunky",
+"web.archive.org"
+],
+[
+"https://pitchfork.com/features/grime-dubstep/7767-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/UK_funky",
+"ウィキペディア（英語）「UK funky」"
+]
+]
+},
+"i": {
+"t": "UKガラージで使われていたシンセサウンドの質感が、UKファンキーのパーカッシブなシンセの音作りに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "UKガラージのボーカルの様式が、UKファンキーのボーカルにも引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/UK_funky",
+"ウィキペディア（英語）「UK funky」"
+]
+]
+},
+"c": {
+"t": "UKガラージを支えていた海賊ラジオ局という場と、黒人を中心とした担い手の文化が、UKファンキーにも引き継がれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/399902-the-lasting-legacy-of-uk-funky",
+"beatportal.com「The Lasting Legacy of UK Funky」"
+],
+[
+"https://pitchfork.com/features/grime-dubstep/7901-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+}
+},
+"rnb>uk_garage": {
+"r": {
+"t": "R&Bの遅くて単純なドラムパターンが、UKガラージの初期の商業向けの楽曲のリズムに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+},
+"v": {
+"t": "R&Bのボーカルの要素が、UKガラージでは細かく切り刻んでリズムに合わせて組み替える歌い方へと作り変えられた。",
+"src": [
+[
+"https://monoskop.org/images/0/0e/Nelson_Alondra_ed_Afrofuturism_Social_Text.pdf",
+"monoskop.org"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+}
+},
+"uk_garage>post_dubstep": {
+"r": {
+"t": "UKガラージや2ステップのシンコペーションしたビート作りの手法が、ポストダブステップの実験的なビート構成の土台の一部として受け継がれた。",
+"src": [
+[
+"https://www.spin.com/articles/listen-10-post-dubstep-artists-who-matter",
+"spin.com"
+],
+[
+"https://www.musicradar.com/news/beginners-guide-to-post-dubstep",
+"musicradar.com「The beginner's guide to: post-dubstep」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-dubstep",
+"ウィキペディア（英語）「Post-dubstep」"
+]
+]
+},
+"c": {
+"t": "UKガラージのアンダーグラウンドなクラブ・レイヴ文化が、ポストダブステップの実験的でアンダーグラウンド志向の制作文化へと受け継がれた。",
+"src": []
+}
+},
+"uk_garage>future_bass": {
+"r": {
+"t": "UKガラージのシンコペーションしたビートの感覚が、フューチャーベースではEDMトラップやダブステップのビートと組み合わされる形で取り入れられた。",
+"src": []
+}
+},
+"uk_garage>uk_drill": {
+"r": {
+"t": "UKガラージのドラムパターンを組む伝統が、2ステップや4ステップといった型を経て、UKドリルのビート作りにも受け継がれた。",
+"src": [
+[
+"https://djmag.com/longreads/these-are-most-exciting-uk-drill-producers-right-now",
+"djmag.com"
+],
+[
+"https://www.complex.com/music/2019/12/drake-war-drill-producer-axl-beats-interview",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+},
+"i": {
+"t": "UKガラージの重みのあるベースラインの音作りが、UKドリルのベースの音作りにも取り入れられた。",
+"src": [
+[
+"https://djmag.com/longreads/these-are-most-exciting-uk-drill-producers-right-now",
+"djmag.com"
+]
+]
+}
 }
 }
