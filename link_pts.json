@@ -6082,5 +6082,494 @@
 ]
 ]
 }
+},
+"j_rock>anime_music": {
+"h": {
+"t": "ギターロックらしいパワーコードを軸にした進行や、サビに向けて盛り上がる転調が、タイアップ曲を通じてアニメ主題歌の作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エレキギターの歪んだ音と、ギター・ベース・ドラムのバンド編成によるロックサウンドが、アニメ主題歌の音作りに取り入れられた。",
+"src": [
+[
+"https://mikiki.tokyo.jp/articles/-/46613",
+"mikiki.tokyo.jp"
+],
+[
+"https://deeptokyo.jp/anime_manga/7221/",
+"deeptokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+]
+]
+},
+"c": {
+"t": "ロックバンドがアニメ作品の主題歌を担当するタイアップの慣習が広まり、バンド文化がアニメファン層に浸透した。",
+"src": [
+[
+"https://mikiki.tokyo.jp/articles/-/46613",
+"mikiki.tokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://www.guidoor.jp/media/animesong-history-heisei/",
+"guidoor.jp"
+],
+[
+"https://diamond.jp/articles/-/389233?page=2",
+"diamond.jp"
+]
+]
+}
+},
+"anime_music>j_rock": {
+"h": {
+"t": "サビ前に盛り上がるフレーズを加える作りや、1コーラスをおよそ90秒にまとめる作りといった、アニソン特有の曲の尺や構成の感覚が、ジェイロックのバンドの曲作りにも持ち込まれた。",
+"src": [
+[
+"https://rockinon.com/interview/detail/213941",
+"rockinon.com"
+]
+]
+}
+},
+"j_core>anime_music": {
+"r": {
+"t": "高速なBPMで刻まれる四つ打ちやブレイクビーツが、一部のアニメ主題歌・挿入歌の疾走感のあるビートに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "歪んだキックや硬質なデジタルシンセの音色が、アニメ主題歌の電子音によるサウンドに取り入れられた。",
+"src": []
+}
+},
+"anime_music>j_core": {
+"h": {
+"t": "アニメソングのポップで親しみやすいメロディが、Jコアのトラックにサンプル素材として取り込まれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://en.wikipedia.org/wiki/J-core",
+"ウィキペディア（英語）「J-core」"
+]
+]
+},
+"v": {
+"t": "アニメの歌声をサンプリングし、スピードコアなど高速なビートに重ねて使う手法が、Jコアに取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://gigazine.net/news/20150121-j-core-inside/",
+"gigazine.net「日本のアニメから生まれた音楽ジャンル「J-CORE」とは？」"
+]
+]
+}
+},
+"vocaloid_music>anime_music": {
+"r": {
+"t": "ボカロ曲特有の目まぐるしい展開とBPMの速い刻みのビートが、ボカロP出身の作家を通じてアニメ主題歌の作りに持ち込まれた。",
+"src": []
+},
+"v": {
+"t": "ボカロ曲に特有の、人が歌うには難しい速いテンポや広い音域のメロディを歌いこなす歌手が増え、アニメ主題歌の歌い方に取り入れられた。",
+"src": [
+[
+"https://rockinon.com/interview/detail/215701",
+"rockinon.com"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/45998",
+"mikiki.tokyo.jp"
+]
+]
+},
+"c": {
+"t": "ニコニコ動画発のボカロP文化が、アニメ音楽制作に人材を送り出す新しいルートとして定着した。",
+"src": [
+[
+"https://realsound.jp/2019/03/post-338113_2.html",
+"realsound.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/46613",
+"mikiki.tokyo.jp"
+]
+]
+}
+},
+"anime_music>denpa_song": {
+"r": {
+"t": "アニメソングに多いアップテンポな曲調が、テクノ系の伴奏をまとう電波ソングのビートに受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+]
+]
+},
+"h": {
+"t": "アニソンに広く見られる、長調による明るい曲調が、電波ソングにも受け継がれている。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+},
+"i": {
+"t": "アニメ主題歌で使われるシンセサイザーを多用した音色の作り方が、電波ソングの電子音によるサウンドにも引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+]
+]
+},
+"v": {
+"t": "声優によるキャラクターソング特有の、高めのキーで可愛らしく歌う唱法が、電波ソングに受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/キャラクターソング",
+"ウィキペディア（日本語）「キャラクターソング」"
+]
+]
+}
+},
+"denpa_song>anime_music": {
+"h": {
+"t": "電波ソングのめまぐるしく転調を重ねるコミカルな進行が、一部のアニソンの作風に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "電波ソングのチープで賑やかな電子音と効果音を多用したアレンジが、アニソンのサウンドに反映された。",
+"src": []
+},
+"v": {
+"t": "電波ソングのかわいらしいラップ調の歌い方が、『化物語』の『恋愛サーキュレーション』のような一部のアニソンの歌唱に引き継がれた。",
+"src": [
+[
+"https://www.lisani.jp/0000100252/2/",
+"lisani.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+},
+"c": {
+"t": "オタク向けにポップでコミカルに作る電波ソングの作風が、2006年から2008年にかけて一部のアニメ主題歌にも取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/46613",
+"mikiki.tokyo.jp"
+],
+[
+"https://www.lisani.jp/0000100252/2/",
+"lisani.jp"
+]
+]
+}
+},
+"anime_music>doujin_music": {
+"h": {
+"t": "原曲であるアニメソングのコード進行やメロディラインを土台にしながら独自に再構成するアレンジが、同人音楽のカバーやリミックスに受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/同人音楽",
+"ウィキペディア（日本語）「同人音楽」"
+],
+[
+"https://premium.kai-you.net/article/254",
+"premium.kai-you.net"
+]
+]
+},
+"i": {
+"t": "アニメソングの音色を模倣しながら、新しい音やリズムに作り変える編曲の手法が、同人音楽のアレンジ文化に広がった。",
+"src": [
+[
+"https://premium.kai-you.net/article/254",
+"premium.kai-you.net"
+]
+]
+},
+"v": {
+"t": "アニメのキャラクターソングの歌唱スタイルが、同人のカバー曲の歌い手に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "アニメやゲーム作品のファンコミュニティがそのまま同人即売会や音楽即売会に流れ込み、二次創作文化を支える土台になった。",
+"src": [
+[
+"https://www.itmedia.co.jp/news/article/1604/07/1160407009/",
+"itmedia.co.jp「音のコミケ「M3」 1万人動員のイベント主催者に聞く「同人音楽の20年」：Key」"
+],
+[
+"https://premium.kai-you.net/article/254",
+"premium.kai-you.net"
+],
+[
+"https://ja.wikipedia.org/wiki/同人音楽",
+"ウィキペディア（日本語）「同人音楽」"
+]
+]
+}
+},
+"doujin_music>anime_music": {
+"h": {
+"t": "同人シーンのトランスやテクノに見られる、盛り上がりに向けて積み重なるコード進行が、商業のアニメ主題歌の制作にも持ち込まれた。",
+"src": []
+},
+"i": {
+"t": "同人シーンのDTMによる電子音やシンセサイザーサウンドが、商業のアニメ主題歌の制作に導入された。",
+"src": []
+},
+"v": {
+"t": "同人のボーカル曲で培われた声の加工や多重コーラスを駆使する歌い方が、商業のアニメ主題歌の制作に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "同人シーンで実績を積んだクリエイターが商業アニメ制作の現場に進出し、同人発の作風がアニソンの一角を占めるようになった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/同人音楽",
+"ウィキペディア（日本語）「同人音楽」"
+],
+[
+"https://ja.wikipedia.org/wiki/Sound_Horizon",
+"ウィキペディア（日本語）「Sound Horizon」"
+],
+[
+"https://ja.wikipedia.org/wiki/Linked_Horizon",
+"ウィキペディア（日本語）「Linked Horizon」"
+],
+[
+"https://gmdisc.com/archives/4741",
+"gmdisc.com「カタログから同人音楽即売会M3の歴史を振り返る」"
+],
+[
+"https://mediag.bunka.go.jp/article/article-17924/",
+"mediag.bunka.go.jp"
+]
+]
+}
+},
+"ondo>anime_music": {
+"r": {
+"t": "和太鼓を思わせる独特なリズムが、『オバQ音頭』のような音頭調のアニメ主題歌や挿入歌に受け継がれた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/94870/mra_056_A001.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+]
+]
+},
+"h": {
+"t": "四度と七度を欠く五音音階による明るい調子が、『オバQ音頭』のような音頭調のアニメ主題歌に受け継がれた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/94870/mra_056_A001.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"v": {
+"t": "合いの手や掛け声を交えながら大勢で唱和できる歌い方が、音頭調のアニメ主題歌に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "盆踊りで親しまれてきた音頭という形式が、『オバQ音頭』をきっかけにアニメ番組の夏季テーマ曲を作る慣習として取り入れられ、定着した。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/94870/mra_056_A001.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/音頭",
+"ウィキペディア（日本語）「音頭」"
+]
+]
+}
+},
+"anime_music>nerdcore_techno": {
+"h": {
+"t": "アニメソングをはじめとする日本のポップカルチャーのメロディが、欧州のレイヴやガバ、ハードテクノのサウンドと混ぜ合わされ、ナードコアのトラックに取り込まれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://ja.wikipedia.org/wiki/ナードコア",
+"ウィキペディア（日本語）「ナードコア」"
+]
+]
+},
+"i": {
+"t": "アニメの主題歌やBGM、効果音の音源が加工を加えられて、ナードコアのサンプリング素材として使われている。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ナードコア",
+"ウィキペディア（日本語）「ナードコア」"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://en.wikipedia.org/wiki/J-core",
+"ウィキペディア（英語）「J-core」"
+]
+]
+},
+"v": {
+"t": "声優のセリフや歌声がサンプリングされ、そのままナードコアのトラックの一部として組み込まれている。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://gigazine.net/news/20150121-j-core-inside/",
+"gigazine.net「日本のアニメから生まれた音楽ジャンル「J-CORE」とは？」"
+]
+]
+},
+"c": {
+"t": "アニメやゲームのネタを前面に出すオタク文化が、ナードコアという音楽ジャンルの核になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/J-core",
+"ウィキペディア（英語）「J-core」"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+]
+]
+}
+},
+"anime_music>akishibu_kei": {
+"i": {
+"t": "『ちょびっツ』『月詠』『ゼーガペイン』などのアニメ作品で使われた渋谷系の音楽性が、ソウルやエレクトロニカを取り入れたアキシブ系の音色の基盤になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アキシブ系",
+"ウィキペディア（日本語）「アキシブ系」"
+],
+[
+"https://www.cdjournal.com/cdjpush/-/2000000329",
+"cdjournal.com「特集：秋葉原系と渋谷系の融合!? 今、噂の“アキシブ系”を分析！」"
+],
+[
+"https://en.wikipedia.org/wiki/Akishibu-kei",
+"ウィキペディア（英語）「Akishibu-kei」"
+]
+]
+}
+},
+"anime_music>gacha_pop": {
+"h": {
+"t": "アニメ主題歌でよく使われる、サビに向けて盛り上がる転調を含む明るいメジャーキーの進行が、ガチャポップに括られる楽曲にも受け継がれている。",
+"src": []
+},
+"i": {
+"t": "アニメ主題歌のきらびやかなシンセサイザーサウンドとデジタルに加工されたポップな音像が、ガチャポップの楽曲にも受け継がれている。",
+"src": []
+},
+"v": {
+"t": "アニメキャラクターソングの高いキーで元気よく歌う唱法が、ガチャポップの楽曲にも受け継がれている。",
+"src": []
+}
+},
+"doyo>anime_music": {
+"v": {
+"t": "学校音楽の規範に基づく、声楽の基本を押さえた発声や児童合唱団による歌い方が、黎明期のアニメ主題歌に受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/94870/mra_056_A001.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"c": {
+"t": "詩人が作詞し、別の作曲家が曲をつけるという童謡の分業スタイルが、谷川俊太郎らの作詞による黎明期のアニメ主題歌の一部に受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/童謡",
+"ウィキペディア（日本語）「童謡」"
+],
+[
+"https://ja.wikipedia.org/wiki/アニメソング",
+"ウィキペディア（日本語）「アニメソング」"
+],
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/94870/mra_056_A001.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+}
+},
+"a_pop>anime_music": {
+"c": {
+"t": "アニメロサマーライブ2007in武道館の記者発表や『すもももももも』のOP・ED曲のプロモーションのように、ジャンルの枠を超えて打ち出すA-POPという売り出し方が、アニメソングの売り方そのものにも取り入れられた。",
+"src": []
+}
 }
 }
