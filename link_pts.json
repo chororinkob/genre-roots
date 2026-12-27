@@ -18600,5 +18600,752 @@
 ]
 ]
 }
+},
+"trap>edm_trap": {
+"r": {
+"t": "ハイハットを細かく連打するロールと808ベースを中心にしたビートの型が、そのままEDMトラップの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_music",
+"ウィキペディア（英語）「Trap music」"
+]
+]
+},
+"i": {
+"t": "808ベースの重い低音の音色がそのまま使われ、そこに派手なシンセのビルドアップとドロップの音が重ねられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Trap_(EDM)",
+"ウィキペディア（英語）「Trap (EDM)」"
+]
+]
+}
+},
+"trap>plugg": {
+"r": {
+"t": "808ベースの低音を軸にしたビートパターンは受け継がれたが、連打するハイハットは退けられ、ビートの抜き、クラッシュ、半拍を強調するスネアを使う、まばらな打ち方に変わった。",
+"src": [
+[
+"https://futureaudioworkshop.com/plugg-from-atlanta-to-paris/",
+"futureaudioworkshop.com「Plugg: from Atlanta to Paris」"
+],
+[
+"https://en.wikipedia.org/wiki/Plugg",
+"ウィキペディア（英語）「Plugg」"
+]
+]
+},
+"i": {
+"t": "808ベースの深い低音がそのまま土台になり、そこに任天堂のゲーム音楽に通じる柔らかいシンセの音色が加えられた。",
+"src": [
+[
+"https://futureaudioworkshop.com/plugg-from-atlanta-to-paris/",
+"futureaudioworkshop.com「Plugg: from Atlanta to Paris」"
+],
+[
+"https://en.wikipedia.org/wiki/Plugg",
+"ウィキペディア（英語）「Plugg」"
+]
+]
+}
+},
+"trap>trap_soul": {
+"r": {
+"t": "ハイハットロールと808ベースを組み合わせたビートパターンが、そのままトラップソウルの基本リズムになった。",
+"src": [
+[
+"https://www.billboard.com/music/rb-hip-hop/bryson-tiller-trapsoul-drake-timbaland-star-wars-6731045/",
+"billboard.com「Bryson Tiller Talks 'Trapsoul,' His Love」"
+]
+]
+},
+"i": {
+"t": "808ベースの重低音の音色が、R&Bの上にそのまま重ねられた。",
+"src": [
+[
+"https://www.billboard.com/music/rb-hip-hop/bryson-tiller-trapsoul-drake-timbaland-star-wars-6731045/",
+"billboard.com「Bryson Tiller Talks 'Trapsoul,' His Love」"
+]
+]
+},
+"v": {
+"t": "トラップでFutureらが広めた、ラップと歌を混ぜる歌い方が、トラップソウルの歌唱にも取り入れられた。",
+"src": [
+[
+"https://www.billboard.com/music/rb-hip-hop/bryson-tiller-trapsoul-drake-timbaland-star-wars-6731045/",
+"billboard.com「Bryson Tiller Talks 'Trapsoul,' His Love」"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+]
+]
+}
+},
+"trap>latin_trap": {
+"r": {
+"t": "レゲトンの定番のビートに代わって、トラップに通じる重いベースと細かく刻むハイハットが、ラテントラップに取り入れられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "うねるベースラインとジッターする808の音色が、プエルトリコからコロンビアにかけてのラテントラップに取り入れられた。",
+"src": [
+[
+"https://www.thefader.com/2017/07/05/traps-latin-american-takeover-spotify-playlist-trap-land",
+"thefader.com"
+],
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+]
+]
+},
+"v": {
+"t": "南部ヒップホップで広まったねっとりとした歌い方が、ラテントラップに取り入れられた。若い歌い手は歌とラップを自然に混ぜて歌う。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+]
+]
+},
+"c": {
+"t": "トラップの気だるく目を半分閉じたような雰囲気と、性・暴力・ドラッグを扱う過激な歌詞の世界観が、ラテン圏のラテントラップに取り入れられた。",
+"src": [
+[
+"https://www.thefader.com/2017/07/05/traps-latin-american-takeover-spotify-playlist-trap-land",
+"thefader.com"
+]
+]
+}
+},
+"crunk>trap": {
+"r": {
+"t": "クランクのまばらな作りとドラムマシンを多用する手法が、トラップに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2019/09/lil-jon-usher-ludacris-yeah/",
+"daily.redbullmusicacademy.com「Lil Jon, “Yeah!” and the Evolution of Cr」"
+]
+]
+},
+"v": {
+"t": "クランク特有の叫ぶようなアドリブの掛け声が、トラップのラップにおけるハイプマンの合いの手として受け継がれた。",
+"src": []
+}
+},
+"trap>drill": {
+"r": {
+"t": "トラップの硬く刻むハイハットのパターンが、ドリルでは機関銃のように跳ねるシンコペーションのハイハットへと変化した。UK・ブルックリン系のドリルでは、速いテンポの中で808ベースを滑らせる「スライド」の奏法も加わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+]
+]
+},
+"i": {
+"t": "トラップの808ベースの音色が、UKドリルでは音をなめらかに滑らせる「スライド」の奏法へと変化した。トラップを手がけたLex Lugerの音作りは、ドリル全体への大きな影響とされている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+]
+]
+},
+"c": {
+"t": "初期のドリルのラッパーたちは、トラップの世界を築いたGucci ManeやWaka Flocka Flameから大きな影響を受けた。",
+"src": [
+[
+"https://www.britannica.com/art/rap",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+]
+]
+}
+},
+"trap>emo_rap": {
+"r": {
+"t": "808ベースを使ったトラップのビートパターンが、そのままエモラップの基本リズムになった。",
+"src": [
+[
+"https://www.complex.com/music/a/shawn-setaro/lil-peep-crybaby-oral-history",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Emo_rap",
+"ウィキペディア（英語）「Emo rap」"
+]
+]
+},
+"i": {
+"t": "808ベースの重低音がそのまま土台になり、エモラップでは808をより大きく強く響かせる工夫が加えられた。",
+"src": [
+[
+"https://www.complex.com/music/a/shawn-setaro/lil-peep-crybaby-oral-history",
+"complex.com"
+]
+]
+},
+"v": {
+"t": "トラップでFutureらが広めた、メロディをラップに溶け込ませてボーカル加工を加える歌い方が、エモラップの泣くような歌唱に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://www.vulture.com/2017/09/lil-uzi-vert-is-breaking-apart-the-genre-restrictions-of-rap.html",
+"vulture.com"
+],
+[
+"https://en.wikipedia.org/wiki/Emo_rap",
+"ウィキペディア（英語）「Emo rap」"
+]
+]
+}
+},
+"memphis_rap>trap": {
+"r": {
+"t": "メンフィスラップの重い808、カウベル、弾むような3連符のハイハットが、トラップのビートの土台になった。",
+"src": [
+[
+"https://splice.com/blog/what-is-memphis-rap/",
+"splice.com"
+]
+]
+},
+"i": {
+"t": "メンフィスラップの重い808ベースとダークな鍵盤の音色が、トラップのビートメイキングの土台になった。",
+"src": [
+[
+"https://splice.com/blog/what-is-memphis-rap/",
+"splice.com"
+],
+[
+"https://www.thefader.com/2018/10/31/the-20-scariest-three-6-mafia-songs-ever",
+"thefader.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_music",
+"ウィキペディア（英語）「Trap music」"
+]
+]
+}
+},
+"chopped_and_screwed>trap": {
+"i": {
+"t": "回転数を落として音を引き延ばすチョップドアンドスクリュードの音響処理が培った、重く沈んだ低音の感覚が、トラップの808ベースの音作りに受け継がれた。",
+"src": []
+}
+},
+"trap>cloud_rap": {
+"r": {
+"t": "トラップの高速なハイハットやスネアのロール、3連符のリズムが、クラウドラップのドラムの打ち込みに大きな影響を与えた。ただしクラウドラップでは、ドラムの間を広くとってゆったりさせ、長いリバーブをかける作り方に変わった。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+]
+]
+},
+"i": {
+"t": "808ベースの音色が土台になり、そこに浮遊感のあるシンセと、リバーブを多用した音作りが重ねられた。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+]
+]
+},
+"v": {
+"t": "2010年代半ばにトラップがヒップホップの主流になったことで、クラウドラップのラップの乗せ方にも影響が及んだ。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+]
+]
+}
+},
+"trap>hard_trap": {
+"r": {
+"t": "ハイハットロールと808ベースを組み合わせたビートパターンが、そのままハードトラップの基本リズムになった。",
+"src": []
+},
+"i": {
+"t": "808ベースの音色が土台になり、そこにハードスタイル由来の歪んだキックドラムとスクリーチシンセが組み合わされた。",
+"src": []
+}
+},
+"gangsta_rap>trap": {
+"v": {
+"t": "ギャングスタラップの凄みを効かせた硬いラップの口調が、トラップのラップのスタイルに引き継がれた。",
+"src": []
+},
+"c": {
+"t": "ギャングスタラップが描いたストリートのギャングと犯罪の世界が、トラップの南部のドラッグディーリングを描く世界観の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/gangsta-rap",
+"ブリタニカ"
+],
+[
+"https://musictech.com/guides/essential-guide/best-trap-tracks-songs/",
+"musictech.com"
+]
+]
+}
+},
+"trap>soundcloud_rap": {
+"r": {
+"t": "808ベースとハイハットロールを組み合わせたビートパターンが、そのままサウンドクラウドラップの基本リズムになった。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/3/125/118552/Soundcloud-Rap-and-Alien-CreativityTransforming",
+"online.ucpress.edu"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "808ベースの音色が土台になり、サウンドクラウドラップの機材を選ばないローファイな録音環境の中で使われた。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/3/125/118552/Soundcloud-Rap-and-Alien-CreativityTransforming",
+"online.ucpress.edu"
+],
+[
+"https://www.rollingstone.com/music/music-features/look-at-me-the-noisy-blown-out-soundcloud-revolution-redefining-rap-123887/",
+"rollingstone.com「SoundCloud Revolution Changing Rap: XXXT」"
+]
+]
+},
+"v": {
+"t": "トラップで広まった3連符のフローが、サウンドクラウドラップでも使われた。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/3/125/118552/Soundcloud-Rap-and-Alien-CreativityTransforming",
+"online.ucpress.edu"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+]
+]
+}
+},
+"southern_hiphop>trap": {
+"r": {
+"t": "メンフィスのThree 6 Mafiaが3連符のハイハットと808ドラムを先駆けて使い、アトランタのShawty Reddが2000年前後に「booty-shake」と呼ばれる跳ねるハイハットを加えて、トラップ特有の細かいビートの型を作り上げた。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://musictech.com/guides/essential-guide/best-trap-tracks-songs/",
+"musictech.com"
+],
+[
+"https://au.rollingstone.com/music/music-features/three-6-mafia-dj-paul-russia-25768",
+"au.rollingstone.com"
+],
+[
+"https://splice.com/blog/what-is-memphis-rap/",
+"splice.com"
+]
+]
+},
+"i": {
+"t": "南部ヒップホップで使われていた808ドラムと808のサブベースの音色が、トラップの音作りに受け継がれた。Three 6 Mafiaの楽曲に見られる暗いシンセの旋律も、トラップの初期の兆しとされている。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://musictech.com/guides/essential-guide/best-trap-tracks-songs/",
+"musictech.com"
+]
+]
+},
+"v": {
+"t": "メンフィスのThree 6 Mafiaによる3連符のフローが、トラップの先駆けになった。",
+"src": [
+[
+"https://musictech.com/guides/essential-guide/best-trap-tracks-songs/",
+"musictech.com"
+],
+[
+"https://au.rollingstone.com/music/music-features/three-6-mafia-dj-paul-russia-25768",
+"au.rollingstone.com"
+]
+]
+},
+"c": {
+"t": "南部ヒップホップが培ったアトランタなど南部のストリート文化が、トラップの世界観の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://musictech.com/guides/essential-guide/best-trap-tracks-songs/",
+"musictech.com"
+]
+]
+}
+},
+"trap>trap_metal": {
+"r": {
+"t": "トラップの808ドラムマシンによるビートが土台になり、トラップメタルでは大きく歪ませた音として使われた。",
+"src": [
+[
+"https://metalinjection.net/lists/10-essential-trap-metal-songs",
+"metalinjection.net"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+},
+"i": {
+"t": "808ベースの音色が土台になり、そこにメタル由来の歪んだギターリフが組み合わされた。",
+"src": [
+[
+"https://metalinjection.net/lists/10-essential-trap-metal-songs",
+"metalinjection.net"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+},
+"c": {
+"t": "SoundCloudのヒップホップのアンダーグラウンドの中で、現代のトラップの歌詞の世界にゴシック風の主題が混ざり合い、トラップメタルの世界観が生まれた。",
+"src": [
+[
+"https://metalinjection.net/lists/10-essential-trap-metal-songs",
+"metalinjection.net"
+]
+]
+}
+},
+"trap>rage_beat": {
+"r": {
+"t": "808ベースを軸にしたビートパターンが、そのままレイジビートの基本リズムになった。",
+"src": [
+[
+"https://www.complex.com/music/a/antonio-johri/best-rage-rap-songs-of-all-time",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rage_(music_genre)",
+"ウィキペディア（英語）「Rage (music genre)」"
+]
+]
+},
+"i": {
+"t": "808ベースの音色が、レイジビートにおいてより歪んで弾力のある低音へと変化した。",
+"src": [
+[
+"https://www.complex.com/music/a/antonio-johri/best-rage-rap-songs-of-all-time",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rage_(music_genre)",
+"ウィキペディア（英語）「Rage (music genre)」"
+]
+]
+}
+},
+"bounce_music>trap": {
+"r": {
+"t": "ニューオーリンズ・バウンスでマニー・フレッシュが作り上げた、速い808ビートと32分音符で刻むハイハットの打ち込みが、のちのトラップの定番のビートの型になった。",
+"src": [
+[
+"https://westminsterresearch.westminster.ac.uk/id/eprint/17715/1/Synth",
+"westminsterresearch.westminster.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_music",
+"ウィキペディア（英語）「Trap music」"
+]
+]
+},
+"i": {
+"t": "バウンスで使われたパーカッシブなドラムサンプルの音色が、トラップのプロダクションに取り入れられた。",
+"src": []
+}
+},
+"electro>trap": {
+"r": {
+"t": "エレクトロの808を使ったドラムの打ち込みが、マイアミ・ベースやクランクを経て、速いテンポで長く伸ばした808キックという形に変わりながらトラップに入った。",
+"src": [
+[
+"https://westminsterresearch.westminster.ac.uk/id/eprint/17715/1/Synth",
+"westminsterresearch.westminster.ac.uk"
+],
+[
+"https://www.complex.com/music/a/shawn-setaro/heres-who-really-invented-trap-music",
+"complex.com"
+]
+]
+},
+"i": {
+"t": "エレクトロで広まったTR-808の音色が、マイアミ・ベースで長く伸ばしたキックの音として定着し、それがトラップでは減衰を長くして音程をつけた808ベースの音作りへと変わった。",
+"src": [
+[
+"https://westminsterresearch.westminster.ac.uk/id/eprint/17715/1/Synth",
+"westminsterresearch.westminster.ac.uk"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://www.complex.com/music/a/shawn-setaro/heres-who-really-invented-trap-music",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Roland_TR-808",
+"ウィキペディア（英語）「Roland TR-808」"
+]
+]
+}
+},
+"trap>hyperpop": {
+"r": {
+"t": "808ベースとハイハットロールを組み合わせたビートパターンが、ハイパーポップの誇張されたサウンドの中に取り入れられた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/hyperpop-genre-2020-charli-xcx-rina-sawayama-b1775025.html",
+"independent.co.uk"
+],
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+]
+]
+},
+"i": {
+"t": "808ベースの重低音の音色が、ハイパーポップの過剰に加工されたサウンドの一要素として取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+]
+]
+},
+"v": {
+"t": "ローファイ・トラップなど、2010年代のヒップホップで広まったシュールなオートチューンの歌い方が、クラウドラップやエモラップと並んで、ハイパーポップの加工されたボーカルに加わった。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://www.cambridge.org/core/journals/popular-music/article/autotune-as-instrument-trap-musics-embrace-of-a-repurposed-technology/C5B160BE7E8AB29576E92CC7CD9D60B7",
+"cambridge.org「Auto-Tune as instrument: trap music's em」"
+]
+]
+}
+},
+"trap>digicore": {
+"r": {
+"t": "トラップ由来の808ベースとハイハットのパターンが、ブレイクビーツやEDM、ドラムンベース、ドリルなどと混ぜ合わされて、デジコアのビートに取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/article/the-lost-promises-of-hyperpoptimism/",
+"Pitchfork"
+],
+[
+"https://i-d.co/article/digicore-music-scene-profile-hyperpop/",
+"i-d.co「Digicore captures the angst of coming of」"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"i": {
+"t": "808ベースの音色が、デジコアの歪んだローファイなサウンドの中に取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"v": {
+"t": "トラップ系の影響を受けた、オートチューンを使う歌うようなラップのスタイルが、デジコアのボーカルに取り入れられた。中でもクラウドラップ系のBladeeのオートチューンの使い方が、直接の手本になった。",
+"src": [
+[
+"https://www.cambridge.org/core/journals/popular-music/article/autotune-as-instrument-trap-musics-embrace-of-a-repurposed-technology/C5B160BE7E8AB29576E92CC7CD9D60B7",
+"cambridge.org「Auto-Tune as instrument: trap music's em」"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"c": {
+"t": "トラップが赤裸々に歌ってきた薬物使用や身を滅ぼすような生活の歌詞世界が、デジコアの投げやりで虚無感の漂う歌詞表現に引き継がれた。",
+"src": []
+}
+},
+"dubstep>trap": {
+"r": {
+"t": "EDM系トラップは、ダブステップの140前後のテンポを引き継いだ。スネアを3拍目に置くハーフタイムのリズム感覚も、両者に共通する特徴になった。",
+"src": [
+[
+"https://web.archive.org/web/20121007180702/http://blogs.laweekly.com/westcoastsound/2012/10/trap_music_edm_uz_baauer_ugk.php?page=2",
+"web.archive.org"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1278/1084",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_music",
+"ウィキペディア（英語）「Trap music」"
+]
+]
+},
+"i": {
+"t": "ダブステップのワブルベースに通じる歪んだシンセベースの音色が、EDM系トラップのサウンドに取り入れられた。",
+"src": []
+}
+},
+"trap>hardwave": {
+"r": {
+"t": "トラップの制作から借りたドラムパターンを核にしたウェイヴから、ハードウェイヴが枝分かれして生まれた。",
+"src": [
+[
+"https://mtiid.calarts.edu/wp-content/uploads/2020/03/Taking-Wave-Offline-Oliver-Jung-Final.pdf",
+"mtiid.calarts.edu"
+],
+[
+"https://www.beatportal.com/articles/450877-exploring-wave-beatports-newest-genre",
+"beatportal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Wave_music",
+"ウィキペディア（英語）「Wave music」"
+]
+]
+}
+},
+"trap>dancehall": {
+"r": {
+"t": "808ベースとハイハットロールを使ったトラップのビートパターンが、2010年代後半のジャマイカの新世代ダンスホールのリズムに取り入れられた。",
+"src": [
+[
+"http://jamaica-gleaner.com/article/entertainment/20190916/trap-dancehall-isnt-going-anywhere-say-genres-producers",
+"jamaica-gleaner.com"
+],
+[
+"https://www.rollingstone.com/music/music-news/skillibeng-dancehall-on-your-radar-video-1378833/",
+"rollingstone.com"
+],
+[
+"https://themortleyreview.com/blogs/cruffcore-trap-dancehall/the-persistence-of-jamaicas-marginalised-youth",
+"themortleyreview.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dancehall",
+"ウィキペディア（英語）「Dancehall」"
+]
+]
+},
+"i": {
+"t": "トラップの音の特徴である3連符のハイハット、808ベース、ダークなシンセの音色が、ジャマイカのダンスホールの音の中に取り込まれた。",
+"src": [
+[
+"https://themortleyreview.com/blogs/cruffcore-trap-dancehall/the-persistence-of-jamaicas-marginalised-youth",
+"themortleyreview.com"
+]
+]
+},
+"c": {
+"t": "アメリカのトラップの文化の影響を受けて、2010年代後半にジャマイカの新世代ダンスホールが育った。ただし歌詞の主題は、モンテゴ・ベイなど地元のスカムや暴力という、ジャマイカ独自の事情を描くものになった。",
+"src": [
+[
+"https://themortleyreview.com/blogs/cruffcore-trap-dancehall/the-persistence-of-jamaicas-marginalised-youth",
+"themortleyreview.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dancehall",
+"ウィキペディア（英語）「Dancehall」"
+]
+]
+}
+},
+"trap>afroswing": {
+"r": {
+"t": "トラップのビートづくりに、アフロビーツの要素を混ぜる動きが生まれ、制作者のBlairy HendrixとJoshua Beatzはこれを「Traprobeats」と呼んだ。この混ざり合いが、アフロスウィングの一つの要素になった。",
+"src": [
+[
+"https://web.archive.org/web/20191028205131/https://www.vice.com/en_uk/article/rmjnjn/londons-new-afrobeat-trap-rap-sound",
+"web.archive.org"
+],
+[
+"https://web.archive.org/web/20190724194503/https://www.thefader.com/2018/03/30/steel-banglez-beat-construction-interview-mist-mostack",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Afroswing",
+"ウィキペディア（英語）「Afroswing」"
+]
+]
+},
+"v": {
+"t": "トラップで広まったメロディックに歌うようなラップのスタイルが、アフロスウィングの歌唱に取り入れられた。",
+"src": []
+}
 }
 }
