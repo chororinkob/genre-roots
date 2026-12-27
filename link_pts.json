@@ -22255,5 +22255,606 @@
 ]
 ]
 }
+},
+"krautrock>detroit_techno": {
+"r": {
+"t": "クラフトワークがドラムマシンで刻む、機械のように狂いのない正確なビートを、ジュアン・アトキンスが聴き取り、デトロイト・テクノのリズムに貫かれる精度として受け継いだ。",
+"src": [
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.juno.co.uk/junodaily/2021/10/01/kevin-saunderson-interview-chicago-was-a-big-inspiration-as-well-as-detroit-we-were-both-driving-forces/",
+"juno.co.uk"
+]
+]
+},
+"i": {
+"t": "クラフトワークのアナログシンセサイザーが出す、冷たく均質な電子音の質感が、デトロイト・テクノの金属的で無機質なシンセサウンドの手本になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+},
+"v": {
+"t": "クラフトワークがボコーダーで声を加工し、感情を排した機械的な発声にしたやり方を、サイボトロンなどデトロイト・テクノ初期の作品が、冷たく感情を抑えた声の出し方として受け継いだ。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Clear_(Cybotron_song)",
+"ウィキペディア（英語）「Clear (Cybotron song)」"
+],
+[
+"https://en.wikipedia.org/wiki/Kraftwerk",
+"ウィキペディア（英語）「Kraftwerk」"
+]
+]
+},
+"c": {
+"t": "クラフトワークが掲げた、正確さを追求する未来的な美学と、想像上の未来を音楽で作り上げるやり方が、衰退した工業都市デトロイトの作り手たちに、機械化された未来像を描く文化背景として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.theguardian.com/music/2026/nov/03/juan-atkins-cybernetic-future-detroit-techno",
+"ガーディアン"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+]
+]
+}
+},
+"krautrock>synth_pop": {
+"r": {
+"t": "クラフトワークがドラムマシンで刻んだ、揺らぎのない機械的な反復ビートが、シンセポップの硬質な打ち込みリズムの手本になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Kraftwerk",
+"ウィキペディア（英語）「Kraftwerk」"
+]
+]
+},
+"h": {
+"t": "クラフトワークが好んだ、単純な音型を繰り返すだけのミニマルな旋律とコード進行が、シンセポップの平易で覚えやすいメロディーの作り方に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "クラウトロックがシンセサイザーとドラムマシンだけで組み立てた、無機質な音作りが、シンセポップの基本的な音色の土台になった。",
+"src": [
+[
+"https://www.britannica.com/topic/Kraftwerk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+},
+"v": {
+"t": "クラフトワークの、感情を抑えて話すように歌う平坦な歌唱やボコーダーによる声の加工が、ゲイリー・ニューマンらシンセポップの歌手の歌い方に直接受け継がれた。",
+"src": []
+},
+"c": {
+"t": "クラフトワークが打ち出した、人間よりも機械やテクノロジーを前面に出す未来志向の美学が、シンセポップの世界観の下敷きになった。",
+"src": [
+[
+"https://www.britannica.com/topic/Kraftwerk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Kraftwerk",
+"ウィキペディア（英語）「Kraftwerk」"
+]
+]
+}
+},
+"krautrock>prog_rock": {
+"i": {
+"t": "クラウトロックのバンドがスタジオ機材を使って作り出した、反復的で実験的な電子音響処理が、交響的な大作主義に向かわなかったプログレッシブ・ロックのバンドの音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "クラウトロックの、即興性を重んじ前衛芸術に近い実験精神が、オーケストラ的な大作志向から距離を置くプログレッシブ・ロックのバンドの姿勢に影響した。",
+"src": []
+}
+},
+"prog_rock>krautrock": {
+"i": {
+"t": "ピンク・フロイドが『Interstellar Overdrive』のような曲を土台に重ねていった長い即興が生み出す、広がりのある音響が、タンジェリン・ドリームなどクラウトロックのバンドの音作りに取り入れられた。",
+"src": [
+[
+"https://echoes.org/2015/01/29/remembering-edgar-froese-in-echoes-podcast/",
+"echoes.org"
+],
+[
+"https://en.wikipedia.org/wiki/Tangerine_Dream",
+"ウィキペディア（英語）「Tangerine Dream」"
+],
+[
+"https://en.wikipedia.org/wiki/Krautrock",
+"ウィキペディア（英語）「Krautrock」"
+]
+]
+},
+"c": {
+"t": "プログレッシブ・ロックの、通常の曲の尺にとらわれず長い演奏時間で実験的な構成を展開する姿勢が、クラウトロックの作曲のあり方に受け継がれた。",
+"src": []
+}
+},
+"krautrock>post_rock": {
+"r": {
+"t": "ノイ!とカンのヤキ・リーベツァイトが確立した、一定のテンポで淡々と反復するモータリック・ビートを、ステレオラブが『Jenny Ondioline』などで明確に取り入れ、ポストロックのリズムの組み立て方に受け継いだ。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/sep/04/stereolab-songbook-tim-gane-laetitia-sadier",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2017/sep/06/holger-czukay-obituary",
+"ガーディアン"
+],
+[
+"https://daily.redbullmusicacademy.com/2014/06/tortoise-oral-history/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Motorik",
+"ウィキペディア（英語）「Motorik」"
+]
+]
+},
+"h": {
+"t": "クラウトロックの、1つか2つの和音だけを延々と反復させる単純な進行の作り方が、ポストロックの緻密な音響構成を支える旋律の作り方に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-rock",
+"ウィキペディア（英語）「Post-rock」"
+]
+]
+},
+"i": {
+"t": "クラウトロックのバンドがスタジオで培った、反復するギターやシンセサイザーの音を層状に重ねる処理の仕方が、ポストロックの音響的な音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "クラウトロックが示した、既存のロックの型にとらわれない「反ロック」の姿勢が、カンやノイ!を源流としてトーク・トークの『Spirit Of Eden』などに受け継がれ、ポストロックの美学の土台になった。",
+"src": [
+[
+"https://www.loudersound.com/features/re-wired-how-post-rock-became-part-of-prog",
+"loudersound.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/book-extracts/p=9949",
+"thewire.co.uk"
+]
+]
+}
+},
+"krautrock>electronic_music": {
+"i": {
+"t": "タンジェリン・ドリームがシーケンサーを主役に据えて作り上げたシンセサイザーの音作りが、多くの電子音楽家の音色の作り方に影響した。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Tangerine_Dream",
+"ウィキペディア（英語）「Tangerine Dream」"
+]
+]
+},
+"v": {
+"t": "クラフトワークの冷たく感情を抑えた声の出し方が、シカゴ・アシッドハウスやデトロイトなど電子音楽の下位ジャンルの歌い方に及んだ。ボコーダーによる声の加工は、クラフトワーク以降の電子音楽にとって欠かせない歌唱法になった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Kraftwerk",
+"ウィキペディア（英語）「Kraftwerk」"
+]
+]
+},
+"c": {
+"t": "カンのメンバーが前衛音楽家シュトックハウゼンに学んだように、ロックの枠を超えてスタジオでの実験を制作の中心に据える姿勢が、電子音楽の制作文化そのものに受け継がれた。",
+"src": []
+}
+},
+"electronic_music>krautrock": {
+"r": {
+"t": "シュトックハウゼンのもとで行われていたテープの切り貼りという編集技法を、カンのホルガー・シューカイが自身の曲作りに取り入れ、録音からリズムやリフを拾い出す作業として使った。",
+"src": [
+[
+"https://toneglow.substack.com/p/0215-irmin-schmidt",
+"toneglow.substack.com"
+],
+[
+"https://www.muzines.co.uk/articles/holger-czukay/4266",
+"muzines.co.uk"
+],
+[
+"https://www.npr.org/sections/therecord/2017/09/06/548955213/mapping-the-vast-influence-of-holger-czukay-alchemist-of-krautrock-legends-can",
+"npr.org"
+]
+]
+},
+"i": {
+"t": "電子音楽が開拓した、テープ処理や電子機材による人工的な音響が、クラウトロックの音作りの土台になった。",
+"src": [
+[
+"https://toneglow.substack.com/p/0215-irmin-schmidt",
+"toneglow.substack.com"
+],
+[
+"https://www.muzines.co.uk/articles/holger-czukay/4266",
+"muzines.co.uk"
+],
+[
+"https://www.theguardian.com/music/2017/sep/06/holger-czukay-obituary",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "シュトックハウゼンに師事したカンのイルミン・シュミットとホルガー・シューカイを通じて、前衛音楽の実験精神がクラウトロックの制作姿勢に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/sep/06/holger-czukay-obituary",
+"ガーディアン"
+],
+[
+"https://toneglow.substack.com/p/0215-irmin-schmidt",
+"toneglow.substack.com"
+]
+]
+}
+},
+"krautrock>electro": {
+"r": {
+"t": "クラフトワークが『ナンバーズ』で刻んだビートを、TR-808に打ち込み直し、『プラネット・ロック』のリズムの骨格にした。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/04/key-tracks-arthur-baker-on-planet-rock/",
+"daily.redbullmusicacademy.com「Key Tracks: Arthur Baker on “Planet Rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+"ウィキペディア（英語）「Planet Rock (song)」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"h": {
+"t": "クラフトワークが『トランス・ヨーロップ・エクスプレス』で奏でた、単純な音型を繰り返すだけの旋律が、『プラネット・ロック』にそのまま取り入れられた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+"ウィキペディア（英語）「Planet Rock (song)」"
+]
+]
+},
+"i": {
+"t": "クラフトワークの楽曲が鳴らす電子ドラムの音を、ベイカーら『プラネット・ロック』の制作陣が再現しようとし、TR-808でその音色を作り上げた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/04/key-tracks-arthur-baker-on-planet-rock/",
+"daily.redbullmusicacademy.com「Key Tracks: Arthur Baker on “Planet Rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"v": {
+"t": "クラフトワークがボコーダーで加工した冷たい声の出し方を、エレクトロの作り手たちが取り入れ、ボコーダーで加工した声がこのジャンルの定番の歌い方になった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Clear_(Cybotron_song)",
+"ウィキペディア（英語）「Clear (Cybotron song)」"
+]
+]
+},
+"c": {
+"t": "クラフトワークが掲げた、人間と機械が融合した未来像という世界観が、エレクトロの美学の下敷きになった。",
+"src": []
+}
+},
+"krautrock>indie_rock": {
+"r": {
+"t": "ノイ!が生み出した、一定のテンポで淡々と刻み続けるモータリック・ビートが、ザ・ウォー・オン・ドラッグスやステレオラブなどインディー・ロックのバンドのリズムの組み立て方に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/sep/04/stereolab-songbook-tim-gane-laetitia-sadier",
+"ガーディアン"
+],
+[
+"https://www.loudersound.com/features/the-war-on-drugs-fatherhood-krautrock-and-chats-with-mick-jagger",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Motorik",
+"ウィキペディア（英語）「Motorik」"
+]
+]
+}
+},
+"krautrock>ebm": {
+"r": {
+"t": "クラフトワークやタンジェリン・ドリームらベルリン・スクールが組んだ、シーケンサーによる一定テンポの反復ベースパターンが、EBMの反復するシーケンス・ベースの源流の一つになった。",
+"src": [
+[
+"https://www.factmag.com/2012/05/24/a-beginners-guide-to-ebm/",
+"factmag.com「A Beginner’s Guide to EBM」"
+],
+[
+"https://www.theguardian.com/music/2024/dec/17/music-80s-ebm-electronic-body-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+},
+"i": {
+"t": "クラフトワークやタンジェリン・ドリーム、クラウス・シュルツェらのアナログシンセサイザーの音を、フロント242のブレッシヌッティが聴き込み、EBMのシンセサイザー主体の音作りの土台にした。",
+"src": [
+[
+"https://www.factmag.com/2012/05/24/a-beginners-guide-to-ebm/",
+"factmag.com「A Beginner’s Guide to EBM」"
+],
+[
+"https://www.theguardian.com/music/2024/dec/17/music-80s-ebm-electronic-body-music",
+"ガーディアン"
+]
+]
+}
+},
+"krautrock>dark_ambient": {
+"h": {
+"t": "タンジェリン・ドリームが『Zeit』で作り出した、音の塊が持続するドローンと鳴り続ける不協和音が、ダークアンビエントの陰鬱な響きの土台になった。",
+"src": [
+[
+"https://music.apple.com/us/album/zeit/1504490042",
+"music.apple.com"
+],
+[
+"https://en.wikipedia.org/wiki/Zeit_(Tangerine_Dream_album)",
+"ウィキペディア（英語）「Zeit (Tangerine Dream album)」"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+},
+"i": {
+"t": "タンジェリン・ドリームが『Zeit』で、歪ませたオルガンや弦楽四重奏、加工したギターやフルート、フローリアン・フリッケのムーグを重ねて作り出した、低く沈み込むような暗い音響のテクスチャーが、ダークアンビエントの音色の手本になった。",
+"src": [
+[
+"https://www.electronicsound.co.uk/features/long-reads/tangerine-dream-berlin-beginnings/",
+"electronicsound.co.uk"
+],
+[
+"https://www.headheritage.co.uk/unsung/review/690/",
+"headheritage.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Zeit_(Tangerine_Dream_album)",
+"ウィキペディア（英語）「Zeit (Tangerine Dream album)」"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"krautrock>space_ambient": {
+"r": {
+"t": "ベルリン・スクールのクラウトロックが生み出した、シーケンサーによるループするパターンが、スペースアンビエントの反復するリズムの型に受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20070614233851/http://www.echoes.org/de.glossary.html",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Space_music",
+"ウィキペディア（英語）「Space music」"
+]
+]
+},
+"i": {
+"t": "ベルリン・スクールのアーティストがシーケンサーで組み立てた、浮遊感のある広がりを持つ電子音の作り方が、スペースアンビエントの音色の基礎になった。",
+"src": [
+[
+"https://web.archive.org/web/20070614233851/http://www.echoes.org/de.glossary.html",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Space_music",
+"ウィキペディア（英語）「Space music」"
+]
+]
+}
+},
+"psychedelic_rock>krautrock": {
+"i": {
+"t": "サイケデリック・ロックが特徴とした、フィードバックや電子機材を駆使する大音量のサウンドが、クラウトロックの実験的な音作りに大きな影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "サイケデリック・ロックが掲げた、意識を拡張する体験という志向を、アモン・デュールIIなど一部のクラウトロックのバンドが受け継ぎ、欧州規模の意識の目覚めを掲げる姿勢とした。クラウトロックは、サイケデリックの高揚感を引き継ぎながら、より硬質な方向へ作り変えた。",
+"src": [
+[
+"https://www.uncut.co.uk/features/communes-lsd-and-revolution-the-wild-story-of-amon-duul-ii-157370/",
+"uncut.co.uk"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/mar/30/elektronische-musik-krautrock",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+],
+[
+"https://www.electronicsound.co.uk/features/long-reads/tangerine-dream-berlin-beginnings/",
+"electronicsound.co.uk"
+]
+]
+}
+},
+"krautrock>noise_rock": {
+"r": {
+"t": "クラウトロックの、一定のテンポで単調に反復させるビートの組み立て方が、ノイズロックの催眠的なリズムの作り方に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "カンの『Ege Bamyasi』で鳴らされたギターリフを、ソニック・ユースが1982年の『I Don't Want to Push It』で直接参照し、行き来するギターリフの組み立て方として取り入れた。",
+"src": [
+[
+"https://www.mojo4music.com/articles/stories/thurston-moore-on-cans-irmin-schmidt/",
+"mojo4music.com"
+],
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ファウストやアモン・デュールIIが行った、歪みやノイズを前面に出す実験的な音響処理が、ノイズロックの攻撃的な音色の手本になった。",
+"src": [
+[
+"https://thequietus.com/articles/19954-noise-rock-1986-big-black-sonic-youth-butthole-surfers",
+"thequietus.com"
+],
+[
+"https://www.pastemagazine.com/music/faust/time-capsule-faust-the-faust-tapes",
+"pastemagazine.com"
+],
+[
+"https://www.theguardian.com/music/2021/oct/18/krautrock-legends-faust-naked-stoned-dogfood-german-beatles",
+"ガーディアン"
+],
+[
+"https://rockencyclopaedia.substack.com/p/amon-duul-ii",
+"rockencyclopaedia.substack.com"
+]
+]
+}
+},
+"contemporary_classical>krautrock": {
+"r": {
+"t": "イルミン・シュミットが1966年のニューヨークで触れた、ラ・モンテ・ヤングやテリー・ライリー、スティーヴ・ライヒらミニマル音楽の「反復の変容」という発想を、カンが演奏に持ち込み、反復するビートを少しずつ変化させていく組み立て方にした。",
+"src": [
+[
+"https://www.mojo4music.com/articles/stories/thurston-moore-on-cans-irmin-schmidt/",
+"mojo4music.com"
+],
+[
+"https://spectator.com/article/germans-thought-we-couldnt-play-irmin-schmidt-of-krautrock-pioneers-can-interviewed/",
+"spectator.com"
+],
+[
+"https://digital.library.txst.edu/bitstreams/c8611464-3037-4940-9c64-51cc5dd63a9f/download",
+"digital.library.txst.edu"
+]
+]
+},
+"h": {
+"t": "シュトックハウゼンに学んだイルミン・シュミットが、音楽を「建築」のように組み立てる捉え方を身につけ、ホルガー・シューカイとともにカンの曲の構成の作り方にした。",
+"src": [
+[
+"https://digital.library.txst.edu/bitstreams/c8611464-3037-4940-9c64-51cc5dd63a9f/download",
+"digital.library.txst.edu"
+]
+]
+},
+"i": {
+"t": "シュトックハウゼンが切り開いた、電子機材とミュジーク・コンクレートの手法を使った音響処理が、クラウトロックの音作りに取り入れられた。",
+"src": [
+[
+"https://digital.library.txst.edu/bitstreams/c8611464-3037-4940-9c64-51cc5dd63a9f/download",
+"digital.library.txst.edu"
+],
+[
+"https://www.factmag.com/2017/09/06/holger-czukay-interview/",
+"factmag.com"
+]
+]
+},
+"c": {
+"t": "シュトックハウゼンに師事したカンのイルミン・シュミットとホルガー・シューカイを通じて、前衛音楽の実験に挑む姿勢がクラウトロックの制作文化に受け継がれた。",
+"src": [
+[
+"https://www.factmag.com/2017/09/06/holger-czukay-interview/",
+"factmag.com"
+],
+[
+"https://spectator.com/article/germans-thought-we-couldnt-play-irmin-schmidt-of-krautrock-pioneers-can-interviewed/",
+"spectator.com"
+],
+[
+"https://www.bbc.com/culture/article/20240110-krautrock-the-1970s-bands-which-helped-post-war-germany-overcome-its-dark-history",
+"bbc.com「Krautrock: The 1970s bands which helped 」"
+]
+]
+}
 }
 }
