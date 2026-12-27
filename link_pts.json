@@ -19347,5 +19347,188 @@
 "t": "トラップで広まったメロディックに歌うようなラップのスタイルが、アフロスウィングの歌唱に取り入れられた。",
 "src": []
 }
+},
+"experimental_elec>krautrock": {
+"i": {
+"t": "シュトックハウゼンの電子音楽で培われたテープの切り貼り編集や、ディレイ・フィルター・リング変調による信号加工の技法は、彼に師事したカンのイルミン・シュミットとホルガー・シューカイを通じて、カンのテープ編集や鍵盤の音加工に取り入れられた。シューカイが使った短波ラジオの音も、シュトックハウゼンの作品が着想元になっている。",
+"src": [
+[
+"https://www.soundonsound.com/people/finding-lost-can-tapes-jono-padmore-irmin-schmidt-daniel-miller",
+"soundonsound.com"
+],
+[
+"https://www.soundonsound.com/people/karlheinz-stockhausen",
+"soundonsound.com"
+],
+[
+"https://www.factmag.com/2017/09/06/holger-czukay-interview/",
+"factmag.com"
+]
+]
+},
+"c": {
+"t": "シュトックハウゼンらドイツの前衛電子音楽が示した、既存の型をなぞらない実験的な姿勢は、クラウトロックの実験性を育てた要素の一つになった。",
+"src": [
+[
+"https://thequietus.com/news/remember-them/can-canaxis-holger-czukay-interview/",
+"thequietus.com"
+],
+[
+"https://www.soundonsound.com/people/karlheinz-stockhausen",
+"soundonsound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Krautrock",
+"ウィキペディア（英語）「Krautrock」"
+]
+]
+}
+},
+"experimental_elec>synth_pop": {
+"h": {
+"t": "実験電子音楽でシンセサイザーが可能にした、持続する電子音を重ねるクラスター的・倍音的な響きは、シンセポップの浮遊感のあるシンセパッドの和音づかいに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シュトックハウゼンらの前衛音楽やBBCラジオフォニック・ワークショップ、ウェンディ・カーロスらの初期の電子音響実験は、シンセポップの音作りの背景の一つになった。クラフトワークやベルリン期のボウイを直接の前史として、シンセサイザーやドラムマシン、サンプラーを使う作曲がシンセポップの中心に据えられた。",
+"src": [
+[
+"https://www.classicpopmag.com/features/birth-of-synth-pop/",
+"classicpopmag.com"
+],
+[
+"https://www.thomholmes.com/post/when-synth-pop-ruled-britannia",
+"thomholmes.com"
+]
+]
+}
+},
+"experimental_elec>chiptune": {
+"i": {
+"t": "既存の楽器ではなく電子回路そのものが出す音を音楽の素材として扱う発想は、ゲーム機の音源チップの矩形波やノイズチャンネルを音楽として使うチップチューンの音作りに受け継がれた。",
+"src": []
+}
+},
+"experimental_elec>glitch_music": {
+"i": {
+"t": "シュトックハウゼンやスボトニックらの電子音楽を知ったエレクトロニカの作り手を通じて、電子音響を実験的に扱う発想がグリッチの音作りに影響した。グリッチでは、バグやクリッピング、CDの音飛びなど機器の「失敗」が起こす音が、音楽の素材として使われている。",
+"src": [
+[
+"https://bussigel.com/systemsforplay/wp-content/uploads/2014/05/Cascone_Aesthetics.pdf",
+"bussigel.com"
+]
+]
+}
+},
+"experimental_elec>noise": {
+"i": {
+"t": "ミュージック・コンクレートやテープ音楽で培われたテープ操作の技法は、ノイズの形成に加わった。これを引き継いだインダストリアルは、テープ・ループや電子機器を使う音作りを行った。",
+"src": [
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"noise>experimental_elec": {
+"i": {
+"t": "ルッソロの未来派が示した、合成音をつくり世界の音をサンプリングするという発想は、ミュージック・コンクレートに引き継がれた。",
+"src": [
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://www.britannica.com/biography/Karlheinz-Stockhausen",
+"ブリタニカ"
+],
+[
+"https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=1771&context=etd",
+"scholarworks.uark.edu"
+]
+]
+}
+},
+"experimental_elec>electronic_music": {
+"i": {
+"t": "ミュージック・コンクレートやケルン・スタジオで培われたテープ操作やシンセサイザーによる電子音響処理の技法が、電子音楽全般の音作りの基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/electronic-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Karlheinz-Stockhausen",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "録音された音そのものを新しい素材として探求する前衛的な姿勢は、劇・映画・ポピュラー音楽までを含む電子音楽という技法の広がりの中の一つの流れになった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-music",
+"ブリタニカ"
+]
+]
+}
+},
+"electronic_music>experimental_elec": {
+"i": {
+"t": "ピエール・シェフェールのミュージック・コンクレートで培われた、録音した具体音を切り貼り・加工して扱う技法が、実験電子音楽の音作りの基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "既存の楽器や記譜法から離れ、録音された音そのものを新しい音楽素材とするミュージック・コンクレートの美学が、実験電子音楽の前衛的な自己規定の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+]
+]
+}
+},
+"experimental_elec>onkyo": {
+"h": {
+"t": "機能和声から離れ、持続する電子音の倍音や響きそのものを聴かせる実験電子音楽の姿勢は、和音を手放し音響の質感そのものを聴かせる音響系の姿勢に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "旋律や物語性よりも音そのものと向き合う前衛的な実験精神は、音響系の美学の土台になった。",
+"src": []
+}
+},
+"experimental_elec>japanoise": {
+"i": {
+"t": "ミュジック・コンクレートや電子音響音楽の作品に触発された秋田昌美は、楽器ではない音だけで音楽を作る方向に進み、ジャパノイズを代表するメルツバウとしての活動を始めた。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://15questions.net/interview/fifteen-questions-merzbow/",
+"15questions.net"
+]
+]
+}
 }
 }
