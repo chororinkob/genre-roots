@@ -12978,5 +12978,2415 @@
 ]
 ]
 }
+},
+"jazz>soul": {
+"h": {
+"t": "ジャズのii-V-I進行や7th・9thのテンションコードが、レイ・チャールズらソウルジャズを経由したアーティストのピアノやホーンアレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズのホーンセクションやハモンドオルガンの音色が、ソウルのバックバンド編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ジャズクラブで培われた黒人音楽の洗練された演奏文化が、ソウルのステージ表現や音楽観に受け継がれた。",
+"src": []
+}
+},
+"jazz>chicago_house": {
+"h": {
+"t": "ジャズのセブンスやテンションを含むジャジーなコード進行が、一部のシカゴハウスのキーボードパートに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズのエレクトリックピアノやオルガンのサウンドが、シカゴハウスのトラックの音色として使われた。",
+"src": []
+}
+},
+"jazz>salsa": {
+"h": {
+"t": "ジャズの9th・11th・13thといった拡張和音や4度を積み重ねた和音が、エディ・パルミエリやパポ・ルッカのピアノ奏法を通じてサルサのモントゥーノに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Eddie-Palmieri",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+],
+[
+"https://tedpanken.wordpress.com/tag/papo-lucca/",
+"tedpanken.wordpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+]
+]
+},
+"i": {
+"t": "ジャズのビッグバンド由来のホーンセクションの響きが、サルサの管楽器アレンジに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>bossa_nova": {
+"h": {
+"t": "クール・ジャズの洗練された和声進行が、ボサノヴァの和声に取り込まれて融合した。",
+"src": [
+[
+"https://www.britannica.com/biography/Antonio-Carlos-Jobim",
+"ブリタニカ"
+],
+[
+"https://openaccess.city.ac.uk/id/eprint/38561/1/Rice",
+"openaccess.city.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Bossa_nova",
+"ウィキペディア（英語）「Bossa nova」"
+]
+]
+},
+"i": {
+"t": "ジャズの影響を受けた楽器編成が、ギターやドラム、単音のピアノといった少数のリズム楽器によるボサノヴァの簡素な編成に表れた。",
+"src": [
+[
+"https://www.britannica.com/art/bossa-nova",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bossa_nova",
+"ウィキペディア（英語）「Bossa nova」"
+]
+]
+},
+"c": {
+"t": "ジャズのクールで洗練された演奏文化が、リオデジャネイロの中産階級のあいだで育まれたボサノヴァの知的な雰囲気に受け継がれた。",
+"src": [
+[
+"https://www.jazztimes.com/features/profiles/jazz-in-rio-beyond-bossa/",
+"jazztimes.com"
+],
+[
+"https://openaccess.city.ac.uk/id/eprint/38561/1/Rice",
+"openaccess.city.ac.uk"
+]
+]
+}
+},
+"jazz>afrobeat": {
+"h": {
+"t": "ジャズのモード奏法が、フェラ・クティがマイルス・デイヴィスやジョン・コルトレーンのモード手法に触れたことを通じて、アフロビートの和声的アプローチに取り入れられた。エジプト80のピアノのコンピングには、マッコイ・タイナーを思わせる響きが見られる。",
+"src": [
+[
+"https://d.lib.msu.edu/graa/6/OBJ/download",
+"d.lib.msu.edu"
+]
+]
+},
+"i": {
+"t": "ジャズのホーンセクションによる分厚い管楽器サウンドが、ファンクやソウルとともにアフロビートのビッグバンド編成に取り入れられた。",
+"src": [
+[
+"https://d.lib.msu.edu/graa/6/OBJ/download",
+"d.lib.msu.edu"
+],
+[
+"https://www.britannica.com/biography/Fela-Kuti",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる精神が、フェラ・クティらのアフロビートの長尺なインストゥルメンタルパートの文化に受け継がれた。",
+"src": [
+[
+"https://d.lib.msu.edu/graa/6/OBJ/download",
+"d.lib.msu.edu"
+]
+]
+}
+},
+"jazz>bebop": {
+"r": {
+"t": "スウィングジャズのノリが、ビバップではテンポが大きく速まり、ドラムが規則的な拍の刻みを崩してアンサンブルと独立に対位法的にかかわる演奏へと変わった。",
+"src": [
+[
+"https://www.britannica.com/art/bebop",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "スウィングジャズのコード進行が、ビバップでは代理コードや半音進行を多用してより密度の高いハーモニーへと発展した。",
+"src": [
+[
+"https://www.britannica.com/art/bebop",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ビッグバンドを中心とした大編成のジャズ編成が、戦後のビッグバンド衰退にともない、ビバップでは四重奏から六重奏ほどの小編成コンボへと変わった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ジャズクラブでの即興演奏を重んじる文化が、ビバップではより技巧的で聴衆に媚びない芸術志向の姿勢へと先鋭化された。",
+"src": [
+[
+"https://www.britannica.com/art/bebop",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>fusion": {
+"r": {
+"t": "マイルス・デイヴィスは『ビッチェズ・ブリュー』でロック由来の一定したビートを全面的に採用し、スウィング・ビートをほぼ手放した。そのなかでジャズから受け継がれたのは、主に即興演奏そのものだった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Miles-Davis",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+]
+]
+},
+"h": {
+"t": "ジャズのモードやテンションコードに基づく和声が、ジャズフュージョンの楽曲構成に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+]
+]
+},
+"c": {
+"t": "ジャズの技巧を競う演奏文化が、ロックのステージ表現と結びつき、ジャズフュージョンの大規模な演奏文化を形づくった。",
+"src": []
+}
+},
+"jazz>shidaiqu": {
+"r": {
+"t": "ジャズのフォックストロットやスウィングのダンスリズムが、時代曲のダンスホール向けの伴奏リズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "時代が下るにつれて、時代曲の編曲は米国のジャズに近づき、ホーンとスウィングで聴かれる和声が使われるようになった。",
+"src": [
+[
+"https://www.afropop.org/articles/andrew-jones-on-the-story-of-shanghai-jazz",
+"afropop.org「Andrew Jones on the Story of Shanghai Ja」"
+]
+]
+},
+"i": {
+"t": "ジャズの楽器編成が、時代曲の伴奏に取り入れられた。初期はピアノ・ギター・ジャズベースに中国の拍板や銅鑼を混ぜた編成だったが、後にホーンを含む米国のジャズに近い編成へと移っていった。",
+"src": [
+[
+"https://www.afropop.org/articles/andrew-jones-on-the-story-of-shanghai-jazz",
+"afropop.org「Andrew Jones on the Story of Shanghai Ja」"
+],
+[
+"https://en.wikipedia.org/wiki/Shidaiqu",
+"ウィキペディア（英語）「Shidaiqu」"
+]
+]
+}
+},
+"jazz>canterbury_scene": {
+"h": {
+"t": "セシル・テイラーやセロニアス・モンク、マイルス・デイヴィス、ハービー・ハンコック、ジョン・コルトレーンといったジャズの和声感覚が、ソフト・マシーンのラトレッジをはじめとするカンタベリーシーンのバンドのコード感覚に取り入れられた。",
+"src": [
+[
+"https://www.furious.com/perfect/mikeratledge.html",
+"furious.com"
+],
+[
+"https://www.calyx-canterbury.fr/index/whatis.html",
+"calyx-canterbury.fr「What Is Canterbury Music?」"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、カンタベリーシーンの長尺な展開を持つ演奏スタイルに受け継がれた。ただし即興の仕方自体はジャズとは異なるとされる。",
+"src": [
+[
+"https://www.calyx-canterbury.fr/index/whatis.html",
+"calyx-canterbury.fr「What Is Canterbury Music?」"
+],
+[
+"https://en.wikipedia.org/wiki/Canterbury_scene",
+"ウィキペディア（英語）「Canterbury scene」"
+]
+]
+}
+},
+"jazz>brazilian_jazz": {
+"h": {
+"t": "ジャズのテンションコードを多用する和声感覚が、ブラジリアンジャズのコード進行に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ジャズの即興という語法が、ブラジリアンジャズの即興演奏に取り入れられ、ビバップ由来のフレーズが加わった。サンバ・ジャズはビバップやハード・バップの影響を受けている。",
+"src": [
+[
+"https://www.jazztimes.com/features/profiles/jazz-in-rio-beyond-bossa/",
+"jazztimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/Samba-jazz",
+"ウィキペディア（英語）「Samba-jazz」"
+]
+]
+}
+},
+"jazz>lounge_music": {
+"h": {
+"t": "ジャズのii-V-I進行が、ラウンジミュージックではより単純化され、聴きやすい和声として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "後期スウィングやビッグバンドの豊かな響きが土台となり、それを縮小したオーケストラ編曲や、ハモンドオルガン・エレキギターなどジャズに近い楽器編成が、ラウンジミュージックに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/lounge-ma0000012079",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Lounge_music",
+"ウィキペディア（英語）「Lounge music」"
+]
+]
+}
+},
+"jazz>mood_kayo": {
+"h": {
+"t": "ジャズのコード進行が、ムード歌謡のバンドによる楽曲アレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "進駐軍のステージでジャズを演奏していた奏者たちが、その響きを歌謡曲に持ち込んだ。ムード歌謡を特徴づける音色として、イントロのテナーサックスが挙げられる。",
+"src": [
+[
+"https://japanmusicmap.jp/g/mood-kayo",
+"japanmusicmap.jp"
+],
+[
+"https://note.aktio.co.jp/music/20221004-1630.html",
+"note.aktio.co.jp「「ムード歌謡」の系譜｜【連載】創造する人のためのプレイリスト｜Aktio Not」"
+]
+]
+},
+"v": {
+"t": "フランク永井は進駐軍キャンプでジャズソングを歌っていた歌手で、そこで身についた英語なまりの歌い方が、ムード歌謡のジャジーで都会的な歌唱に生きた。",
+"src": [
+[
+"https://note.aktio.co.jp/music/20221004-1630.html",
+"note.aktio.co.jp「「ムード歌謡」の系譜｜【連載】創造する人のためのプレイリスト｜Aktio Not」"
+]
+]
+},
+"c": {
+"t": "進駐軍相手にジャズを演奏していたバンドが、解放後に銀座・赤坂のナイトクラブでムーディなダンス音楽を演奏し始めたことが、ムード歌謡の始まりとなった。",
+"src": [
+[
+"https://japanmusicmap.jp/g/mood-kayo",
+"japanmusicmap.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ムード歌謡",
+"ウィキペディア（日本語）「ムード歌謡」"
+]
+]
+}
+},
+"jazz>dixieland": {
+"r": {
+"t": "ニューオーリンズジャズの2拍子的なノリとコレクティブインプロヴィゼーションのリズム感覚が、ディキシーランドの演奏様式として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/summary/Dixieland",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Dixieland",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "最初期のジャズは、ラグタイムとニューオーリンズのブラスバンドから生まれ、ブルースの要素を取り込んだ。このラグタイムやブルースに基づくレパートリーと曲の形が、ディキシーランドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/summary/Dixieland",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Dixieland",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "トランペットが主旋律を奏で、クラリネットが高音域で対旋律を、トロンボーンが低音域で合いの手を入れるという役割分担が、ディキシーランドの編成として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/summary/Dixieland",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/New-Orleans-style",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Dixieland",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ニューオーリンズのブラスバンドやストリートパレードの文化が、ディキシーランドの集団即興の演奏文化として受け継がれた。",
+"src": [
+[
+"https://www.nps.gov/jazz/learn/historyculture/history_early.htm",
+"nps.gov「Jazz Origins in New Orleans」"
+],
+[
+"https://www.britannica.com/summary/Dixieland",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>big_band": {
+"r": {
+"t": "初期ジャズに見られたコール・アンド・レスポンスやリフを繰り返すリズム語法が、ビッグバンドでは譜面化されたセクション間の掛け合いと、曲の土台となる決まったリフとして定着した。",
+"src": [
+[
+"https://www.britannica.com/biography/Fletcher-Henderson",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/big-band-jazz",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジャズの和声感覚が、ビッグバンドのブラスとリードセクションによるハーモナイズされた譜面に落とし込まれた。",
+"src": []
+},
+"i": {
+"t": "ジャズのソロ楽器の音色が、サックス・トランペット・トロンボーンの各セクションを束ねた大編成のアンサンブルサウンドへと拡張された。",
+"src": [
+[
+"https://www.britannica.com/biography/Fletcher-Henderson",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/big-band-jazz",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "もともとラグタイムやジャズの味付けを持つ標準的なダンスバンドだったフレッチャー・ヘンダーソン楽団は、1924年にルイ・アームストロングを迎えたことで、より色濃くジャズの演奏文化を帯びるようになった。",
+"src": [
+[
+"https://www.britannica.com/biography/Fletcher-Henderson",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/big-band-jazz",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>gypsy_jazz": {
+"h": {
+"t": "スウィングジャズのコード進行が、ジプシージャズのアコースティックギターによる伴奏に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "スウィングジャズの楽器編成が、ジプシージャズではアコースティックギターとヴァイオリンを中心とした弦楽器主体の響きに置き換えられた。",
+"src": [
+[
+"https://acousticguitar.com/major-swing-django-reinhardt-his-disciples-and-their-hot-brand-of-acoustic-jazz-guitar/",
+"acousticguitar.com"
+],
+[
+"https://vailjazz.org/2017/07/18/gypsy-jazz-necessity-is-the-mother-of-invention/",
+"vailjazz.org"
+],
+[
+"https://denischang.com/index.php/2015/08/09/django-legacy-the-birth-of-gypsy-jazz/",
+"denischang.com「Django Legacy」"
+]
+]
+},
+"c": {
+"t": "ラインハルトは主にアームストロングやヴェヌーティ、ラングらの録音を通じてアメリカのジャズに触れた。ホット・クラブ五重奏団は、パリのダンス楽団の奏者たちが休憩中に開いた即興セッションから生まれた。",
+"src": [
+[
+"https://denischang.com/index.php/2015/08/09/django-legacy-the-birth-of-gypsy-jazz/",
+"denischang.com「Django Legacy」"
+],
+[
+"https://vailjazz.org/2017/07/18/gypsy-jazz-necessity-is-the-mother-of-invention/",
+"vailjazz.org"
+],
+[
+"https://acousticguitar.com/major-swing-django-reinhardt-his-disciples-and-their-hot-brand-of-acoustic-jazz-guitar/",
+"acousticguitar.com"
+]
+]
+}
+},
+"jazz>acid_jazz": {
+"r": {
+"t": "アシッドジャズのシンコペーションするドラムパターンは、ジャズのドラミングとヒップホップのビートの両方から借りている。打楽器を生演奏で重ねる点でも、ジャズに近い。",
+"src": [
+[
+"https://www.prestomusic.com/jazz/articles/6760--jazz-genre-guides-acid-jazz",
+"prestomusic.com"
+],
+[
+"https://www.allmusic.com/style/acid-jazz-ma0000002414",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "ジャズに触発された和声が、アシッドジャズのピアノやローズ、オルガンといった鍵盤楽器による和声の土台として使われた。",
+"src": [
+[
+"https://www.prestomusic.com/jazz/articles/6760--jazz-genre-guides-acid-jazz",
+"prestomusic.com"
+]
+]
+},
+"i": {
+"t": "サックス・トランペット・トロンボーン・フルートによるジャズのホーンセクションの音色と、ピアノ・ローズ・オルガンの鍵盤の音色が、アシッドジャズに取り入れられた。過去のジャズの録音もサンプル素材として使われた。",
+"src": [
+[
+"https://www.prestomusic.com/jazz/articles/6760--jazz-genre-guides-acid-jazz",
+"prestomusic.com"
+]
+]
+}
+},
+"jazz>jump_blues": {
+"r": {
+"t": "ルイ・ジョーダンの楽団は、カウント・ベイシー流のビッグバンドのリフを、ブギウギを土台にしたはずむシャッフルリズムと組み合わせた。",
+"src": [
+[
+"https://www.britannica.com/biography/Louis-Jordan",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズのビッグバンドのホーンセクションが、ジャンプブルースでは小編成化され、短いリフを繰り返すホーンアレンジへと形を変えた。",
+"src": [
+[
+"https://www.britannica.com/biography/Louis-Jordan",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.wtju.net/jazz-100-hour-24-bebops-twin-rhythm-blues/",
+"wtju.net"
+]
+]
+},
+"c": {
+"t": "ビッグバンド出身のルイ・ジョーダンがチック・ウェブ楽団から独立して率いた小編成バンドの文化が、ジャンプブルースの演奏文化を形づくった。",
+"src": [
+[
+"https://www.britannica.com/biography/Louis-Jordan",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.wtju.net/jazz-100-hour-24-bebops-twin-rhythm-blues/",
+"wtju.net"
+]
+]
+}
+},
+"ragtime>jazz": {
+"r": {
+"t": "ラグタイムのピアノ曲に特徴的な、強拍と弱拍をずらすシンコペーションのリズムパターンが、ジャズのリズム語法の源流の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/ragtime",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/",
+"loc.gov"
+]
+]
+},
+"c": {
+"t": "ラグタイムは酒場や売春宿、キャバレー、ホンキートンクで演奏された。ニューオーリンズの初期ジャズ奏者は、自分たちの「ホット」な音楽をラグタイムと呼び、楽譜が読めない奏者が耳でラグタイムを覚えて装飾するうちに、即興演奏へと発展させた。",
+"src": [
+[
+"https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/",
+"loc.gov"
+],
+[
+"https://www.britannica.com/art/How-did-ragtime-contribute-to-the-development-of-jazz",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>classical": {
+"r": {
+"t": "ジャズのシンコペーションを多用するリズム感覚が、ガーシュウィンら一部のクラシック作曲家のオーケストラ作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-jazz-influence-George-Gershwins-Rhapsody-in-Blue-and-Aaron-Coplands-Piano-Concerto",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Rhapsody-in-Blue-by-Gershwin",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジャズのブルーノートやブルース由来の和声感覚が、クラシックのオーケストラ作品の和声語法に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-jazz-influence-George-Gershwins-Rhapsody-in-Blue-and-Aaron-Coplands-Piano-Concerto",
+"ブリタニカ"
+],
+[
+"https://theclassicalstation.org/news/classical-considerations-the-early-influence-of-jazz/",
+"theclassicalstation.org"
+]
+]
+},
+"i": {
+"t": "ジャズの楽器の音色や、ミュート・グリッサンド・スクープ・ベンドといった奏法が、初期のクラシック作曲家を惹きつけた。ミヨーの《世界の創造》は、サックスを含むジャズの編成のために作曲された。",
+"src": [
+[
+"https://www.britannica.com/art/jazz",
+"ブリタニカ"
+],
+[
+"https://theclassicalstation.org/news/classical-considerations-the-early-influence-of-jazz/",
+"theclassicalstation.org"
+]
+]
+},
+"c": {
+"t": "1950〜60年代のサード・ストリームでは、クラシックの音楽家がジャズに真剣に耳を傾け、専門的な関心を寄せるようになった。両ジャンルを隔てていた思想的・技術的な壁が崩れ始めた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+]
+]
+}
+},
+"classical>jazz": {
+"h": {
+"t": "印象派の和声が、ジャズの和声感覚に取り入れられた。ビックス・バイダーベックの《In a Mist》は、ラヴェルやドビュッシーの影響を受けた半音階的な和声語法を示し、ビル・エヴァンスもドビュッシーやラヴェル、スクリャービンの影響を受けている。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-Bix-Beiderbecke-contribute-to-the-development-of-jazz-soloing",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Bill-Evans",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Modern-Jazz-Quartet",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "モダン・ジャズ・カルテットのアルバム《Third Stream Music》(1957)は、MJQに弦楽四重奏を加え、クラシックの弦楽器の音色をジャズの編成に取り入れた。",
+"src": [
+[
+"https://www.britannica.com/topic/Modern-Jazz-Quartet",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "1950年代には、ジョン・ルイスのように、バッハからバルトークまでのクラシックを学んで視野を広げるジャズ奏者が増えた。デューク・エリントンも、組曲などクラシックの形式でジャズを作曲することに関心を持った。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Duke-Ellington",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>impressionism_music": {
+"r": {
+"t": "ジャズのシンコペーションとリズム感覚が、ラヴェルの管弦楽曲やピアノ協奏曲に取り入れられた。",
+"src": [
+[
+"https://www.wrti.org/wrti-spotlight/2025-03-06/what-maurice-ravel-got-from-jazz-and-what-jazz-took-from-ravel",
+"wrti.org「What Maurice Ravel got from jazz, and wh」"
+]
+]
+},
+"h": {
+"t": "ジャズのフレージングと複調、ブルース的な抑揚が、ラヴェルの音楽に取り入れられた。",
+"src": [
+[
+"https://www.wrti.org/wrti-spotlight/2025-03-06/what-maurice-ravel-got-from-jazz-and-what-jazz-took-from-ravel",
+"wrti.org「What Maurice Ravel got from jazz, and wh」"
+],
+[
+"https://www.britannica.com/biography/Maurice-Ravel",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズの楽器編成と音の響きが、ラヴェルの音楽に取り入れられた。《ボレロ》の終盤には、ジャズ的な響きを持つトロンボーンの音色がある。",
+"src": [
+[
+"https://www.wrti.org/wrti-spotlight/2025-03-06/what-maurice-ravel-got-from-jazz-and-what-jazz-took-from-ravel",
+"wrti.org「What Maurice Ravel got from jazz, and wh」"
+]
+]
+}
+},
+"impressionism_music>jazz": {
+"h": {
+"t": "ビル・エヴァンスはマイルス・デイヴィスにラヴェルの音楽を紹介し、ラヴェルのドリア旋法の扱いが『Kind of Blue』のモード的発想につながった。ビリー・ストレイホーンの「Chelsea Bridge」にも、長7和音を解決させず調的に独立した和音を平行移動させるラヴェルの影響が見られ、ハービー・ハンコックもラヴェルの和声を用いてきた。",
+"src": [
+[
+"https://www.wrti.org/wrti-spotlight/2025-03-06/what-maurice-ravel-got-from-jazz-and-what-jazz-took-from-ravel",
+"wrti.org「What Maurice Ravel got from jazz, and wh」"
+]
+]
+}
+},
+"bossa_nova>jazz": {
+"r": {
+"t": "『Jazz Samba』(1962年)の録音には、ブラジル訪問でボサノヴァのリズムを身につけたジャズ奏者が参加し、そのリズムがジャズの録音に取り込まれた。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/jazz-samba/",
+"udiscovermusic.com「'Jazz Samba': Stan Getz and Charlie Byrd」"
+],
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジョビンらが作ったボサノヴァの曲そのものが、スタン・ゲッツらラテン・ジャズの奏者のレパートリーに加えられた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bossa_nova",
+"ウィキペディア（英語）「Bossa nova」"
+]
+]
+},
+"i": {
+"t": "ボサノヴァのナイロン弦ギターによる柔らかなリズムギターの音色が、ボサノヴァ・ジャズの編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "『Jazz Samba』は米国でボサノヴァ・ブームを起こし、スタン・ゲッツやエラ・フィッツジェラルド、カル・ジェイダーをはじめとするジャズ奏者が、相次いでボサノヴァ作品を録音するようになった。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/jazz-samba/",
+"udiscovermusic.com「'Jazz Samba': Stan Getz and Charlie Byrd」"
+],
+[
+"https://www.britannica.com/biography/Stan-Getz",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>mambo": {
+"r": {
+"t": "チック・ウェブやキャブ・キャロウェイの楽団で経験を積んだマリオ・バウサが、ビッグバンドの力とキューバ音楽を結びつけようとし、「La Tangá」にはジャズのソロとリフが盛り込まれた。",
+"src": [
+[
+"https://www.jazzwise.com/content/features/mambo-kings-mario-bauza-and-the-origins-of-afro-cuban-and-latin-jazz",
+"jazzwise.com"
+],
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズのビッグバンドのブラスとリードセクションの音色が、ティト・プエンテらのラテンビッグバンドの編成に取り入れられた。",
+"src": [
+[
+"https://www.jazztimes.com/archives/tito-puente-el-rey-del-timbal/",
+"jazztimes.com"
+],
+[
+"https://www.jazzwise.com/content/features/mambo-kings-mario-bauza-and-the-origins-of-afro-cuban-and-latin-jazz",
+"jazzwise.com"
+]
+]
+},
+"c": {
+"t": "ジャズのビッグバンドの演奏文化が、マンボのラテンビッグバンドというステージ文化の下敷きになった。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.jazzwise.com/content/features/mambo-kings-mario-bauza-and-the-origins-of-afro-cuban-and-latin-jazz",
+"jazzwise.com"
+]
+]
+}
+},
+"mambo>jazz": {
+"r": {
+"t": "マンボのクラーベに基づく2-3や3-2のアフロキューバンリズムパターンが、ラテンジャズのリズムセクションに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.jazzwise.com/content/features/mambo-kings-mario-bauza-and-the-origins-of-afro-cuban-and-latin-jazz",
+"jazzwise.com"
+]
+]
+},
+"i": {
+"t": "マンボのコンガ・ボンゴ・ティンバレスといった打楽器の音色が、ラテンジャズの編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "マンボのダンスホール文化が、ラテンジャズというダンサブルなジャズの演奏文化の下地になった。",
+"src": []
+}
+},
+"afrobeat>jazz": {
+"r": {
+"t": "ロイ・エアーズは1979年にフェラ・クティのAfrica 70と共演し、ファンク・ソウル・ジャズのソロに、伝統的なアフリカのリズムとコール・アンド・レスポンスが合わさった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/roy-ayers-fela-kuti-music-of-many-colours",
+"thewire.co.uk"
+]
+]
+},
+"c": {
+"t": "ランディ・ウェストンは、自伝でラゴスにあるフェラ・クティのクラブ「シュライン」などから着想を得て、自分のクラブを開いたと述べている。",
+"src": [
+[
+"https://www.allaboutjazz.com/randy-weston-african-stories-african-rhythms-randy-weston-by-ian-patterson",
+"allaboutjazz.com"
+],
+[
+"https://www.openskyjazz.com/2018/10/randy-and-fela/",
+"openskyjazz.com"
+]
+]
+}
+},
+"jazz>free_jazz": {
+"r": {
+"t": "ジャズの一定の拍子に基づくスウィング感が、フリージャズでは意図的に解体され、拍節を感じさせない自由なリズム表現へと変化した。",
+"src": [
+[
+"https://www.britannica.com/art/free-jazz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行に基づく即興演奏の語法が、フリージャズでは和音からも解放された調性にとらわれない即興表現へと発展した。",
+"src": [
+[
+"https://www.britannica.com/art/free-jazz",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズのサックスやトランペットの奏法が、フリージャズではスクリーチやマルチフォニックスといった通常の楽音を超えた音色の探求へと広げられた。",
+"src": [
+[
+"https://www.britannica.com/art/free-jazz",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ジャズの既存の形式を更新し続ける革新の精神が、フリージャズでは調・拍子・形式そのものを捨てる急進的な断絶として先鋭化した。オーネット・コールマンが求めたのは、表現の自由と個の確立だった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1020&context=iasj_journal",
+"scholarworks.gvsu.edu"
+]
+]
+}
+},
+"jazz>nu_jazz": {
+"h": {
+"t": "ジャズのモード奏法に基づく和声感覚が、ヌー・ジャズのエレクトロニカ的トラックの上でのピアノやサックスのフレーズに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ヌー・ジャズは1970年代の電子楽器の使用から始まり、マイルス・デイヴィス、ハービー・ハンコック、オーネット・コールマンらが、ジャズの奏者としてこれに寄与した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu_jazz",
+"ウィキペディア（英語）「Nu jazz」"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、ヌー・ジャズにおけるクラブ的な電子音響との融合の中に受け継がれた。",
+"src": [
+[
+"http://jazztimes.com/articles/14149-jazztronica-a-brief-history-of-the-future-of-jazz",
+"jazztimes.com"
+]
+]
+}
+},
+"jazz>lofi_hiphop": {
+"h": {
+"t": "ジャズのモーダルな楽曲(ユセフ・ラティーフの『Love Theme from Spartacus』など)に含まれる浮遊感のあるコード進行が、Lo-fi Hip Hopのサンプリングループの和声的な雰囲気として取り入れられた。",
+"src": [
+[
+"https://jazz.fm/nujabes-jazz-samples-lofi-hip-hop/",
+"jazz.fm"
+],
+[
+"https://www.lafilm.edu/blog/history-of-lo-fi-hip-hop/",
+"lafilm.edu"
+]
+]
+},
+"i": {
+"t": "ヌジャベスは、モーダル・ジャズの楽曲やサックスの断片、ループさせたピアノ、ミュートしたホーン、フルートといったジャズのサンプルを、ローファイヒップホップの音作りの素材にした。",
+"src": [
+[
+"https://jazz.fm/nujabes-jazz-samples-lofi-hip-hop/",
+"jazz.fm"
+],
+[
+"https://www.lafilm.edu/blog/history-of-lo-fi-hip-hop/",
+"lafilm.edu"
+]
+]
+}
+},
+"jazz>trip_hop": {
+"h": {
+"t": "ジャズのレコードに含まれるジャジーなコード進行が、トリップホップのサンプリングループの和声として使われた。",
+"src": []
+},
+"i": {
+"t": "トリップホップは、クール・ジャズの影響を受けたサンプルで作られた。ポーティスヘッドは、初期マッシヴ・アタックが持つ、ざらついたジャズのサンプルを基にした美学を共有していた。",
+"src": [
+[
+"https://www.britannica.com/art/trip-hop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Trip_hop",
+"ウィキペディア（英語）「Trip hop」"
+]
+]
+},
+"c": {
+"t": "ジャズがトリップホップに与えたのは、サンプルとして使われたレコードの素材と、クール・ジャズを思わせる雰囲気だった。",
+"src": [
+[
+"https://www.britannica.com/art/trip-hop",
+"ブリタニカ"
+]
+]
+}
+},
+"hiphop>jazz": {
+"r": {
+"t": "ヒップホップのブレイクビートに基づくリズムパターンが、マイルス・デイヴィスの『Doo-Bop』やハービー・ハンコックの『Future Shock』の楽曲のリズム構成に取り入れられた。",
+"src": [
+[
+"https://www.herbiehancock.com/music/discography/album/future-shock/",
+"herbiehancock.com"
+],
+[
+"https://www.sfjazz.org/onthecorner/articles/hip-hop-doo-bop-and-beyond/",
+"sfjazz.org"
+],
+[
+"https://djmag.com/features/how-herbie-hancocks-future-shock-transcended-genre-and-blazed-trail-hip-hop",
+"djmag.com"
+]
+]
+},
+"h": {
+"t": "ヒップホップに見られるコードの質や進行を、ジャズが使うようになった。サンプリングで複数のキーを重ねる発想から、非機能和声もジャズに取り入れられた。",
+"src": [
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+]
+]
+},
+"i": {
+"t": "ハービー・ハンコックの『Future Shock』は、ターンテーブルをリード楽器として使い、Fairlight・Linn Drum・Oberheim DMXといった電子楽器も取り入れた。",
+"src": [
+[
+"https://djmag.com/features/how-herbie-hancocks-future-shock-transcended-genre-and-blazed-trail-hip-hop",
+"djmag.com"
+],
+[
+"https://www.herbiehancock.com/music/discography/album/future-shock/",
+"herbiehancock.com"
+],
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+]
+]
+},
+"v": {
+"t": "現代のジャズとヒップホップの融合作品では、ラッパーによるラップが、録音にも生演奏にも加わるようになった。",
+"src": [
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+]
+]
+},
+"c": {
+"t": "ヒップホップのDJやサンプリングを中心とした制作文化が、こうした作品を手がけたジャズミュージシャンの音楽観に取り入れられた。",
+"src": [
+[
+"https://www.sfjazz.org/onthecorner/articles/hip-hop-doo-bop-and-beyond/",
+"sfjazz.org"
+],
+[
+"https://www.herbiehancock.com/music/discography/album/future-shock/",
+"herbiehancock.com"
+],
+[
+"https://djmag.com/features/how-herbie-hancocks-future-shock-transcended-genre-and-blazed-trail-hip-hop",
+"djmag.com"
+]
+]
+}
+},
+"jazz>hiphop": {
+"i": {
+"t": "サックス、ピアノ、ウッドベースといったジャズの楽器の音色や、ジャズ奏者自身の演奏が、多くのヒップホップ曲に取り入れられている。",
+"src": [
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+],
+[
+"https://hiphopwired.com/296299/samples-made-atcqs-low-end-theory-classic-jazz-appreciation-month/",
+"hiphopwired.com"
+]
+]
+},
+"c": {
+"t": "ジャズを自分たちの系譜として参照する姿勢が、ヒップホップに取り入れられた。A Tribe Called Questの「Excursions」は、歌詞でビバップに言及している。ジャズ・ラップは、ジャズの文化的な蓄積とラップを結びつけようとする試みでもあった。",
+"src": [
+[
+"https://www.britannica.com/art/trip-hop",
+"ブリタニカ"
+],
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz_rap",
+"ウィキペディア（英語）「Jazz rap」"
+]
+]
+}
+},
+"jazz>boom_bap": {
+"i": {
+"t": "ジャズのレコードから取られたホーンやピアノの音色が、ブームバップのサンプリングループに使われた。",
+"src": [
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+],
+[
+"https://www.jazztimes.com/features/profiles/gurus-jazzmatazz-at-25/",
+"jazztimes.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+]
+]
+}
+},
+"golden_age_hiphop>jazz": {
+"r": {
+"t": "1992年の『Doo-Bop』では、ゴールデンエイジ・ヒップホップの制作者イージー・モー・ビーがSP-1200で打ち込んだビートの上に、マイルス・デイヴィスのトランペットが重ねられた。",
+"src": [
+[
+"https://www.sfjazz.org/onthecorner/articles/hip-hop-doo-bop-and-beyond/",
+"sfjazz.org"
+]
+]
+},
+"i": {
+"t": "『Doo-Bop』では、SP-1200とAkai S950というサンプラーの音が、マイルス・デイヴィスのトランペットと組み合わされた。",
+"src": [
+[
+"https://www.sfjazz.org/onthecorner/articles/hip-hop-doo-bop-and-beyond/",
+"sfjazz.org"
+]
+]
+},
+"c": {
+"t": "ヒップホップ側のグールーは、『Jazzmatazz』でジャズ奏者を招き、ラップを生のジャズ演奏に乗せた。",
+"src": [
+[
+"https://ethnomusicologyreview.ucla.edu/content/we-got-jazz-next-generation-jazz-hip-hop-and-digital-scene",
+"ethnomusicologyreview.ucla.edu「We Got the Jazz: Next Generation Jazz, H」"
+],
+[
+"https://www.jazztimes.com/features/profiles/gurus-jazzmatazz-at-25/",
+"jazztimes.com"
+]
+]
+}
+},
+"jazz>golden_age_hiphop": {
+"i": {
+"t": "ウッドベース奏者ロン・カーターがA Tribe Called Questの録音に参加するなど、ジャズの楽器の音色が、サンプルと生演奏の両方でゴールデンエイジ・ヒップホップに取り入れられた。",
+"src": [
+[
+"https://hiphopwired.com/296299/samples-made-atcqs-low-end-theory-classic-jazz-appreciation-month/",
+"hiphopwired.com"
+],
+[
+"https://www.jazzinamerica.org/LessonPlan/11/8/259",
+"jazzinamerica.org"
+]
+]
+},
+"c": {
+"t": "A Tribe Called Questはジャズを称える歌詞の主題を取り入れ、ヒップホップを即興の芸術として捉える姿勢を示した。『The Low End Theory』の方向性は、ジャズの文化に触発されたものである。",
+"src": [
+[
+"https://hiphopwired.com/296299/samples-made-atcqs-low-end-theory-classic-jazz-appreciation-month/",
+"hiphopwired.com"
+],
+[
+"https://www.britannica.com/art/trip-hop",
+"ブリタニカ"
+]
+]
+}
+},
+"hindustani>jazz": {
+"r": {
+"t": "ラヴィ・シャンカルは、ラーガとタラ(拍の周期)を即興音楽に取り入れたいジャズ奏者に大きな影響を与えた。ジョー・ハリオットらの「Indo-Jazz Fusions」は、ラーガの旋法の上でスイングする編成だった。",
+"src": [
+[
+"https://www.npr.org/2010/08/24/129379409/facing-the-east-indo-jazz-fusion",
+"npr.org"
+]
+]
+},
+"h": {
+"t": "ヒンドゥスターニー古典音楽のラーガに基づく旋法が、ジョン・コルトレーンら一部のジャズミュージシャンの即興演奏における音階の選択肢に取り入れられた。",
+"src": [
+[
+"https://m.thewire.in/article/the-arts/remembering-john-coltranes-influence-on-indian-jazz-on-his-centenary",
+"m.thewire.in"
+],
+[
+"https://www.melodicintersect.com/ravi-shankar-and-jazz/",
+"melodicintersect.com"
+],
+[
+"https://www.npr.org/2010/08/24/129379409/facing-the-east-indo-jazz-fusion",
+"npr.org"
+]
+]
+},
+"i": {
+"t": "ジョン・コルトレーンの「India」(1961年)は、ヒンドゥスターニー古典音楽のドローンを真似て2本のベースを使った。ヴィレッジ・ヴァンガードでの録音の冒頭にある弦の響きは、タンブーラの音とみられている。",
+"src": [
+[
+"https://www.melodicintersect.com/ravi-shankar-and-jazz/",
+"melodicintersect.com"
+],
+[
+"https://m.thewire.in/article/the-arts/remembering-john-coltranes-influence-on-indian-jazz-on-his-centenary",
+"m.thewire.in"
+]
+]
+},
+"c": {
+"t": "ヒンドゥスターニー古典音楽の精神性を重んじる文化は、ジョン・コルトレーンを通じてジャズに取り入れられた。コルトレーンはヨガナンダやガンジー、ラーマクリシュナなどインドの思想を学び、文通を経て1965年にラヴィ・シャンカルと会った。",
+"src": [
+[
+"https://m.thewire.in/article/the-arts/remembering-john-coltranes-influence-on-indian-jazz-on-his-centenary",
+"m.thewire.in"
+],
+[
+"https://www.melodicintersect.com/ravi-shankar-and-jazz/",
+"melodicintersect.com"
+],
+[
+"https://www.npr.org/2010/08/24/129379409/facing-the-east-indo-jazz-fusion",
+"npr.org"
+]
+]
+}
+},
+"jazz>hindustani": {
+"r": {
+"t": "シャンカル=ジャイキシャンの『Raga-Jazz Style』(1968年)は、ヒンドゥスターニーの旋律を、アメリカのジャズに既にあるテンポやリズムの中で演奏した。",
+"src": [
+[
+"https://csalateral.org/issue/9-2/sounds-from-nowhere-reading-around-raga-jazz-style-goyal/",
+"csalateral.org"
+]
+]
+},
+"h": {
+"t": "インド・ジャズ融合では、ラーガ由来の旋律に、コード主体のジャズの和声が組み合わされる。シタールがジャズのコード進行の上で即興することもある。",
+"src": [
+[
+"https://www.melodicintersect.com/what-is-indian-jazz-fusion/",
+"melodicintersect.com"
+]
+]
+},
+"i": {
+"t": "『Raga-Jazz Style』は、ヒンドゥスターニーの旋律をジャズの楽器の音色で演奏した。",
+"src": [
+[
+"https://csalateral.org/issue/9-2/sounds-from-nowhere-reading-around-raga-jazz-style-goyal/",
+"csalateral.org"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、インド・ジャズという融合の試みを通じて、ヒンドゥスターニー古典音楽の演奏の場に取り入れられた。",
+"src": []
+}
+},
+"flamenco_fusion>jazz": {
+"r": {
+"t": "チック・コリアの『Touchstone』(1982)の終曲「The Dance of Chance」は、フラメンコのブレリアのリズムパターンを独特に解釈したリズム構想を持つ。",
+"src": [
+[
+"https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/23/33/130",
+"jjs.libraries.rutgers.edu"
+]
+]
+},
+"h": {
+"t": "チック・コリアは『Touchstone』で、フラメンコの属七和音の上にハーフ・ホール(半音・全音)スケールを重ねた。和音進行の作り方と進行上のアプローチの両方に、フラメンコの影響がはっきりと見られる。",
+"src": [
+[
+"https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/23/33/130",
+"jjs.libraries.rutgers.edu"
+]
+]
+},
+"c": {
+"t": "ジャズ奏者は、パコ・デ・ルシアがジャズに踏み込んだ頃からフラメンコに関心を持ち始めた。チック・コリアとデ・ルシアの共演は、両方の環境で演奏できる音楽家を生む、互いの文化に適応し合う過程になった。",
+"src": [
+[
+"https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/23/33/130",
+"jjs.libraries.rutgers.edu"
+]
+]
+}
+},
+"jazz>flamenco_fusion": {
+"h": {
+"t": "ジャズのコード進行に基づく即興演奏の語法が、フラメンコフュージョンにおけるパコ・デ・ルシアらのギター即興に取り入れられた。",
+"src": [
+[
+"https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1324&context=jj_pubs",
+"academicworks.cuny.edu"
+],
+[
+"https://journal.iftawm.org/wp-content/uploads/2022/12/Zagalaz_AAWM_Vol_10_2.pdf",
+"journal.iftawm.org"
+],
+[
+"https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/23/33/130",
+"jjs.libraries.rutgers.edu"
+]
+]
+},
+"i": {
+"t": "フラメンコに無かった管楽器が、1970年代にパコ・デ・ルシアがフルート・サックス奏者のホルヘ・パルドを六重奏団に加えたことで取り入れられた。ジャズ系のエレキベースやドラムセット、ピアノも、フラメンコ・ジャズの編成に定着した。",
+"src": [
+[
+"https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1324&context=jj_pubs",
+"academicworks.cuny.edu"
+],
+[
+"https://journal.iftawm.org/wp-content/uploads/2022/12/Zagalaz_AAWM_Vol_10_2.pdf",
+"journal.iftawm.org"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、フラメンコフュージョンの演奏スタイルに受け継がれた。",
+"src": [
+[
+"https://jjs.libraries.rutgers.edu/index.php/jjs/article/download/23/33/130",
+"jjs.libraries.rutgers.edu"
+],
+[
+"https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1324&context=jj_pubs",
+"academicworks.cuny.edu"
+]
+]
+}
+},
+"jazz>marabi": {
+"r": {
+"t": "南アフリカのジャズ奏者が、アメリカのスウィングのリズムとアフリカの旋律を混ぜて独自のジャズを作り、それが初期のタウンシップ・ジャズであるマラビの基になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Marabi",
+"ウィキペディア（英語）「Marabi」"
+]
+]
+},
+"h": {
+"t": "アメリカのジャズのコード進行が、南アフリカのマラビのキーボード奏者による和声感覚に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズのピアノの音色が、マラビのタウンシップのバーやシェビーンで弾かれるキーボード様式に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "アメリカのジャズのレコードが流通する文化が、南アフリカのタウンシップで育まれたマラビの音楽文化の下地になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Marabi",
+"ウィキペディア（英語）「Marabi」"
+]
+]
+}
+},
+"jazz>jazz_rap": {
+"h": {
+"t": "ジャズのコード進行を含むレコードが、ジャズラップのサンプリングループの和声的な雰囲気として使われた。",
+"src": []
+},
+"i": {
+"t": "A Tribe Called Questの「Jazz (We've Got)」は、ジミー・マクグリフとルーキー・トンプソンのライブ録音「Green Dolphin Street」をサンプリングした。『The Low End Theory』のロン・カーターや『Jazzmatazz』のように、ジャズ奏者が生演奏で参加することもあった。",
+"src": [
+[
+"https://ethnomusicologyreview.ucla.edu/content/we-got-jazz-next-generation-jazz-hip-hop-and-digital-scene",
+"ethnomusicologyreview.ucla.edu「We Got the Jazz: Next Generation Jazz, H」"
+],
+[
+"https://downbeat.com/news/detail/gurus-jazzmatazz-at-25",
+"downbeat.com"
+]
+]
+},
+"c": {
+"t": "ジャズラップには、ジャズをアフリカ系アメリカ人の音楽の連続した流れの一部と見る感覚が受け継がれた。親や家族のジャズのレコード、レコード店のジャズ売り場でラッパーがジャズを買っていたこと、ジャズを引用する歌詞や図像を通じて広がった。",
+"src": [
+[
+"https://ethnomusicologyreview.ucla.edu/content/we-got-jazz-next-generation-jazz-hip-hop-and-digital-scene",
+"ethnomusicologyreview.ucla.edu「We Got the Jazz: Next Generation Jazz, H」"
+],
+[
+"https://downbeat.com/news/detail/gurus-jazzmatazz-at-25",
+"downbeat.com"
+]
+]
+}
+},
+"jazz>western_swing": {
+"r": {
+"t": "スウィングジャズのダンサブルなリズム感覚が、ウェスタンスウィングのカントリー系バンドの演奏に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-swing",
+"ブリタニカ"
+],
+[
+"https://360westmagazine.com/western-swing-fort-worth-bob-wills-milton-brown/",
+"360westmagazine.com"
+]
+]
+},
+"i": {
+"t": "ジャズのホーンセクションの音色が、ウェスタンスウィングの編成に加わることがあった。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://www.okhistory.org/publications/enc/entry?entry=WI020",
+"okhistory.org"
+]
+]
+},
+"c": {
+"t": "ジャズのダンスホール文化が、ウェスタンスウィングの演奏が行われる南部・西部のダンスホール文化と結びついた。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://360westmagazine.com/western-swing-fort-worth-bob-wills-milton-brown/",
+"360westmagazine.com"
+]
+]
+}
+},
+"jazz>latin_jazz": {
+"h": {
+"t": "ジャズのコード進行に基づく即興演奏の語法が、ラテンジャズのアフロキューバンリズムの上で展開されるようになった。",
+"src": [
+[
+"https://www.thejazzarts.org/news/artist-stories/dizzy-gillespie-chano-pozo-and-afro-cuban-jazz/",
+"thejazzarts.org"
+],
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "マチートの楽団やスタン・ケントンは、ビッグバンドのジャズの響きとアフロキューバンの打楽器を混ぜた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、ラテンジャズのアフロキューバン音楽との融合の中に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.thejazzarts.org/news/artist-stories/dizzy-gillespie-chano-pozo-and-afro-cuban-jazz/",
+"thejazzarts.org"
+]
+]
+}
+},
+"jazz>ethio_jazz": {
+"r": {
+"t": "エチオ・ジャズは、ジャズ・ラテン・ソウルのリズムと、エチオピアの5音音階を合わせた音楽である。",
+"src": [
+[
+"https://www.furious.com/perfect/mulatuastatke.html",
+"furious.com"
+]
+]
+},
+"h": {
+"t": "ジャズの12音からなる西洋音楽の和声体系が、ムラトゥ・アスタトゥケらのエチオ・ジャズにおけるエチオピアの5音音階に基づく旋律と組み合わされた。",
+"src": [
+[
+"https://www.furious.com/perfect/mulatuastatke.html",
+"furious.com"
+]
+]
+},
+"i": {
+"t": "ジャズのサックスやトランペット、オルガンといった西洋楽器の編成が、エチオ・ジャズの演奏に取り入れられた。",
+"src": [
+[
+"https://www.furious.com/perfect/mulatuastatke.html",
+"furious.com"
+]
+]
+},
+"c": {
+"t": "ムラトゥ・アスタトゥケがロンドン、ボストン(バークリー)、ニューヨークのジャズ界で学んだ経験が、エチオ・ジャズの土台になった。",
+"src": [
+[
+"https://www.furious.com/perfect/mulatuastatke.html",
+"furious.com"
+]
+]
+}
+},
+"jazz>swing_jazz": {
+"r": {
+"t": "初期ジャズの即興的なリズム感覚が、スウィングではダンスに適した一定のビートを前面に出す形に整えられた。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "初期ジャズのコード進行が、スウィングでは編曲されたセクションの中で引き継がれた。和声の複雑化自体はのちのビバップで進んだ。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "初期ジャズの楽器編成が、スウィングではビッグバンドの大編成アンサンブルへと拡張された。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/big-band-jazz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Fletcher-Henderson",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ルイ・アームストロングが1927年から広めたスキャットの歌唱法が、スウィング期のキャブ・キャロウェイやエラ・フィッツジェラルドにも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/scat-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ジャズクラブの演奏文化が、スウィングでは大衆がダンスを楽しむダンスホールの文化へと広がった。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>vocal_jazz": {
+"r": {
+"t": "ジャズのスウィング感のあるリズムが、ヴォーカルジャズの歌唱のフレージングに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/scat-music",
+"ブリタニカ"
+],
+[
+"https://www.jazztimes.com/features/columns/an-introduction-to-scat-singing/",
+"jazztimes.com"
+]
+]
+},
+"h": {
+"t": "サラ・ヴォーンの即興には、1940年代のビバップの和声的な進歩が取り入れられていた。",
+"src": [
+[
+"https://www.britannica.com/art/scat-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ジャズの器楽的な即興演奏の語法が、エラ・フィッツジェラルドらによるスキャットという意味を持たない音節で即興的にメロディを歌う歌唱法に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/scat-music",
+"ブリタニカ"
+],
+[
+"https://www.jazztimes.com/features/columns/an-introduction-to-scat-singing/",
+"jazztimes.com"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、ヴォーカルジャズの歌手が器楽奏者と対等にソロを取る演奏文化に受け継がれた。",
+"src": [
+[
+"https://www.jazztimes.com/features/columns/an-introduction-to-scat-singing/",
+"jazztimes.com"
+],
+[
+"https://www.britannica.com/biography/Billie-Holiday",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>texas_blues": {
+"r": {
+"t": "T-ボーン・ウォーカーは、カウント・ベイシーなどブルースを取り入れたジャズに負うところが大きい、スウィングする軽やかなリズム感で単音のフレーズを弾いた。",
+"src": [
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+],
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行に基づく和声感覚が、T-ボーン・ウォーカーらテキサスブルースのギタリストのコードワークに取り入れられた。",
+"src": [
+[
+"https://bluesfestivalguide.com/t-bone-walker-more-than-three-damn-chords/",
+"bluesfestivalguide.com"
+],
+[
+"https://www.allaboutjazz.com/ralph-bigfoot-hamilton-the-man-who-taught-guitar-to-charlie-christian-and-t-bone-walker",
+"allaboutjazz.com"
+],
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズのホーンのようなフレージング感覚を持つギターの音色が、テキサスブルースのエレキギター奏法に取り入れられた。",
+"src": [
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+],
+[
+"https://www.ebsco.com/research-starters/biography/t-bone-walker/",
+"ebsco.com"
+]
+]
+},
+"c": {
+"t": "T-ボーン・ウォーカーは1939〜40年にレス・ハイトのビッグバンドで働き、「南部のキャブ・キャロウェイ」と名乗る舞台を作った。彼はブルースを田舎から都会へ持ち出し、ジャンプとスウィングを加えた。",
+"src": [
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+],
+[
+"https://www.ebsco.com/research-starters/biography/t-bone-walker/",
+"ebsco.com"
+],
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+]
+]
+}
+},
+"jazz>gnawa": {
+"c": {
+"t": "1960年代以降のジャズ奏者の来訪と、ランディ・ウェストンの『Blue Moses』(1972)が、グナワを西アフリカ起源とみなす汎アフリカ的な見方を広めた。ジャズとの結びつきは、グナワに商業的な成立可能性と一定の敬意を与え、植民地期の見せ物的な街頭演奏から距離を取らせた。",
+"src": [
+[
+"https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/gnawa-mirror-race-music-and-the-imperialism-of-categories/D4D836C00C6D54E19406109012F07333",
+"cambridge.org"
+],
+[
+"https://www.soufflesmonde.com/posts/decolonizing-gnawa-music",
+"soufflesmonde.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gnawa_music",
+"ウィキペディア（英語）「Gnawa music」"
+]
+]
+}
+},
+"jazz>smooth_jazz": {
+"h": {
+"t": "ジャズフュージョンのコード進行が、スムースジャズではより単純化され、聴きやすい和声として受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ソウル・ジャズとジャズ・フュージョンを土台にしたスムースジャズでは、即興が重視されなくなり、ジャズの要素はほぼ手放されて、即興も最小限にとどめられた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/smooth-jazz",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/smooth-jazz",
+"ブリタニカ"
+]
+]
+}
+},
+"klezmer>jazz": {
+"h": {
+"t": "クレズマーのフリギッシュ旋法などモーダルな旋律構造が、スウィングジャズのクラリネット奏者の旋律的な語法に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クレズマーの節回しが、ベニー・グッドマン楽団のトランペット奏者ジギー・エルマンのソロに取り入れられた。",
+"src": [
+[
+"https://digital.library.unt.edu/ark:/67531/metadc3355/m2/1/high_res_d/dissertation.pdf",
+"digital.library.unt.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Klezmer",
+"ウィキペディア（英語）「Klezmer」"
+]
+]
+},
+"c": {
+"t": "1930〜40年代に多くのクレズマー奏者が主流のダンスバンドに移り、「イディッシュ・スウィング」という混成のレパートリーが生まれた。ジギー・エルマンがデイヴ・タラスのブルガーを翻案したベニー・グッドマン楽団の『And the Angels Sing』(1939)は、その一例である。",
+"src": [
+[
+"https://www.britannica.com/art/klezmer-music",
+"ブリタニカ"
+],
+[
+"https://digital.library.unt.edu/ark:/67531/metadc3355/m2/1/high_res_d/dissertation.pdf",
+"digital.library.unt.edu"
+]
+]
+}
+},
+"jazz>chanson": {
+"r": {
+"t": "ジャズのスウィング感のあるリズムが、シャルル・トレネやイヴ・モンタンらのシャンソン歌手の歌唱のノリに取り入れられた。",
+"src": [
+[
+"https://holocaustmusic.ort.org/resistance-and-exile/french-resistance/double-life-of-french-jazz/",
+"holocaustmusic.ort.org"
+],
+[
+"https://en.wikipedia.org/wiki/Charles_Trenet",
+"ウィキペディア（英語）「Charles Trenet」"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行が、シャンソンの伴奏バンドのアレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズのバンド編成の音色が、シャンソンの伴奏に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ジャズに傾倒していたジョニー・ヘスは、シャルル・トレネとキャバレーで活動した。ヘスの1938年の曲『Je suis swing』からは、「ザズー」という若者文化が生まれた。",
+"src": [
+[
+"https://holocaustmusic.ort.org/resistance-and-exile/french-resistance/double-life-of-french-jazz/",
+"holocaustmusic.ort.org"
+],
+[
+"https://www.theguardian.com/news/2001/feb/20/guardianobituaries1",
+"ガーディアン"
+]
+]
+}
+},
+"jazz>kwela": {
+"r": {
+"t": "1940〜50年代のタウンシップ音楽は米国のジャズやスウィングの強い影響を受け、アフリカ的旋律と米国のスウィングを合わせた『tsaba-tsaba』を経て、クウェラが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/kwela",
+"ブリタニカ"
+],
+[
+"https://sahistory.org.za/article/music-and-culture-forms-resistance",
+"sahistory.org.za「Music and culture as forms of resistance」"
+],
+[
+"https://en.wikipedia.org/wiki/Kwela",
+"ウィキペディア（英語）「Kwela」"
+],
+[
+"https://en.wikipedia.org/wiki/Marabi",
+"ウィキペディア（英語）「Marabi」"
+]
+]
+},
+"i": {
+"t": "1950年代にスタジオがプロのジャズ奏者を起用し、クウェラにサックスやピアノが加えられた。のちにはギターやベースも加わった。",
+"src": [
+[
+"https://sahistory.org.za/article/music-and-culture-forms-resistance",
+"sahistory.org.za「Music and culture as forms of resistance」"
+],
+[
+"https://www.britannica.com/art/kwela",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Kwela",
+"ウィキペディア（英語）「Kwela」"
+]
+]
+},
+"c": {
+"t": "アメリカのジャズのレコードが流通する文化が、南アフリカの若者たちによるクウェラのストリート音楽文化の下地になった。",
+"src": [
+[
+"https://sahistory.org.za/article/music-and-culture-forms-resistance",
+"sahistory.org.za「Music and culture as forms of resistance」"
+]
+]
+}
+},
+"jazz>instrumental_rock": {
+"r": {
+"t": "ジェフ・ベックの『Blow by Blow』では、ドラムのリチャード・ベイリーが、ジャズとファンクの要素を現代的な変拍子と組み合わせた。",
+"src": [
+[
+"https://www.allmusic.com/album/blow-by-blow-mw0000619122",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Blow-by-Blow",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジャズのテンションコードを含む和声感覚が、インストゥルメンタル・ロックのギターフレーズに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ジャズの技巧を重んじる演奏文化が、1970年代のジャズロックにおいてジャズとロックの境界をあいまいにする演奏文化を形づくった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Instrumental_rock",
+"ウィキペディア（英語）「Instrumental rock」"
+]
+]
+}
+},
+"jazz>jazz_funk": {
+"r": {
+"t": "ジェームス・ブラウンのバンドが確立した強くシンコペートしたファンクのビートを、マイルス・デイヴィスやハービー・ハンコックが取り入れ、その上にジャズの即興演奏を重ねた。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+},
+"h": {
+"t": "ジャズ・ファンクでは、1〜2個のリフを基にした単純な構造の上に、ジャズの即興を載せる和声の枠組みが使われた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+},
+"i": {
+"t": "ジャズの管楽器やエレクトリックピアノの音色が、ジャズ・ファンクの編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Herbie-Hancock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、ジャズ・ファンクにおけるファンクやソウルとの融合という形で受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+}
+},
+"jazz>choro": {
+"r": {
+"t": "ジャズやラグタイムの影響を受けたピシンギーニャは、『Segura ele!』でショーロ特有の洗練されたシンコペーションのバスラインをやめ、ラグタイム由来の単純な行進曲風リズムに寄せた。",
+"src": [
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行に触発された和声感覚が、ピシンギーニャの作曲に取り入れられた。",
+"src": [
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Pixinguinha",
+"ウィキペディア（英語）「Pixinguinha」"
+]
+]
+},
+"i": {
+"t": "ジャズバンドのサックス・トランペット・トロンボーン・ピアノ・ドラムセットといった楽器編成が、ショーロに取り入れられた。",
+"src": [
+[
+"https://www.marilynnmair.com/articles/choro/2004/pixinguinha/",
+"marilynnmair.com"
+],
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+],
+[
+"https://drum.lib.umd.edu/bitstreams/97c4ddcf-b368-4035-be62-6bbaea6dd89d/download",
+"drum.lib.umd.edu"
+]
+]
+},
+"c": {
+"t": "ジャズのバンド編成による演奏文化が、ピシンギーニャを通じてショーロの演奏文化に受け継がれた。",
+"src": [
+[
+"https://www.marilynnmair.com/articles/choro/2004/pixinguinha/",
+"marilynnmair.com"
+],
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+]
+]
+}
+},
+"jazz>third_stream": {
+"r": {
+"t": "ジャズの即興演奏によるリズム感覚がサードストリームに取り入れられたが、スウィング感が足りないと批評されることがある。",
+"src": [
+[
+"https://ethaniverson.com/interview-with-gunther-schuller-part-1/",
+"ethaniverson.com"
+],
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+],
+[
+"https://en.wikipedia.org/wiki/Third_stream",
+"ウィキペディア（英語）「Third stream」"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行に基づく和声感覚が、サードストリームのクラシック的な作曲手法と組み合わされた。",
+"src": []
+},
+"i": {
+"t": "ジャズのコンボ編成の音色が、サードストリームではオーケストラや室内楽の編成と組み合わされた。",
+"src": [
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+],
+[
+"https://www.britannica.com/biography/Gunther-Schuller",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Third_stream",
+"ウィキペディア（英語）「Third stream」"
+]
+]
+},
+"c": {
+"t": "ジャズの即興演奏を重んじる文化が、サードストリームにおけるクラシック音楽との融合の試みに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/biography/Gunther-Schuller",
+"ブリタニカ"
+],
+[
+"https://ethaniverson.com/interview-with-gunther-schuller-part-1/",
+"ethaniverson.com"
+],
+[
+"https://en.wikipedia.org/wiki/Third_stream",
+"ウィキペディア（英語）「Third stream」"
+]
+]
+}
+},
+"jazz>ryukoka": {
+"r": {
+"t": "ジャズのブギウギのリズムが、笠置シヅ子の『東京ブギウギ』に取り入れられた。",
+"src": [
+[
+"https://columbia.jp/kasagi/",
+"columbia.jp"
+],
+[
+"https://www.nippon.com/ja/articles/-/6809",
+"nippon.com"
+]
+]
+},
+"h": {
+"t": "ジャズのコード進行が、服部良一による流行歌の楽曲構成に取り入れられた。",
+"src": [
+[
+"https://rollingstonejapan.com/articles/detail/40688/4/1/1",
+"rollingstonejapan.com"
+],
+[
+"https://jazzpro.jp/yokohama-jazz100/jazz100/jazz100-01-2",
+"jazzpro.jp"
+]
+]
+},
+"i": {
+"t": "ジャズバンドの楽器編成の音色が、服部良一が手がけた流行歌の伴奏に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ジャズのスウィング感のある歌い回しが、笠置シヅ子の弾けるような歌唱に取り入れられた。",
+"src": [
+[
+"https://www.nippon.com/ja/articles/-/6809",
+"nippon.com"
+]
+]
+},
+"c": {
+"t": "服部良一は、戦前の道頓堀のカフェー・ダンスホールのジャズと、1944年の上海での活動を通じてジャズの文化を受け継いだ。『東京ブギウギ』のブギは、戦前に試していたリズムを戦後に生かしたものである。",
+"src": [
+[
+"https://www.nippon.com/ja/articles/-/6809",
+"nippon.com"
+],
+[
+"https://jazzpro.jp/yokohama-jazz100/jazz100/jazz100-01-2",
+"jazzpro.jp"
+]
+]
+}
+},
+"jazz>japanese_ska": {
+"h": {
+"t": "ジャズのテンションを含むコード進行が、東京スカパラダイスオーケストラの管楽器主体の楽曲アレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "東京スカパラダイスオーケストラの管楽器奏者である北原・GAMO・NARGOはジャズ出身で、ホーン・アレンジはトロンボーン奏者の北原正彦が担当している。",
+"src": [
+[
+"https://bopspots.com/en/2019/10/15/tokyo-ska-paradise-orchestra-is-celebrating-30-years-of-music-interview/",
+"bopspots.com"
+],
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://www.jazztimes.com/features/profiles/jazz-to-ska-mania/",
+"jazztimes.com「Jazz to Ska Mania」"
+]
+]
+}
+},
+"jazz>deep_house": {
+"h": {
+"t": "ディープハウスは、シカゴ・ハウスに1980年代ジャズ・ファンクの豊かなコードとソウルの要素を融合して生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+]
+]
+}
+},
+"jazz>bluegrass": {
+"r": {
+"t": "ブルーグラスは、古いストリングバンド音楽よりもシンコペーションの強いオフビートのリズムを持ち、ジャズとブルースから強い影響を受けている。",
+"src": [
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bluegrass_music",
+"ウィキペディア（英語）「Bluegrass music」"
+]
+]
+},
+"i": {
+"t": "ジャズの弦楽器のソロ奏法が、ブルーグラスのマンドリンやバンジョーによる即興的なフレーズに取り入れられた。",
+"src": []
+}
+},
+"jazz>liquid_dnb": {
+"h": {
+"t": "ジャズのコード進行が、LTJ Bukemらのリキッド・ドラムンベースのトラックの和声として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズのサックスやピアノといった楽器の音色が、リキッドDnBのサンプリング素材として取り入れられた。",
+"src": []
+}
+},
+"jazz>prog_rock": {
+"r": {
+"t": "ジャズのオフビートを強調するドラミングの感覚が、フォーカスなどプログレッシブロックのドラム演奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ジャズ風のコード進行が、フォーカスなどプログレッシブロックの楽曲のハーモニーに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャズの管楽器やオルガンの音色が、カンタベリーシーン系バンドなどプログレッシブロックの編成に取り入れられた。",
+"src": []
+}
+},
+"jazz>highlife": {
+"r": {
+"t": "ハイライフのバンド、テンポスは、米軍兵が持ち込んだスウィング・ジャズの奏法と曲を学び、その後もスウィングの強い響きを保った。",
+"src": [
+[
+"https://digitalcollections.sit.edu/cgi/viewcontent.cgi?article=2111&context=isp_collection",
+"digitalcollections.sit.edu"
+]
+]
+},
+"h": {
+"t": "ジャズのホーンアレンジのコード感覚が、ハイライフのダンスバンドのギターやホーンのアレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "E.T.メンサーのテンポスは、大編成のビッグバンドではなく、アルトサックス・テナーサックス・トロンボーン・トランペット・ドラムなどからなる小編成のジャズ・コンボ型の編成を持った。この形は、第二次大戦中に米軍兵が結成したスウィング・ジャズのダンスバンドを通じて伝わった。",
+"src": [
+[
+"https://digitalcollections.sit.edu/cgi/viewcontent.cgi?article=2111&context=isp_collection",
+"digitalcollections.sit.edu"
+],
+[
+"https://www.britannica.com/art/highlife-African-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "1942年からガーナに来た米軍兵が、ガーナ人奏者と組んでスウィング系のダンスバンドを作った。1956年にはルイ・アームストロングがガーナを訪れ、ハイライフに大きな影響を与えた。",
+"src": [
+[
+"https://digitalcollections.sit.edu/cgi/viewcontent.cgi?article=2111&context=isp_collection",
+"digitalcollections.sit.edu"
+]
+]
+}
+},
+"jazz>psychedelic_rap": {
+"i": {
+"t": "ジャズのレコードから取られたドラムブレイクやホーンのサンプルが、サイケデリックラップの音作りに使われた。",
+"src": [
+[
+"https://tidal.com/magazine/article/psych-rap-history/1-87724",
+"tidal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_hip_hop",
+"ウィキペディア（英語）「Psychedelic hip hop」"
+]
+]
+}
+},
+"jazz>operatic_pop": {
+"v": {
+"t": "ルイ・アームストロングがオペラのアリアをジャズ特有のフレージングやヴィブラートで歌ったように、ジャズの歌い回しの技法がオペラティックポップの歌唱表現に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "オペラティックポップは、ヴォードヴィルやミュージカル・コメディ、ジャズ、オペレッタによって普及した。ルイ・アームストロングは『リゴレット』や『道化師』を題材にした曲を手がけている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Operatic_pop",
+"ウィキペディア（英語）「Operatic pop」"
+]
+]
+}
+},
+"jazz>asian_underground": {
+"h": {
+"t": "ジャズのモーダルなコード進行が、ニティン・ソーニーらエイジアン・アンダーグラウンドのトラックに取り入れられた。",
+"src": []
+}
+},
+"jazz>amapiano": {
+"h": {
+"t": "アマピアノの鍵盤とメロディは、ジャズとゴスペルから借りている。ピアノやシンセの旋律線には、ジャズの影響を受けたラインが見られる。",
+"src": [
+[
+"https://www.musicinafrica.net/magazine/amapiano-what-it-all-about",
+"musicinafrica.net"
+],
+[
+"https://newsroom.spotify.com/2024-06-13/amapianos-origins-taking-root-at-home-then-spreading-seeds-globally/",
+"newsroom.spotify.com「Amapiano’s Origins: Taking Root at Home,」"
+]
+]
+},
+"i": {
+"t": "ジャズのピアノの音色が、アマピアノのメロディックなピアノリフに取り入れられた。",
+"src": []
+}
+},
+"jazz>rnb": {
+"r": {
+"t": "ジャズのシャッフルやスウィングのリズム感覚が、初期R&Bのリズムセクションに取り入れられた。",
+"src": [
+[
+"https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"folklife.si.edu"
+],
+[
+"https://www.britannica.com/summary/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ジャズ的なフラットした『ブルー』な和音が、R&Bの楽曲に取り入れられた。一部の曲は、軽いジャズに近いインストゥルメンタルだった。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/summary/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャズのサックスやピアノといった楽器の音色が、初期R&Bのバンド編成に取り入れられた。",
+"src": [
+[
+"https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"folklife.si.edu"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+}
+},
+"jazz>mpb": {
+"r": {
+"t": "MPBの作曲家イヴァン・リンスとエドゥ・ロボのリズム構造には、ジャズの影響がある。ミルトン・ナシメントのリズムも、ジャズに由来する強い影響を受けている。",
+"src": [
+[
+"https://transactions.ismir.net/articles/10.5334/tismir.357",
+"transactions.ismir.net"
+]
+]
+},
+"h": {
+"t": "ジャズのテンションコードを含む和声感覚が、MPBの作曲家たちによる楽曲アレンジに取り入れられた。",
+"src": [
+[
+"https://www.scielo.br/j/pm/a/QNsRppPb6XxCrNQGYPtNzvk/?format=html&lang=pt&ilang=en",
+"scielo.br"
+],
+[
+"https://transactions.ismir.net/articles/10.5334/tismir.357",
+"transactions.ismir.net"
+]
+]
+}
+},
+"jazz>p_funk": {
+"h": {
+"t": "ビバップに由来する7th・11th・オルタード9thといった拡張和音の色彩が、パーラメント/ファンカデリックのファンクに取り入れられた。進行が速いビバップとは異なり、ファンクでは1〜2コードの反復が中心になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funk",
+"ウィキペディア（英語）「Funk」"
+]
+]
+},
+"i": {
+"t": "ジェームス・ブラウン楽団出身のフレッド・ウェズリー(トロンボーン)とメイシオ・パーカー(サックス)が、ジャズの管楽器の音色をパーラメント/ファンカデリックのホーンセクションに持ち込んだ。",
+"src": [
+[
+"https://www.britannica.com/topic/Parliament-Funkadelic",
+"ブリタニカ"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/bernie-worrell/",
+"redbullmusicacademy.com"
+],
+[
+"https://www.jazztimes.com/features/profiles/bernie-worrell-going-it-alone/",
+"jazztimes.com"
+],
+[
+"https://www.theguardian.com/music/2016/jun/26/bernie-worrell-obituary",
+"ガーディアン"
+]
+]
+}
+},
+"jazz>contemporary_rnb": {
+"h": {
+"t": "ジャズのセブンスやテンションを含む複雑なコード進行が、コンテンポラリーR&Bの楽曲のハーモニーに取り入れられた。",
+"src": []
+}
+},
+"jazz>akishibu_kei": {
+"h": {
+"t": "ジャズのセブンスコードやテンションを含む洒落た和声感覚が、アキシブ系の楽曲アレンジに取り入れられた。",
+"src": []
+}
 }
 }
