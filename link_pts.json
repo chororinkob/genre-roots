@@ -31257,5 +31257,236 @@
 ]
 ]
 }
+},
+"goa_trance>psytrance": {
+"h": {
+"t": "ゴアトランスは、短い音形やベースラインを長時間ループさせ、フィルターやピッチで変化をつけながら、中東や東洋を思わせる音階を特徴とした。一つのモチーフを反復させて聴き手を酩酊させるこの組み立て方が、サイケデリックトランスの反復するベースラインやアルペジオの作り方に受け継がれた。",
+"src": [
+[
+"https://ravenewworld.substack.com/p/a-post-colonial-history-of-psychedelic",
+"ravenewworld.substack.com「A POST-COLONIAL HISTORY OF PSYCHEDELIC T」"
+],
+[
+"https://en.wikipedia.org/wiki/Goa_trance",
+"ウィキペディア（英語）「Goa trance」"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_trance",
+"ウィキペディア（英語）「Psychedelic trance」"
+]
+]
+},
+"i": {
+"t": "ゴアトランスで生まれた、のこぎり波を共振フィルターに通して作る粘り気のある音が、サイトランスではさらに広く使われる定番の音色になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Goa_trance",
+"ウィキペディア（英語）「Goa trance」"
+]
+]
+},
+"c": {
+"t": "ゴアを拠点にしたヒッピーたちが、幻覚剤を用いた精神世界の探求や、満月の夜に浜辺で踊り明かすパーティー文化、蛍光塗料で彩った装飾を育んだ。この文化が、サイケデリックトランスのレイブ文化や祭りのような空間作りに受け継がれた。",
+"src": [
+[
+"https://ravenewworld.substack.com/p/a-post-colonial-history-of-psychedelic",
+"ravenewworld.substack.com「A POST-COLONIAL HISTORY OF PSYCHEDELIC T」"
+],
+[
+"https://networkcultures.org/geert/2013/08/30/886/?pdf=886",
+"networkcultures.org"
+],
+[
+"https://www.researchgate.net/publication/273017126_Goatrance_travellers_psychedelic_trance_and_its_seasoned_progeny_Graham_St_John",
+"researchgate.net"
+],
+[
+"https://de.wikipedia.org/wiki/Psytrance",
+"de.wikipedia.org「Psytrance」"
+]
+]
+}
+},
+"industrial_techno>hard_techno": {
+"i": {
+"t": "インダストリアルテクノに特徴的な、工場の機械音やノイズを思わせる金属的で歪んだ質感の音作りが、ハードテクノの強く歪ませて前に押し出したキックドラムの音色に受け継がれた。",
+"src": []
+}
+},
+"hard_techno>industrial_techno": {
+"r": {
+"t": "ハードテクノの、派手な展開を排して速いテンポの4つ打ちキックを休みなく敷き詰め続けるリズムの作り方が、インダストリアルテクノの反復を重視するビート構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハードテクノの、キックドラムを強く歪ませて音圧を上げる音作りが、インダストリアルテクノの硬質なキックの音色に取り入れられた。",
+"src": []
+}
+},
+"hard_techno>schranz": {
+"r": {
+"t": "ハードテクノの、速いテンポの4つ打ちキックを途切れさせずに敷き詰め続けるリズムの作り方が、シュランツではさらにテンポを上げた高速ビートとして受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードテクノの、キックドラムを歪ませて音圧を上げる音作りが、シュランツの潰れるほど硬く歪んだキックの音色にそのまま受け継がれた。",
+"src": []
+}
+},
+"schranz>hard_techno": {
+"r": {
+"t": "シュランツの、ブレイクをほとんど置かずに高速のキックを延々と刻み続けるリズムの作り方が、近年のハードテクノでも主要なスタイルの一つとして取り入れられた。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Schranz",
+"de.wikipedia.org「Schranz」"
+],
+[
+"https://en.wikipedia.org/wiki/German_techno",
+"ウィキペディア（英語）「German techno」"
+]
+]
+}
+},
+"psytrance>goa_trance": {
+"r": {
+"t": "サイケデリックトランスで確立された、16分音符でローリングするベースラインと速いテンポのキックによる疾走感のあるリズムが、2000年代以降に作られたゴアトランス作品のビートにも取り入れられた。",
+"src": []
+}
+},
+"goa_trance>nitzhonot": {
+"h": {
+"t": "ゴアトランスに見られる、中東や東洋を思わせる音階を使った旋律運びが、ニッチョノットの叙情的で高揚感のあるメロディーラインと和音進行に取り入れられた。",
+"src": [
+[
+"https://ravenewworld.substack.com/p/a-post-colonial-history-of-psychedelic",
+"ravenewworld.substack.com「A POST-COLONIAL HISTORY OF PSYCHEDELIC T」"
+],
+[
+"https://en.wikipedia.org/wiki/Nitzhonot",
+"ウィキペディア（英語）「Nitzhonot」"
+]
+]
+},
+"c": {
+"t": "兵役を終えてゴアへ渡ったイスラエル人が、ゴアのサイケデリックトランスの美学をイスラエルに持ち帰り、現地のシーンを築いた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/09/psytrance-israel-feature/",
+"daily.redbullmusicacademy.com「Psytrance and Israel」"
+],
+[
+"https://www.researchgate.net/publication/273017126_Goatrance_travellers_psychedelic_trance_and_its_seasoned_progeny_Graham_St_John",
+"researchgate.net"
+]
+]
+}
+},
+"hard_techno>hard_dance": {
+"r": {
+"t": "ハードテクノの、装飾を削ぎ落として速いテンポのキックを執拗に刻み続けるストレートな4つ打ちのリズムが、ハードダンスに含まれる各ジャンルに共通する骨格として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハードテクノの、キックドラムを強く歪ませて前面に押し出す音作りが、ハードダンスに共通する攻撃的なサウンドとして受け継がれた。",
+"src": []
+}
+},
+"minimal_techno>minimal_house": {
+"r": {
+"t": "ミニマルテクノの、装飾を削ぎ落とした少ない音数のループを反復させるドライブ感のあるビートの作り方が、ミニマルハウスではファンキーなハウスのグルーヴと組み合わされ、通常のキックやハイハットをクリックやグリッチ音に置き換えたビートとして取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Microhouse",
+"ウィキペディア（英語）「Microhouse」"
+],
+[
+"https://de.wikipedia.org/wiki/Minimal_Techno",
+"de.wikipedia.org「Minimal Techno」"
+]
+]
+}
+},
+"minimal_techno>progressive_techno": {
+"r": {
+"t": "ミニマルテクノの、一つのループに少しずつ要素を足し引きしながら長い時間をかけて展開させるリズムの作り方が、プログレッシブテクノの長尺で緩やかに変化していくビート構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ミニマルテクノの、音数を切り詰めた乾いたパーカッションやシンセの音色が、プログレッシブテクノの装飾を抑えた音作りに取り入れられた。",
+"src": []
+}
+},
+"minimal_house>minimal_techno": {
+"r": {
+"t": "ミニマルハウスの、クリック音でキックやハイハットを置き換えて淡々とグルーヴを作るリズムの組み立て方が、2000年代のミニマルテクノに取り入れられ、両者の境界があいまいになるほど深く融合した。",
+"src": [
+[
+"https://pitchfork.com/features/techno/6178-the-month-in-techno/",
+"Pitchfork「The Month in Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Minimal_techno",
+"ウィキペディア（英語）「Minimal techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Microhouse",
+"ウィキペディア（英語）「Microhouse」"
+],
+[
+"https://en.wikipedia.org/wiki/Dub_techno",
+"ウィキペディア（英語）「Dub techno」"
+]
+]
+},
+"i": {
+"t": "ミニマルハウスの、純音からねじれて軋むような音やホワイトノイズの余韻、クリックに溶け込むほど低いベース音を使う音作りが、2000年代以降のミニマルテクノの音色に取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/techno/6178-the-month-in-techno/",
+"Pitchfork「The Month in Techno」"
+]
+]
+}
+},
+"psychedelic_rock>goa_trance": {
+"c": {
+"t": "サイケデリックロックを支えた1960年代後半からのヒッピー文化における、幻覚剤による精神世界の探求や共同体で祝祭を囲む感覚が、ゴアの満月パーティーの文化の土台になった。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/view/333/329",
+"dj.dancecult.net"
+],
+[
+"https://techgnosis.com/goa-gil-r-i-p/",
+"techgnosis.com"
+]
+]
+}
+},
+"goa_trance>psybient": {
+"c": {
+"t": "ゴアのパーティー会場の近くには、踊り疲れた客が身体を休めるチルアウトの場が設けられていた。この文化が、サイビエントがサイトランス系イベントの副次ステージや別室で聴かれるという形に引き継がれた。",
+"src": [
+[
+"https://techgnosis.com/goa-gil-r-i-p/",
+"techgnosis.com"
+],
+[
+"https://research-information.bris.ac.uk/ws/portalfiles/portal/189626890/Final_Copy_2019_01_31_Charles_C_PhD.pdf",
+"research-information.bris.ac.uk"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/view/270/230",
+"dj.dancecult.net"
+]
+]
+}
+},
+"minimal_techno>melodic_techno": {
+"r": {
+"t": "ミニマルテクノの、音数を絞り込んでループを少しずつ変化させながら長く引っ張るリズムの組み立て方が、メロディックテクノのビート構成にも取り入れられた。",
+"src": []
+}
 }
 }
