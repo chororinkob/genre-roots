@@ -8278,5 +8278,697 @@
 ]
 ]
 }
+},
+"chicago_house>deep_house": {
+"r": {
+"t": "シカゴハウスの四つ打ち(フォー・オン・ザ・フロア)のビートを土台にしながら、ディープハウスではテンポを110〜125bpm程度まで落とし、ドラムの音を控えめにして持続する反復を重視する作りに変えた。",
+"src": [
+[
+"https://toolroomacademy.com/features/a-history-of-deep-house/",
+"toolroomacademy.com「A History of Deep House」"
+],
+[
+"https://en.wikipedia.org/wiki/Deep_house",
+"ウィキペディア（英語）「Deep house」"
+]
+]
+},
+"h": {
+"t": "シカゴハウスで使われていた、ジャズ由来のセブンスコードや9th・11thを含む拡張コードによるコード進行が、ディープハウスのくつろいだ響きに受け継がれた。",
+"src": [
+[
+"https://toolroomacademy.com/features/a-history-of-deep-house/",
+"toolroomacademy.com「A History of Deep House」"
+],
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+]
+]
+},
+"c": {
+"t": "1980年代のシカゴのアンダーグラウンドなクラブ文化と、ウェアハウスなどのクラブの場が、ディープハウスの文化的な土台になった。",
+"src": [
+[
+"https://toolroomacademy.com/features/a-history-of-deep-house/",
+"toolroomacademy.com「A History of Deep House」"
+]
+]
+}
+},
+"chicago_house>acid_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちビートが、そのままアシッドハウスの土台として受け継がれた。",
+"src": [
+[
+"https://blog.native-instruments.com/acid-house/",
+"blog.native-instruments.com"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_house",
+"ウィキペディア（英語）「Acid house」"
+]
+]
+},
+"i": {
+"t": "Roland TB-303のレゾナンスを上げ、カットオフを絞って作る、うねるように歪んだ酸っぱいベース音が、アシッドハウスの中心的な音色になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://articles.roland.com/acid-tracks-by-phuture/",
+"articles.roland.com"
+],
+[
+"https://blog.native-instruments.com/acid-house/",
+"blog.native-instruments.com"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_house",
+"ウィキペディア（英語）「Acid house」"
+]
+]
+}
+},
+"chicago_house>funky_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちキックを土台に、ファンクのドラムブレイクに由来するシンコペーションの効いたノリが加わり、ファンキーハウスのグルーヴになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+},
+"i": {
+"t": "ディスコのレコードから取ったストリングスのサンプルや、ファンクに着想を得たベースラインが重ねられ、ファンキーハウスのグルーヴィーな音作りになった。",
+"src": [
+[
+"https://bbemusic.com/artist/joey-negro-sean-p",
+"bbemusic.com"
+],
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+],
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+}
+},
+"chicago_house>progressive_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちキックに、ブレイクビーツ由来の細かいシンコペーションを重ねたビートが、プログレッシブハウスに使われた。",
+"src": [
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+]
+]
+}
+},
+"chicago_house>electro_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちビートが、エレクトロハウスの土台として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+}
+},
+"chicago_house>moombahton": {
+"r": {
+"t": "ハウスの四つ打ちビートのテンポを108bpm前後まで落とし、レゲトンのダンスホール由来のシンコペーションするリズムパターンと組み合わせて、ムンバートンのビートになった。",
+"src": [
+[
+"https://www.thefader.com/2010/03/05/dave-nada-creator-of-moombahton-interview-mp3s",
+"thefader.com「Dave Nada, Creator of Moombahton: Interv」"
+],
+[
+"https://www.npr.org/sections/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+],
+[
+"https://www.theguardian.com/music/musicblog/2011/apr/19/dave-nada-moombahton",
+"ガーディアン"
+],
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+]
+]
+},
+"h": {
+"t": "ビートがいったん抜けてまた戻ってくる、ハウスのビルドとドロップの構成が、ムンバートンの曲の形に取り入れられた。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+]
+]
+}
+},
+"chicago_house>edm": {
+"r": {
+"t": "シカゴハウスの四つ打ちビートが、EDMの多くのサブジャンルに共通するビートの柱になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+},
+"i": {
+"t": "シカゴハウスで培われたドラムマシンによる打ち込みの作り方が、EDMの制作手法の基礎のひとつになった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ウェアハウスのフランキー・ナックルズらが育てたシカゴのハウス文化が、イビサを経てロンドンのクラブ「Shoom」に伝わり、アシッドハウスからレイヴ文化へとつながって、EDMの文化的な原型になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+]
+]
+}
+},
+"chicago_house>amapiano": {
+"i": {
+"t": "ディープハウスのエレピやシンセパッドによる柔らかい音色が、アマピアノではログドラムの低音と重ね合わされた。",
+"src": []
+}
+},
+"chicago_house>detroit_techno": {
+"c": {
+"t": "ウェアハウスのようなシカゴのクラブで育った、DJが主役のアンダーグラウンドなダンス文化が、デトロイトのクラブシーンにも共有された。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+]
+]
+}
+},
+"chicago_house>techno": {
+"r": {
+"t": "シカゴハウスの四つ打ちビートが、レイズ&サントニオの作品などでモデル500の音と混ぜられ、テンポをやや速めたテクノのビートになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "DJが主役となる、ウェアハウスパーティーのような高揚感のあるクラブ文化が、テクノのダンスシーンにも共有された。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+}
+},
+"techno>chicago_house": {
+"r": {
+"t": "テクノの硬く反復するミニマルなビートパターンが、ディスコから離れようとしたシカゴのアシッドハウスの作り手たちに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "デトロイトのデリック・メイがシカゴのDJであるロン・ハーディやフランキー・ナックルズに向けて作った曲は、シカゴではアシッドハウスとして受け入れられ、シカゴ側のレーベルにも、後にテクノと呼ばれる音の曲が数多く生まれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+}
+},
+"chicago_house>rave": {
+"r": {
+"t": "シカゴハウスのグルーヴ感のある四つ打ちビートが、レイヴのダンスフロアを支えるビートになった。",
+"src": [
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "DJが長時間ノンストップでかけ続ける、ウェアハウスパーティーのような高揚感のある場の作り方が、レイヴという大規模なダンスイベントの文化に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Frankie-Knuckles",
+"ブリタニカ"
+]
+]
+}
+},
+"chicago_house>kwaito": {
+"r": {
+"t": "ヨハネスブルグのDJ、オスキドとクリストス・カツァイティスが、ハウスの四つ打ちビートのテンポを約110bpmまで落とし、ゆったりとした南アフリカ独自のクワイトのグルーヴに作り変えた。",
+"src": [
+[
+"https://mixdownmag.com.au/features/columns/musicology-the-history-of-kwaito-identity-and-revolution/",
+"mixdownmag.com.au"
+]
+]
+},
+"c": {
+"t": "南アフリカにはすでにハウスが根づいていたが、1994年の制裁解除で海外の音楽に触れやすくなり、ヨハネスブルグの若者の好みに合わせて変化した。そこにタウンシップの生活を歌う歌詞が加わり、クワイトの文化になった。",
+"src": [
+[
+"https://mixdownmag.com.au/features/columns/musicology-the-history-of-kwaito-identity-and-revolution/",
+"mixdownmag.com.au"
+]
+]
+}
+},
+"chicago_house>tech_house": {
+"r": {
+"t": "シカゴハウスのグルーヴ感のある四つ打ちビートが、ミニマルに削ぎ落としたテクノのビートと組み合わされ、テックハウスの土台になった。",
+"src": [
+[
+"https://articles.roland.com/the-tech-house-story/",
+"articles.roland.com「The Tech House Story」"
+],
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+]
+]
+}
+},
+"chicago_house>french_house": {
+"r": {
+"t": "ジャッキン(jacking)と呼ばれる、短いサンプルを反復させて作るシカゴハウス特有のグルーヴが、フレンチハウスのビート構造に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+},
+"i": {
+"t": "ディスコのレコードをサンプリングする手法が、シカゴハウス以来のやり方としてフレンチハウスに受け継がれ、そこにダフト・パンクらフランスの作り手がフィルターやフェイザーの処理を加えて「フィルター・ディスコ」と呼ばれる音を築いた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2015/nov/18/10-best-french-touch-daft-punk-st-germain-motorbass",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
+}
+},
+"chicago_house>footwork": {
+"r": {
+"t": "シカゴのゲットーハウスの型を経て、四つ打ちより速くシンコペーションの効いた、ダンスステップ向けのビートへと作り変えられた。",
+"src": [
+[
+"https://www.frieze.com/article/chicago-footwork",
+"frieze.com"
+],
+[
+"https://www.passionweiss.com/2015/10/01/the-origins-of-footwork-an-interview-with-rp-boo/",
+"passionweiss.com"
+]
+]
+},
+"c": {
+"t": "ハウスに合わせて踊るダンスクルー「ハウス・オ・マティクス」を母体に育ったストリートダンスバトルの文化から、ダンスバトル向けの曲が作られるようになり、それがゲットーハウスの変形としてフットワークになった。",
+"src": [
+[
+"https://www.passionweiss.com/2015/10/01/the-origins-of-footwork-an-interview-with-rp-boo/",
+"passionweiss.com"
+],
+[
+"https://www.redbull.com/gb-en/footwork-music-guide-and-history",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Footwork_(genre)",
+"ウィキペディア（英語）「Footwork (genre)」"
+]
+]
+}
+},
+"chicago_house>minimal_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちグルーヴが、音数を減らして反復させる、幽玄でトランス状態に誘うようなビートへと解釈し直された。",
+"src": [
+[
+"https://www.thewire.co.uk/issues/209",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Microhouse",
+"ウィキペディア（英語）「Microhouse」"
+]
+]
+}
+},
+"chicago_house>gqom": {
+"r": {
+"t": "ハウスの派生であるゴムは、クワイトを経て生まれ、四つ打ちを使わない不規則なキックと圧縮したドラムを特徴とするビート構造を持つようになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/01/gqom-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gqom",
+"ウィキペディア（英語）「Gqom」"
+]
+]
+}
+},
+"post_disco>chicago_house": {
+"r": {
+"t": "ポストディスコは、リズムの構造ではディスコの四つ打ちをほぼそのまま引き継ぎ、そこにドラムマシンによる刻みが加わって、シカゴハウスの四つ打ちビートへとつながった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/post-disco-ma0000012124",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"i": {
+"t": "ポストディスコでドラムマシンやシンセサイザー、シーケンサーが主役になり、ファンク調のベースラインや、弦・ブラスをシンセで置き換えた音作りが広まったことが、後のシカゴハウスの音作りにつながった。",
+"src": [
+[
+"https://www.allmusic.com/style/post-disco-ma0000012124",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"c": {
+"t": "「ディスコ排斥運動」のあとにアンダーグラウンド化したポストディスコのクラブ文化が、シカゴのウェアハウスのようなハウス発祥のクラブ文化の下地になった。",
+"src": [
+[
+"https://www.britannica.com/event/Disco-Demolition-Night",
+"ブリタニカ"
+],
+[
+"https://www.wttw.com/chicago-stories/house-music/house-music-is-discos-revenge",
+"wttw.com"
+],
+[
+"https://www.allmusic.com/style/post-disco-ma0000012124",
+"AllMusic"
+]
+]
+}
+},
+"chicago_house>bass_house": {
+"r": {
+"t": "シカゴハウスの四つ打ちのグルーヴが、ベースハウスのビートの土台として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハウス由来のオルガンやボーカルサンプルを使う音作りが、ベースハウスの重いベースラインと組み合わされる土台になった。",
+"src": []
+}
+},
+"chicago_house>soulful_house": {
+"r": {
+"t": "シカゴ由来の無駄のない堅実なドラムプログラミングの技法が、ソウルフルハウスのビート作りに受け継がれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+]
+]
+},
+"v": {
+"t": "ゴスペル教会由来の、シャウトやメリスマを交えて熱く歌い上げる歌い方が、ソウルフルハウスの歌声を前面に出す音作りに受け継がれた。",
+"src": []
+}
+},
+"chicago_house>ambient_house": {
+"r": {
+"t": "アシッドハウスのミッドテンポに落とした四つ打ちビートが、アンビエントハウスの夢心地なリズムの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/ma0000012031",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/acid-house",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "シンセパッドやストリングスの柔らかい音色が、アンビエントハウスの雰囲気を重んじる音響表現に組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/ma0000012031",
+"AllMusic"
+]
+]
+},
+"v": {
+"t": "アシッドハウスの舞い上がるようなボーカルサンプルが、アンビエントハウスではより夢心地で雰囲気を重んじる使い方へと変えられた。",
+"src": [
+[
+"https://www.allmusic.com/style/ma0000012031",
+"AllMusic"
+]
+]
+}
+},
+"chicago_house>baltimore_club": {
+"r": {
+"t": "シカゴハウス第2波の「パンピング・ビート」(I-ROC-T「Work Your Body」やCajmere「Percolator」など)が、ボルチモアクラブの90年代のミニマルな曲作りに影響した。",
+"src": [
+[
+"https://www.baltimoresun.com/2016/06/21/we-made-all-this-shit-the-history-of-unruly-records-which-just-celebrated-20-years-tells-the-history-of-baltimore-club-music/",
+"baltimoresun.com「We Made All This Shit! The history of Un」"
+],
+[
+"https://stereogum.com/2312315/we-dressed-to-sweat-read-an-exclusive-excerpt-from-the-new-book-about-the-history-of-baltimore-club-music/columns/sounding-board",
+"stereogum.com「\"We Dressed To Sweat\": Read An Exclusive」"
+]
+]
+},
+"i": {
+"t": "短く切り取ったボーカルやホーンのサンプルを繰り返し鳴らす音作りが、ボルチモアクラブのビート制作に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "80年代末から90年代初頭のボルチモアのクラブではハウスが主流で、ヒップハウスやシカゴ発のブレイクビート曲なども受け入れられており、そこからDJたちがより速く激しい音を求めて、ボルチモアクラブが生まれた。",
+"src": [
+[
+"https://www.baltimoresun.com/2016/06/21/we-made-all-this-shit-the-history-of-unruly-records-which-just-celebrated-20-years-tells-the-history-of-baltimore-club-music/",
+"baltimoresun.com「We Made All This Shit! The history of Un」"
+]
+]
+}
+},
+"italo_disco>chicago_house": {
+"r": {
+"t": "イタロディスコのドラムマシンによるシンプルな四つ打ちのダンスビートが、初期のシカゴハウスの手本になった。",
+"src": [
+[
+"https://theshfl.com/guide/Chicago-House-Discos-Revenge",
+"theshfl.com"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+},
+"i": {
+"t": "イタロディスコのシンセサイザーによる、光沢あるシーケンスベースラインの音色が、シカゴハウスの音作りの手本になった。",
+"src": []
+},
+"c": {
+"t": "新しいアップテンポの四つ打ちのレコードが足りなかったことを補うため、フランキー・ナックルズやロン・ハーディ、ホットミックス5らシカゴのDJがイタロディスコのレコードをクラブでかけ、その中でもイタロディスコが最も手本にされた。",
+"src": [
+[
+"https://theshfl.com/guide/Chicago-House-Discos-Revenge",
+"theshfl.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/08/chicago-house-detroit-techno-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+}
+},
+"hi_nrg>chicago_house": {
+"r": {
+"t": "ハイエナジーの速いテンポの四つ打ちビートが、シカゴハウスのビートの起源のひとつになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hi-NRG",
+"ウィキペディア（英語）「Hi-NRG」"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+},
+"i": {
+"t": "ハイエナジーのシンセサイザーによる、アルペジオを刻むシーケンスベースラインの音色が、シカゴハウスに取り入れられた。",
+"src": []
+}
+},
+"electro>chicago_house": {
+"r": {
+"t": "エレクトロのTR-808などドラムマシンによる打ち込みビートパターンが、シカゴハウスのビート作りの起源のひとつになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+},
+"i": {
+"t": "エレクトロの808による無機質なパーカッション音や、低く歪んだシンセベースの音色が、シカゴハウスの音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "初期シカゴのDJであるホットミックス5やロン・ハーディ、フランキー・ナックルズが、クラブやラジオでエレクトロをかけており、「Planet Rock」などのエレクトロが、ハウスが生まれる前の手本になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Chicago_house",
+"ウィキペディア（英語）「Chicago house」"
+]
+]
+}
+},
+"chicago_house>eurodance": {
+"r": {
+"t": "シカゴハウスの四つ打ちビートが、ベルギーのニュービートと合わさって、ユーロダンスのビートの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"c": {
+"t": "1987年ごろドイツで広がった、シカゴハウスとニュービートを土台にしたパーティーシーンが、ユーロダンスが生まれる下地になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+}
+},
+"krautrock>chicago_house": {
+"r": {
+"t": "クラフトワークのプログラムされたビートが、シカゴハウス全般に取り入れられた。フランキー・ナックルズは、クラフトワークのエレクトロ・ビートと自分たちのフィリー・サウンドを混ぜたと語っている。",
+"src": [
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-krautrock/krautrock-and-german-free-jazz-kraut-fusion-and-detroit-techno/6398A0793ED5A31975A6C2943F7A0A8B",
+"cambridge.org"
+],
+[
+"https://repository.rit.edu/cgi/viewcontent.cgi?article=1040&context=thirdstone",
+"repository.rit.edu"
+],
+[
+"https://en.wikipedia.org/wiki/House_music",
+"ウィキペディア（英語）「House music」"
+]
+]
+},
+"i": {
+"t": "クラフトワークやファッド・ガジェットなど欧州のシンセサイザーやリズムマシンによる音楽が、初期ハウス全般の音作りに影響し、最初のハウス曲とされる「On and On」にも、その電子音楽への触発が見られる。",
+"src": [
+[
+"https://repository.rit.edu/cgi/viewcontent.cgi?article=1040&context=thirdstone",
+"repository.rit.edu"
+],
+[
+"https://www.beatportal.com/articles/29020-beatports-definitive-history-of-house-music",
+"beatportal.com「House Music Guide: A Brief History of Ho」"
+],
+[
+"https://www.britannica.com/art/acid-house",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "クラフトワークのような、感情を抑えた無機質でモノトーンな語り口の歌い方が、アドニス『ノー・ウェイ・バック』などシカゴ・アシッドハウスの冷ややかなボーカル表現に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "クラフトワークの「プログラムされたファンク」が、ニューヨークやシカゴ、デトロイトの先駆者たちの耳に届き、エレクトロやハウス、テクノが育つきっかけになった。",
+"src": [
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-krautrock/krautrock-and-german-free-jazz-kraut-fusion-and-detroit-techno/6398A0793ED5A31975A6C2943F7A0A8B",
+"cambridge.org"
+]
+]
+}
 }
 }
