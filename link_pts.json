@@ -22856,5 +22856,560 @@
 ]
 ]
 }
+},
+"new_wave>synth_pop": {
+"h": {
+"t": "ニューウェーブは、3分前後に収まる短いポップソングの作法とキャッチーなフックを重んじる姿勢を持っていた。シンセポップはその型を受け継ぎ、同じ枠の中で曲を作った。",
+"src": [
+[
+"https://www.allmusic.com/style/synth-pop-ma0000002887",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/new-wave-ma0000002750",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "ニューウェーブは当初から電子機器への関心を持ち、ゲイリー・ニューマンのようなシンセサイザーを前面に出すミュージシャンも含んでいた。シンセポップはこの流れをさらに推し進め、シンセサイザーとドラムマシンを中心とした音作りをした。",
+"src": [
+[
+"https://www.allmusic.com/style/new-wave-ma0000002750",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/new-wave-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ニューウェーブはパンク以後の反抗的な感性を保ちながら、電子機器や前衛的なスタイル・アートへの関心を強めていた。この無機質で浮世離れした美意識は、シンセポップの不気味で冷ややかな初期イメージに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/new-wave-ma0000002750",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/synth-pop-ma0000002887",
+"AllMusic"
+]
+]
+}
+},
+"synth_pop>electropop": {
+"h": {
+"t": "シンセポップが確立した、覚えやすいメロディーと繰り返すサビを軸にしたポップソングの構成を、エレクトロポップもそのまま受け継いだ。",
+"src": []
+},
+"i": {
+"t": "シンセポップのアナログシンセサイザーを核にした音作りを土台に、エレクトロポップは硬い電子音を強調する方向に進んだ。初期にはシンセサイザーとシンドラム(電子ドラム)を使った。",
+"src": [
+[
+"https://www.masterclass.com/articles/electropop-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electropop",
+"ウィキペディア（英語）「Electropop」"
+]
+]
+}
+},
+"synth_pop>synthwave": {
+"r": {
+"t": "シンセポップのドラムマシンによる規則正しく硬いビートの刻み方を、シンセウェイヴも基本のリズムとして受け継いでいる。",
+"src": []
+},
+"h": {
+"t": "シンセポップのメロディアスで哀愁を帯びた短調中心のコード進行を、シンセウェイヴも中心的な書法として使っている。",
+"src": []
+},
+"i": {
+"t": "シンセポップのアナログシンセサイザーの音色を土台に、シンセウェイヴはヴィンテージ・シンセを多用しながら、現代的な制作技術で音を更新した。ドラムも、往時の質感と現代的な硬い音を組み合わせている。",
+"src": [
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gated_reverb",
+"ウィキペディア（英語）「Gated reverb」"
+]
+]
+},
+"c": {
+"t": "ヒューマン・リーグやゲイリー・ニューマンといったシンセポップのアーティストの曲は、『グランド・セフト・オートⅢ: バイスシティ』などのビデオゲームでも流れ、シンセウェイヴが思い描く80年代的なレトロ美学の一部を形作った。",
+"src": [
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html/",
+"popmatters.com"
+],
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+]
+]
+}
+},
+"synth_pop>futurepop": {
+"h": {
+"t": "シンセポップの、親しみやすい歌詞と曲の構成を軸にした作曲手法を、フューチャーポップも受け継いでいる。ヴァース・コーラスの構成とキャッチーなフックを曲の骨格として使っている。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+]
+]
+},
+"i": {
+"t": "シンセポップのシンセサイザーを中心にした音作りを、フューチャーポップもメロディーを奏でる楽器の基本として使っている。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+]
+]
+},
+"v": {
+"t": "シンセポップのクリーンでメロディックなポップボーカルの歌い方を、フューチャーポップも歌パートの基本スタイルとして受け継いでいる。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/music-production-tutorials/we-were-making-a-new-hybrid-music-we-were-something-different-how-futurepop-brought-the-sound-of-tomorrow-to-the-dawn-of-a-new-century",
+"musicradar.com「“We were making a new hybrid music, we w」"
+]
+]
+}
+},
+"synth_pop>ebm": {
+"i": {
+"t": "ヒューマン・リーグやファド・ガジェットらのシンセポップは、EBMの音作りの源の一つに挙げられている。EBMは、インダストリアル・ノイズやパンクの要素とともに、シンセポップの機械的な音の感触を取り込んで生まれた。",
+"src": [
+[
+"https://thequietus.com/culture/books/body-to-body-ten-tracks-that-tell-the-story-of-electronic-body-music/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+}
+},
+"italo_disco>synth_pop": {
+"i": {
+"t": "シンセサイザーとドラムマシンを中心にしたイタロディスコの音作りは、ペット・ショップ・ボーイズ、ニュー・オーダー、イレイジャーといった英国のシンセポップ系アーティストに影響を与えた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2008/sep/01/sceneandhearditalodisco",
+"ガーディアン"
+],
+[
+"https://www.masterclass.com/articles/italo-disco-guide",
+"masterclass.com"
+]
+]
+}
+},
+"synth_pop>italo_disco": {
+"i": {
+"t": "シンセポップのシンセサイザー主体のアレンジは、同時期のポストディスコやハイエナジー、ユーロディスコとともに、イタロディスコの音作りの土台の一つとなった。",
+"src": [
+[
+"https://djmag.com/features/italo-disco-eternal-evolution",
+"djmag.com「Italo disco’s eternal evolution」"
+],
+[
+"https://www.masterclass.com/articles/italo-disco-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+]
+]
+}
+},
+"techno_kayo>synth_pop": {
+"r": {
+"t": "英国のバンド、Japanのドラマー、スティーヴ・ジャンセンは、YMOのドラマー高橋幸宏の演奏から影響を受けた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Japan_(band)",
+"ウィキペディア（英語）「Japan (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+]
+]
+},
+"i": {
+"t": "日本のテクノポップ、とくにYMOがTR-808などのリズムマシンや最新のシンセサイザーをいち早く使いこなした音作りは、英国のシンセポップのミュージシャンたちにも機材面で影響を与えた。",
+"src": [
+[
+"https://artsandculture.google.com/story/how-one-band-shaped-the-sounds-of-japan-and-beyond/wAWBPNHykGcOkA?hl=en",
+"artsandculture.google.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+]
+]
+}
+},
+"synth_pop>chillwave": {
+"h": {
+"t": "シンセポップの甘く切ないメロディーラインとシンプルな長調・短調のコード進行は、チルウェイヴでもぼんやりとした郷愁を誘うメロディーの土台として使われている。",
+"src": []
+},
+"i": {
+"t": "シンセポップの80年代的なノスタルジックなシンセサウンドを踏まえて、チルウェイヴは意図的にチープな旧式シンセとヴィンテージのドラムマシンを取り入れている。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Chillwave",
+"ウィキペディア（英語）「Chillwave」"
+]
+]
+},
+"c": {
+"t": "シンセポップが象徴する80年代ポップ文化への郷愁とVHSのような質感を、チルウェイヴは気だるく夢見るような世界観として受け継いでいる。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Chillwave",
+"ウィキペディア（英語）「Chillwave」"
+]
+]
+}
+},
+"synth_pop>new_romantic": {
+"h": {
+"t": "シンセポップの華やかで劇的なメロディーラインと、シンセサイザーによる重厚な和音の重ね方は、ニューロマンティックの楽曲でも中心的な書法として使われた。",
+"src": []
+}
+},
+"synth_pop>electroclash": {
+"i": {
+"t": "シンセポップのアナログシンセサイザーの音色とドラムマシンのビートは、エレクトロクラッシュにおいてテクノやパンクの要素と組み合わされて再解釈された。",
+"src": [
+[
+"https://www.classicpopmag.com/features/popscene-electroclash/",
+"classicpopmag.com「Popscene: Electroclash」"
+],
+[
+"https://articles.roland.com/what-was-electroclash-and-where-did-it-go/",
+"articles.roland.com「What Was Electroclash and Where Did it G」"
+],
+[
+"https://en.wikipedia.org/wiki/Electroclash",
+"ウィキペディア（英語）「Electroclash」"
+]
+]
+},
+"v": {
+"t": "ヤズーやユーリズミックスなどシンセポップのアーティストの歌い方は、エレクトロクラッシュの抑揚を抑えたデッドパンな歌唱に影響を与えた。",
+"src": [
+[
+"https://www.classicpopmag.com/features/popscene-electroclash/",
+"classicpopmag.com「Popscene: Electroclash」"
+]
+]
+},
+"c": {
+"t": "エレクトロクラッシュは、シンセポップにテクノ、パンク、パフォーマンスアートの要素を組み合わせて生まれたクラブカルチャーの運動である。",
+"src": [
+[
+"https://articles.roland.com/what-was-electroclash-and-where-did-it-go/",
+"articles.roland.com「What Was Electroclash and Where Did it G」"
+],
+[
+"https://en.wikipedia.org/wiki/Electroclash",
+"ウィキペディア（英語）「Electroclash」"
+]
+]
+}
+},
+"synth_pop>space_disco": {
+"i": {
+"t": "シンセサイザーを中心にしたスペースディスコの音作りは、シンセポップを様式的な起源の一つとしている。",
+"src": [
+[
+"https://pitchfork.com/features/article/6252-space-disco/",
+"Pitchfork「Space Disco」"
+],
+[
+"https://www.electronicsound.co.uk/features/long-reads/space-magic-flying/",
+"electronicsound.co.uk「Space: Magic Flying」"
+],
+[
+"https://en.wikipedia.org/wiki/Italo_disco",
+"ウィキペディア（英語）「Italo disco」"
+]
+]
+}
+},
+"synth_pop>europop": {
+"h": {
+"t": "シンセポップの覚えやすいサビと分かりやすい長調中心のコード進行は、ユーロポップの歌ものとしての作曲にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シンセポップのシンセサイザーを多用した音作りは、ユーロポップの電子的なアレンジの土台の一つとなった。",
+"src": []
+},
+"c": {
+"t": "シンセポップが広めた、電子音を使ったきらびやかなポップスという受け止め方は、ヨーロッパ各国のユーロポップの大衆的なイメージ作りにも重なった。",
+"src": []
+}
+},
+"europop>synth_pop": {
+"r": {
+"t": "ジョルジオ・モロダーが手がけたドナ・サマー「アイ・フィール・ラヴ」(1977年)の、打ち込みで刻まれたビートは、後のシンセポップに大きな影響を与えた。",
+"src": [
+[
+"https://www.theguardian.com/music/2009/oct/10/synth-pop-80s-reynolds",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/Europop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+},
+"h": {
+"t": "ABBAに代表されるユーロポップの覚えやすい旋律と繰り返すサビを重視する作曲手法は、シンセポップの歌ものとしての側面にも受け継がれている。",
+"src": []
+},
+"c": {
+"t": "ユーロポップが切り開いた、国境を越えて各国のチャートで聴かれる汎ヨーロッパ的なポップスという商業のあり方は、シンセポップのアーティストたちが国際的な市場を意識する下地にもなった。",
+"src": []
+}
+},
+"electronic_music>synth_pop": {
+"r": {
+"t": "電子音楽の実験で培われた、シーケンサーや打ち込みによる機械的で規則正しいビートの作り方は、シンセポップのリズムの基本になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2009/oct/10/synth-pop-80s-reynolds",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Synth-pop",
+"ウィキペディア（英語）「Synth-pop」"
+]
+]
+},
+"i": {
+"t": "シンセポップのシンセサイザーの音は、クラフトワークやジョルジオ・モロダーといった電子音楽の流れを引いている。ゲイリー・ヌーマンやジョン・フォックスらの初期のシンセポップにはその無機質で冷ややかな性格が残っていたが、1981年前後のヒューマン・リーグ以降は、明るく楽観的で温かい音色へと変化していった。",
+"src": [
+[
+"https://www.theguardian.com/music/2009/oct/10/synth-pop-80s-reynolds",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/New_Romantic",
+"ウィキペディア（英語）「New Romantic」"
+]
+]
+},
+"c": {
+"t": "電子音楽が持っていた、テクノロジーと音楽を結びつける実験的で未来志向の姿勢は、シンセポップの機械的で人工的な世界観の土台になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2009/oct/10/synth-pop-80s-reynolds",
+"ガーディアン"
+]
+]
+}
+},
+"christmas_music>synth_pop": {
+"i": {
+"t": "クリスマスミュージックの伝統的な鈴(ベル)の音は、シンセポップの代表的なクリスマスソング「ラスト・クリスマス」(1984年)では、本物のスレイベルとシンセサイザーを組み合わせる形で取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Last_Christmas",
+"ウィキペディア（英語）「Last Christmas」"
+]
+]
+}
+},
+"synth_pop>techno": {
+"r": {
+"t": "デトロイト・テクノのホアン・アトキンスは、モータウンのソウルではなく、クラフトワークに代表されるヨーロッパの電子ポップの機械的なリズムを手本に曲を作っていた。",
+"src": [
+[
+"https://www.muzines.co.uk/articles/the-techno-wave/2291",
+"muzines.co.uk"
+]
+]
+},
+"h": {
+"t": "デトロイト・テクノのホアン・アトキンスは、ゲイリー・ニューマンの陰うつなコード進行とメロディの構造を土台に曲を作っていた。",
+"src": [
+[
+"https://www.muzines.co.uk/articles/the-techno-wave/2291",
+"muzines.co.uk"
+]
+]
+},
+"i": {
+"t": "シンセポップのシンセサイザーとドラムマシンを使った音作りは、ホアン・アトキンスらが切り開いたデトロイト・テクノの機械的なサウンドの土台の一つとなった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://www.muzines.co.uk/articles/the-techno-wave/2291",
+"muzines.co.uk"
+],
+[
+"https://www.bussigel.com/technosonics/wordpress/wp-content/uploads/2016/07/Borthwick_Synthpop.pdf",
+"bussigel.com"
+]
+]
+},
+"c": {
+"t": "シンセポップやクラフトワークなどヨーロッパの電子ポップが醸し出す無機質で未来的な世界観は、ホアン・アトキンスらデトロイトの若者たちに、都市の衰退の中でテクノロジーによる未来を思い描くアフロフューチャリズム的な感性を与えた。",
+"src": [
+[
+"https://thequietus.com/news/remember-them/juan-atkins-obituary/",
+"thequietus.com"
+],
+[
+"https://www.afropop.org/articles/juan-atkins-interview",
+"afropop.org「Juan Atkins Interview」"
+],
+[
+"https://www.theguardian.com/music/2014/apr/30/techno-detroit-music-of-the-future-classic-feature",
+"ガーディアン「Techno: Detroit's music of the future」"
+]
+]
+}
+},
+"synth_pop>hi_nrg": {
+"r": {
+"t": "シンセポップのシンセベースによる軽快で機械的なオクターブの刻み方は、ハイエナジーの疾走感あるダンスビートの土台になった。",
+"src": []
+},
+"i": {
+"t": "シンセポップで使われたシンセサイザーのベース音の音色は、ハイエナジーの特徴的なオクターブベースラインの音作りに受け継がれた。",
+"src": []
+}
+},
+"synth_pop>electro_house": {
+"i": {
+"t": "シンセポップのメロディアスなシンセサイザーのフレーズと電子的な音作りは、エレクトロハウスのトラックの装飾的なシンセサウンドとして取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+}
+},
+"synth_pop>dance_pop": {
+"i": {
+"t": "シンセポップのシンセサイザーを多用したきらびやかな音作りは、ダンスポップの踊れるポップスとしてのアレンジに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+]
+]
+}
+},
+"art_pop>synth_pop": {
+"r": {
+"t": "アートポップが志向した、ロックのビート感覚を離れてダンスミュージックのグルーヴを取り入れる方向性は、シンセポップの踊れるビートづくりにつながった。",
+"src": []
+},
+"i": {
+"t": "アートポップが進めた、従来のロックの楽器編成を離れてシンセサイザーを主軸に据える音作りは、シンセポップの基本的なサウンドの方向性になった。",
+"src": [
+[
+"https://www.bussigel.com/technosonics/wordpress/wp-content/uploads/2016/07/Borthwick_Synthpop.pdf",
+"bussigel.com"
+],
+[
+"https://www.classicpopmag.com/features/birth-of-synth-pop/",
+"classicpopmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Art_pop",
+"ウィキペディア（英語）「Art pop」"
+]
+]
+},
+"c": {
+"t": "アートポップが持っていた、既存のロックの型にとらわれない前衛的で知的な姿勢は、シンセポップのアーティスティックな自己演出に受け継がれた。",
+"src": [
+[
+"https://www.bussigel.com/technosonics/wordpress/wp-content/uploads/2016/07/Borthwick_Synthpop.pdf",
+"bussigel.com"
+],
+[
+"https://en.wikipedia.org/wiki/Art_pop",
+"ウィキペディア（英語）「Art pop」"
+]
+]
+}
+},
+"synth_pop>sovietwave": {
+"i": {
+"t": "シンセポップのアナログシンセサイザーによる音作りは、ソヴィエトウェイヴのノスタルジックな電子サウンドの土台の一つとなっている。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/sovietwave-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.posle.media/article/music-and-the-ussr-two-poles-of-nostalgia-for-the-soviet-era",
+"posle.media「Music and the USSR: Two Poles of Nostalg」"
+],
+[
+"https://en.wikipedia.org/wiki/Sovietwave",
+"ウィキペディア（英語）「Sovietwave」"
+]
+]
+},
+"c": {
+"t": "ソヴィエトウェイヴのノスタルジーには、ソ連末期に自国で活動していたシンセポップやニューウェーブのバンドが後に再発見されたことと、当時ソ連で人気だったデペッシュ・モードなど西側のシンセポップのアーティストの記憶が織り込まれている。それは西側文化への憧れというより、ソ連時代の記憶の一部として取り込まれている。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/sovietwave-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.posle.media/article/music-and-the-ussr-two-poles-of-nostalgia-for-the-soviet-era",
+"posle.media「Music and the USSR: Two Poles of Nostalg」"
+],
+[
+"https://en.wikipedia.org/wiki/Sovietwave",
+"ウィキペディア（英語）「Sovietwave」"
+]
+]
+}
 }
 }
