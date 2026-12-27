@@ -16024,5 +16024,395 @@
 ]
 ]
 }
+},
+"miami_bass>baile_funk": {
+"r": {
+"t": "マイアミベースの、808キックとクラップを強調して跳ねるビートパターンが、初期のバイレファンキのダンス向けリズムトラックの土台になった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/the-manic-joyous-sound-of-brazils-funk-carioca",
+"daily.bandcamp.com"
+],
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+],
+[
+"https://www.newyorker.com/archive/2005/08/01/050801crmu_music?currentPage=1",
+"newyorker.com"
+]
+]
+},
+"i": {
+"t": "マイアミベースの808による低音の音色が、初期のバイレファンキの土台になった。そこからさらに、より粗く乾いた金属的な響きに変わり、低音が前面に出る音作りへと進んだ。",
+"src": [
+[
+"https://web.archive.org/web/20080407001434/http://www.pitchforkmedia.com/article/record_review/16784-rio-baile-funk-favela-booty-beats/",
+"web.archive.org"
+],
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+]
+]
+},
+"c": {
+"t": "1970年代半ばから続くリオの「バイリ」というダンスパーティーに、1980年代、マイアミベースのレコードが流れ込んだ。これによって、バイリでかかる音楽の中身と、重低音を大音量で鳴らす文化が変わった。",
+"src": [
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+],
+[
+"https://futureaudioworkshop.com/the-rise-of-funk-carioca/",
+"futureaudioworkshop.com"
+]
+]
+}
+},
+"electro>miami_bass": {
+"r": {
+"t": "エレクトロの、TR-808による機械的でシンコペーションの効いたビートパターンが、マイアミベースのビートメイキングの土台になった。",
+"src": [
+[
+"https://djmag.com/longreads/jubilees-guide-miami-bass",
+"djmag.com「Jubilee's guide to Miami bass」"
+],
+[
+"https://www.newyorker.com/archive/2005/08/01/050801crmu_music?currentPage=1",
+"newyorker.com"
+],
+[
+"https://articles.roland.com/dynamix-ii-on-miami-bass-the-tr-808-and-finding-the-perfect-tempo/",
+"articles.roland.com「Dynamix II: On Miami Bass, the TR-808, a」"
+]
+]
+},
+"i": {
+"t": "エレクトロの、TR-808による電子的なキックとベースの音色が、マイアミベースに引き継がれ、そこからさらに低音が強調された。",
+"src": [
+[
+"https://articles.roland.com/dynamix-ii-on-miami-bass-the-tr-808-and-finding-the-perfect-tempo/",
+"articles.roland.com「Dynamix II: On Miami Bass, the TR-808, a」"
+],
+[
+"https://djmag.com/longreads/jubilees-guide-miami-bass",
+"djmag.com「Jubilee's guide to Miami bass」"
+],
+[
+"https://www.vice.com/en/article/tootsie-rolls-hoochie-mamas-and-cars-that-go-boom-the-story-of-miami-bass/",
+"vice.com「Tootsie Rolls, 'Hoochie Mamas,' and Cars」"
+]
+]
+}
+},
+"boom_bap>lofi_hiphop": {
+"r": {
+"t": "ブームバップの、重く硬いキックとスネアを強調したミッドテンポのビートパターンが、ローファイヒップホップの緩やかなビートの土台になった。",
+"src": [
+[
+"https://www.lafilm.edu/blog/history-of-lo-fi-hip-hop/",
+"lafilm.edu"
+],
+[
+"https://djbooth.net/features/2018-06-13-lo-fi-hip-hop-evolution/",
+"djbooth.net"
+]
+]
+},
+"i": {
+"t": "ブームバップの、ブレイクビートをサンプリングして作るざらついたドラムの音色が、ローファイヒップホップのこもった柔らかい質感のドラムサウンドに受け継がれた。",
+"src": [
+[
+"https://djbooth.net/features/2018-06-13-lo-fi-hip-hop-evolution/",
+"djbooth.net"
+],
+[
+"https://www.lafilm.edu/blog/history-of-lo-fi-hip-hop/",
+"lafilm.edu"
+]
+]
+},
+"c": {
+"t": "ブームバップが生まれた90年代ヒップホップへの郷愁が、ローファイヒップホップの文化の核になった。この郷愁をアニメ文化と結びつけた表現が、ローファイヒップホップの美学でもっとも目立つ要素になっている。",
+"src": [
+[
+"https://djbooth.net/features/2018-06-13-lo-fi-hip-hop-evolution/",
+"djbooth.net"
+]
+]
+}
+},
+"jazz_rap>lofi_hiphop": {
+"h": {
+"t": "ジャズラップがサンプリングしたジャズ特有のセブンスやナインスを含む複雑なコード進行が、ローファイヒップホップの浮遊感のあるコード使いに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ジャズのレコードからピアノや管楽器、ウッドベースの音をサンプリングする手法が、ローファイヒップホップの温かみのあるジャジーな音色作りに取り入れられた。",
+"src": []
+}
+},
+"electro_funk>miami_bass": {
+"r": {
+"t": "エレクトロファンクのTR-808によるシンコペーションの効いたビートパターンが、マイアミベースのビートメイキングの土台になった。",
+"src": [
+[
+"https://www.vice.com/en/article/tootsie-rolls-hoochie-mamas-and-cars-that-go-boom-the-story-of-miami-bass/",
+"vice.com「Tootsie Rolls, 'Hoochie Mamas,' and Cars」"
+],
+[
+"https://articles.roland.com/dynamix-ii-on-miami-bass-the-tr-808-and-finding-the-perfect-tempo/",
+"articles.roland.com「Dynamix II: On Miami Bass, the TR-808, a」"
+],
+[
+"https://www.wlrn.org/news/2016-11-30/in-miami-bass-is-king-performance-recalls-history-of-miami-bass",
+"wlrn.org"
+]
+]
+},
+"i": {
+"t": "エレクトロファンクの、TR-808による電子的なキックとベースの音色が、マイアミベースにさらに低音を強調する形で受け継がれた。",
+"src": [
+[
+"https://articles.roland.com/dynamix-ii-on-miami-bass-the-tr-808-and-finding-the-perfect-tempo/",
+"articles.roland.com「Dynamix II: On Miami Bass, the TR-808, a」"
+],
+[
+"https://www.vice.com/en/article/tootsie-rolls-hoochie-mamas-and-cars-that-go-boom-the-story-of-miami-bass/",
+"vice.com「Tootsie Rolls, 'Hoochie Mamas,' and Cars」"
+]
+]
+},
+"c": {
+"t": "マイアミのスケートリンクやティーンクラブでは、スケートやブレイクダンス向けにエレクトロファンクがかけられていた。この場で音楽に触れた経験が、マイアミベースを生み出した担い手の原点になった。",
+"src": [
+[
+"https://articles.roland.com/dynamix-ii-on-miami-bass-the-tr-808-and-finding-the-perfect-tempo/",
+"articles.roland.com「Dynamix II: On Miami Bass, the TR-808, a」"
+]
+]
+}
+},
+"downtempo>lofi_hiphop": {
+"r": {
+"t": "ダウンテンポの、ゆったりとしたテンポと力を抜いたグルーヴ感が、ローファイヒップホップの落ち着いたビートに受け継がれた。",
+"src": [
+[
+"https://www.forbes.com/sites/conormurray/2023/04/26/what-to-know-about-lo-fi-music-the-viral-hit-thats-taken-over-youtube/",
+"forbes.com"
+],
+[
+"https://www.coloradocollege.edu/academics/dept/music/academics/capstone_projects/thesis-papers/Mauro",
+"coloradocollege.edu"
+],
+[
+"https://www.masterclass.com/articles/downtempo-music-guide",
+"masterclass.com"
+]
+]
+}
+},
+"lofi_hiphop>cloud_rap": {
+"i": {
+"t": "ローファイヒップホップの、粗さやテープのヒスノイズ、サンプルをチョップする制作の質感が、クラウドラップの音作りに取り入れられた。",
+"src": [
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-cloud-rap",
+"musicradar.com「The beginner's guide to: cloud rap」"
+],
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+]
+]
+}
+},
+"miami_bass>trap": {
+"i": {
+"t": "マイアミベースのTR-808による重く長く伸びる低音の音色が、トラップの808ベースの土台になった。",
+"src": []
+},
+"c": {
+"t": "マイアミベースの、車の音響システムで重低音を競う「ベースウォーズ」のような南部特有のストリートカルチャーが、同じ南部発祥のトラップの文化的背景に受け継がれた。",
+"src": []
+}
+},
+"miami_bass>baltimore_club": {
+"r": {
+"t": "マイアミベース由来のブレイク「Dance to the Drummer's Beat」が、ボルチモアクラブの楽曲で繰り返し使われる反復ブレイクの一つとして取り込まれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/07/sing-sing-a-loop-history/",
+"daily.redbullmusicacademy.com「Sing Sing: A Loop History」"
+],
+[
+"https://daily.redbullmusicacademy.com/2016/07/dance-to-the-drummer-s-beat-a-loop-history",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://musicblog.substack.com/p/interview-al-shipley",
+"musicblog.substack.com"
+]
+]
+},
+"i": {
+"t": "マイアミベースの、TR-808による重い低音の音色が、ボルチモアクラブのサウンドに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "マイアミベースの、クラブで低音を轟かせながら踊るダンスパーティー文化が、ボルチモアのクラブで踊るための独自のダンスパーティー文化に受け継がれた。",
+"src": []
+}
+},
+"miami_bass>crunk": {
+"r": {
+"t": "マイアミベースと同じドラムマシン主体のリズムセクションが、クランクに受け継がれた。テンポは約125BPMから約75BPMまで落とされ、音数を絞った遅いビートに変わった。",
+"src": [
+[
+"https://web.archive.org/web/20120810003919/http://www.southernspaces.org/2008/dirty-decade-rap-music-and-us-south-1997–2007",
+"web.archive.org"
+],
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "マイアミベースの、TR-808による極端に強調された低音の音色が、クランクのサウンドに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2016/07/mr-mixx-interview/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"v": {
+"t": "マイアミベースで使われていた、聴衆が声を合わせて繰り返す「コール＆レスポンス」の掛け声が、クランクでも中心的な歌い方として受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20120810003919/http://www.southernspaces.org/2008/dirty-decade-rap-music-and-us-south-1997–2007",
+"web.archive.org"
+]
+]
+},
+"c": {
+"t": "マイアミベースの、クラブで低音を轟かせて騒ぐパーティー文化が、クランクの掛け声で盛り上がるパーティー文化に受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+],
+[
+"https://web.archive.org/web/20120810003919/http://www.southernspaces.org/2008/dirty-decade-rap-music-and-us-south-1997–2007",
+"web.archive.org"
+]
+]
+}
+},
+"freestyle_genre>baile_funk": {
+"r": {
+"t": "フリースタイルなど輸入レコードの電子的なビートパターンが、初期のバイレファンキのリズムトラックの土台になった。",
+"src": [
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+],
+[
+"https://par.nsf.gov/servlets/purl/10105417",
+"par.nsf.gov"
+]
+]
+},
+"i": {
+"t": "フリースタイルの、シンセサイザーとドラムマシンによる電子的な音色が、初期のバイレファンキのサウンドに取り入れられた。",
+"src": [
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+],
+[
+"https://par.nsf.gov/servlets/purl/10105417",
+"par.nsf.gov"
+],
+[
+"https://www.scielo.br/j/vb/a/QnVRPGWKdVp4Zs9cKVgPJQP/?lang=en",
+"scielo.br"
+]
+]
+}
+},
+"samba_genre>baile_funk": {
+"r": {
+"t": "1999年頃から、バイレファンキでサンバなどアフロ・ブラジル系の打楽器リズムへの参照が強まり、「タンボルザン」と呼ばれる反復リズムとして現れた。",
+"src": [
+[
+"https://par.nsf.gov/servlets/purl/10105417",
+"par.nsf.gov"
+],
+[
+"https://seer.ufu.br/index.php/horizontecientifico/article/view/24941/16792",
+"seer.ufu.br"
+]
+]
+},
+"i": {
+"t": "新しいドラムマシンの普及をきっかけに、バイレファンキの制作者がサンバの楽曲をサンプリングするようになった。これによって、バイレファンキとサンバの音の接点となるサウンドが生まれた。",
+"src": [
+[
+"https://par.nsf.gov/servlets/purl/10105417",
+"par.nsf.gov"
+],
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+]
+]
+}
+},
+"electro>baile_funk": {
+"r": {
+"t": "エレクトロの、TR-808による機械的でシンコペーションの効いたビートパターンが、初期のバイレファンキのリズムトラックの土台になった。",
+"src": [
+[
+"https://xlr8r.com/features/the-funk-phenomenon/",
+"xlr8r.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2016/07/mr-mixx-interview/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://dialnet.unirioja.es/descarga/articulo/3671064.pdf",
+"dialnet.unirioja.es"
+]
+]
+},
+"i": {
+"t": "エレクトロの、TR-808による電子的なキックとベースの音色が、初期のバイレファンキのサウンドにそのまま取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/07/mr-mixx-interview/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://pitchfork.com/reviews/albums/2084-rio-baile-funk-favela-booty-beats/",
+"Pitchfork"
+],
+[
+"https://www1.udel.edu/LAS/Vol14-2SantosVieiradeJesus.html",
+"www1.udel.edu"
+]
+]
+}
 }
 }
