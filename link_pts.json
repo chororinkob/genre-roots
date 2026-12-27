@@ -20025,5 +20025,555 @@
 ]
 ]
 }
+},
+"experimental_elec>ambient": {
+"h": {
+"t": "実験的エレクトロニックが追求した、調性の機能から外れて長く持続する響きや、はっきりした終止を持たない和音のあり方が、アンビエントの浮遊するような和声感に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "テープループやシンセサイザー、テープディレイを使った音響処理の手法が、アンビエントの持続音による奥行きのある音色づくりに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/biography/Brian-Eno",
+"ブリタニカ"
+],
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+]
+]
+}
+},
+"ambient>dark_ambient": {
+"h": {
+"t": "アンビエントの、はっきりした進行を持たずに長く持続する和音のあり方が受け継がれ、ダークアンビエントではそこに不協和音が重ねられて不穏な響きになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が受け継がれ、ダークアンビエントでは低く唸るようなドローンサウンドとして使われた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"ambient>space_ambient": {
+"h": {
+"t": "アンビエントの、明確な進行を持たずにゆっくりと移り変わる持続和音のあり方が、スペースアンビエントの瞑想的な響きに受け継がれた。",
+"src": []
+}
+},
+"ambient>ritual_ambient": {
+"r": {
+"t": "アンビエントの、明確な拍を持たずに自由に漂う時間感覚が受け継がれ、リチュアルアンビエントでは打楽器の音が規則的な拍ではなく儀式の進行に合わせて不規則に鳴らされる形になった。",
+"src": []
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、リチュアルアンビエントにおける残響を伴う打楽器音やドローンの響きに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "アンビエントの、音楽を背景や環境として空間ごと体感させる発想が、リチュアルアンビエントの儀式的な空間を演出する世界観に受け継がれた。",
+"src": []
+}
+},
+"minimalism_classical>ambient": {
+"r": {
+"t": "ミニマル・ミュージックのテープループなどによる反復の手法が受け継がれ、アンビエントでは一定の拍を刻むのではなく、不規則な反復として用いられた。",
+"src": [
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports",
+"ウィキペディア（英語）「Ambient 1: Music for Airports」"
+]
+]
+},
+"h": {
+"t": "ミニマル・ミュージックの、同じ和音や音階をほとんど変化させずに持続させる書法が、アンビエントの浮遊するような和声感に受け継がれた。",
+"src": [
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+],
+[
+"https://www.barbican.org.uk/read-watch-listen/an-introduction-to-ambient-music",
+"barbican.org.uk"
+]
+]
+},
+"i": {
+"t": "ミニマル・ミュージックの作曲家が用いたテープループの手法を、ブライアン・イーノがテリー・ライリーの作品を通じて知り、自身のテープループの実験を始めた。この手法がアンビエントの制作に受け継がれた。",
+"src": [
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Brian_Eno",
+"ウィキペディア（英語）「Brian Eno」"
+]
+]
+}
+},
+"ambient>illbient": {
+"c": {
+"t": "アンビエントの空間を感じさせる音の作り方が受け継がれ、イルビエントではそこにニューヨークの荒々しく緊張感のある「ill」な感覚が加えられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/08/illbient-oral-history/",
+"daily.redbullmusicacademy.com「Detuning the City: An Oral History of Il」"
+]
+]
+}
+},
+"ambient>folktronica": {
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、フォークトロニカにおいてアコースティック楽器の音を電子的に加工し溶け込ませる音色づくりに受け継がれた。",
+"src": []
+}
+},
+"krautrock>ambient": {
+"r": {
+"t": "クラウトロックのクラスターによる反復を重ねる傾向が、ブライアン・イーノの音響処理と結びつき、アンビエント的な作品を生み出す形で受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cluster_%26_Eno",
+"ウィキペディア（英語）「Cluster & Eno」"
+]
+]
+},
+"h": {
+"t": "クラウトロックにおけるタンジェリン・ドリームやクラスターのシンセサイザーを使った持続的で反復的な和音のあり方が、アンビエントの浮遊するような和声感に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "クラウトロックのシンセサイザーによる電子音響やテープ処理を使った音づくりの手法が、アンビエントの持続音による空間的な音色づくりに受け継がれた。",
+"src": [
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Kosmische_Musik",
+"ウィキペディア（英語）「Kosmische Musik」"
+]
+]
+},
+"c": {
+"t": "既存のロックの枠にとらわれない実験的な音響表現を追求するクラウトロックの姿勢が、1976年から78年にかけてのクラスターやハルモニアとの共演を通じて、ブライアン・イーノのアンビエントの制作に受け継がれた。",
+"src": [
+[
+"http://music.hyperreal.org/artists/brian_eno/MFA-txt.html",
+"music.hyperreal.org「Music for Airports liner notes」"
+],
+[
+"https://www.grainsmusic.com/articles/the-grains-history-of-ambient-music-part-13-the-roots-of-ambient-274915",
+"grainsmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Tracks_and_Traces",
+"ウィキペディア（英語）「Tracks and Traces」"
+]
+]
+}
+},
+"drone_music>ambient": {
+"h": {
+"t": "ラ・モンテ・ヤングらによるドローンの、音のかたまりを長く持続させて微細な変化に意識を向けさせる書法が、アンビエントの緩やかに移り変わる持続和音に受け継がれた。",
+"src": [
+[
+"https://www.barbican.org.uk/read-watch-listen/an-introduction-to-ambient-music",
+"barbican.org.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Drone_music",
+"ウィキペディア（英語）「Drone music」"
+],
+[
+"https://en.wikipedia.org/wiki/La_Monte_Young",
+"ウィキペディア（英語）「La Monte Young」"
+]
+]
+},
+"i": {
+"t": "ドローンの、持続音そのものに集中する音響処理の美学が、アンビエントの空間的な音づくりに受け継がれた。",
+"src": []
+}
+},
+"minimal_techno>ambient": {
+"r": {
+"t": "ミニマルテクノの制作者ヴォルフガング・フォイトは、くり返すループとテクノの絶え間ないキックの上に大気的な音を重ねる手法を、ループのパターンによる省略の芸術と呼んだ。この反復的なリズムづくりがアンビエントに受け継がれた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/gas-ambient-techno-icon-talks-his-forward-thinking-longform-rausch-630491/",
+"rollingstone.com"
+],
+[
+"https://www.ableton.com/en/blog/kompakt-focus-wolfgang-voigt/",
+"ableton.com"
+],
+[
+"https://pitchfork.com/thepitch/a-new-wave-of-dark-ambient-artists-wants-to-make-you-uncomfortable/",
+"Pitchfork"
+]
+]
+}
+},
+"ambient>minimal_techno": {
+"r": {
+"t": "アンビエントの、音数を絞って空間を感じさせる引き算の発想が、ミニマルテクノにおける装飾を削ぎ落とした反復ビートの作り方に受け継がれた。",
+"src": []
+}
+},
+"trip_hop>ambient": {
+"i": {
+"t": "トリップホップが得意とした、古い映画音楽やレコードの質感をサンプリングして陰影のある雰囲気を作る手法が、のちのアンビエントにおいてヴィンテージな質感のサンプル音源を取り込む作品に受け継がれた。",
+"src": []
+}
+},
+"ambient>trip_hop": {
+"r": {
+"t": "アンビエントの、急がずゆったりと流れる時間感覚が、トリップホップのスローなビートによる重心の低いアレンジに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、トリップホップのサンプルに厚みと奥行きを添えるシンセパッドの音づくりに受け継がれた。",
+"src": []
+}
+},
+"ambient>downtempo": {
+"r": {
+"t": "アンビエントの、急がずゆったりと流れる時間感覚が、ダウンテンポの落ち着いたテンポのビートに受け継がれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/894570-downtempo-hazy-compelling-and-constantly-evolving",
+"beatportal.com「Downtempo: Hazy, Compelling and Constant」"
+],
+[
+"https://www.allmusic.com/style/downtempo-ma0000004999",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "アンビエントの催しから育った野外フェスがチルアウトの中心的な場となり、そこでは速いテンポの曲をほとんどかけずに音による旅をつくるという、アンビエントに通じる聴かせ方がダウンテンポに受け継がれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/894570-downtempo-hazy-compelling-and-constantly-evolving",
+"beatportal.com「Downtempo: Hazy, Compelling and Constant」"
+]
+]
+}
+},
+"ambient>atmospheric_bm": {
+"h": {
+"t": "アンビエントの、明確な進行を持たずに長く持続する和音のあり方が、アトモスフェリック・ブラックメタルにおいてトレモロリフの壁の背後で鳴らされる持続和音に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、アトモスフェリック・ブラックメタルのシンセサイザーによる広がりのある音づくりに受け継がれた。",
+"src": []
+}
+},
+"ambient>psybient": {
+"r": {
+"t": "サイビエントは、サイトランスと同じく途切れないリズムを重んじる。ただしアンビエントに通じる大気感を持つため、正確なビートの合わせ方への比重は小さく、テンポの変化を広く許す。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psybient",
+"ウィキペディア（英語）「Psybient」"
+]
+]
+},
+"h": {
+"t": "アンビエントの、明確な進行を持たずにゆっくりと移り変わる持続和音のあり方が、サイビエントの瞑想的な響きに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、サイビエントのシンセサイザーによる幻想的な音色づくりに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "アンビエントの、音楽を瞑想のための環境として聴かせる発想が、サイビエントにおける瞑想とトランスを結びつける世界観に受け継がれた。",
+"src": []
+}
+},
+"ambient>ambient_house": {
+"r": {
+"t": "アンビエントの、急がずゆったりと流れる時間感覚が、アンビエントハウスにおける四つ打ちビートをゆるやかに響かせる使い方に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/ma0000012031",
+"AllMusic"
+],
+[
+"https://www.muzines.co.uk/articles/tune-in-turn-on-chill-out/825",
+"muzines.co.uk"
+]
+]
+},
+"i": {
+"t": "アンビエントから受け継がれたのは、ビートの上に重ねるテクスチャーや効果音、サンプルの使い方である。アンビエントハウスでは、ドラムを抜いてテクスチャーだけにする作り方も見られる。",
+"src": [
+[
+"https://www.muzines.co.uk/articles/tune-in-turn-on-chill-out/825",
+"muzines.co.uk"
+],
+[
+"https://www.allmusic.com/style/ma0000012031",
+"AllMusic"
+]
+]
+}
+},
+"ambient>glitch_music": {
+"i": {
+"t": "アンビエントの、音の質感や空間そのものを聴かせる美学が、グリッチにおいてデジタル機器のノイズやクリック音を素材として聴かせる音響表現に受け継がれた。",
+"src": [
+[
+"https://journals.sagepub.com/doi/10.1177/13675494211060537",
+"journals.sagepub.com"
+],
+[
+"https://www.ccapitalia.net/reso/articulos/cascone/aesthetics_failure.htm",
+"ccapitalia.net"
+],
+[
+"https://en.wikipedia.org/wiki/Glitch_(music)",
+"ウィキペディア（英語）「Glitch (music)」"
+]
+]
+}
+},
+"ambient>idm": {
+"i": {
+"t": "アンビエントテクノの持続音による音響空間の設計手法が、ワープ・レコーズの『アーティフィシャル・インテリジェンス』シリーズなどを通じてIDMに受け継がれ、複雑なリズム構造と組み合わされた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/jul/03/artificial-intelligence-compilation-album-warp-records-idm-intelligent-dance-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Ambient_techno",
+"ウィキペディア（英語）「Ambient techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Intelligent_dance_music",
+"ウィキペディア（英語）「Intelligent dance music」"
+]
+]
+},
+"c": {
+"t": "オーブやKLFによるアンビエント・ハウスの、椅子に座ってじっくり聴く音楽という先例が、ワープ・レコーズが『踊るためのものではない、家で聴くエレクトロニック・ミュージック』と位置づけたIDMの考え方に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/jul/03/artificial-intelligence-compilation-album-warp-records-idm-intelligent-dance-music",
+"ガーディアン"
+]
+]
+}
+},
+"ambient>dungeon_synth": {
+"h": {
+"t": "アンビエントの、明確な進行を持たずに長く持続する和音のあり方が、ダンジョンシンセにおける中世やファンタジーを思わせる持続和音に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ダークアンビエントで培われた、シンセサイザーだけで音を作り上げる手法が、ブラックメタルの要素と結びつく形でダンジョンシンセに受け継がれた。源流となったMortiisの初期作は、シンセサイザーだけを使って作られている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dungeon_synth",
+"ウィキペディア（英語）「Dungeon synth」"
+],
+[
+"https://en.wikipedia.org/wiki/Mortiis",
+"ウィキペディア（英語）「Mortiis」"
+]
+]
+}
+},
+"ambient>deconstructed_club": {
+"h": {
+"t": "アンビエントの、明確な進行を持たずに長く持続する和音のあり方が、デコンストラクテッド・クラブにおいてビートが途切れた瞬間に残るドローン和音に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、デコンストラクテッド・クラブのテクスチャーを前面に出した音づくりに受け継がれた。",
+"src": []
+}
+},
+"field_recording>ambient": {
+"i": {
+"t": "フィールドレコーディングによる自然音や環境音の録音を素材として使う手法が、ブライアン・イーノの『On Land』などを通じて、アンビエントの没入感や音響的な奥行きを生む音づくりに受け継がれた。",
+"src": [
+[
+"http://music.hyperreal.org/artists/brian_eno/onland-txt.html",
+"music.hyperreal.org"
+],
+[
+"https://research.gold.ac.uk/id/eprint/9610/1/MUS_thesis_Hawkins_2013_Redacted.pdf",
+"research.gold.ac.uk"
+],
+[
+"https://www.musicradar.com/news/brief-history-of-ambient-music",
+"musicradar.com"
+]
+]
+},
+"c": {
+"t": "フィールドレコーディングの、場所や風景を音にするという発想が、アンビエントに受け継がれた。ただしそこでは、場所をそのまま再現するのではなく、誇張し思い描いた空間をつくり出すものとして展開された。",
+"src": [
+[
+"http://music.hyperreal.org/artists/brian_eno/onland-txt.html",
+"music.hyperreal.org"
+]
+]
+}
+},
+"ambient>dreamcore": {
+"i": {
+"t": "アンビエントの持続音による空間的な音響処理の手法が、スクリーモを基盤とするドリームコアの楽曲に加えられ、浮遊するような質感を生み出している。",
+"src": []
+},
+"c": {
+"t": "アンビエントの、現実から少し離れた非日常的な空間の感覚が、ドリームコアの夢の中にいるような不気味で懐かしい雰囲気づくりに受け継がれた。",
+"src": []
+}
+},
+"electronic_music>ambient": {
+"i": {
+"t": "ミュージック・コンクレート以来の、テープ処理やシンセサイザーによる音の質感そのものを聴かせる電子音楽の手法が、アンビエントの持続音による空間的な音づくりに受け継がれた。",
+"src": [
+[
+"https://www.electronicsound.co.uk/features/long-reads/sound-deconstruction-music-concrete-from-pierre-schaeffer-to-amon-tobin/",
+"electronicsound.co.uk"
+],
+[
+"https://www.musicradar.com/news/brief-history-of-ambient-music",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ambient_music",
+"ウィキペディア（英語）「Ambient music」"
+]
+]
+},
+"c": {
+"t": "電子音楽が切り開いた、ダンスや歌を目的としない音響表現としての領域が、アンビエントの環境音楽という発想に受け継がれた。",
+"src": []
+}
+},
+"honkyoku>ambient": {
+"i": {
+"t": "尺八の本曲における、息のノイズまで音として取り込む奏法が、アンビエントの持続音による空間的な音色づくりに重なる形で受け継がれた。",
+"src": []
+},
+"c": {
+"t": "本曲における、句と句のあいだに置かれる長い沈黙を大切にする美意識が、アンビエントの『間』や空間を聴かせる発想に受け継がれた。",
+"src": []
+}
+},
+"ambient>artcore": {
+"i": {
+"t": "アンビエントの、広がりのある抽象的な音響処理が、1990年代のインテリジェント・ドラムンベース(アンビエント・ジャングル)における、アンビエントパッドを重ねる滑らかな音づくりに受け継がれた。アートコアは、この音づくりを特徴とする当時のジャングル作品を指す呼び名である。",
+"src": [
+[
+"https://www.discogs.com/ja/release/11405-Various-Artcore-AmbientJungle",
+"discogs.com"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"musique_concrete>ambient": {
+"i": {
+"t": "ミュージック・コンクレートにおける、録音した音をテープで切り貼りして再構成する編集の技法が、アンビエントの持続音による音響処理の先駆けとして受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://www.electronicsound.co.uk/features/long-reads/sound-deconstruction-music-concrete-from-pierre-schaeffer-to-amon-tobin/",
+"electronicsound.co.uk"
+],
+[
+"https://www.diva-portal.org/smash/get/diva2:1425932/FULLTEXT01.pdf",
+"diva-portal.org"
+],
+[
+"https://en.wikipedia.org/wiki/Ambient_music",
+"ウィキペディア（英語）「Ambient music」"
+]
+]
+},
+"c": {
+"t": "ミュジック・コンクレートが『音楽とは何でありうるか』という前提を変えたことで、後のアンビエントの音楽家が、フィールド録音や環境音を取り入れ、構造やリズムよりも音色やムード、質感を重んじる道が開かれた。",
+"src": [
+[
+"https://www.musicradar.com/news/brief-history-of-ambient-music",
+"musicradar.com"
+]
+]
+}
+},
+"ambient>post_rock": {
+"i": {
+"t": "アンビエントの、持続音とリバーブによって空間の広がりを聴かせる音響処理の手法が、ポストロックにおいてギターの音をディレイやリバーブで引き延ばし、ドローン状に積み重ねる音づくりに受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20011202075606/http://www.thewire.co.uk/out/1297_4.htm",
+"web.archive.org"
+],
+[
+"https://www.allmusic.com/style/post-rock-ma0000002790",
+"AllMusic"
+],
+[
+"https://www.barbican.org.uk/read-watch-listen/an-introduction-to-ambient-music",
+"barbican.org.uk"
+]
+]
+},
+"c": {
+"t": "イーノが体現した、グルーヴよりも音色や質感を重んじ、架空の心理的な音響空間をつくろうとする芸術志向の考え方が、ポストロックの前提として受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20011202075606/http://www.thewire.co.uk/out/1297_4.htm",
+"web.archive.org"
+]
+]
+}
+},
+"ambient>dub_techno": {
+"v": {
+"t": "アンビエントの、音を前面に主張させず背景的な質感として扱う発想が、ダブテクノにおいてわずかに使われるボーカルサンプルを、歌詞の意味よりもエコーのかかった音の断片として扱う処理に受け継がれた。",
+"src": []
+}
+},
+"ambient>melodic_techno": {
+"h": {
+"t": "アンビエントの、感情を揺さぶるような柔らかく広がりのある和音を長く響かせる書法が、メロディックテクノの浮遊感のあるパッド和音による叙情的なコード進行に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_techno",
+"ウィキペディア（英語）「Melodic techno」"
+]
+]
+}
 }
 }
