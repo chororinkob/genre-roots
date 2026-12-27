@@ -26596,5 +26596,380 @@
 ]
 ]
 }
+},
+"synthwave>hardwave": {
+"i": {
+"t": "シンセウェーブのアナログシンセサイザーによる懐かしい響きの音色が、ハードウェーブに受け継がれた。",
+"src": []
+}
+},
+"synthwave>darksynth": {
+"i": {
+"t": "シンセウェーブの80年代風アナログシンセサウンドを土台に、歪んだ低音シンセとメタルやインダストリアル由来の硬い音色が加わり、ダークシンスの音色になった。",
+"src": [
+[
+"https://www.invisibleoranges.com/gost-james-lollar-interview",
+"invisibleoranges.com"
+],
+[
+"https://electrozombies.com/magazine/article/why-darksynth-deserves-its-own-genre/",
+"electrozombies.com「Why Darksynth Deserves its Own Genre (Ar」"
+]
+]
+},
+"c": {
+"t": "シンセウェーブが持つ明るい80年代レトロの雰囲気から、ホラー映画音楽が持つ暗い世界観へと移り、ダークシンス独自の世界観になった。",
+"src": [
+[
+"https://www.invisibleoranges.com/gost-james-lollar-interview",
+"invisibleoranges.com"
+]
+]
+}
+},
+"synthwave>sovietwave": {
+"i": {
+"t": "シンセウェーブのアナログシンセサイザーとドラムマシンによる懐かしい響きの音作りが、ソビエトウェーブにも受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20250122023336/https://posle.media/language/en/music-and-the-ussr-two-poles-of-nostalgia-for-the-soviet-era/",
+"web.archive.org"
+],
+[
+"https://daily.bandcamp.com/lists/sovietwave-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.theguardian.com/world/2015/jul/29/russias-musical-new-wave-embraces-soviet-chic",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Sovietwave",
+"ウィキペディア（英語）「Sovietwave」"
+]
+]
+},
+"c": {
+"t": "シンセウェーブの過去を懐かしむ姿勢が、旧ソビエト連邦時代の映像や美学と結びつき、ソビエトウェーブ独自の世界観になった。",
+"src": [
+[
+"https://web.archive.org/web/20250122023336/https://posle.media/language/en/music-and-the-ussr-two-poles-of-nostalgia-for-the-soviet-era/",
+"web.archive.org"
+],
+[
+"https://www.theguardian.com/world/2015/jul/29/russias-musical-new-wave-embraces-soviet-chic",
+"ガーディアン"
+]
+]
+}
+},
+"synthwave>vaporwave": {
+"c": {
+"t": "シンセウェーブが扱ったアナログのノスタルジーとレトロ美学を土台に、ヴェイパーウェーブはそれを皮肉や風刺を込めて誇張した独自の世界観を作った。",
+"src": [
+[
+"https://haenfler.sites.grinnell.edu/vaporwave/",
+"haenfler.sites.grinnell.edu"
+],
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+]
+]
+}
+},
+"cyberpunk_music>synthwave": {
+"i": {
+"t": "サイバーパンク映画のシンセを主体にした音楽が、シンセウェーブの音作りの手本になった。",
+"src": [
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html/",
+"popmatters.com"
+],
+[
+"https://electrozombies.com/magazine/article/what-is-synthwave/",
+"electrozombies.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cyberpunk",
+"ウィキペディア（英語）「Cyberpunk」"
+]
+]
+},
+"c": {
+"t": "サイバーパンク映画が描いたネオンと近未来都市のレトロフューチャーな美学が、シンセウェーブの世界観に取り入れられた。",
+"src": [
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html/",
+"popmatters.com"
+],
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Cyberpunk",
+"ウィキペディア（英語）「Cyberpunk」"
+]
+]
+}
+},
+"techno_kayo>city_pop": {
+"i": {
+"t": "テクノポップが持ち込んだシンセサイザーやドラムマシンによる電子音が、シティポップの楽曲の一部にも取り入れられた。細野晴臣が松原みきに楽曲を提供した例がその一つである。",
+"src": [
+[
+"https://www.vice.com/en/article/mbzabv/city-pop-guide-history-interview",
+"vice.com"
+],
+[
+"https://www.ponycanyon.co.jp/music/PCCA000050316",
+"ponycanyon.co.jp"
+],
+[
+"https://www.cdjournal.com/main/news/-/129187",
+"cdjournal.com"
+],
+[
+"https://en.wikipedia.org/wiki/City_pop",
+"ウィキペディア（英語）「City pop」"
+]
+]
+},
+"c": {
+"t": "テクノポップが示した都会の未来を思わせる洗練された感覚が、シティポップが求める都会の洗練された雰囲気と重なり合った。",
+"src": []
+}
+},
+"city_pop>techno_kayo": {
+"h": {
+"t": "シティポップが培った、ジャズやフュージョン由来のセブンスコードやテンションコードを多用した複雑な和声が、YMOのテクノポップでも電子音によってさらに磨き上げられた。",
+"src": []
+},
+"c": {
+"t": "シティポップの洗練された都会の雰囲気が、YMOのテクノポップに直接受け継がれた。細野晴臣や坂本龍一はシティポップのアーティストの制作に関わった経験を土台にテクノポップを手がけた。",
+"src": [
+[
+"https://www.factmag.com/2015/01/22/the-essential-yellow-magic-orchestra/",
+"factmag.com"
+]
+]
+}
+},
+"italo_disco>synthwave": {
+"r": {
+"t": "イタロディスコのドラムマシンが刻む四つ打ちビートは、シンセウェーブの中でもアウトラン系と呼ばれる作品群のリズムの土台になった。",
+"src": [
+[
+"https://electrozombies.com/magazine/article/what-is-synthwave/",
+"electrozombies.com"
+],
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+},
+"i": {
+"t": "イタロディスコの安価なアナログシンセサイザーによるメロディックなリード音が、シンセウェーブの音作りに受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6252-space-disco/",
+"Pitchfork「Space Disco」"
+],
+[
+"https://pitchfork.com/features/electric-fling/9603-let-me-be-your-radio-the-bizarro-universe-of-italo-disco/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Italians_Do_It_Better",
+"ウィキペディア（英語）「Italians Do It Better」"
+]
+]
+}
+},
+"electro>synthwave": {
+"i": {
+"t": "エレクトロで使われたドラムマシンの硬質なパーカッションとシンセベースの音色が、シンセウェーブの音作りに取り入れられた。",
+"src": [
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html/",
+"popmatters.com"
+],
+[
+"https://electrozombies.com/magazine/article/why-synthwave-isnt-synthpop-and-why-it-matters/",
+"electrozombies.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+}
+},
+"techno_kayo>electro": {
+"r": {
+"t": "YMOの『Riot in Lagos』が示した反復するビートパターンが、アフリカ・バンバータの『Planet Rock』などエレクトロの代表曲のリズムに直接取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/original-creator-hip-hop-and-electro-pioneer-afrika-bambaataa/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"i": {
+"t": "YMOのシンセサイザーとドラムマシンによる反復フレーズや電子音が、初期のエレクトロのプロデューサーたちに取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/original-creator-hip-hop-and-electro-pioneer-afrika-bambaataa/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Yellow_Magic_Orchestra",
+"ウィキペディア（英語）「Yellow Magic Orchestra」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "テクノポップが持つ未来志向でメカニカルな世界観が、エレクトロの美学に引き継がれた。",
+"src": []
+}
+},
+"techno_kayo>techno": {
+"i": {
+"t": "YMOがシーケンサーで組んだ反復するシンセフレーズと硬質なリズムマシンの音が、デトロイト・テクノの音作りの土台の一つになった。",
+"src": []
+},
+"c": {
+"t": "YMOが示したテクノロジーへの憧れと未来志向の姿勢が、クラフトヴェルクとともにテクノの世界観の土台になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2026/nov/03/juan-atkins-cybernetic-future-detroit-techno",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+}
+},
+"french_house>synthwave": {
+"i": {
+"t": "フレンチハウスで使われた、フィルターをかけたアナログシンセのリード音とウォームな音色が、シンセウェーブの音作りに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "シンセウェーブは2000年代半ばのフランスで、ジャスティスやカヴィンスキーらフレンチハウスの作り手が80年代映画音楽風の曲を手がけたことから生まれ、フレンチハウスの現場がそのままジャンルの発祥地になった。",
+"src": [
+[
+"https://observer.com/2015/07/the-nostalgic-allure-of-synthwave",
+"observer.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+}
+},
+"film_score>synthwave": {
+"r": {
+"t": "タンジェリン・ドリームが手がけた映画音楽の、反復するシンセのパターンと、打楽器のように刻むドラムマシンのリズムが、シンセウェーブのリズムの土台に大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+},
+"i": {
+"t": "ジョン・カーペンターのミニマルな反復シンセフレーズ、ヴァンゲリスの壮大なシンセパッド、タンジェリン・ドリームのシーケンサーによる音色が、シンセウェーブの音作りの土台になった。",
+"src": [
+[
+"https://www.researchgate.net/publication/377027855_More_1980s_than_the_1980s_Hauntological_and_Hyperreal_Meanings_of_Synthwave_Soundtracks",
+"researchgate.net"
+],
+[
+"https://air.unimi.it/bitstream/2434/1273595/2/(Paper",
+"air.unimi.it"
+],
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html",
+"popmatters.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+},
+"c": {
+"t": "1980年代のSF・ホラー・アクション映画が描いた近未来の都市とネオンの世界観が、シンセウェーブの美学に受け継がれた。",
+"src": [
+[
+"https://air.unimi.it/bitstream/2434/1273595/2/(Paper",
+"air.unimi.it"
+],
+[
+"https://observer.com/2015/07/the-nostalgic-allure-of-synthwave",
+"observer.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+}
+},
+"vgm>synthwave": {
+"i": {
+"t": "8ビット・16ビット期のゲーム音楽や、アーケードゲーム『アウトラン』(1986)の音楽が、初期シンセウェーブの音作りの手本になった。",
+"src": [
+[
+"https://www.popmatters.com/synthwave-feature-list-2641449554.html",
+"popmatters.com"
+],
+[
+"https://air.unimi.it/bitstream/2434/1273595/2/(Paper",
+"air.unimi.it"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+},
+"c": {
+"t": "『グランド・セフト・オートVC』が描いた1980年代マイアミの、退廃した雰囲気とネオンに彩られた世界観が、シンセウェーブのノスタルジックな美学の直接のきっかけになった。",
+"src": [
+[
+"https://www.musicradar.com/news/the-beginners-guide-to-synthwave",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Synthwave",
+"ウィキペディア（英語）「Synthwave」"
+]
+]
+}
+},
+"chiptune>synthwave": {
+"i": {
+"t": "チップチューンのファミコンなど8ビット機由来の矩形波やノコギリ波による単純な電子音が、シンセウェーブの音色の一部に混ざり込んだ。",
+"src": []
+}
 }
 }
