@@ -27346,5 +27346,571 @@
 "t": "エレクトロの、TR-808による重く歪んだ低音のシンセベースと冷ややかな電子音色が、ダークシンスの暗く重厚なシンセサウンドに取り入れられた。",
 "src": []
 }
+},
+"uk_garage>dubstep": {
+"r": {
+"t": "UKガラージのハイハットやパーカッションを細かく刻むシャッフルしたグルーヴが、ダブステップの揺れるリズム感の土台になった。",
+"src": [
+[
+"https://djmag.com/features/how-big-apple-records-became-birthplace-of-dubstep",
+"djmag.com「How Big Apple Records became the birthpl」"
+],
+[
+"https://www.theguardian.com/music/musicblog/2009/feb/23/scene-and-heard-funky-dubstep",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+},
+"c": {
+"t": "UKガラージを支えたロンドンの海賊ラジオ局や、クロイドンのレコード店ビッグ・アップルを中心とする流通網が、ダブステップが生まれる土壌になった。",
+"src": [
+[
+"https://djmag.com/features/how-big-apple-records-became-birthplace-of-dubstep",
+"djmag.com「How Big Apple Records became the birthpl」"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/sep/10/magnetic-man-dubstep",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+],
+[
+"https://www.factmag.com/2009/01/01/interview-geeneus/",
+"factmag.com"
+]
+]
+}
+},
+"dubstep>post_dubstep": {
+"r": {
+"t": "ダブステップのまばらでシンコペーションの効いたリズムが受け継がれ、ポストダブステップではドラムの要素がさらに切り詰められ、崩れたパターンのリズムへと変化した。",
+"src": [
+[
+"https://pitchfork.com/features/grime-dubstep/7965-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Post-dubstep",
+"ウィキペディア（英語）「Post-dubstep」"
+]
+]
+},
+"i": {
+"t": "ダブステップの重いサブベースと、リバーブなどダブの手法を使って音と音の間に空間を作る音作りが受け継がれ、ポストダブステップではそこにアンビエントな質感が加わった。",
+"src": [
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+],
+[
+"https://pitchfork.com/features/article/7886-new-vocabulary/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Post-dubstep",
+"ウィキペディア（英語）「Post-dubstep」"
+]
+]
+},
+"c": {
+"t": "ダブステップのクラブFWD>>は、後の世代が新しい表現を試す場になった。ポストダブステップの作り手はダブステップに触発された世代であり、Hyperdub、Swamp81、Hessle Audioなどダブステップ系のレーベルを拠点とした。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2011/aug/19/fwd-happy-10-birthday",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-leads-the-way",
+"ガーディアン"
+]
+]
+}
+},
+"dubstep>drumstep": {
+"r": {
+"t": "ダブステップのキックとスネアの間を空けるハーフタイムのビート構造が、ドラムンベースのテンポやサブベースと組み合わさり、ドラムステップのリズムになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"dubstep>uk_bass": {
+"r": {
+"t": "ダブステップが持つ、パーカッシブで低音主導のリズムという骨格が、UKベースのビートメイキングに受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/grime-dubstep/7965-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/UK_bass",
+"ウィキペディア（英語）「UK bass」"
+]
+]
+},
+"i": {
+"t": "ダブステップの重いサブベースを前面に出す音作りが、UKベースの楽曲にも取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/grime-dubstep/7965-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/nov/17/scene-heard-mutant-house",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-leads-the-way",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "UKベースの作り手は、ドラムンベースやUKガラージで育ちながらダブステップに触発された世代であり、ダブステップ系レーベルの人脈からUKベースのシーンが生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-leads-the-way",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2011/dec/03/skream-magnetic-man-dubstep-global",
+"ガーディアン「Skream and the perils of going pop」"
+],
+[
+"https://pitchfork.com/features/grime-dubstep/7965-grime-dubstep/",
+"Pitchfork"
+]
+]
+}
+},
+"dubstep>uk_garage": {
+"i": {
+"t": "低音を重く効かせるダブステップの音作りが、2000年代前半にシェフィールドで生まれたガラージの派生であるベースラインに、2007年頃から取り入れられるようになった。",
+"src": [
+[
+"https://www.theguardian.com/music/2007/nov/29/urban",
+"ガーディアン「Deep down and dirty」"
+],
+[
+"https://en.wikipedia.org/wiki/Bassline_(music_genre)",
+"ウィキペディア（英語）「Bassline (music genre)」"
+]
+]
+}
+},
+"two_step>dubstep": {
+"r": {
+"t": "2ステップの、1小節の中でキックとスネアを対称に並べず大きな間を作るビート構造が、ダブステップのスペースを強調するリズムの直接の土台になった。",
+"src": [
+[
+"https://djmag.com/features/cue-youngsta-and-history-dubstep",
+"djmag.com"
+],
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"i": {
+"t": "2ステップで重視されたベースラインの低音を前面に出す方向性が、ダブステップの重いサブベースの音作りに引き継がれた。",
+"src": [
+[
+"https://djmag.com/features/how-big-apple-records-became-birthplace-of-dubstep",
+"djmag.com「How Big Apple Records became the birthpl」"
+],
+[
+"https://pitchfork.com/reviews/albums/9821-the-roots-of-dubstep/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"c": {
+"t": "2ステップの中でも、よりダークで内に向かう方向性を追求した一派が集ったクラブ(プラスティック・ピープルなど)やレーベルの流れが、ダブステップのシーンの直接の母体になった。",
+"src": [
+[
+"https://djmag.com/features/cue-youngsta-and-history-dubstep",
+"djmag.com"
+],
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+],
+[
+"https://www.bbc.com/news/in-pictures-41982019",
+"bbc.com"
+]
+]
+}
+},
+"dubstep>two_step": {
+"r": {
+"t": "ダブステップで培われた、音数を絞って間を強調するビートの感覚が、2010年前後に起きた2ステップの再興の作品に取り入れられ、以前よりも隙間を生かしたリズムになった。",
+"src": []
+},
+"i": {
+"t": "ダブステップの重いサブベースを前面に出す音作りが、同時期に作られた2ステップ復興の楽曲にも取り入れられ、低音を強調したサウンドに変化した。",
+"src": []
+}
+},
+"uk_bass>dubstep": {
+"c": {
+"t": "UKベースを象徴する、ジャンルの垣根を越えて同じDJやレーベルが行き来するクラブシーンが、同時期のダブステップのシーンにも共有された。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2010/sep/10/magnetic-man-dubstep",
+"ガーディアン"
+],
+[
+"https://pitchfork.com/features/grime-dubstep/7965-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://www.theguardian.com/music/2011/jun/15/uk-leads-the-way",
+"ガーディアン"
+]
+]
+}
+},
+"dubstep>grime": {
+"c": {
+"t": "ダブステップのクラブイベントFWD>>やラジオ局Rinse FMの文化が、同じ時期のグライムのシーンとも重なり合った。Kode9はFWD>>とRinse FMの両方でグライムとダブステップを流し、同じ夜にMalaとWileyが出演したこともある。",
+"src": [
+[
+"https://www.bbc.com/news/in-pictures-41982019",
+"bbc.com"
+],
+[
+"https://djmag.com/features/cue-youngsta-and-history-dubstep",
+"djmag.com"
+],
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+],
+[
+"https://www.theguardian.com/music/musicblog/2011/aug/19/fwd-happy-10-birthday",
+"ガーディアン"
+]
+]
+}
+},
+"grime>dubstep": {
+"r": {
+"t": "Skreamは、8小節単位で繰り返すグライムのインストをより暗く作り変えて「Midnight Request Line」を作ったと証言している。初期のダブステップは、グライムと同じテンポで鳴らされていた。",
+"src": [
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+]
+]
+},
+"i": {
+"t": "評論家Martin Clarkは、グライムの荒いドラムの音とうねるベースラインが、BengaやSkreamの初期のダブステップ作品に影響したと述べている。",
+"src": [
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+]
+]
+},
+"c": {
+"t": "グライムを育てた東ロンドンの海賊ラジオ局やMC・サウンドシステムの文化が、ダブステップが生まれた同じシーンの土壌を形作った。",
+"src": [
+[
+"https://www.dazeddigital.com/music/article/62542/1/rinse-fm-at-30-an-oral-history-of-the-notorious-east-london-radio",
+"dazeddigital.com"
+],
+[
+"https://www.factmag.com/2009/01/01/interview-geeneus/",
+"factmag.com"
+],
+[
+"https://www.vice.com/sv/article/an-oral-history-of-dubstep-vice-lauren-martin-610/",
+"vice.com"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+]
+]
+}
+},
+"dubstep>dnb": {
+"r": {
+"t": "ダブステップのキックとスネアの間を空けるハーフタイムのビート構造が、ドラムンベースのサブベースやテンポの上で鳴らされ、ドラムステップと呼ばれる型を生んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"i": {
+"t": "ダブステップのウォブルベースや歪ませた低音の音作りが、2010年前後のドラムンベース(ハーフステップやニューロファンクと呼ばれる作風)にも取り入れられ、よりベースを前面に出したサウンドが生まれた。",
+"src": []
+}
+},
+"dnb>dubstep": {
+"h": {
+"t": "初期のダブステップに多い、低音が落ちて展開が切り替わる「ベースドロップ」の曲の形は、ドラムンベースから受け継いだ特徴である。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Dubstep",
+"ウィキペディア（英語）「Dubstep」"
+]
+]
+},
+"c": {
+"t": "ドラムンベースのファンやプロデューサーが多数ダブステップへ移り、シーンの土壌を形作った。",
+"src": [
+[
+"https://pitchfork.com/features/grime-dubstep/6820-grime-dubstep/",
+"Pitchfork"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+]
+]
+}
+},
+"darkcore_dnb>dubstep": {
+"h": {
+"t": "ダークコアで使われた、ホラー映画のサンプルに由来する不協和音や短調の不穏なパッド・コードが、ダブステップの陰鬱な和音使いに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ホラー映画のサウンドエフェクトやダークなサンプルの手触り、歪ませた低音域のベースラインといったダークコアの音作りが、ダブステップの不穏な音響に影響した。",
+"src": []
+},
+"c": {
+"t": "ダークコアが体現した、暗く不穏なレイヴ・アンダーグラウンド文化が、ダブステップの陰鬱なクラブの雰囲気の土壌になった。",
+"src": []
+}
+},
+"dubstep>dubstyle": {
+"r": {
+"t": "ダブステップの2ステップやブレイクステップに連なるリズムとグルーヴ、テンポが、ダブスタイルにおいてハードスタイルのキックの作りと組み合わされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"i": {
+"t": "ダブステップのウォブルベースが、ダブスタイルにおいてハードスタイルの歪んだ硬いキックドラムの音と組み合わされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"dubstep>moombahcore": {
+"r": {
+"t": "ダブステップのドラムパターンが、ムームバトンの100〜115BPMのテンポに載せられ、複雑なパーカッションのパターンも使うムームバコアのリズムになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+],
+[
+"https://en.wikipedia.org/wiki/Dubstep",
+"ウィキペディア（英語）「Dubstep」"
+]
+]
+},
+"i": {
+"t": "ダブステップのウォブルベースや歪ませた低音の音作りが、ムームバコアに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+]
+]
+}
+},
+"dubstep>future_garage": {
+"r": {
+"t": "ダブステップのキックとスネアの間を大きく空けるハーフタイムのビート構造が、フューチャーガラージの隙間の多いリズムに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ダブステップの重いサブベースと、残響を生かして音の隙間を広く取る音作りが、フューチャーガラージの音響処理に取り入れられた。",
+"src": []
+}
+},
+"dubstep>bass_house": {
+"i": {
+"t": "ダブステップのウォブルベースや重低音のベースドロップの音作りが、ベースハウスの4つ打ちのハウスのリズムと組み合わされた。",
+"src": [
+[
+"https://recordingarts.com/record/evolution-of-house-music/bass-house/",
+"recordingarts.com"
+]
+]
+}
+},
+"dubstep>brostep": {
+"i": {
+"t": "ダブステップのウォブルベースが、ブロステップではより歪みを強め、攻撃性を増した「グロウルベース」と呼ばれる音へと発展した。",
+"src": [
+[
+"https://www.museumofyouthculture.com/a-brief-history-of-early-dubstep/",
+"museumofyouthculture.com「A Brief History of Early Dubstep」"
+],
+[
+"https://en.wikipedia.org/wiki/Brostep",
+"ウィキペディア（英語）「Brostep」"
+]
+]
+}
+},
+"dubstep>riddim_genre": {
+"r": {
+"t": "初期のダブステップの、音数を絞って同じパターンを繰り返すシンプルなビートの型が、リディムとして再興された。",
+"src": [
+[
+"https://edmidentity.com/2018/03/25/what-we-like-riddim/",
+"edmidentity.com「What We Like」"
+],
+[
+"https://en.wikipedia.org/wiki/Riddim_(genre)",
+"ウィキペディア（英語）「Riddim (genre)」"
+]
+]
+},
+"i": {
+"t": "初期のダブステップで活動したRuskoやJakesらは、リディムに通じるベースラインのパターンを早くから使っていた。リディムは、LFOのノコギリ波や広いディレイ、フランジャーとコーラスを多用する低音の音作りを特徴とする。",
+"src": [
+[
+"https://edmidentity.com/2018/03/25/what-we-like-riddim/",
+"edmidentity.com「What We Like」"
+],
+[
+"https://en.wikipedia.org/wiki/Riddim_(genre)",
+"ウィキペディア（英語）「Riddim (genre)」"
+]
+]
+}
+},
+"jungle>dubstep": {
+"r": {
+"t": "ジャングルの高速なブレイクビートの中で、ベースが落ちる瞬間に間を作る「ベースドロップ」の手法が、ダブステップのリズムに引き継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "ジャングルが持っていた、ダブ・レゲエに由来する重いベースと不穏な空気が、ダブステップの音作りに引き継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+],
+[
+"https://www.researchgate.net/publication/344607547_Dubstep_Encyclopedia_Entry",
+"researchgate.net"
+],
+[
+"https://www.redbull.com/gb-en/history-of-dubstep-music",
+"redbull.com"
+]
+]
+},
+"c": {
+"t": "ジャングルが体現した、レゲエのサウンドシステム文化やロンドンの地下レイヴシーンが、ダブステップが根づく土壌になった。",
+"src": [
+[
+"https://www.redbull.com/gb-en/history-of-dubstep-music",
+"redbull.com"
+],
+[
+"https://www.theguardian.com/music/musicblog/2010/jan/11/notes-noughties-grime-dubstep",
+"ガーディアン"
+],
+[
+"https://www.researchgate.net/publication/344607547_Dubstep_Encyclopedia_Entry",
+"researchgate.net"
+]
+]
+}
+},
+"dubstep>hyperpop": {
+"h": {
+"t": "ダブステップのドロップに見られる、音の断片を鳴らしてから急に激しい音へ切り替える構造が、ハイパーポップにおいて複数のジャンルを混ぜ合わせる曲の形へと抽象化された。100 gecsの「745 Sticky」には、ダブステップのブレイクダウンが使われている。",
+"src": [
+[
+"https://podscripts.co/podcasts/switched-on-pop/100-gecs-and-the-new-sound-of-hyperpop",
+"podscripts.co"
+]
+]
+}
+},
+"dubstep>future_bass": {
+"r": {
+"t": "ダブステップのビートの要素が、EDMトラップのリズムと組み合わされ、より丸みを帯びたフューチャーベースのリズムへと組み替えられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/features/future-bass-get-familiar-with-edms-sound-of-2017-w466963",
+"rollingstone.com"
+],
+[
+"https://www.scaruffi.com/history/futureba.html",
+"scaruffi.com"
+]
+]
+},
+"i": {
+"t": "ダブステップのドロップが受け継がれつつ、フューチャーベースではまろやかで攻撃的でない質感に作り変えられた。ベースの音も、粗くデチューンしたシンセを使った柔らかい響きへと変化した。",
+"src": [
+[
+"https://www.rollingstone.com/music/features/future-bass-get-familiar-with-edms-sound-of-2017-w466963",
+"rollingstone.com"
+]
+]
+}
+},
+"illbient>dubstep": {
+"c": {
+"t": "WordSoundのレーベルが手がけた、ダブやインストのヒップホップ、ダークアンビエントを混ぜた薄暗く不穏な音の世界が、初期のダブステップにも通じる響きとして受け止められている。",
+"src": [
+[
+"https://daily.bandcamp.com/label-profile/wordsound-label-dub-brooklyn",
+"daily.bandcamp.com"
+],
+[
+"https://theshfl.com/guide/Illbient-and-Beyond",
+"theshfl.com"
+]
+]
+}
 }
 }
