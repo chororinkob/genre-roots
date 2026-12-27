@@ -30029,5 +30029,81 @@
 ]
 ]
 }
+},
+"moombahton>reggaeton": {
+"r": {
+"t": "ムンバートンは、レゲトンのデンボウのビートをテンポダウンし、海外のクラブ向けに再構成した。これを受けて、レゲトン側の作り手も、曲の途中でテンポを落とすムンバートン風のブレイクやビルドアップを自分のビートに取り入れるようになった。",
+"src": []
+}
+},
+"reggaeton>moombahton": {
+"r": {
+"t": "レゲトンのデンボウのリズムパターンと弾むパーカッションが、ムンバートンのビートの土台になった。ハウスのテンポを128bpmから108bpm前後まで落とし、レゲトンのテンポ帯に合わせたことで、デンボウの跳ねるノリが受け継がれた。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+],
+[
+"https://www.theguardian.com/music/musicblog/2011/apr/19/dave-nada-moombahton",
+"ガーディアン"
+],
+[
+"https://wayneandwax.com/?p=3309",
+"wayneandwax.com"
+],
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+]
+]
+},
+"i": {
+"t": "ムンバートンの初期の作り手ムンチは、レゲトンのサンプルを使ってハウスを作った。ネイダも、アクション・リディムやクンビアのシェイカーの音を、サンプルの元として取り入れた。",
+"src": [
+[
+"https://wayneandwax.com/?p=3309",
+"wayneandwax.com"
+],
+[
+"https://www.npr.org/sections/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+]
+]
+},
+"c": {
+"t": "ムンバートンは、レゲトンやバチャータを聴くラテン系の高校生のパーティーという場から生まれた。作り手のムンチがドミニカ系でレゲトンを好んでいたことも、ジャンルの形成に深く関わった。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+],
+[
+"https://www.washingtonpost.com/lifestyle/moombahton-ran-its-course--but-now-it-can-be-heard-in-pop-musics-biggest-hits/2017/08/23/c2e282e0-867d-11e7-a94f-3139abce39f5_story.html",
+"washingtonpost.com"
+]
+]
+}
+},
+"moombahton>jungle_terror": {
+"r": {
+"t": "ムンバートンのミッドテンポ（108〜115bpm前後）とシンコペーションの効いたキックのパターンが、ジャングルテラーのリズムの土台になった。そこに荒々しいパーカッションと、より重く攻撃的なキックのパターンが加えられた。",
+"src": []
+},
+"c": {
+"t": "ムンバートンが築いたDJ同士のネットワークや、新しいベースミュージックを世界中のクラブやフェスで紹介し合う文化が、インドネシアを中心に生まれたジャングルテラーのシーン形成と世界的な拡散を後押しした。",
+"src": []
+}
+},
+"moombahton>moombahcore": {
+"r": {
+"t": "ムンバートンのテンポ（100〜115bpm）が、ムンバーコアの土台になった。そこにダブステップの重いドラムや、ニュースタイル・ハードコア、ブレイクコア、テックステップの要素が組み合わさり、複合的なリズムが生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Moombahton",
+"ウィキペディア（英語）「Moombahton」"
+]
+]
+}
 }
 }
