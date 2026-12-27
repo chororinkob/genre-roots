@@ -26971,5 +26971,380 @@
 "t": "チップチューンのファミコンなど8ビット機由来の矩形波やノコギリ波による単純な電子音が、シンセウェーブの音色の一部に混ざり込んだ。",
 "src": []
 }
+},
+"techno>electro": {
+"r": {
+"t": "テクノの正確に反復する四つ打ちのキックパターンは、90年代後半にテクノ出身の作り手が手がけたエレクトロ復興の流れの中で取り入れられた。ブレイクビート中心だったエレクトロのリズムに、機械的で均一なダンスのノリが加わった。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+}
+},
+"electro>techno": {
+"r": {
+"t": "エレクトロのTR-808を用いたシンコペーションの効いたブレイクビート的なリズムパターンが、テクノの成立初期に取り入れられた。その後、反復する四つ打ちのキックへと置き換わっていった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "ホアン・アトキンスは「プラネット・ロック」を聴き、自分が目指す音楽の優れた手本だと感じて実験を続ける決意をし、その手応えをケヴィン・サンダーソンとデリック・メイにも伝えた。アトキンス自身によるサイボトロンの楽曲『Clear』もまた、デトロイトのテクノシーンに影響を与えたとされる。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+}
+},
+"electro>electro_house": {
+"i": {
+"t": "エレクトロの80年代初頭のサウンドは、サンプルやシンセサイザーの使い方を通じて、エレクトロハウスの音作りに受け継がれた。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+}
+},
+"old_school_hiphop>electro": {
+"r": {
+"t": "オールドスクールヒップホップのDJによるブレイクビートを繰り返す手法を、アーサー・ベイカーらはTR-808で再現しようとした。この結果、エレクトロのドラムパートはブレイクビートを電子的に再現したリズムとして作られた。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-Afrika-Bambaataas-song-Planet-Rock-combine-hip-hop-with-electro-funk-music",
+"ブリタニカ"
+],
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"i": {
+"t": "グレッグ・ウィルソンは、エレクトロ・ファンクの要素に「ラップ、カット、スクラッチ」を挙げている。Hashimの『Al-Naafiysh』にも、ターンテーブルによるスクラッチ音が取り入れられている。",
+"src": [
+[
+"http://www.electrofunkroots.co.uk/articles/what.html",
+"electrofunkroots.co.uk「Electro-Funk」"
+],
+[
+"https://reverb.com/news/the-synths-and-drum-machines-of-classic-electro",
+"reverb.com"
+]
+]
+},
+"v": {
+"t": "『プラネット・ロック』では、オールドスクールヒップホップのMCによるラップを担うソウル・ソニック・フォースのボーカルが曲の中心に置かれた。もっとも、エレクトロの楽曲全体ではインストゥルメンタルが多く、ボコーダーで加工した声も広く使われた。",
+"src": [
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+],
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "エレクトロは「クラフトヴェルクとヒップホップの接点」で生まれたジャンルとされる。マン・パリッシュの楽曲はブレイクダンスのための音楽として作られており、ヒップホップのブレイクダンス文化がエレクトロのシーンの基盤の一つになった。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://www.vice.com/en/article/original-creator-hip-hop-and-electro-pioneer-afrika-bambaataa/",
+"vice.com"
+],
+[
+"http://www.electrofunkroots.co.uk/articles/what.html",
+"electrofunkroots.co.uk「Electro-Funk」"
+]
+]
+}
+},
+"electro>old_school_hiphop": {
+"r": {
+"t": "『プラネット・ロック』以降、TR-808による正確で機械的な打ち込みのビートパターンは、1982年から1986年にかけてオールドスクールヒップホップの制作における定番のリズムトラックになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+]
+]
+},
+"i": {
+"t": "『プラネット・ロック』は、ヒップホップ・R&Bで初めてTR-808を用いた曲とされる。それまでのオールドスクールヒップホップは70年代のブレイクを生バンドで演奏し直す方法が主流だったが、そこにTR-808などドラムマシンによる電子的な音色が加わった。",
+"src": [
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+],
+[
+"https://www.vice.com/en/article/original-creator-hip-hop-and-electro-pioneer-afrika-bambaataa/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+]
+]
+},
+"v": {
+"t": "G.L.O.B.E.が生み出した、拍に正確には乗らず半拍でずらして刻む「MCポッピング」というラップのフローは、Run-D.M.C.の『It's Like That』に影響を与えた。D.M.C.自身も、この曲は「プラネット・ロックの流れを拍に乗せたもの」と述べている。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/04/key-tracks-arthur-baker-on-planet-rock/",
+"daily.redbullmusicacademy.com「Key Tracks: Arthur Baker on “Planet Rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Planet_Rock_(song)",
+"ウィキペディア（英語）「Planet Rock (song)」"
+]
+]
+},
+"c": {
+"t": "SF・アフロフューチャリズムというテーマは、『プラネット・ロック』によってヒップホップにもたらされた。ウォープ・ナインの『Light Years Away』(1983年)など、エレクトロが体現したロボット的で未来志向の世界観を取り入れた作品が、オールドスクールヒップホップの中にも現れた。",
+"src": [
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+]
+]
+}
+},
+"electro>freestyle_genre": {
+"r": {
+"t": "フリースタイルは、エレクトロのシンセ楽器とシンコペーションの効いたパーカッションの融合として始まった。プロデューサーのクリス・バルボーザとマーク・リゲットが、このエレクトロ・ファンクのリズムにラテンアメリカ系のビートとシンコペーションするドラムマシンの音を加え、フリースタイルのビートを作り上げた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Freestyle_music",
+"ウィキペディア（英語）「Freestyle music」"
+]
+]
+},
+"h": {
+"t": "エレクトロの、ミニマルに反復するシンセのベースラインやフレーズが土台になった。そこに、よりメロディアスでマイナー調のシンセのフックやコード進行が加わり、フリースタイルの音作りが形づくられた。",
+"src": []
+},
+"i": {
+"t": "フリースタイルは、1980年代エレクトロの合成楽器とシンコペーションするパーカッションの融合として始まった。ドラムマシンによる電子的な音色は、フリースタイルのサウンドの中核として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Freestyle_music",
+"ウィキペディア（英語）「Freestyle music」"
+]
+]
+},
+"c": {
+"t": "フリースタイルは、ブレイクダンスを好む人々に支持された80年代エレクトロの融合として生まれ、ニューヨークのプエルトリコ系・イタリア系コミュニティの間で育った。エレクトロが盛んだった時期のクラブには、プエルトリコ系の若者が多く集まっていた。",
+"src": [
+[
+"http://music.hyperreal.org/library/history_of_freestyle.html",
+"music.hyperreal.org「History of Freestyle Music」"
+],
+[
+"https://en.wikipedia.org/wiki/Freestyle_music",
+"ウィキペディア（英語）「Freestyle music」"
+]
+]
+}
+},
+"electro>electroclash": {
+"r": {
+"t": "エレクトロクラッシュのフィッシャースプーナーによる『Emerge』には、古典的なエレクトロのビートパターンが受け継がれている。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+]
+]
+},
+"i": {
+"t": "エレクトロクラッシュには、ドラムマシンによる電子的な音と、シンセサイザーのアルペジオの音色が引き継がれた。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electroclash",
+"ウィキペディア（英語）「Electroclash」"
+]
+]
+},
+"c": {
+"t": "ザ・ハッカーは、クラフトヴェルクやデトロイト・テクノ、Dopplereffektといった「本物のエレクトロ」が大きな影響だったと語っている。キティンも、当時は自分たちの音楽を単にエレクトロと呼んでいたと述べている。",
+"src": [
+[
+"https://djmag.com/features/brief-history-of-electroclash",
+"djmag.com"
+],
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+]
+]
+}
+},
+"electro>big_beat": {
+"r": {
+"t": "エレクトロの、強いシンコペーションを伴うブレイクビート的なドラムパターンが、ビッグビートの重いブレイクビート主体のリズムの下敷きになった。",
+"src": []
+},
+"i": {
+"t": "ビッグビートの一部のアーティスト、たとえばフリースタイラーズは、エレクトロの電子的なドラムマシンの音やシンセサイザーの音を、ファンクやヒップホップのサウンドと融合させた。",
+"src": [
+[
+"https://www.npr.org/2011/08/19/139754112/the-big-beat-revolution-11-essential-songs",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Big_beat",
+"ウィキペディア（英語）「Big beat」"
+]
+]
+}
+},
+"electronic_music>electro": {
+"r": {
+"t": "『プラネット・ロック』では、クラフトヴェルクの『Numbers』に見られる機械的に反復するビートが、TR-808で打ち込み直されて取り入れられた。同時にキャプテン・スカイの『Super Sperm』のビートも組み合わされており、エレクトロのリズムはファンクやブギーなど複数の流れを土台にして形づくられた。",
+"src": [
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+],
+[
+"https://daily.redbullmusicacademy.com/2013/04/key-tracks-arthur-baker-on-planet-rock/",
+"daily.redbullmusicacademy.com「Key Tracks: Arthur Baker on “Planet Rock」"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+]
+]
+},
+"i": {
+"t": "エレクトロの直接の先祖は、クラフトヴェルクとYMOである。YMOは1980年にTR-808を最初に使ったバンドで、坂本龍一の『Riot in Lagos』はエレクトロの先駆けとされ、両者の硬質で無機質な電子音色がエレクトロのサウンドの基礎として受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/original-creator-hip-hop-and-electro-pioneer-afrika-bambaataa/",
+"vice.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/kraftwerk-john-morrison",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "マン・パリッシュの『Man Made』は、ロボットが世界を支配する物語を通じて、クラフトヴェルクの影響を強く打ち出した楽曲である。サウンド・オン・サウンド誌も、エレクトロを「未来的でロボットのようなファンク」と評しており、クラフトヴェルクが体現したロボット的で未来主義的な世界観がエレクトロに受け継がれたことがうかがえる。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-electro/",
+"insomniac.com"
+],
+[
+"https://www.soundonsound.com/techniques/classic-tracks-afrika-bambaataa-soulsonic-force-planet-rock",
+"soundonsound.com「Classic Tracks: Afrika Bambaataa & The S」"
+]
+]
+}
+},
+"boogie_genre>electro": {
+"r": {
+"t": "エレクトロは、ファンクやブギー、ドイツ・日本のテクノポップを融合して生まれたとされる。2拍・4拍に強いアクセントを置くブギーのダンスビートが、エレクトロの打ち込みリズムの下地の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+]
+]
+},
+"i": {
+"t": "シンセサイザーとシンセ・スラップベースの音色は、ブギーの特徴だった。ザップやD.トレインなど「エレクトロ・ブギー」の先駆者たちは、この音を土台にのちにエレクトロと呼ばれる音へと向かっていった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+},
+"c": {
+"t": "ニューヨークのブギーのダンスカルチャーは、ロキシーなどのローラースケート場やクラブを中心に育った。このブギーの流れにヒップホップが合わさって、エレクトロのシーンが育つ土壌になった。",
+"src": [
+[
+"http://www.electrofunkroots.co.uk/articles/the_building_blocks_of_boogie.html",
+"electrofunkroots.co.uk「The Building Blocks of Boogie」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+]
+]
+}
+},
+"electro>darksynth": {
+"i": {
+"t": "エレクトロの、TR-808による重く歪んだ低音のシンセベースと冷ややかな電子音色が、ダークシンスの暗く重厚なシンセサウンドに取り入れられた。",
+"src": []
+}
 }
 }
