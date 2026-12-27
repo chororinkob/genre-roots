@@ -15388,5 +15388,641 @@
 "t": "ジャズのセブンスコードやテンションを含む洒落た和声感覚が、アキシブ系の楽曲アレンジに取り入れられた。",
 "src": []
 }
+},
+"krautrock>industrial": {
+"r": {
+"t": "ノイ!などクラウトロックのバンドが確立した、ドラムを一定のテンポで規則正しく反復させる「モトリック・ビート」の機械的で単調な刻み方が、インダストリアルの無機質で反復的なビート処理に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "クラスターの規格外の楽器や電子音、ファウストが廃金属や廃自動車部品を叩いて音を出した手法が、インダストリアルの金属的な音作りに受け継がれ、後にテスト・デプトやアインシュテュルツェンデ・ノイバウテンがこの手法を用いた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/industrial-history",
+"recordcollectormag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Faust_(band)",
+"ウィキペディア（英語）「Faust (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+]
+]
+},
+"c": {
+"t": "既存のロックの型にとらわれない前衛的な姿勢や、既成の音楽産業から距離を置く独立独歩のあり方が、インダストリアルの反体制的な気風に受け継がれた。",
+"src": []
+}
+},
+"industrial>ebm": {
+"r": {
+"t": "インダストリアルのシーケンサーやドラムマシンを用いた機械的で反復的なビートの作り方が、EBMの打ち込みによる硬質なダンスビートに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+},
+"i": {
+"t": "インダストリアルが使ったハンマーの打撃音や機械音、警報音といった環境音のサンプリングが、EBMの工場を思わせる音作りに受け継がれ、反復するシーケンスのベースラインも引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+},
+"c": {
+"t": "インダストリアルの挑発的で常識を逸脱する姿勢や過激なイメージの使い方が、EBMにも受け継がれ、両者はファン層を共有する近いシーンとして育った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electronic_body_music",
+"ウィキペディア（英語）「Electronic body music」"
+]
+]
+}
+},
+"industrial>dark_ambient": {
+"i": {
+"t": "ラストモードやノクターナル・エミッションズ、ラブ・リポート、ゾヴィエト・フランスらは、インダストリアルのノイズや衝撃的な手法をより繊細な形で使い、ドローンや低周波の轟音、機械音によって孤独や暗さを感じさせるダークアンビエントの音作りを築いた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+},
+"c": {
+"t": "インダストリアルの陰鬱な世界観や、担い手の多くがインダストリアルのシーン出身だったという人脈が、ダークアンビエントの暗く内省的な雰囲気に受け継がれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/10/lustmord-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://toneglow.substack.com/p/tone-glow-080-lustmord",
+"toneglow.substack.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dark_ambient",
+"ウィキペディア（英語）「Dark ambient」"
+]
+]
+}
+},
+"industrial>neofolk": {
+"i": {
+"t": "ネオフォークはアコースティック楽器を中心に据えながらも、ポスト・インダストリアルの音響様式を取り込み、デス・イン・ジューンは1984年の『Burial』で重いパーカッションや電子的なサウンドスケープをポスト・インダストリアルの実験と組み合わせた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Neofolk",
+"ウィキペディア（英語）「Neofolk」"
+],
+[
+"https://en.wikipedia.org/wiki/Death_in_June",
+"ウィキペディア（英語）「Death in June」"
+]
+]
+},
+"c": {
+"t": "インダストリアルやポストパンクの反体制的・耽美的な世界観や人脈が、のちにアコースティック楽器中心のフォーク志向へ移ったネオフォークの陰鬱で神秘的な世界観に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://recordcollectormag.com/articles/industrial-history",
+"recordcollectormag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neofolk",
+"ウィキペディア（英語）「Neofolk」"
+],
+[
+"https://en.wikipedia.org/wiki/Death_in_June",
+"ウィキペディア（英語）「Death in June」"
+]
+]
+}
+},
+"industrial>harsh_noise": {
+"i": {
+"t": "パワーエレクトロニクスが追求した、フィードバックや過激な歪みによる耳障りで攻撃的なノイズの音作りが、ハーシュノイズの壁のように押し寄せる激しいノイズサウンドに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+]
+]
+}
+},
+"industrial>techno": {
+"r": {
+"t": "インダストリアルの金属的な打撃音を強調した機械的なビートの叩き方が、インダストリアル・テクノの硬質で容赦のない4つ打ちビートに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "インダストリアル・テクノは、キャバレー・ヴォルテールやスロッビング・グリッスルら初期インダストリアルの陰鬱でノイジーな音と美学を取り込み、ジェフ・ミルズも「インダストリアル・テクノ・グループ」と呼ばれたファイナル・カット出身だった。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/jun/09/british-industrial-techno-new-wave",
+"ガーディアン"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-jeff-mills/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_techno",
+"ウィキペディア（英語）「Industrial techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Underground_Resistance",
+"ウィキペディア（英語）「Underground Resistance」"
+]
+]
+},
+"c": {
+"t": "1983年ごろのデトロイトでは、テクノとインダストリアルの客層が同じパーティーに集い、ジェフ・ミルズも当時は両者が同時に起きていたと語っている。キング・ブリットは、インダストリアルとボディ・ミュージックがデトロイト・テクノに大きな影響を与えたと述べている。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/05/interview-jeff-mills/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://tapeop.com/interviews/176/cabaret-voltaire",
+"tapeop.com"
+]
+]
+}
+},
+"techno>industrial": {
+"r": {
+"t": "キャバレー・ヴォルテールは1980年代後半以降にハウスやテクノのビートを取り入れ、1990年のアルバム『Groovy, Laidback and Nasty』にその影響を反映させた。",
+"src": [
+[
+"https://tapeop.com/interviews/176/cabaret-voltaire",
+"tapeop.com"
+],
+[
+"https://daily.bandcamp.com/lists/cabaret-voltaire-list",
+"daily.bandcamp.com"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+"ウィキペディア（英語）「Cabaret Voltaire (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_dance",
+"ウィキペディア（英語）「Industrial dance」"
+]
+]
+},
+"c": {
+"t": "キャバレー・ヴォルテールはシェフィールドのクラブ「Jive Turkey」でハウスやテクノの到来を体験し、その後シカゴのハウス勢であるマーシャル・ジェファーソンらと交流して共同制作を行った。",
+"src": [
+[
+"https://tapeop.com/interviews/176/cabaret-voltaire",
+"tapeop.com"
+],
+[
+"https://daily.bandcamp.com/lists/cabaret-voltaire-list",
+"daily.bandcamp.com"
+]
+]
+}
+},
+"industrial>darksynth": {
+"i": {
+"t": "ジョン・カーペンターの映画音楽のようなシンセサイザーによるホラー音楽を軸にしつつ、インダストリアルの機械的で冷たい電子音や歪んだ音響処理が、ダークシンスの不穏なシンセサウンドに取り込まれた。",
+"src": [
+[
+"https://www.invisibleoranges.com/gost-james-lollar-interview",
+"invisibleoranges.com"
+],
+[
+"https://vhspantyriot.com/darksynth/",
+"vhspantyriot.com"
+],
+[
+"https://en.wikipedia.org/wiki/Darksynth",
+"ウィキペディア（英語）「Darksynth」"
+]
+]
+}
+},
+"industrial>cyberpunk_music": {
+"i": {
+"t": "フロント・ライン・アセンブリーは、不穏なシンセパッドや速いアルペジオを重く圧縮した4/4のバックビートに乗せるインダストリアルの音の型を使い、クロックDVAは監視・通信技術から得たサンプルをデジタル加工して使った。これらの手法が、サイバーパンク音楽の音作りに取り込まれた。",
+"src": [
+[
+"http://cyberpunkculture.com/1st-cyrn-workshop-cyberpunk-music/§1-nicholas-laudadio/",
+"cyberpunkculture.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cyberpunk_music",
+"ウィキペディア（英語）「Cyberpunk music」"
+]
+]
+},
+"c": {
+"t": "インダストリアルが培った、反政府的なディストピアの主題やノワール的な都市像、疎外と不安を漂わせるムード、「ハイテク・ローライフ」という発想が、サイバーパンク音楽にも共有された。",
+"src": [
+[
+"http://cyberpunkculture.com/1st-cyrn-workshop-cyberpunk-music/§1-nicholas-laudadio/",
+"cyberpunkculture.com"
+],
+[
+"https://wearethemutants.com/2019/03/06/assimilate-and-manipulate-industrial-music-and-cyberpunk-in-the-comic-series-shatter/",
+"wearethemutants.com"
+],
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+]
+]
+}
+},
+"industrial>darkstep": {
+"r": {
+"t": "インダストリアルの機械的で重い打撃音のビート感覚が、ダークステップの高速なブレイクビートに刻まれる重苦しいドラムの質感に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "インダストリアルの工業的で不穏な電子音や歪んだ音響処理が、ダークステップの暗く攻撃的なシンセサウンドやベースラインに受け継がれた。",
+"src": []
+}
+},
+"industrial>skullstep": {
+"r": {
+"t": "インダストリアルの金属的で機械的な打撃音のリズム感覚が、スカルステップのドラムンベースに組み込まれ、重く無機質なビートの質感を生んだ。",
+"src": []
+}
+},
+"industrial>power_noise": {
+"r": {
+"t": "インダストリアル(スペインのエスプレンドール・ヘオメトリコなど)が培った機械的に反復するビートの発想が、パワーノイズの四つ打ちを土台にしたリズミカルなノイズパターンに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/artist/esplendor-geométrico-mn0000198384",
+"AllMusic"
+],
+[
+"https://daily.bandcamp.com/lists/esplendor-geometrico-discography-list",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Power_noise",
+"ウィキペディア（英語）「Power noise」"
+]
+]
+},
+"i": {
+"t": "インダストリアルの工業的で攻撃的なノイズの音作りが、パワーノイズの打楽器的に処理されたノイズサウンドに受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/esplendor-geometrico-discography-list",
+"daily.bandcamp.com"
+],
+[
+"https://www.allmusic.com/artist/esplendor-geométrico-mn0000198384",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Power_noise",
+"ウィキペディア（英語）「Power noise」"
+]
+]
+}
+},
+"industrial>digital_hardcore": {
+"r": {
+"t": "インダストリアルの歪ませた機械的なドラムパターンや攻撃的なビート処理が、デジタルハードコアの性急で破壊的なブレイクビートの質感に受け継がれた。",
+"src": []
+}
+},
+"industrial>noise_rock": {
+"h": {
+"t": "ノイズロックでは、スワンズがインダストリアルの影響を受けた無調性を土台にした。",
+"src": [
+[
+"https://www.masterclass.com/articles/noise-rock-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "ノイズロックのギターの歪みやフィードバックは本来ヴェルヴェット・アンダーグラウンドや1960年代サイケデリックに由来するが、スワンズはそこにインダストリアルの重苦しい音を取り入れた。",
+"src": [
+[
+"https://www.masterclass.com/articles/noise-rock-guide",
+"masterclass.com"
+],
+[
+"https://www.allmusic.com/artist/swans-mn0000034988",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/artist/big-black-mn0000758520",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "インダストリアルの既存の音楽美学に挑む前衛的・反体制的な姿勢が、ノイズロックの実験的で攻撃的な表現姿勢に受け継がれた。",
+"src": []
+}
+},
+"industrial>industrial_metal": {
+"r": {
+"t": "インダストリアルのシーケンサーによる機械的に反復するビートの作り方が、インダストリアルメタルのギターリフをサンプリング・ループさせる手法に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/industrial-ma0000002658",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/industrial-metal-ma0000012276",
+"AllMusic"
+],
+[
+"https://www.loudersound.com/bands-artists/ministry-and-the-story-of-industrial-metal",
+"loudersound.com"
+],
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_metal",
+"ウィキペディア（英語）「Industrial metal」"
+]
+]
+},
+"i": {
+"t": "インダストリアルの工業的に歪ませた電子音やサンプリング音響が、インダストリアルメタルの金属的で無機質な音作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/industrial-metal-ma0000012276",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/industrial-ma0000002658",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "インダストリアルが掲げた疎外と非人間化、陰鬱でディストピア的な世界観が、インダストリアルメタルではメタルの攻撃性にパンクやオルタナティブ由来の個人的な疎外感を重ねる形で受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/industrial-ma0000002658",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/industrial-metal-ma0000012276",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+]
+]
+}
+},
+"industrial>deconstructed_club": {
+"r": {
+"t": "インダストリアルの機械的で不規則な打撃音の使い方が、デコンストラクテッド・クラブの既存のビート構造を解体するような断片的でスタッカートなリズム処理に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "インダストリアルの工業的な金属音やノイズ処理が、デコンストラクテッド・クラブのガラスが割れる音や銃声のサンプルなど金属的でスタッカートな音響設計に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/2010s-rise-of-conceptronica-electronic-music/",
+"Pitchfork「The Rise of Electronic Music & Conceptro」"
+],
+[
+"https://en.wikipedia.org/wiki/Deconstructed_club",
+"ウィキペディア（英語）「Deconstructed club」"
+]
+]
+},
+"c": {
+"t": "インダストリアルの既存の音楽の型を壊す前衛的な姿勢が、デコンストラクテッド・クラブの既存のクラブミュージックの構造を解体する実験的な姿勢に受け継がれた。",
+"src": []
+}
+},
+"industrial>noise": {
+"i": {
+"t": "インダストリアルの工業的な騒音を音楽の素材として扱う発想や、普及し始めたシンセサイザーという機材面の後押しが、パワーエレクトロニクスやデス・インダストリアルなど、ノイズそのものを主体とする音響表現に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/artist/whitehouse-mn0000820195",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+},
+"v": {
+"t": "インダストリアルの、絶叫や怒号をエフェクトで歪ませる攻撃的な発声法が、パワーエレクトロニクスなどノイズ系のボーカルスタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "インダストリアルの登場と市販シンセサイザーの普及が、音楽家でない人々にもノイズ主体の表現を試みさせ、パワーエレクトロニクスなどが生まれる土壌になった。1980年代にはカセット・アンダーグラウンドがその流通を支えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"noise>industrial": {
+"i": {
+"t": "ミュジーク・コンクレートやテープ音楽、サウンドコラージュといった前衛音楽の、日常の音や雑音を素材として加工・再構成する発想が、インダストリアルの工業的なノイズを音楽として扱う音響処理に受け継がれた。",
+"src": [
+[
+"https://digital.library.txst.edu/bitstreams/2bf9b8cd-2d81-4a3b-b547-14cc5d7b341d/download",
+"digital.library.txst.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+],
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+]
+]
+},
+"c": {
+"t": "インダストリアルは、未来派やダダ、フルクサスといった前衛芸術運動の実験的な姿勢を受け継ぎ、政治的なスローガンで若者を束ねるのではなく、タブーに向き合わせることでリスナーの固定観念を崩そうとする姿勢を持った。",
+"src": [
+[
+"https://www.britannica.com/art/industrial-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+],
+[
+"https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+"ウィキペディア（英語）「Cabaret Voltaire (band)」"
+]
+]
+}
+},
+"industrial>japanoise": {
+"i": {
+"t": "ジャパノイズは当初パワーエレクトロニクスに触発されて生まれ、メルツバウの秋田昌美も1970年代末にスロッビング・グリッスルやキャバレー・ヴォルテール、SPKなどを聴き、パンクやニューウェイヴからインダストリアルを経てノイズに至ったと語っている。ただし秋田自身は、インダストリアルが「ノイズを技法として使った」のに対し、日本のノイズは「音そのものの恍惚」を味わうものだったとも述べている。",
+"src": [
+[
+"https://articles.roland.com/a-few-minutes-with-merzbow/",
+"articles.roland.com「A Few Minutes with Merzbow」"
+],
+[
+"https://4ibrecords.com/2014/12/16/the-beauty-of-noise-an-interview-with-masami-akita-of-merzbow-by-chad-hensley/",
+"4ibrecords.com"
+],
+[
+"https://www.allmusic.com/artist/whitehouse-mn0000820195",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/List_of_industrial_music_genres",
+"ウィキペディア（英語）「List of industrial music genres」"
+]
+]
+},
+"c": {
+"t": "ジャパノイズはパワーエレクトロニクスに触発されて生まれ、ときにBDSMなどの主題を扱う作風を受け継いだ。",
+"src": [
+[
+"https://4ibrecords.com/2014/12/16/the-beauty-of-noise-an-interview-with-masami-akita-of-merzbow-by-chad-hensley/",
+"4ibrecords.com"
+],
+[
+"https://en.wikipedia.org/wiki/List_of_industrial_music_genres",
+"ウィキペディア（英語）「List of industrial music genres」"
+]
+]
+}
+},
+"industrial>industrial_techno": {
+"i": {
+"t": "キャバレー・ヴォルテールやスロッビング・グリッスルら初期インダストリアルの荒涼とした工業的なノイズサウンドが、インダストリアル・テクノの硬質でざらついた音作りに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/jun/09/british-industrial-techno-new-wave",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_techno",
+"ウィキペディア（英語）「Industrial techno」"
+]
+]
+},
+"c": {
+"t": "インダストリアル・テクノは、キャバレー・ヴォルテールやスロッビング・グリッスルら初期インダストリアルの「荒涼とした」美学を取り入れ、ワックス・トラックス!のレーベル文化もジャンルの発展に深く関わった。この美学は1990年代の英国のダンスフロアの作風も形づくった。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/jun/09/british-industrial-techno-new-wave",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_techno",
+"ウィキペディア（英語）「Industrial techno」"
+]
+]
+}
+},
+"musique_concrete>industrial": {
+"i": {
+"t": "ミュジーク・コンクレートの、録音済みの音をテープ編集やループで加工・再構成する手法が、スロッビング・グリッスルやキャバレー・ヴォルテールによるテープ編集やループを使ったインダストリアルの音響処理に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Musique_concrète",
+"ウィキペディア（英語）「Musique concrète」"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+],
+[
+"https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+"ウィキペディア（英語）「Cabaret Voltaire (band)」"
+]
+]
+}
+},
+"experimental_elec>industrial": {
+"i": {
+"t": "前衛的・初期の電子音楽が切り開いた、非楽音的な音響やテープ処理による音響操作の発想が、インダストリアルの工業的なノイズを主体とする音作りに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Industrial_music",
+"ウィキペディア（英語）「Industrial music」"
+],
+[
+"https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+"ウィキペディア（英語）「Cabaret Voltaire (band)」"
+]
+]
+}
+},
+"industrial>detroit_techno": {
+"i": {
+"t": "デトロイト・テクノの音作りは主にクラフトワークやジョルジオ・モロダー、YMO、Pファンクに由来するが、創始者の一人であるジュアン・アトキンスは1980年代初頭にキャバレー・ヴォルテールをはじめとするインダストリアルも好んで聴いていた。",
+"src": [
+[
+"https://rushhourmusic.substack.com/p/inspirations-juan-atkins",
+"rushhourmusic.substack.com"
+],
+[
+"https://en.wikipedia.org/wiki/Detroit_techno",
+"ウィキペディア（英語）「Detroit techno」"
+]
+]
+}
+},
+"industrial>techstep": {
+"i": {
+"t": "インダストリアルの工業的で歪んだ機械的な音作りが、テックステップの冷たく攻撃的なベースラインやシンセサウンドに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
 }
 }
