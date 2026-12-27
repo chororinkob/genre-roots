@@ -11816,5 +11816,400 @@
 ]
 ]
 }
+},
+"breakbeat>hiphop": {
+"r": {
+"t": "ファンクやソウルのレコードに入っているドラムだけの短い区間(ドラムブレイク)を、途切れないように何度も繰り返す手法が、ヒップホップのビート作りの基本的な組み立て方になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+],
+[
+"https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/media-and-interactives/media/hip-hop/hip-hop-a-culture-of-vision-and-voice/",
+"kennedy-center.org"
+]
+]
+},
+"i": {
+"t": "ファンクやソウルのレコードの生ドラムの音をそのままサンプリングして使う音色が、ヒップホップのトラックの音の土台になった。",
+"src": [
+[
+"https://www.bbc.co.uk/news/magazine-32087287",
+"bbc.co.uk「Six seconds that shaped 1,500 songs」"
+],
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat",
+"ウィキペディア（英語）「Breakbeat」"
+]
+]
+},
+"c": {
+"t": "ブロックパーティでDJがドラムブレイクを伸ばして流す場で踊るブレイクダンス(Bボーイ)の文化が、ヒップホップを構成する柱の一つとして根付いた。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+]
+]
+}
+},
+"breakbeat>jungle": {
+"r": {
+"t": "ドラムブレイクを細かく切り刻んで組み替え、テンポを大きく上げたシンコペーションの強いビートパターンが、ジャングルの高速なリズムになった。",
+"src": [
+[
+"https://www.britannica.com/art/drum-and-bass",
+"ブリタニカ"
+],
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+]
+]
+},
+"i": {
+"t": "ファンクのドラムブレイク(エイメン・ブレイクなどが代表的)をサンプリングし、タイムストレッチや早回しで加工した粗い質感の音が、ジャングルの音の中心になった。",
+"src": [
+[
+"https://www.musicradar.com/news/time-stretch-tracks",
+"musicradar.com"
+],
+[
+"https://www.musicradar.com/news/the-history-of-breaks",
+"musicradar.com"
+],
+[
+"https://mixmag.net/feature/the-20-best-tracks-that-sample-the-amen-break",
+"mixmag.net"
+],
+[
+"https://en.wikipedia.org/wiki/Amen_break",
+"ウィキペディア（英語）「Amen break」"
+]
+]
+}
+},
+"rave>breakbeat": {
+"c": {
+"t": "倉庫や野外で一晩中踊り明かすレイヴの熱気や、ドラッグカルチャーを含むDIYな場の雰囲気が、ブレイクビート・ハードコアが生まれる土壌になった。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Rave",
+"ウィキペディア（英語）「Rave」"
+]
+]
+}
+},
+"breakbeat>rave": {
+"r": {
+"t": "ブレイクビート特有のシンコペーションした速いドラムパターンが、1991年ごろから英国のレイヴに取り入れられ、ハウスの四つ打ちと組み合わさってブレイクビート・ハードコアのリズムになった。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Rave",
+"ウィキペディア（英語）「Rave」"
+]
+]
+},
+"i": {
+"t": "英国のブレイクビートやハードコアのプロデューサーが、エイメン・ブレイクなどのドラムブレイクをサンプリングして速度を上げる加工法が、レイヴの音の重要な一部になった。",
+"src": [
+[
+"https://mixmag.net/feature/the-20-best-tracks-that-sample-the-amen-break",
+"mixmag.net"
+],
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+}
+},
+"breakbeat>big_beat": {
+"r": {
+"t": "ファンクやソウルのレコードのドラムブレイクをループさせて土台にするヒップホップ由来の手法が、ビッグビートの重いドラムループの作り方になった。",
+"src": [
+[
+"https://www.britannica.com/topic/Chemical-Beats",
+"ブリタニカ"
+],
+[
+"https://www.npr.org/2011/08/19/139754112/the-big-beat-revolution-11-essential-songs",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Big_beat",
+"ウィキペディア（英語）「Big beat」"
+]
+]
+},
+"i": {
+"t": "ファンクやソウルのレコードから取ったドラムブレイクのループが、ビッグビートの音の素材になった。そのドラムの音はビッグビートの中で歪ませて強く圧縮され、重く荒々しい響きになっている。",
+"src": [
+[
+"https://www.britannica.com/topic/Chemical-Beats",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Big_beat",
+"ウィキペディア（英語）「Big beat」"
+]
+]
+},
+"c": {
+"t": "ヒップホップのブレイクビート文化とアシッドハウスのエネルギーが合わさり、ヘヴンリー・レコーズのパブで開かれたクラブナイト「サンデー・ソーシャル」や、ブライトンのクラブナイト「ビッグ・ビート・ブティック」を生み出す土台になった。",
+"src": [
+[
+"https://www.npr.org/2011/08/19/139754112/the-big-beat-revolution-11-essential-songs",
+"npr.org"
+],
+[
+"https://www.britannica.com/topic/Chemical-Beats",
+"ブリタニカ"
+]
+]
+}
+},
+"breakbeat>nerdcore_techno": {
+"r": {
+"t": "ブレイクビートの細かく切り刻まれた速いドラムパターンが、ナードコア・テクノのビートの一部に取り入れられた。",
+"src": [
+[
+"https://avyss-magazine.com/2022/12/15/40296/",
+"avyss-magazine.com"
+],
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+},
+"i": {
+"t": "サンプリングして加工したドラムブレイクの音が、テクノの電子的な音の中にそのまま組み込まれた。",
+"src": [
+[
+"https://avyss-magazine.com/2022/12/15/40296/",
+"avyss-magazine.com"
+]
+]
+}
+},
+"hiphop>breakbeat": {
+"r": {
+"t": "DJ Kool Hercらが、2台のターンテーブルで同じレコードのドラムブレイクを交互につなぎ、途切れずに繰り返す技法を編み出し、これがそのまま『ブレイクビート』という反復リズムの型になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-DJ-Kool-Herc-use-two-turntables-to-extend-drum-breaks",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat",
+"ウィキペディア（英語）「Breakbeat」"
+]
+]
+},
+"i": {
+"t": "ファンクやソウルのレコードのドラムだけの音をそのまま使う音色が、ブレイクビートの基本的な音になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat",
+"ウィキペディア（英語）「Breakbeat」"
+]
+]
+},
+"c": {
+"t": "ブロックパーティでドラムブレイクを伸ばして踊らせるDJ文化やブレイクダンスの文化が、ブレイクビートという独立したジャンルの文化的な土台になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Kool-Herc",
+"ブリタニカ"
+],
+[
+"https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/media-and-interactives/media/hip-hop/hip-hop-a-culture-of-vision-and-voice/",
+"kennedy-center.org"
+],
+[
+"https://en.wikipedia.org/wiki/DJ_Kool_Herc",
+"ウィキペディア（英語）「DJ Kool Herc」"
+]
+]
+}
+},
+"breakbeat>breakbeat_hardcore": {
+"r": {
+"t": "ヒップホップ由来のドラムブレイクを非常に細かく切り刻み、ハウスの四つ打ちと組み合わせる手法が、ブレイクビート・ハードコアのリズムの一つの要素になった。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://mixmag.net/feature/the-20-best-tracks-that-sample-the-amen-break",
+"mixmag.net"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"i": {
+"t": "ファンクのドラムブレイクのサンプル音を、アシッドハウスの電子的なシンセ音と組み合わせて使う音色が作られた。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://mixmag.net/feature/the-20-best-tracks-that-sample-the-amen-break",
+"mixmag.net"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+}
+},
+"breakbeat>dnb": {
+"r": {
+"t": "エイメン・ブレイクなどヒップホップ由来のブレイクビートを細かく切り刻んで組み替え、おおむね160〜180BPMまでテンポを上げて複雑にシンコペーションさせる手法が、ドラムンベースの基本リズムになった。",
+"src": [
+[
+"https://www.britannica.com/art/drum-and-bass",
+"ブリタニカ"
+],
+[
+"https://www.musicradar.com/news/the-history-of-breaks",
+"musicradar.com"
+],
+[
+"https://www.bbc.co.uk/news/magazine-32087287",
+"bbc.co.uk「Six seconds that shaped 1,500 songs」"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"i": {
+"t": "ドラムブレイクをサンプリングし、タイムストレッチやピッチ変更で加工した音が、ドラムンベースの音作りの核になった。",
+"src": [
+[
+"https://www.musicradar.com/news/time-stretch-tracks",
+"musicradar.com"
+],
+[
+"https://www.musicradar.com/news/the-history-of-breaks",
+"musicradar.com"
+],
+[
+"https://en.wikipedia.org/wiki/Amen_break",
+"ウィキペディア（英語）「Amen break」"
+]
+]
+}
+},
+"breakbeat>digital_hardcore": {
+"r": {
+"t": "ブレイクビートの速く切り刻まれたドラムパターンが、ハードコア・パンクの激しいテンポと組み合わされ、デジタルハードコアの性急なリズムになった。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+}
+},
+"breakbeat>breakcore": {
+"r": {
+"t": "ジャングル由来の細かく切り刻まれたブレイクビートを、さらに不規則に組み替えて極端な高速テンポにしたリズムパターンが受け継がれた。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-breakcore/",
+"insomniac.com"
+],
+[
+"http://www.xlr8r.com/features/2006/07/breakcore-live-fast/",
+"xlr8r.com"
+]
+]
+},
+"i": {
+"t": "ドラムブレイクのサンプルをピッチ変更やグリッチ的な加工で過激に歪ませる音の作り方が受け継がれた。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-breakcore/",
+"insomniac.com"
+],
+[
+"https://daily.bandcamp.com/lists/breakcore-revival-list",
+"daily.bandcamp.com"
+]
+]
+}
+},
+"breakbeat>baltimore_club": {
+"r": {
+"t": "ブレイクビートの反復するドラムパターンが、ボルチモア・クラブの土台となるリズムになった。",
+"src": []
+},
+"i": {
+"t": "サンプリングされた重いドラムブレイクの音を加工して使う音色が、ボルチモア・クラブの中心的な音になった。",
+"src": []
+}
 }
 }
