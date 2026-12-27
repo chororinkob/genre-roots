@@ -16414,5 +16414,353 @@
 ]
 ]
 }
+},
+"newage>ambient": {
+"h": {
+"t": "ニューエイジの、長調を基調に9thや6thなどの付加音を重ねた浮遊感のある持続和音が、アンビエントの緩やかに移り変わる和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューエイジの柔らかいシンセパッドに深いリバーブをかけた持続音の音作りが、アンビエントの環境音としての音の層に取り入れられた。",
+"src": []
+}
+},
+"ambient>newage": {
+"h": {
+"t": "アンビエントの、明確な進行を持たずゆっくりと響きを変化させていく持続和音(ドローン)の作り方が、ニューエイジの落ち着いた和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アンビエントのテープ処理やエフェクトで引き延ばした持続音の加工技法が、ニューエイジのヒーリング向けのシンセサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "アンビエントの、聴き流せる背景の音楽という環境音楽の発想が、ニューエイジのリラクゼーションや瞑想を目的とした聴かれ方に重なった。",
+"src": [
+[
+"https://www.britannica.com/art/ambient-music",
+"ブリタニカ"
+],
+[
+"https://www.barbican.org.uk/read-watch-listen/an-introduction-to-ambient-music",
+"barbican.org.uk"
+],
+[
+"https://pen-online.com/culture/kitaro-exponent-of-the-new-age/",
+"pen-online.com"
+],
+[
+"https://en.wikipedia.org/wiki/Ambient_music",
+"ウィキペディア（英語）「Ambient music」"
+]
+]
+}
+},
+"edm>edm_trap": {
+"i": {
+"t": "EDMの、レイヴ系シンセを用いた密な音作りが、EDMトラップの音色に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+},
+"c": {
+"t": "ビッグルーム・ハウスの人気が最高潮にあったEDMのフェスティバル文化の中で、EDMトラップが生まれた。フロストラダマスらは2013年、ウルトラ・ミュージック・フェスティバルやトゥモローランドなどのEDMのフェスティバルにトラップを持ち込んだ。",
+"src": [
+[
+"https://www.billboard.com/photos/best-trap-music-tracks-of-all-time-edm-7533409/",
+"billboard.com"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+}
+},
+"edm_trap>edm": {
+"r": {
+"t": "EDMトラップの、ハイハットを2倍・3倍に細かく刻むロールと808ベースを組み合わせたハーフタイムで約140BPMのビートの型が、EDMのビートの作り方に広がり、2013年に主流になった。",
+"src": [
+[
+"https://www.billboard.com/photos/best-trap-music-tracks-of-all-time-edm-7533409/",
+"billboard.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_music",
+"ウィキペディア（英語）「Trap music」"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+},
+"i": {
+"t": "EDMトラップの歪ませた808サブベースの低音の音色が、EDMの制作で広く使われる音作りの一つになった。",
+"src": []
+}
+},
+"edm_trap>future_bass": {
+"r": {
+"t": "EDMトラップに由来するシンコペーションしたハイハットと808のドラムパターンが、ダブステップの要素と混ざり合い、フューチャーベースの、より温かく刺激の弱いリズムに取り入れられた。",
+"src": [
+[
+"https://www.masterclass.com/articles/what-is-future-bass",
+"masterclass.com"
+],
+[
+"https://www.stereofox.com/articles/future-bass-genre-history-artists-songs/",
+"stereofox.com"
+],
+[
+"https://en.wikipedia.org/wiki/Future_bass",
+"ウィキペディア（英語）「Future bass」"
+]
+]
+},
+"i": {
+"t": "EDMトラップで使われていた808ドラムマシンの音が、フューチャーベースでも主にドラムの音色として受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/what-is-future-bass",
+"masterclass.com"
+],
+[
+"https://www.stereofox.com/articles/future-bass-genre-history-artists-songs/",
+"stereofox.com"
+]
+]
+}
+},
+"newage>balearic_beat": {
+"h": {
+"t": "ニューエイジの、長調に付加音を重ねた浮遊感のある持続和音が、バレアリックビートのリラックスした響きに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューエイジの柔らかいシンセパッドの音色が、バレアリックビートの開放的なビーチのムードの中に取り入れられた。",
+"src": []
+}
+},
+"gagaku>newage": {
+"r": {
+"t": "雅楽特有の、一定の拍節に縛られずゆったりと間を取る時間の流れが、ニューエイジの拍をあいまいにした瞑想向けのサウンドに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "笙が奏でる合竹と呼ばれる密集した持続和音(複数の音を同時に重ねるクラスター状の響き)が、ニューエイジの瞑想のための和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "笙が循環呼吸によって途切れず鳴らし続ける持続音の音色が、ニューエイジのシンセパッドに通じる持続音の発想に重なった。",
+"src": []
+},
+"c": {
+"t": "雅楽が持つ、儀式の場にふさわしい瞑想性のある世界観が、ニューエイジのスピリチュアルな聴かれ方に取り入れられた。",
+"src": []
+}
+},
+"christmas_music>newage": {
+"i": {
+"t": "クリスマス音楽の伝統的な器楽編成(ベルやチャイム、オーケストラの弦・木管)の音色が、マンハイム・スチームローラーのようなニューエイジ系アーティストのホリデー・アルバムのサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "クリスマス音楽の曲をニューエイジ系アーティストが再解釈する文化が、ホリデー・アルバムという聴かれ方の枠組みとしてニューエイジに取り入れられた。",
+"src": [
+[
+"https://www.newyorker.com/culture/cultural-comment/embrace-the-christmas-miracle-that-is-mannheim-steamroller",
+"newyorker.com"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+]
+]
+}
+},
+"honkyoku>newage": {
+"i": {
+"t": "虚無僧が本曲を吹く尺八の音色が、喜多郎らの演奏を通じて、シンセサイザーを中心とするニューエイジの音色に取り入れられた。",
+"src": [
+[
+"https://pen-online.com/culture/kitaro-exponent-of-the-new-age/",
+"pen-online.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/the-portal/breath-tradition-clive-bell-on-shakuhachi-and-shabaka",
+"thewire.co.uk"
+]
+]
+},
+"c": {
+"t": "虚無僧が禅の修行(吹禅)として本曲を吹いてきた、瞑想を伴う精神性が、ニューエイジのスピリチュアルな聴かれ方に取り入れられた。",
+"src": []
+}
+},
+"dubstep>edm_trap": {
+"r": {
+"t": "ダブステップの、パーカッションが止まり低音とともに戻るベースドロップの型が、EDMトラップの、約140BPMで強いベースドロップを持つビートの型に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+],
+[
+"https://en.wikipedia.org/wiki/Dubstep",
+"ウィキペディア（英語）「Dubstep」"
+]
+]
+},
+"c": {
+"t": "ダブステップは、小さなクラブから大きな屋外イベントへと場を広げる中で、歪んだ低音を前面に出す方向へ変わっていった。この流れの次の局面として、EDMトラップは2013年にEDMのフェスティバルに加わった。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-Skrillex-help-popularize-dubstep",
+"ブリタニカ"
+],
+[
+"https://www.billboard.com/photos/best-trap-music-tracks-of-all-time-edm-7533409/",
+"billboard.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dubstep",
+"ウィキペディア（英語）「Dubstep」"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+}
+},
+"moombahton>edm_trap": {
+"r": {
+"t": "ムーンバートンの、レゲトンのリズムをハウス寄りのテンポ(およそ108BPM)に落とし込んだビート感が、EDMトラップのビートの作り方に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ムーンバートンが、クラブDJのセットの中でハウスとレゲトン・ダンスホールを混ぜ合わせてきた制作文化が、EDMトラップの複数ジャンルを組み合わせる制作スタイルに取り入れられた。",
+"src": []
+}
+},
+"hardstyle>edm_trap": {
+"i": {
+"t": "ハードスタイルの、音が潰れるほど歪ませた陶酔的なサウンドが、フロストラダマスによってEDMトラップの深くシロップ状のビートに組み合わされた。",
+"src": [
+[
+"https://chicagoreader.com/music/who-owns-trap/",
+"chicagoreader.com"
+]
+]
+}
+},
+"electro_house>edm_trap": {
+"i": {
+"t": "エレクトロハウスの、歪ませたシンセリードとパンチの効いたシンセベースの音作りが、EDMトラップの音色に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "エレクトロハウスやビッグルームのDJ・フェスティバルのシーンの中で、EDMトラップは広まった。エレクトロハウスのDJたちがセットにトラップを取り入れ、ビッグルームハウスの人気が頂点にあった2013年には、トゥモローランドに「トラップ・ステージ」が設けられた。",
+"src": [
+[
+"https://www.miaminewtimes.com/music/its-a-trap-an-11-part-history-of-trap-music-from-dj-screw-to-gucci-mane-to-flosstradamus-6475986/",
+"miaminewtimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+}
+},
+"edm_trap>hard_trap": {
+"r": {
+"t": "EDMトラップのハイハットロールと808ベースを軸にしたビートパターンが、ハードトラップのより速くタイトなリズムの土台になった。",
+"src": []
+},
+"i": {
+"t": "EDMトラップの歪ませた808サブベースの音色が、ハードトラップの、さらに歪みを強めた激しい低音に受け継がれた。",
+"src": []
+}
+},
+"edm_trap>hardwave": {
+"r": {
+"t": "速いハイハットを持つトラップ式のドラムの型が、EDMトラップの下位ジャンルであるハードウェーブ(トラップウェーブ)の打楽器に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Wave_music",
+"ウィキペディア（英語）「Wave music」"
+],
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+}
+},
+"krautrock>newage": {
+"h": {
+"t": "タンジェリン・ドリームらクラウトロックのシンセサイザーが奏でる、ゆっくり変化する持続和音とアルペジオの反復進行が、ニューエイジの浮遊感のある和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クラウトロックのシンセサイザーとシーケンサーが繰り返し鳴らす電子音の音色が、ニューエイジのシンセサウンドの基礎になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Tangerine_Dream",
+"ウィキペディア（英語）「Tangerine Dream」"
+],
+[
+"https://en.wikipedia.org/wiki/New-age_music",
+"ウィキペディア（英語）「New-age music」"
+],
+[
+"https://en.wikipedia.org/wiki/Krautrock",
+"ウィキペディア（英語）「Krautrock」"
+]
+]
+}
+},
+"newage>christmas_music": {
+"i": {
+"t": "ニューエイジを牽引したチップ・デイヴィスのシンセサイザーを用いた音作りが、マンハイム・スチームローラーの「Christmas」のような器楽クリスマス・アルバムで、古いキャロルの旋律と組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/artist/mannheim-steamroller-mn0000675495",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_(Mannheim_Steamroller_album)",
+"ウィキペディア（英語）「Christmas (Mannheim Steamroller album)」"
+]
+]
+},
+"c": {
+"t": "ニューエイジのリラクゼーションや瞑想を目的とした聴かれ方が、クリスマス音楽の静かで内省的な器楽アルバムという聴かれ方に取り入れられた。",
+"src": []
+}
+},
+"newage>space_ambient": {
+"c": {
+"t": "ニューエイジの瞑想やヒーリングを目的とする精神性に、宇宙や無限の広がりをイメージする世界観が重ねられ、スペースアンビエントの、宇宙を思わせる世界観のもとになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Space_music",
+"ウィキペディア（英語）「Space music」"
+],
+[
+"https://en.wikipedia.org/wiki/New-age_music",
+"ウィキペディア（英語）「New-age music」"
+]
+]
+}
 }
 }
