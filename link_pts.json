@@ -30105,5 +30105,344 @@
 ]
 ]
 }
+},
+"techno>acid_techno": {
+"r": {
+"t": "テクノの硬質に反復する四つ打ちのビートが、そのままアシッドテクノのリズムの土台になった。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/460/462",
+"dj.dancecult.net"
+],
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+]
+]
+}
+},
+"trance>goa_trance": {
+"r": {
+"t": "四つ打ちのキックを土台に反復しながら徐々に高揚していくトランスのビート構造が、ゴアトランスにもそのまま引き継がれた。",
+"src": [
+[
+"http://www.allmusic.com/subgenre/trance-ma0000002903",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Goa_trance",
+"ウィキペディア（英語）「Goa trance」"
+],
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+},
+"h": {
+"t": "マイナーキーで反復しながら少しずつ展開していくトランスのコード進行が、ゴアトランスの瞑想的な曲展開に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "複雑に重なり合うシンセのレイヤーやパッドの音作りが、ゴアトランスのサイケデリックで幻覚的なサウンドに受け継がれた。",
+"src": []
+}
+},
+"trance>euro_trance": {
+"h": {
+"t": "少しずつ盛り上がっていくトランスのコード進行が、ユーロダンスの明るくキャッチーなコード展開と組み合わさって、ユーロトランスの親しみやすい曲調を生んだ。",
+"src": []
+}
+},
+"trance>euphoric_trance": {
+"h": {
+"t": "徐々に高揚していくトランスのコード進行が、ユーフォリックトランスでは主に長和音に落ち着く明るい響きとなり、高揚感を強めた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Uplifting_trance",
+"ウィキペディア（英語）「Uplifting trance」"
+]
+]
+}
+},
+"trance>progressive_trance": {
+"h": {
+"t": "トランスの基本となる要素と、ディープハウスの持つ段階的に高まっていくコード構造が組み合わさって、プログレッシブトランスの長いブレイクダウンとクレッシェンドの展開を生んだ。",
+"src": [
+[
+"https://www.toucanmusic.com/articles/trance/",
+"toucanmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+},
+"i": {
+"t": "アルペジオやゲートシンセ、ディレイ、深いリバーブといったトランスの音作りの要素が、ディープハウスの音作りと融合し、プログレッシブトランスの長く緻密なビルドアップを特徴づける音作りになった。",
+"src": [
+[
+"https://www.toucanmusic.com/articles/trance/",
+"toucanmusic.com"
+]
+]
+}
+},
+"trance>nitzhonot": {
+"r": {
+"t": "反復しながら高揚していくトランスのビート構造が、ゴアトランスを経て、硬く脈打つキック(レーザーキック)を特徴とするニッツォノットのビートへと発展した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nitzhonot",
+"ウィキペディア（英語）「Nitzhonot」"
+]
+]
+},
+"h": {
+"t": "トランスから東洋的なメロディーを受け継いだゴアトランスを経て、ニッツォノットにもその旋律が引き継がれ、派生形のアップリフティングではフリジア旋法の音階が使われるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nitzhonot",
+"ウィキペディア（英語）「Nitzhonot」"
+]
+]
+},
+"i": {
+"t": "トランスの重なり合うシンセの音作りが、ニッツォノットのより硬く歪んだベースサウンドに発展した。",
+"src": []
+}
+},
+"trance>edm": {
+"i": {
+"t": "トランスのスーパーソー(supersaw)の音やスタブが、EDMに含まれるエレクトロハウスやスウェディッシュハウスの音作りに取り入れられた。",
+"src": [
+[
+"https://www.toucanmusic.com/articles/trance/",
+"toucanmusic.com"
+]
+]
+}
+},
+"techno>trance": {
+"r": {
+"t": "テクノの反復する四つ打ちのビートが、トランスの長いビルドアップの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+},
+"i": {
+"t": "テクノのシンセサイザーによる反復するシーケンスフレーズの音作りが、トランスのリードやアルペジオの音色に取り入れられた。",
+"src": [
+[
+"http://www.allmusic.com/subgenre/trance-ma0000002903",
+"AllMusic"
+],
+[
+"https://www.toucanmusic.com/articles/trance/",
+"toucanmusic.com"
+]
+]
+},
+"c": {
+"t": "ドイツのテクノとハードコアのシーンが土壌となり、フランクフルトのクラブを舞台にトランスが生まれた。",
+"src": [
+[
+"http://www.allmusic.com/subgenre/trance-ma0000002903",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/techno-music",
+"ブリタニカ"
+]
+]
+}
+},
+"trance>techno": {
+"r": {
+"t": "トランスの反復しながら高揚していくビルドアップのビート構成が、テックトランスのような融合を通じてテクノの一部に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ロンドンのアシッドテクノが、トランスから流れるような(fluid)曲構造を取り入れ、ループを中心としたそれまでのテクノの曲構成とは違う展開を持つようになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+]
+]
+},
+"i": {
+"t": "トランスの高揚感のあるシンセの音作りが、90年代ロンドンのアシッドテクノに取り入れられ、無機質でループ中心だったそれまでのテクノの音作りとは違う響きを生んだ。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+]
+]
+}
+},
+"euro_trance>trance": {
+"h": {
+"t": "ユーロトランスの明るくキャッチーなコード進行が、トランス本流の分かりやすいメロディー展開にも取り入れられた。",
+"src": []
+}
+},
+"acid_techno>acidcore": {
+"i": {
+"t": "アシッドテクノのRoland TB-303によるアシッド音が、アシッドコアにもそのまま特徴として受け継がれ、短く歪んだキックの音作りと組み合わさった。",
+"src": [
+[
+"https://fr.wikipedia.org/wiki/Acidcore",
+"fr.wikipedia.org「Acidcore」"
+],
+[
+"https://nl.wikipedia.org/wiki/Acidcore",
+"nl.wikipedia.org「Acidcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)（いずれもウィキペディア。1番目・2番目の出典は見つかりませんでした",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)（」"
+]
+]
+}
+},
+"acid_techno>hardtek": {
+"i": {
+"t": "アシッドテクノのアシッドな音作りが、ハードテック(tekno)の起源のひとつとして受け継がれた。",
+"src": [
+[
+"https://fr.wikipedia.org/wiki/Tekno",
+"fr.wikipedia.org「Tekno」"
+],
+[
+"https://en.wikipedia.org/wiki/Free_tekno",
+"ウィキペディア（英語）「Free tekno」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)（いずれもウィキペディア",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)（」"
+]
+]
+}
+},
+"trance>vocal_trance": {
+"i": {
+"t": "トランスの伸びやかなリードシンセやパッドを少しずつ重ねて高揚感を作るビルドアップの音作りが、ヴォーカルトランスの感動的なサビへ向かう展開を支える土台になった。",
+"src": []
+},
+"v": {
+"t": "トランスでは、メゾソプラノからソプラノの女性歌手が、決まった型にはまらない自由な構成で歌うことが多く、このオペラのような壮大な歌い方が、ヴォーカルトランスの歌唱法の基礎になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Trance_music",
+"ウィキペディア（英語）「Trance music」"
+]
+]
+}
+},
+"trance>hard_trance": {
+"r": {
+"t": "反復する四つ打ちのトランスのビートが、ハードハウスやハッピーハードコアなど複数の影響と並んで、ハードトランスの速く硬いビートの土台の一つになった。",
+"src": []
+},
+"i": {
+"t": "トランスの下位ジャンルであるプログレッシブトランス由来のサイドチェイン技術が、ハードトランスの後期の作品でデジタルシンセの音作りに使われるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hard_trance",
+"ウィキペディア（英語）「Hard trance」"
+]
+]
+}
+},
+"new_beat>trance": {
+"r": {
+"t": "ダークで反復的な性格を持ち、テンポを大幅に遅くしたニュービートのキック・スネア・キックという反復パターンが、トランスの土台となるビート構造に発展した。",
+"src": [
+[
+"https://www.hiphopelectronic.com/new-beat",
+"hiphopelectronic.com「A Brief History on the Dark and Dance-y 」"
+],
+[
+"https://daily.redbullmusicacademy.com/2018/01/new-beat-feature/",
+"daily.redbullmusicacademy.com「The Story of New Beat」"
+],
+[
+"https://en.wikipedia.org/wiki/New_beat",
+"ウィキペディア（英語）「New beat」"
+]
+]
+}
+},
+"trance>acid_techno": {
+"h": {
+"t": "初期のアシッドテクノは、トランスとハードコアの影響を受け、禁欲的でループ中心だったテクノの曲作りとは対照的な、流れるような曲の構造を持つようになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+]
+]
+},
+"i": {
+"t": "トランスの影響を受けて、初期のアシッドテクノは高揚感のあるシンセの音作りを取り入れた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+]
+]
+}
+},
+"trance>hardwave": {
+"h": {
+"t": "トランスのメロディ重視で感情的な作風が、ハードスタイルと組み合わさり、ハードウェーブの感情的なコード進行につながった。",
+"src": [
+[
+"https://www.beatportal.com/articles/450877-exploring-wave-beatports-newest-genre",
+"beatportal.com"
+]
+]
+},
+"i": {
+"t": "トランスの伸びやかなパッドやリードリフの音作りが、ハードウェーブの硬く歪んだベースラインやキックと組み合わさった。",
+"src": [
+[
+"https://www.beatportal.com/articles/450877-exploring-wave-beatports-newest-genre",
+"beatportal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"trance>melodic_techno": {
+"h": {
+"t": "感動的に盛り上がっていくトランスのマイナーキーのコード進行が、メロディックテクノの叙情的なコード展開に取り入れられた。",
+"src": [
+[
+"https://djmag.com/content/enduring-appeal-trance",
+"djmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Melodic_techno",
+"ウィキペディア（英語）「Melodic techno」"
+]
+]
+}
 }
 }
