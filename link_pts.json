@@ -5858,5 +5858,93 @@
 ]
 ]
 }
+},
+"folk>enka": {
+"v": {
+"t": "民謡で培われた、音を瞬間的に上下させて装飾する「こぶし」の歌い方を、民謡出身の三橋美智也や浪曲出身の三波春夫らが演歌の歌唱に持ち込んだ。これが、地声から裏声へ瞬間的に跳ねてすぐ戻るという、演歌特有のこぶしとして定着した。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/yougo/ko.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/演歌",
+"ウィキペディア（日本語）「演歌」"
+]
+]
+}
+},
+"classical>enka": {
+"h": {
+"t": "西洋音楽の長調・短調の音階が、明治期の唱歌教育を通じて日本古来の五音音階と混ざり合い、ヨナ抜き音階という独自の音階を生んだ。この音階は唱歌や歌謡曲を経て、演歌の旋律を支える基本の音階になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ヨナ抜き音階",
+"ウィキペディア（日本語）「ヨナ抜き音階」"
+],
+[
+"https://kotobank.jp/word/歌謡曲-47002",
+"コトバンク「歌謡曲」"
+],
+[
+"https://getta.jp/gp-philosophy-overview/music-theory-encyclopedia/mt-meiji-shoka/",
+"getta.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Biwa-vocal-and-folk-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "古賀政男はクラシックのギターを学び、三味線に代わる楽器として演歌にギターを取り入れた。「酒は涙か溜息か」では、このギターを三味線風に弾く奏法が使われ、以後の演歌ではクラシックギターやヴァイオリンが多用されるようになった。",
+"src": [
+[
+"http://www5e.biglobe.ne.jp/~spkmas/sub11.html",
+"www5e.biglobe.ne.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/古賀政男",
+"ウィキペディア（日本語）「古賀政男」"
+],
+[
+"https://www.bs-asahi.co.jp/ijinden/lineup/prg_054/",
+"bs-asahi.co.jp"
+],
+[
+"https://kotobank.jp/word/歌謡曲-47002",
+"コトバンク「歌謡曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/演歌",
+"ウィキペディア（日本語）「演歌」"
+]
+]
+},
+"v": {
+"t": "クラシックの声楽を学んだ藤山一郎が、その発声技術を土台に、声量を抑えてマイクに乗せる新しい歌い方を流行歌に持ち込んだ。のちの演歌歌手たちは、ここに小節を利かせて崩して歌う「こぶし」を加え、演歌特有の歌い方として定着させた。",
+"src": [
+[
+"https://columbia.jp/fujiyama100/",
+"columbia.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/藤山一郎",
+"ウィキペディア（日本語）「藤山一郎」"
+],
+[
+"https://ja.wikipedia.org/wiki/演歌",
+"ウィキペディア（日本語）「演歌」"
+],
+[
+"http://www5e.biglobe.ne.jp/~spkmas/sub12.html",
+"www5e.biglobe.ne.jp"
+],
+[
+"https://kotobank.jp/word/歌謡曲-47002",
+"コトバンク「歌謡曲」"
+]
+]
+}
 }
 }
