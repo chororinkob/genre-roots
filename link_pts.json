@@ -6571,5 +6571,495 @@
 "t": "アニメロサマーライブ2007in武道館の記者発表や『すもももももも』のOP・ED曲のプロモーションのように、ジャンルの枠を超えて打ち出すA-POPという売り出し方が、アニメソングの売り方そのものにも取り入れられた。",
 "src": []
 }
+},
+"hiphop>kpop": {
+"r": {
+"t": "K-POPはヒップホップのビートに乗せた楽曲として始まり、後にBTSなどを通じてトラップ系のビートへと展開した。",
+"src": [
+[
+"https://www.grammy.com/news/how-are-k-pop-hip-hop-connected-history-moon-night-club-idols-videos/",
+"grammy.com"
+],
+[
+"https://dergipark.org.tr/en/download/article-file/2125372",
+"dergipark.org.tr"
+]
+]
+},
+"i": {
+"t": "ヒップホップの影響は、K-POPの楽器編成にも及んだ。",
+"src": [
+[
+"https://www.grammy.com/news/how-are-k-pop-hip-hop-connected-history-moon-night-club-idols-videos/",
+"grammy.com"
+]
+]
+},
+"v": {
+"t": "ヒップホップの、語りに近い抑揚で韻を踏みながら言葉を刻むラップの発声が、K-POPの楽曲構成の中のラップパートに取り入れられた。",
+"src": [
+[
+"https://www.grammy.com/news/how-are-k-pop-hip-hop-connected-history-moon-night-club-idols-videos/",
+"grammy.com"
+],
+[
+"https://www.britannica.com/art/K-pop",
+"ブリタニカ"
+],
+[
+"https://dergipark.org.tr/en/download/article-file/2125372",
+"dergipark.org.tr"
+],
+[
+"https://en.wikipedia.org/wiki/K-pop",
+"ウィキペディア（英語）「K-pop」"
+]
+]
+},
+"c": {
+"t": "ヒップホップが持つストリート発のファッション感覚や自己主張の強い表現スタイルが、K-POPのMVやステージ演出の一部に取り入れられた。",
+"src": [
+[
+"https://www.grammy.com/news/how-are-k-pop-hip-hop-connected-history-moon-night-club-idols-videos/",
+"grammy.com"
+],
+[
+"https://www.britannica.com/art/K-pop",
+"ブリタニカ"
+]
+]
+}
+},
+"dance_pop>kpop": {
+"r": {
+"t": "ダンスポップの、速いテンポでクラブ向けのビートとグルーヴを強調する音楽性が、2000年代のBoAやイ・ヒョリら韓国のソロ歌手に取り入れられ、K-POPのダンスビートの土台の一つとなった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+],
+[
+"https://www.researchgate.net/publication/395388821_K-pop_hybridization_since_1992_A_quantitative_analysis_of_international_producers'_participation_in_K-pop_production_and_interviews_with_K-pop_producers",
+"researchgate.net"
+],
+[
+"https://www.koreaherald.com/article/10725763",
+"koreaherald.com"
+]
+]
+}
+},
+"edm>kpop": {
+"r": {
+"t": "EDMの中核をなすハウスミュージックの、安定した四つ打ちのビートが、K-POPのリズムの土台の一つとして取り入れられた。",
+"src": [
+[
+"https://www.koreaherald.com/article/10725763",
+"koreaherald.com"
+]
+]
+},
+"h": {
+"t": "EDMの、ブレイク・ビルド・ドロップで盛り上げていく曲の形が、K-POPの多くの楽曲に取り入れられた。",
+"src": [
+[
+"https://robinfrederick.com/how-to-write-a-k-pop-song/",
+"robinfrederick.com"
+],
+[
+"https://www.billboard.com/music/music-news/ive-interview-billboard-japan-k-pop-girl-group-1235158018/",
+"billboard.com"
+]
+]
+},
+"i": {
+"t": "EDMの、ビルドアップからドロップへと展開するシンセサイザーのサウンドデザイン、四つ打ちのキック、電子音によるシンセリードが、K-POPの楽曲制作に取り入れられた。",
+"src": [
+[
+"https://www.researchgate.net/publication/395388821_K-pop_hybridization_since_1992_A_quantitative_analysis_of_international_producers'_participation_in_K-pop_production_and_interviews_with_K-pop_producers",
+"researchgate.net"
+],
+[
+"https://www.koreaherald.com/article/10673810",
+"koreaherald.com"
+],
+[
+"https://theory.esm.rochester.edu/integral/36-2023/osborn/",
+"theory.esm.rochester.edu"
+],
+[
+"https://robinfrederick.com/how-to-write-a-k-pop-song/",
+"robinfrederick.com"
+]
+]
+},
+"c": {
+"t": "EDMのクラブ・フェスティバル文化に根差した、観客参加型で高揚感を重視するパフォーマンス性が、K-POPの群舞を伴うライブ演出に取り入れられた。",
+"src": []
+}
+},
+"kpop>mandopop": {
+"i": {
+"t": "中国のアイドルグループSNH48は、K-POP風の楽曲の版権を購入し、韓国の作曲家シンサドン・タイガーに曲を書かせるなど、韓国企業との制作契約を通じてK-POPの音作りをそのまま取り入れた。",
+"src": [
+[
+"https://digital.car.chula.ac.th/cgi/viewcontent.cgi?article=75297&context=chulaetd",
+"digital.car.chula.ac.th"
+],
+[
+"https://journals.sagepub.com/doi/pdf/10.1177/1367877920904064",
+"journals.sagepub.com"
+]
+]
+},
+"c": {
+"t": "K-POPの練習生制度やアイドルグループの売り出し方、ファンダムを軸にしたマーケティング手法が、マンドポップ圏のアイドル文化の中に取り入れられた。",
+"src": [
+[
+"https://journals.sagepub.com/doi/pdf/10.1177/1367877920904064",
+"journals.sagepub.com"
+],
+[
+"https://digital.car.chula.ac.th/cgi/viewcontent.cgi?article=75297&context=chulaetd",
+"digital.car.chula.ac.th"
+]
+]
+}
+},
+"kpop>k_hiphop": {
+"i": {
+"t": "K-POPで培われた、メロディアスなフックを重視する洗練されたトラックプロダクションの手法が、Kヒップホップ側のビートメイキングにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "Jay ParkがAOMGを設立してヒップホップ側に加わったように、K-POPのアイドルシステムとヒップホップシーンの間で人材が行き来する交流が生まれた。",
+"src": [
+[
+"https://www.koreajoongangdaily.com/entertainment/who-is-jay-park/12735995",
+"koreajoongangdaily.com"
+],
+[
+"https://www.insomniac.com/music/artists/jay-park/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Korean_hip_hop",
+"ウィキペディア（英語）「Korean hip hop」"
+],
+[
+"https://en.wikipedia.org/wiki/AOMG",
+"ウィキペディア（英語）「AOMG」"
+]
+]
+}
+},
+"j_pop_idol>kpop": {
+"c": {
+"t": "歌・ダンス・演技を若いうちから長期間かけて鍛える日本の練習生制度が、K-POPアイドルグループの育成・制作体制の初期モデルとして参照された。",
+"src": [
+[
+"https://www.koreatimes.co.kr/entertainment/k-pop/20180821/japan-emulates-k-pop-incubating-model",
+"koreatimes.co.kr"
+],
+[
+"https://www.scmp.com/magazines/style/people-events/article/2160822/how-k-pops-hit-factories-are-helping-j-pops-waning",
+"scmp.com"
+],
+[
+"https://journals.sagepub.com/doi/pdf/10.1177/1367877920904064",
+"journals.sagepub.com"
+],
+[
+"https://en.wikipedia.org/wiki/K-pop",
+"ウィキペディア（英語）「K-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_idol",
+"ウィキペディア（英語）「Japanese idol」"
+]
+]
+}
+},
+"europop>kpop": {
+"r": {
+"t": "ユーロポップに特徴的な、ダンスフロア向けの一定テンポで刻まれるビートが、1990年代のK-POPの楽曲構成に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "覚えやすいメジャーキーの進行と、サビを繰り返して耳に残すわかりやすい曲の形が、K-POPの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ユーロポップの洗練されたプロダクションによる音作りが、SHINeeの楽曲などK-POPの制作に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Europop",
+"ウィキペディア（英語）「Europop」"
+],
+[
+"https://www.npr.org/2020/07/13/888933244/start-here-your-guide-to-getting-into-k-pop",
+"npr.org"
+]
+]
+},
+"v": {
+"t": "フックを強調して覚えやすく歌うポップな歌い方が、K-POPの歌唱スタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "わかりやすくキャッチーなアイドルポップとしての世界観・見せ方が、1990年代のK-POPの作り方に取り入れられた。",
+"src": []
+}
+},
+"pansori>kpop": {
+"r": {
+"t": "パンソリ特有の、プク(太鼓)で刻まれる長短(チャンダン)のリズム構造が、イナルチの楽曲でベースとドラムによる現代のビートに置き換えられた。楽器が4拍子、歌声が3拍子で進む構成となり、両者が交差する独特のリズム感を生んでいる。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pansori",
+"ウィキペディア（英語）「Pansori」"
+],
+[
+"https://www.songlines.co.uk/content/features/introducing-leenalchi",
+"songlines.co.uk"
+],
+[
+"https://daily.bandcamp.com/features/leenalchi-sugungga-feature",
+"daily.bandcamp.com"
+],
+[
+"https://www.korean-culture.org/eng/webzine/202205/sub05.html",
+"korean-culture.org"
+]
+]
+},
+"h": {
+"t": "歌い手と鼓手だけで成り立つパンソリの編成にならい、イナルチはギターやピアノなど和音を加える楽器を外し、ベース2本とドラムを中心とした、和声を抑えてリズムを重視する編成にした。",
+"src": [
+[
+"https://daily.bandcamp.com/features/leenalchi-sugungga-feature",
+"daily.bandcamp.com"
+],
+[
+"https://www.songlines.co.uk/content/features/introducing-leenalchi",
+"songlines.co.uk"
+]
+]
+},
+"i": {
+"t": "パンソリの、歌い手と鼓手だけの最小限の編成にならい、イナルチはエレキギターを使わず、鼓手の役割をドラムとベースに置き換えた。",
+"src": [
+[
+"https://lareviewofbooks.org/blog/the-korea-blog/pansori-disco-leenalchi-new-old-korean-musical-phenomenon-2020-gets-frustrated-tourists-dancing/",
+"lareviewofbooks.org"
+],
+[
+"https://www.songlines.co.uk/content/features/introducing-leenalchi",
+"songlines.co.uk"
+]
+]
+},
+"v": {
+"t": "パンソリに特有の、力強く荒い(しゃがれた)発声、いわゆる「ソリ」と呼ばれる声質が、エレキベースやドラム、電子音と組み合わされ、現代のポップサウンドの中に歌唱法として取り入れられた。",
+"src": [
+[
+"https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4055&pageIndex=1&headwordCd=63&headwordGroupCd=25",
+"korea.net"
+],
+[
+"https://en.wikipedia.org/wiki/Pansori",
+"ウィキペディア（英語）「Pansori」"
+],
+[
+"https://daily.bandcamp.com/features/leenalchi-sugungga-feature",
+"daily.bandcamp.com"
+]
+]
+},
+"c": {
+"t": "伝統芸能であるパンソリの物語性や世界観が、観光キャンペーン映像を通じて現代韓国のポップカルチャーの文脈の中で再解釈され、世界に発信された。",
+"src": [
+[
+"https://www.korea.net/K-InfoHub/SubMainDetail/view?articleId=4055&pageIndex=1&headwordCd=63&headwordGroupCd=25",
+"korea.net"
+],
+[
+"https://lareviewofbooks.org/blog/the-korea-blog/pansori-disco-leenalchi-new-old-korean-musical-phenomenon-2020-gets-frustrated-tourists-dancing/",
+"lareviewofbooks.org"
+],
+[
+"https://www.koreaherald.com/article/10724934",
+"koreaherald.com"
+]
+]
+}
+},
+"trot>kpop": {
+"h": {
+"t": "演歌に通じるマイナー調の和音進行や、哀愁を帯びた旋律の作り方が、K-POPの音楽のルーツの一つとして受け継がれた。",
+"src": []
+},
+"v": {
+"t": "コブシを効かせて音を揺らす、演歌に通じる歌い回しが、K-POPの歌唱スタイルのルーツの一つとして受け継がれた。",
+"src": []
+},
+"c": {
+"t": "トロット特有の、恨(ハン)と興(フン)が入り混じった情緒「ポン」が、K-POPの音楽性の核心にも受け継がれた。",
+"src": [
+[
+"https://laist.com/news/arts-and-entertainment/k-pop-trot-korean-popular-music-history",
+"laist.com"
+],
+[
+"https://www.ktci.org/en/history/",
+"ktci.org"
+],
+[
+"https://en.wikipedia.org/wiki/Trot_(music)",
+"ウィキペディア（英語）「Trot (music)」"
+]
+]
+}
+},
+"eurodance>kpop": {
+"r": {
+"t": "ユーロダンスに特徴的な、ベースを強調した速めのダンスビートが、K-POPの楽曲構成に取り入れられた。",
+"src": [
+[
+"https://rolfpotts.com/eurodance-music-ruined-my-1996-arrival-in-korea/",
+"rolfpotts.com「Eurodance Music Ruined My 1996 Arrival i」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+],
+[
+"https://splice.com/blog/seo-taiji-paved-way-k-pop/",
+"splice.com"
+]
+]
+},
+"i": {
+"t": "シンセサイザーによるリフを前面に出した音作りが、K-POPの楽曲制作に取り入れられた。",
+"src": [
+[
+"https://rolfpotts.com/eurodance-music-ruined-my-1996-arrival-in-korea/",
+"rolfpotts.com「Eurodance Music Ruined My 1996 Arrival i」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"v": {
+"t": "メロディックな歌唱とラップを組み合わせる歌い方が、K-POPの歌唱スタイルに取り入れられた。",
+"src": [
+[
+"https://rolfpotts.com/eurodance-music-ruined-my-1996-arrival-in-korea/",
+"rolfpotts.com「Eurodance Music Ruined My 1996 Arrival i」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"c": {
+"t": "英語詞を多く使う作風や、緻密に作り込むスタジオプロダクションの考え方が、K-POPの楽曲制作の文化として取り入れられた。",
+"src": [
+[
+"https://rolfpotts.com/eurodance-music-ruined-my-1996-arrival-in-korea/",
+"rolfpotts.com「Eurodance Music Ruined My 1996 Arrival i」"
+]
+]
+}
+},
+"rnb>kpop": {
+"r": {
+"t": "ニュージャックスウィングに由来する、スウィング感のあるシンコペーションを伴うビートが、Seo Taiji and Boysの楽曲などを通じてK-POPのリズムの土台の一つとなった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+],
+[
+"https://en.wikipedia.org/wiki/I_Know_(Seo_Taiji_and_Boys_song)",
+"ウィキペディア（英語）「I Know (Seo Taiji and Boys song)」"
+],
+[
+"https://www.rollingstone.com/music/music-lists/best-korean-pop-songs-1234727955/tears-of-mokpo-lee-nan-young-1234729131",
+"rollingstone.com"
+],
+[
+"https://splice.com/blog/seo-taiji-paved-way-k-pop/",
+"splice.com"
+]
+]
+},
+"c": {
+"t": "Seo Taiji and Boysの成功をきっかけに、ラップやR&Bなどブラックミュージックの影響を受けた勢力が、シンガーソングライター系に代わって韓国大衆音楽の主流となった。彼らのダンスや美意識は、当時のアメリカの黒人文化の流行に強く影響された。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/seo-taiji-and-boys-seo-taiji-and-boys/",
+"Pitchfork"
+],
+[
+"https://au.rollingstone.com/music/music-lists/korean-pop-100-greatest-songs-list-48674/seo-taiji-and-boys-i-know-48766",
+"au.rollingstone.com"
+],
+[
+"https://www.koreajoongangdaily.com/entertainment/dont-call-it-a-comeback-hip-hop-reemerging-in-korea-after-playing-key-role-in-k-pops-history/11963397",
+"koreajoongangdaily.com"
+]
+]
+}
+},
+"kpop>trot": {
+"c": {
+"t": "SMエンターテインメントなどK-POPの大手事務所がトロットとK-POPを組み合わせる動きを進め、Mytroのようなアイドル形式のトロットグループが生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Trot_(music)",
+"ウィキペディア（英語）「Trot (music)」"
+],
+[
+"https://www.koreajoongangdaily.com/entertainment/why-trot-revival-the-old-fashioned-genre-selling-out-koreas-stadiums-while-k-pop-wows-abroad/12005002",
+"koreajoongangdaily.com"
+]
+]
+}
+},
+"k_hiphop>kpop": {
+"v": {
+"t": "1990年代のSeo Taiji and Jinuseanから2010年代のBigBang・Block Bに至るまで、ラップを楽曲に組み込む歌唱スタイルがK-POPの表現の中に定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Korean_hip-hop",
+"ウィキペディア（英語）「Korean hip-hop」"
+],
+[
+"https://www.grammy.com/news/how-are-k-pop-hip-hop-connected-history-moon-night-club-idols-videos/",
+"grammy.com"
+],
+[
+"https://www.koreajoongangdaily.com/entertainment/dont-call-it-a-comeback-hip-hop-reemerging-in-korea-after-playing-key-role-in-k-pops-history/11963397",
+"koreajoongangdaily.com"
+]
+]
+},
+"c": {
+"t": "K-ヒップホップ側のアーティストとK-POPアイドルが楽曲で共演するコラボレーション文化が広がった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Korean_hip-hop",
+"ウィキペディア（英語）「Korean hip-hop」"
+],
+[
+"https://www.koreajoongangdaily.com/entertainment/dont-call-it-a-comeback-hip-hop-reemerging-in-korea-after-playing-key-role-in-k-pops-history/11963397",
+"koreajoongangdaily.com"
+]
+]
+}
 }
 }
