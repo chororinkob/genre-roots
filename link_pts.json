@@ -29470,5 +29470,373 @@
 ]
 ]
 }
+},
+"french_house>funky_house": {
+"r": {
+"t": "フレンチハウスは、四つ打ちのキックにディスコ由来のハイハットパターンを重ねるリズムの型を持つ。この型は、ファンキーハウスにそのまま受け継がれた。",
+"src": []
+},
+"h": {
+"t": "フレンチハウスは、ディスコやファンクのレコードをサンプリングしてループを作り、そこにマイナー7th系のコード進行を使った。この手法は、ファンキーハウスにも受け継がれた。",
+"src": []
+},
+"i": {
+"t": "フレンチハウスは、ローパスフィルターを時間をかけて開閉し音の明るさを変化させるフィルタースウィープの手法と、ディスコのサンプルをループさせる音作りを用いた。この音作りは、ファンキーハウスにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "フレンチハウスを育てたパリのクラブシーンには、ディスコを愛好する気風があった。この気風は、ファンキーハウスのダンスフロア文化にも受け継がれた。",
+"src": []
+}
+},
+"acid_house>rave": {
+"r": {
+"t": "アシッドハウスは、120〜130BPM前後で四つ打ちのキックを延々と反復させるリズムを土台にした。この土台は、一晩中踊り続けるレイブのダンスの基盤になった。",
+"src": []
+},
+"i": {
+"t": "アシッドハウスは、ローランドTB-303のカットオフとレゾナンスを動かしてうねるようなアシッドベースの音色を生んだ。この音色は、アシッドハウスの現場から育った英国のレイブ文化を象徴する音になった。",
+"src": [
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2008/07/emusic-dozen-classic-rave-directors-cut.html",
+"energyflashbysimonreynolds.blogspot.com"
+]
+]
+},
+"c": {
+"t": "アシッドハウスは、倉庫や野外に大勢が集まり一晩中踊るクラブカルチャーを生んだ。この文化は、レイブという大規模なダンスイベント文化の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/house-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Rave",
+"ウィキペディア（英語）「Rave」"
+]
+]
+}
+},
+"acid_house>trance": {
+"h": {
+"t": "アシッドハウスには、短いフレーズを反復させながら少しずつ音を足し引きしていく構成の作り方があった。この作り方は、トランスの長いビルドアップから一体感のある展開に至る曲の形に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アシッドハウスは、TB-303のフィルターを演奏しながら動かして音色を変化させる奏法を使った。この奏法は、トランスの中でもアシッドトランスやハードトランスの制作に受け継がれ、歪んだ303の音を重ねる音作りにつながった。",
+"src": [
+[
+"https://grayarea.co/magazine/a-history-of-the-roland-303-in-10-tracks",
+"grayarea.co「A History of the Roland 303 in 10 Tracks」"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_trance",
+"ウィキペディア（英語）「Acid trance」"
+]
+]
+}
+},
+"acid_house>acid_techno": {
+"i": {
+"t": "アシッドハウスは、TB-303のカットオフとレゾナンスを動かして酸っぱいベースの音色を作った。この音色は、テクノの硬質な四つ打ちビートと組み合わされ、アシッドテクノの核になる音作りになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2016/06/london-acid-techno-feature",
+"daily.redbullmusicacademy.com「London Acid Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_techno",
+"ウィキペディア（英語）「Acid techno」"
+]
+]
+}
+},
+"acid_house>acid_trance": {
+"i": {
+"t": "アシッドハウスは、TB-303のつまみを演奏しながら動かし、ベースラインの音色を少しずつ変化させる奏法を使った。この奏法は、アシッドトランスでも中心的な音作りの手法として受け継がれた。",
+"src": [
+[
+"https://articles.roland.com/acid-tracks-by-phuture/",
+"articles.roland.com"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_trance",
+"ウィキペディア（英語）「Acid trance」"
+]
+]
+}
+},
+"acid_house>breakbeat_hardcore": {
+"r": {
+"t": "アシッドハウスを含むハウスの四つ打ちキックが、ヒップホップから取り込んだブレイクビートと組み合わされた。この組み合わせが、ブレイクビートハードコアのリズムの土台になった。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2008/07/emusic-dozen-classic-rave-directors-cut.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"i": {
+"t": "アシッドハウスのTB-303による酸っぱいベース音と、ハウス由来のシンセサウンドが、ブレイクビートハードコアの音作りにも取り入れられた。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2008/07/emusic-dozen-classic-rave-directors-cut.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+}
+},
+"acid_house>madchester": {
+"c": {
+"t": "アシッドハウスは、クラブでエクスタシーを使いながら一体になって踊る文化を広めた。この文化は、マンチェスターのロックバンドやファンにも浸透し、ダンサブルな音楽を志向する気風を生んだ。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/apr/21/madchester-manchester-stone-roses",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Madchester",
+"ウィキペディア（英語）「Madchester」"
+]
+]
+}
+},
+"acid_house>hard_trance": {
+"i": {
+"t": "アシッドハウスは、TB-303によるうなるようなアシッドベースの音色を生んだ。この音色は、ハードトランスの攻撃的で硬いサウンドの中に取り入れられた。",
+"src": [
+[
+"https://grayarea.co/magazine/a-history-of-the-roland-303-in-10-tracks",
+"grayarea.co「A History of the Roland 303 in 10 Tracks」"
+]
+]
+}
+},
+"balearic_beat>acid_house": {
+"c": {
+"t": "バレアリックビートは、イビサ島のクラブで様々なジャンルの曲を自由につなぐ折衷的なクラブ文化を育てた。この文化は、イギリスに持ち帰ったDJたちを通じて、アシッドハウスのクラブカルチャーが形づくられる土台になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2007/aug/12/electronicmusic",
+"ガーディアン「The birth of rave」"
+],
+[
+"https://en.wikipedia.org/wiki/Balearic_beat",
+"ウィキペディア（英語）「Balearic beat」"
+]
+]
+}
+},
+"acid_house>new_beat": {
+"i": {
+"t": "アシッドハウスのTB-303によるアシッドベースの音色が、ニューウェイブやEBM由来のシンセサウンドと組み合わされた。この組み合わせが、ニュービートの音作りの一要素になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2018/01/new-beat-feature/",
+"daily.redbullmusicacademy.com「The Story of New Beat」"
+],
+[
+"https://www.theguardian.com/music/2012/jul/02/sounds-europe-belgian-pop",
+"ガーディアン"
+]
+]
+}
+},
+"acid_house>big_beat": {
+"i": {
+"t": "アシッドハウスのTB-303によるうねるベースラインの音色が、ビッグビートでブレイクビートに重ねるシンセ音として取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Chemical-Brothers",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "アシッドハウスは、レイブの文化を築いた。この文化は、ロックの要素を取り入れたビッグビートのダンスフロア文化にも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Chemical-Brothers",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+]
+]
+}
+},
+"acid_house>goa_trance": {
+"i": {
+"t": "アシッドハウスのTB-303による酸っぱいベースの音色は、ゴアトランスにも取り入れられた。ゴアトランスは、この音色をより深く単調な方向へ発展させた。",
+"src": [
+[
+"https://www.attackmagazine.com/features/long-read/you-just-have-move-your-feet-30-years-acid/",
+"attackmagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Goa_trance",
+"ウィキペディア（英語）「Goa trance」"
+]
+]
+},
+"c": {
+"t": "アシッドハウスは、レイブのダンスカルチャーを築いた。この文化は、ゴアに集うヒッピーたちのフルムーンパーティー文化に受け継がれた。",
+"src": []
+}
+},
+"acid_house>psytrance": {
+"r": {
+"t": "サイケデリックトランスは、低音を刻み続けるキックの上に、ファンクやテクノ、アシッドハウス、ユーロダンス、トランスなど複数のジャンルから取り入れたリズムを重ねる。アシッドハウスの四つ打ちキックは、その中の一つとして取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Psychedelic_trance",
+"ウィキペディア（英語）「Psychedelic trance」"
+]
+]
+},
+"i": {
+"t": "アシッドハウスのTB-303によるアシッドベースの音色は、サイケデリックトランスのうねるベースラインを作る音作りに受け継がれた。",
+"src": [
+[
+"https://www.attackmagazine.com/features/long-read/you-just-have-move-your-feet-30-years-acid/",
+"attackmagazine.com"
+],
+[
+"https://ravenewworld.substack.com/p/a-post-colonial-history-of-psychedelic",
+"ravenewworld.substack.com「A POST-COLONIAL HISTORY OF PSYCHEDELIC T」"
+]
+]
+}
+},
+"acid_house>techno": {
+"i": {
+"t": "アシッドハウスのTB-303による酸っぱいベースの音色は、テクノのシンセサウンドの選択肢の一つとして取り入れられた。",
+"src": [
+[
+"https://www.attackmagazine.com/features/long-read/you-just-have-move-your-feet-30-years-acid/",
+"attackmagazine.com"
+],
+[
+"https://eprints.hud.ac.uk/id/eprint/18067/1/nbougaiefffinalthesis.pdf",
+"eprints.hud.ac.uk"
+]
+]
+},
+"c": {
+"t": "アシッドハウスが広めたレイブ文化は、テクノのダンスフロア文化にも共有された。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+]
+]
+}
+},
+"acid_house>jungle": {
+"c": {
+"t": "アシッドハウスが築いたイギリスのレイブ文化は、ジャングルが育った倉庫パーティーや海賊ラジオの文化的土壌になった。",
+"src": [
+[
+"https://www.afropop.org/articles/first-draft-simon-reynolds-interview",
+"afropop.org"
+],
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+]
+]
+}
+},
+"funky_house>nu_disco": {
+"r": {
+"t": "ファンキーハウスには、ファンクのベースラインを強調したグルーヴ感のある四つ打ちリズムがあった。このリズムは、ニューディスコの踊れるビートに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+],
+[
+"https://en.wikipedia.org/wiki/Nu-disco",
+"ウィキペディア（英語）「Nu-disco」"
+]
+]
+}
+},
+"funky_house>uk_funky": {
+"r": {
+"t": "ファンキーハウスにある打楽器中心のグルーヴ感が、UKファンキー特有のリズムパターンを形づくる要素の一つになった。",
+"src": [
+[
+"https://www.beatportal.com/articles/399902-the-lasting-legacy-of-uk-funky",
+"beatportal.com「The Lasting Legacy of UK Funky」"
+]
+]
+}
+},
+"funky_house>tech_house": {
+"r": {
+"t": "ファンキーハウスの打楽器を中心にしたリズム要素と陽気なエネルギーが、テックハウスに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+},
+"i": {
+"t": "ファンキーハウスにあった、ファンクの影響を受けたベースラインとディスコ風のサンプルを使う音作りが、テックハウスの制作にも取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funky_house",
+"ウィキペディア（英語）「Funky house」"
+]
+]
+}
+},
+"acid_house>minimal_techno": {
+"r": {
+"t": "アシッドハウスには、短いフレーズを淡々と反復させるリズムの作り方があった。この作り方は、ミニマルテクノの削ぎ落とされた反復ビートの土台になった。",
+"src": []
+},
+"i": {
+"t": "アシッドハウスでTB-303のカットオフを少しずつ動かして音を変化させる奏法は、ミニマルテクノにも受け継がれた。リチー・ホウティンは、この奏法で303を操作しながら曲を展開させた。",
+"src": [
+[
+"https://eprints.hud.ac.uk/id/eprint/18067/1/nbougaiefffinalthesis.pdf",
+"eprints.hud.ac.uk"
+],
+[
+"https://www.beatportal.com/articles/40294-beatports-definitive-history-of-techno",
+"beatportal.com"
+]
+]
+}
+},
+"acid_house>nitzhonot": {
+"i": {
+"t": "アシッドハウスのTB-303によるベースラインを歪ませ加速させたような音色は、ニッチョノットの重く攻撃的なアシッドサウンドの元になった。",
+"src": []
+}
 }
 }
