@@ -30444,5 +30444,380 @@
 ]
 ]
 }
+},
+"electro_house>big_room": {
+"h": {
+"t": "エレクトロハウスで多用された、長いビルドアップのあとに激しいドロップへなだれ込む曲の構成を、ビッグルームハウスは同じ形のまま受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+],
+[
+"https://en.wikipedia.org/wiki/Big_room_house",
+"ウィキペディア（英語）「Big room house」"
+]
+]
+},
+"i": {
+"t": "エレクトロハウスで鳴らされていた、ひずませて荒く唸らせるベースシンセの音色を、ビッグルームハウスはドロップの主役となるリード音に取り入れた。",
+"src": []
+}
+},
+"electro_house>edm": {
+"i": {
+"t": "エレクトロハウスの、のこぎり波にひずみを加えたベースシンセと、四つ打ちの大きなキックの音作りは、アメリカで『EDM』と呼ばれるようになったダンスミュージックの音作りを支える柱の一つになった。",
+"src": [
+[
+"https://www.theguardian.com/music/2012/aug/02/how-rave-music-conquered-america",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+},
+"c": {
+"t": "エレクトロハウスが持っていたパンクに通じる攻撃的な気質が、ひずんだ中音域ベースを特徴とするブロステップと混ざり合い、アメリカで『EDM』と呼ばれるようになったダンスミュージックのサブカルチャーを形づくった。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/sep/29/skrillex-dubstep-interview",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_house",
+"ウィキペディア（英語）「Electro house」"
+]
+]
+}
+},
+"big_room>electro_house": {
+"i": {
+"t": "ビッグルームハウスで鳴らされた、会場全体に広がる太いリードシンセの音が、2010年代なかば以降のエレクトロハウスの音作りにも取り入れられた。",
+"src": []
+}
+},
+"electro_house>moombahton": {
+"r": {
+"t": "エレクトロハウスに近いダッチハウスの、4/4拍子で全ての拍にキックが入る重いリズムを、ムンバートンはレゲトンに近い108BPMまで落とし、そこにレゲトンの跳ねるリズムを重ねて作り直した。",
+"src": [
+[
+"https://www.npr.org/blogs/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+],
+[
+"http://www.thefader.com/2010/03/05/dave-nada-creator-of-moombahton-interview-mp3s",
+"thefader.com"
+]
+]
+},
+"h": {
+"t": "エレクトロハウスに近いダッチハウスの、大きなビルドアップとドロップを繰り返す曲の構成を、ムンバートンはそのまま引き継いだ。",
+"src": [
+[
+"https://www.npr.org/blogs/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+]
+]
+},
+"i": {
+"t": "エレクトロハウスに近いダッチハウスの楽曲を本来の再生速度より遅く回したことからムンバートンが生まれ、テンポを落としたシンセリードとキックの音がそのまま引き継がれている。",
+"src": [
+[
+"https://www.npr.org/blogs/therecord/2011/03/19/134661427/moombahton-born-in-d-c-bred-worldwide",
+"npr.org"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/microgenres-25th-anniversary/",
+"Pitchfork「25 Microgenres That (Briefly) Defined th」"
+],
+[
+"https://www.insomniac.com/magazine/born-in-the-usa-our-favorite-american-made-genres/",
+"insomniac.com"
+],
+[
+"http://www.thefader.com/2010/03/05/dave-nada-creator-of-moombahton-interview-mp3s",
+"thefader.com"
+]
+]
+}
+},
+"electro_house>melbourne_bounce": {
+"i": {
+"t": "エレクトロハウスで使われていたスタブ系シンセの音色が、メルボルンバウンスの音作りを構成する要素の一つとして取り入れられた。",
+"src": [
+[
+"https://www.complex.com/music/2013/08/melbourne-house-djs/",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Melbourne_bounce",
+"ウィキペディア（英語）「Melbourne bounce」"
+]
+]
+}
+},
+"electroclash>electro_house": {
+"i": {
+"t": "エレクトロクラッシュで使われていた、初期エレクトロ風のアナログシンセベースの硬い音色が、エレクトロハウスのひずんだシンセサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "エレクトロクラッシュが持っていたパンクに通じる荒々しいエネルギーと、挑発的な衣装や見た目を前面に出すクラブの空気が、初期エレクトロハウスのシーンの皮肉めいた挑発的な雰囲気に受け継がれた。",
+"src": []
+}
+},
+"jungle>two_step": {
+"r": {
+"t": "ジャングルの、ブレイクビートを細かく刻んで崩したシンコペーションの感覚が、2ステップの「キックを一拍抜く」独特の跳ねるリズムパターンへと形を変えて受け継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+]
+]
+},
+"i": {
+"t": "ジャングルの、サブベースを効かせて低音を落とす感覚と、ダブのベースラインを半分の速さで動かす感覚が、2ステップの低音の効いたベースラインに受け継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"v": {
+"t": "ジャングルのMCが声を張り上げる歌い方の感覚が、ライブの前面に立って声を出す2ステップのMCのスタイルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+},
+"c": {
+"t": "ジャングル系・ガラージ系の海賊ラジオ局という文化が、2ステップにも受け継がれた。ジャングル局として始まった放送局が、のちにガラージ寄りへ変わっていった流れがその例である。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2024/01/a-quarter-century-of-ukg.html",
+"energyflashbysimonreynolds.blogspot.com"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+}
+},
+"two_step>grime": {
+"r": {
+"t": "2ステップの官能的なスウィングのリズムを、グライムは退け、硬く無機質な電子ビートに置き換えた。この置き換えによって生まれたビートが、グライムのリズムの土台になった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_7_grime_anda-little-dubstep_2005_",
+"thewire.co.uk"
+]
+]
+},
+"i": {
+"t": "2ステップの重い低音ベースラインの音作りが、グライムの沈み込むようなベースサウンドに引き継がれた。",
+"src": []
+},
+"c": {
+"t": "2ステップのMCがトラックに乗せて喋る文化と、海賊ラジオ局を使って曲を広めるロンドンのシーンのあり方が、グライムのMC文化と放送文化に受け継がれた。ただしMCの役割は、進行役から本格的にラップするMCへと変わった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_7_grime_anda-little-dubstep_2005_",
+"thewire.co.uk"
+],
+[
+"https://www.theguardian.com/arts/features/story/0",
+"ガーディアン"
+]
+]
+}
+},
+"two_step>future_garage": {
+"r": {
+"t": "2ステップの、キックを間引いて生まれる跳ねるシンコペーションのリズムが、フューチャーガラージでは音数を減らしたまばらなビートとして受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/future-garage-guide",
+"masterclass.com"
+],
+[
+"https://www.masterclass.com/articles/uk-garage-music-guide",
+"masterclass.com"
+],
+[
+"https://pitchfork.com/features/article/why-burials-untrue-is-the-most-important-electronic-album-of-the-century-so-far/",
+"Pitchfork「Why Burial’s Untrue Is the Most Importan」"
+]
+]
+},
+"i": {
+"t": "2ステップの楽曲『Stone Cold』にあった陰のある沈んだベース音が、フューチャーガラージを代表するバリアルの音作りに引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/why-burials-untrue-is-the-most-important-electronic-album-of-the-century-so-far/",
+"Pitchfork「Why Burial’s Untrue Is the Most Importan」"
+],
+[
+"https://www.masterclass.com/articles/future-garage-guide",
+"masterclass.com"
+]
+]
+},
+"c": {
+"t": "2ステップが持っていた感情のうち、熱っぽい官能的な面ではなく、切なさや渇望の感覚だけが、フューチャーガラージの世界観に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/why-burials-untrue-is-the-most-important-electronic-album-of-the-century-so-far/",
+"Pitchfork「Why Burial’s Untrue Is the Most Importan」"
+]
+]
+}
+},
+"two_step>uk_bass": {
+"r": {
+"t": "2ステップの、拍を崩して跳ねさせるシンコペーションのリズム処理が、UKベースの音楽家たちの作品にも取り入れられ、ダブステップ以降のベースミュージックに残る要素になった。",
+"src": []
+}
+},
+"jungle>speed_garage": {
+"r": {
+"t": "ジャングルのブレイクビートが、スピードガラージでは速くした4つ打ちのガラージハウスのリズムと組み合わされ、スネアを2拍目と4拍目のキックに重ねる形で取り入れられた。",
+"src": [
+[
+"https://www.masterclass.com/articles/speed-garage-music-guide",
+"masterclass.com"
+],
+[
+"https://www.theguardian.com/music/2023/mar/31/we-did-top-of-the-pops-with-a-track-made-in-our-kitchen-how-speed-garage-revved-up-club-culture",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "ジャングル由来のうねる重いベースと、ジャングルやダブのサイレンなどの効果音が、スピードガラージに取り入れられた。ただしベースの音作りは、ジャングルのままではなく、より旋律的な音へと作り変えられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2023/mar/31/we-did-top-of-the-pops-with-a-track-made-in-our-kitchen-how-speed-garage-revved-up-club-culture",
+"ガーディアン"
+],
+[
+"https://www.masterclass.com/articles/speed-garage-music-guide",
+"masterclass.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_garage",
+"ウィキペディア（英語）「Speed garage」"
+]
+]
+},
+"v": {
+"t": "ジャングルを代表する声の加工である、時間を引き伸ばしたタイムストレッチボーカルの技法が、スピードガラージにも取り入れられた。MCの声を乗せる余白を残したり、MCの声をサンプリングしたりする手法も受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2023/mar/31/we-did-top-of-the-pops-with-a-track-made-in-our-kitchen-how-speed-garage-revved-up-club-culture",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "ジャングルのレイヴに通っていた客の多くが、ジャングルの暗い雰囲気に飽きてスピードガラージのクラブへ流れ込んだ。スピードガラージは、ジャングルから要素を借りつつもその暗さへの反動として生まれ、レゲエのサウンドシステム文化も取り入れた。",
+"src": [
+[
+"https://www.theguardian.com/music/2023/mar/31/we-did-top-of-the-pops-with-a-track-made-in-our-kitchen-how-speed-garage-revved-up-club-culture",
+"ガーディアン"
+]
+]
+}
+},
+"speed_garage>two_step": {
+"r": {
+"t": "スピードガラージの4つ打ちのキックから2拍目と4拍目のキックを抜く処理が、2ステップのリズムパターンとして確立された。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+],
+[
+"https://www.masterclass.com/articles/uk-garage-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_garage",
+"ウィキペディア（英語）「UK garage」"
+]
+]
+},
+"i": {
+"t": "スピードガラージの重い低音ベースの流れをくみながら、2ステップの低音は、弾むベースラインと重く沈むブーンという音へと大きく発展した。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+]
+]
+},
+"c": {
+"t": "スピードガラージが全国的に流行したことへの反応として、2ステップはロンドンの海賊ラジオで、ガラージをもう一度ロンドンだけのものにしようとする試みとして広まった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum-series_6_two-step-garage_1999_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/2-step_garage",
+"ウィキペディア（英語）「2-step garage」"
+]
+]
+}
+},
+"techno>big_room": {
+"i": {
+"t": "テクノに由来するスーパーソウ(supersaw)のシンセ音色が、ビッグルームハウスの音作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Big_room_house",
+"ウィキペディア（英語）「Big room house」"
+]
+]
+}
+},
+"big_room>jungle_terror": {
+"c": {
+"t": "ビッグルームハウスのような、大規模なフェスのメインステージを埋め尽くす派手な演出と高揚感をあおる空気が、ジャングルテラーが生まれる土台となる文化背景になった。",
+"src": []
+}
+},
+"hardstyle>big_room": {
+"i": {
+"t": "ハードスタイルの、キックの音自体をベースラインの音程に合わせてゆがませる『ピッチドキック』の技法が、のちにビッグルームハウスにも広まった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
 }
 }
