@@ -32220,5 +32220,210 @@
 ]
 ]
 }
+},
+"happy_hardcore>j_core": {
+"r": {
+"t": "ハッピーハードコアの高速な4つ打ちキックとブレイクビートを織り交ぜた疾走感のあるビートが、Jコアのリズムの骨格になった。",
+"src": []
+},
+"h": {
+"t": "ハッピーハードコアの明るいメジャーキーのシンセメロディーと分かりやすいコード進行が、Jコアにおけるアニメ音楽を思わせる旋律の土台になった。",
+"src": []
+},
+"c": {
+"t": "ハッピーハードコアのレイヴ由来の陽気で高揚感のある雰囲気が、日本のアニメやゲーム音楽の文化と結びつき、Jコア特有のオタク文化圏の世界観を作った。",
+"src": []
+}
+},
+"happy_hardcore>nightcore": {
+"h": {
+"t": "回転数を上げると音程も同時に上がるため、ハッピーハードコアのレコードを早回しする発想が、曲全体のキーを高く変えたようなナイトコア特有の甲高い響きの土台になった。",
+"src": []
+},
+"v": {
+"t": "ハッピーハードコアのバンド、スクーターの甲高く張り上げる歌い方から影響を受け、ナイトコアの制作者はその歌唱法を取り入れた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/nightcore-list",
+"daily.bandcamp.com"
+],
+[
+"https://web.archive.org/web/20160918143535/http://nesthq.com/nightcore",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Scooter_(band)",
+"ウィキペディア（英語）「Scooter (band)」"
+]
+]
+},
+"c": {
+"t": "ハッピーハードコアの明るい雰囲気が生み出すダンスフロアの高揚感を自分たちの音楽に取り込みたいという思いが、ナイトコアを生み出す動機になった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/nightcore-list",
+"daily.bandcamp.com"
+]
+]
+}
+},
+"happy_hardcore>uk_hardcore_genre": {
+"i": {
+"t": "ハッピーハードコアで多用されたピアノの音色や刺すようなシンセのスタブ音が、UKハードコアの音作りに引き継がれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://www.masterclass.com/articles/happy-hardcore-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Happy_hardcore",
+"ウィキペディア（英語）「Happy hardcore」"
+]
+]
+}
+},
+"happy_hardcore>hands_up": {
+"r": {
+"t": "ハッピーハードコアの4つ打ちキックを軸にした疾走感のあるビートが、ハンズアップの基本リズムの土台になった。",
+"src": []
+},
+"v": {
+"t": "ハッピーハードコアの高揚感を煽る女性ボーカルやシャウト気味のかけ声の歌い方が、ハンズアップのボーカルスタイルに受け継がれた。",
+"src": []
+}
+},
+"happy_hardcore>mashcore": {
+"r": {
+"t": "ハッピーハードコアの160BPMを超える高速ビートが、マッシュコアの性急で畳みかけるようなリズムの土台になった。",
+"src": []
+},
+"c": {
+"t": "マッシュコアの作り手であるシットマットらは、マッシュアップに加えてハッピーハードコアやレイヴの方向性を取り入れ、軽妙でユーモラスな音を生み出した。この姿勢がマッシュコア特有の文化背景を形づくった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+}
+},
+"gabber>happy_hardcore": {
+"i": {
+"t": "オランダのガバをはじめとするヨーロッパ大陸のハードコアテクノが持つ、歪んだ909の4つ打ちキックの音作りが、ブレイクビートの比重が下がった後期のハッピーハードコアのキックの音色に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Happy_hardcore",
+"ウィキペディア（英語）「Happy hardcore」"
+]
+]
+}
+},
+"breakbeat_hardcore>happy_hardcore": {
+"r": {
+"t": "ブレイクビートハードコアで使われたファンクのドラムブレイクをサンプリングしたリズムパターンが、ハッピーハードコアの初期の形に残った。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"h": {
+"t": "ブレイクビートハードコアのピアノロールによるコード進行が、ハッピーハードコアの楽曲構成の基礎になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"i": {
+"t": "ブレイクビートハードコアのピアノの音色やサンプリングされたブレイクの音が、ハッピーハードコアの音作りに引き継がれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"v": {
+"t": "ブレイクビートハードコアの高揚感のあるボーカルの使い方が、ハッピーハードコアのボーカルスタイルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"c": {
+"t": "ブレイクビートハードコアが持つUKレイヴシーンの熱気あふれる文化が、ハッピーハードコアに引き継がれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Happy_hardcore",
+"ウィキペディア（英語）「Happy hardcore」"
+]
+]
+}
+},
+"happy_hardcore>hyperpop": {
+"r": {
+"t": "ハッピーハードコアのような大衆的でアップテンポなダンスミュージックの勢いが、ハイパーポップの疾走感のあるビートの要素の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"v": {
+"t": "ハイパーポップの出発点となったPCミュージックは、ハッピーハードコアの高く張り上げるボーカルの音域や、声の高さを上げる加工を取り入れた。",
+"src": [
+[
+"https://www.theguardian.com/music/2014/sep/12/pc-music-sophie-ag-cook-cute-dance",
+"ガーディアン"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"c": {
+"t": "ハッピーハードコアが持つ、絵本のキャラクターを思わせるようなポップで鮮やかな視覚イメージと、気取らず楽しむ姿勢を、新しい世代の作り手たちが取り入れ、ハイパーポップの世界観を形づくった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/08/happy-hardcore-feature/",
+"daily.redbullmusicacademy.com「Happy Hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+}
 }
 }
