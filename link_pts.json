@@ -213,6 +213,19 @@
 "timeline.carnegiehall.org"
 ]
 ]
+},
+"v": {
+"t": "ファンクではザップなどがトークボックスで声を加工する奏法を試み、これをスライ・ストーンが持ち込みジョージ・クリントンが広めた。エレクトロはこの声を機械的に加工する奏法を受け継ぎ、ボコーダーで加工した声を特徴の一つとした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://timeline.carnegiehall.org/genres/electro-funk",
+"timeline.carnegiehall.org"
+]
+]
 }
 },
 "funk>funky_house": {
@@ -891,6 +904,19 @@
 "c": {
 "t": "ファンクが持つ宇宙や未来への想像が、ロボットや機械を演じる世界観につながった。",
 "src": []
+},
+"v": {
+"t": "ファンクのザップなどは1970年代末から80年代初めにかけてトークボックスで声を加工する奏法を試みた。エレクトロファンクはこの奏法を受け継ぎ、ボコーダーによる声の加工を多用する。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Electro_(music)",
+"ウィキペディア（英語）「Electro (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Zapp",
+"ウィキペディア（英語）「Zapp」"
+]
+]
 }
 },
 "funk>southern_hiphop": {
@@ -1984,6 +2010,15 @@
 "djnajade.com"
 ]
 ]
+},
+"h": {
+"t": "フレンチハウスはディスコのサンプルから着想した独自のフックを作り、それまでのジャンルより厚い和声の土台を持った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/French_house",
+"ウィキペディア（英語）「French house」"
+]
+]
 }
 },
 "disco>post_disco": {
@@ -2081,6 +2116,15 @@
 },
 "v": {
 "t": "ダンス色の強いバンドは、ディスコの耳に残る決まり文句に由来する、繰り返しの言い回しを歌に使う。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+},
+"c": {
+"t": "ダンスパンクはディスコとパンクが合流して生まれたジャンルで、都会的な雰囲気や芸術的な解放感、主流文化への反発を特徴とする。",
 "src": [
 [
 "https://en.wikipedia.org/wiki/Dance-punk",
@@ -2226,6 +2270,19 @@
 [
 "https://philadelphiaencyclopedia.org/essays/tsop-the-sound-of-philadelphia/",
 "philadelphiaencyclopedia.org"
+]
+]
+},
+"v": {
+"t": "フィリーソウルは1960年代のR&Bのリズム隊にポップなボーカルの伝統を組み合わせ、これがディスコの下地になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Philadelphia_soul",
+"ウィキペディア（英語）「Philadelphia soul」"
+],
+[
+"https://soulfuss.com/philly-soul-guide/",
+"soulfuss.com"
 ]
 ]
 }
@@ -2478,6 +2535,15 @@
 "https://en.wikipedia.org/wiki/Hi-NRG",
 "ウィキペディア（英語）「Hi-NRG」"
 ],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+]
+]
+},
+"c": {
+"t": "ディスコの欧州系であるユーロディスコは、その約20年後に生まれたユーロダンスと似た文化的文脈を共有した。",
+"src": [
 [
 "https://en.wikipedia.org/wiki/Eurodance",
 "ウィキペディア（英語）「Eurodance」"
@@ -4692,6 +4758,15 @@
 [
 "https://en.wikipedia.org/wiki/Enka",
 "ウィキペディア（英語）「Enka」"
+]
+]
+},
+"h": {
+"t": "歌謡浪曲以降、和の旋律やマイナー音階が流行歌・歌謡曲で多く使われるようになり、それが演歌につながった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/浪曲",
+"ウィキペディア（日本語）「浪曲」"
 ]
 ]
 }
