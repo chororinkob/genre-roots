@@ -65797,5 +65797,398 @@
 ]
 ]
 }
+},
+"pop_rock>arena_rock": {
+"h": {
+"t": "サビに覚えやすいフックを置く単純明快なコード進行というポップロックの作曲の型が、アリーナロックの大合唱向けの壮大なコーラス部分に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "大衆に親しまれる曲で売れることを目指すポップロックの姿勢が、巨大な会場を満員にして商業的な成功を収めるアリーナロックのショーの文化に受け継がれた。",
+"src": []
+}
+},
+"lofi_rock>bedroom_pop": {
+"i": {
+"t": "テープヒスやノイズを消さずに残す、あえて音質を粗くするLo-fiの録音の美学が、ベッドルームポップが自宅の簡素な機材で録った音をそのまま生かす手法に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Lo-fi_music",
+"ウィキペディア（英語）「Lo-fi music」"
+]
+]
+},
+"c": {
+"t": "大きなスタジオを介さず自分の部屋で曲を完結させるLo-fiのやり方が、ベッドルームポップの自主制作の姿勢にそのまま受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Lo-fi_music",
+"ウィキペディア（英語）「Lo-fi music」"
+]
+]
+}
+},
+"spirituals>gospel": {
+"r": {
+"t": "手拍子による複合的なポリリズムの伴奏と、規則正しい拍から外れるシンコペーションのノリが、ゴスペルに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/spiritual",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+},
+"h": {
+"t": "旋律の3度や7度の音を半音下げて歌う、ブルーノートに通じる節回しが受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/spiritual",
+"ブリタニカ"
+],
+[
+"https://pages.stolaf.edu/americanmusic/2023/10/04/evolution-of-black-gospel-music-in-the-20th-century/",
+"pages.stolaf.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+},
+"v": {
+"t": "リードが呼びかけ会衆が応える掛け合いの歌い方と、節に即興で装飾を加える歌い回しが受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/spiritual",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ethnic/african-american-song/",
+"loc.gov"
+]
+]
+},
+"c": {
+"t": "奴隷制下の黒人たちが礼拝で歌ってきた、信仰を声で分かち合う教会のコミュニティのあり方が受け継がれた。",
+"src": [
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/ethnic/african-american-song/",
+"loc.gov"
+],
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+}
+},
+"gospel>roots_rock": {
+"h": {
+"t": "複数の声部を重ねるゴスペルのコーラスハーモニーが、ルーツロックのバンドの合唱にも取り入れられた。ザ・バンドのロバートソンはステイプル・シンガーズらの影響を挙げている。",
+"src": []
+},
+"v": {
+"t": "感情を抑えずまっすぐ声に出す、シャウトを交えたゴスペルの歌い方が、ルーツロックのボーカル表現に取り入れられた。",
+"src": []
+}
+},
+"gospel>swamp_rock": {
+"h": {
+"t": "複数の声を重ねて厚みを出すゴスペルのコーラスハーモニーが、スワンプロックのバッキングコーラスに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "声を張り上げて感情を訴えかけるゴスペルの歌い方が、スワンプロックの泥臭いボーカル表現に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "南部の黒人教会に根ざした信仰的な世界観が、スワンプロックの土着的な南部のムードに重なった。",
+"src": []
+}
+},
+"gospel>a_cappella": {
+"r": {
+"t": "手拍子やコール・アンド・レスポンスから生まれるゴスペル独特のグルーヴを、楽器を使わず声だけで再現しようとするヴォーカルパーカッションのリズムの作り方に引き継がれた。",
+"src": []
+},
+"h": {
+"t": "ゴスペル・カルテットが培ってきた、声を重ねるハーモニーの伝統が、テイク・シックスのコーラスワークに受け継がれた。",
+"src": [
+[
+"https://chicagosymphony.org/inside-the-music/article/18411/a-conversation-with-take-6-founder-claude-mck",
+"chicagosymphony.org"
+],
+[
+"https://en.wikipedia.org/wiki/Take_6",
+"ウィキペディア（英語）「Take 6」"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+},
+"v": {
+"t": "リードの声にコーラスが呼び交わす、掛け合いの歌い方が受け継がれた。",
+"src": []
+}
+},
+"polka>celtic_music": {
+"r": {
+"t": "2/4拍子でオフビートにアクセントを置き、130bpmを超える速いテンポで演奏するポルカのリズムの型が、アイルランド南西部スライヴ・ルアクラ地方の独特な奏法としてケルト音楽に取り入れられた。",
+"src": [
+[
+"https://www.itma.ie/blog/denis-murphy-breathnach-materials-polkas/",
+"itma.ie"
+],
+[
+"https://en.wikipedia.org/wiki/Polka",
+"ウィキペディア（英語）「Polka」"
+]
+]
+},
+"c": {
+"t": "中欧生まれのポルカが、アイルランド南西部スライヴ・ルアクラ地方の地域の音楽文化として根づいた。",
+"src": [
+[
+"https://www.itma.ie/blog/denis-murphy-breathnach-materials-polkas/",
+"itma.ie"
+],
+[
+"https://en.wikipedia.org/wiki/Polka",
+"ウィキペディア（英語）「Polka」"
+]
+]
+}
+},
+"merseybeat>pop_rock": {
+"r": {
+"t": "ドラムが軽快に刻むアップテンポの8ビートという、マージービートのシンプルなリズムの型が受け継がれた。",
+"src": []
+},
+"h": {
+"t": "I-IV-Vを中心にした分かりやすいコード進行で、覚えやすいサビを作るマージービートの作曲の型が受け継がれた。",
+"src": []
+},
+"i": {
+"t": "エレキギターとベース、ドラムだけの軽い編成によるマージービートの音作りが受け継がれた。",
+"src": []
+},
+"v": {
+"t": "リードボーカルに甘いコーラスハーモニーを重ねる、マージービートの素直な歌い方が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "リバプールのクラブシーンから広がった、気取らない若者向けのポップカルチャーが受け継がれた。",
+"src": []
+}
+},
+"gospel>ccm": {
+"v": {
+"t": "聖別派教会の感情的な叫びを抑え、幅広い聴衆に向けて穏やかにした現代的なゴスペルの歌い方が、ゴスペル出身のアンドレ・クラウチを通じてCCMのボーカル表現に受け継がれた。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2015/01/09/376154477/andra-crouch-who-moved-gospel-into-the-21st-century-has-died",
+"npr.org"
+],
+[
+"https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=1390&context=yjmr",
+"elischolar.library.yale.edu"
+]
+]
+},
+"c": {
+"t": "教会の礼拝や証しの場で音楽によって信仰を伝えてきたゴスペルの考え方が、流行の音楽語法を使って信仰を伝えるCCMの姿勢に受け継がれた。",
+"src": [
+[
+"https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=1390&context=yjmr",
+"elischolar.library.yale.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Contemporary_Christian_music",
+"ウィキペディア（英語）「Contemporary Christian music」"
+]
+]
+}
+},
+"pop_rock>ccm": {
+"h": {
+"t": "サビに覚えやすいフックを置く単純明快なコード進行というポップロックの作曲の型が、Newsboysのようなバンドを通じてCCMの曲作りに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ギター・ベース・ドラムのバンド編成によるポップロックの軽快な音作りが、CCMのバンドサウンドに受け継がれた。",
+"src": []
+}
+},
+"christmas_music>gospel": {
+"h": {
+"t": "伝統的なクリスマスキャロルの定番曲が、ゴスペル独自の和声づけで歌い直され、ゴスペルのクリスマスのレパートリーに取り入れられた。",
+"src": [
+[
+"https://news.web.baylor.edu/news/story/2023/timelessness-black-gospel-christmas-music",
+"news.web.baylor.edu"
+]
+]
+},
+"c": {
+"t": "降誕祭という季節の祝祭の場が、ゴスペルの録音や公演の定番の機会としてレパートリーに取り入れられた。",
+"src": [
+[
+"https://news.web.baylor.edu/news/story/2023/timelessness-black-gospel-christmas-music",
+"news.web.baylor.edu"
+],
+[
+"https://www.gospelflava.com/articles/christmassongs-classics.html",
+"gospelflava.com"
+]
+]
+}
+},
+"pop_rock>post_grunge": {
+"h": {
+"t": "覚えやすいサビを中心に据えたポップソングの構造という、ポップロックの作曲の型が、ポストグランジの曲作りにも取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-grunge",
+"ウィキペディア（英語）「Post-grunge」"
+]
+]
+}
+},
+"neo_acoustic>twee_pop": {
+"h": {
+"t": "オレンジ・ジュースに代表される、甘く繊細なコード進行を使うネオアコの作曲の型が、トゥイーポップに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "オレンジ・ジュースやジョセフK、ザ・スミスらに連なるネオアコのジャングリーギターの軽やかな音色が、C86世代のトゥイーポップの典型的なサウンドとして受け継がれた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/the-tape-that-invented-indie",
+"recordcollectormag.com"
+],
+[
+"https://www.thelineofbestfit.com/reviews/albums/various-artists-c86",
+"thelineofbestfit.com"
+]
+]
+},
+"c": {
+"t": "オレンジ・ジュースらが築いたポストカード・レコード由来の手作り感のある美意識が、C86世代のトゥイーポップの内向きな若者文化の背景の一つとして受け継がれた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/the-tape-that-invented-indie",
+"recordcollectormag.com"
+],
+[
+"https://www.thelineofbestfit.com/reviews/albums/various-artists-c86",
+"thelineofbestfit.com"
+],
+[
+"https://en.wikipedia.org/wiki/Orange_Juice_(band)",
+"ウィキペディア（英語）「Orange Juice (band)」"
+]
+]
+}
+},
+"j_rap>gacha_pop": {
+"r": {
+"t": "言葉を矢継ぎ早に詰め込むラップ特有の譜割りが、クリーピーナッツの「Bling-Bang-Bang-Born」のような曲を通じてガチャポップに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "メロディよりもリズムを重視して語るように歌うラップの発声が、ガチャポップに含まれるヒップホップ由来の曲に取り入れられた。",
+"src": []
+}
+},
+"j_rap>japanese_reggae": {
+"c": {
+"t": "地下シーンのMCコンテストでラッパーと競い合う場が、日本のレゲエDeeJayにとっても自分の語りの技を磨く場になった。",
+"src": [
+[
+"https://premium.kai-you.net/article/558",
+"premium.kai-you.net「ジャパニーズレゲエ再考」"
+]
+]
+}
+},
+"japanese_reggae>j_rap": {
+"r": {
+"t": "V.I.P.クルーが手がけたTWIGYの「夜行列車」のように、レゲエのゆったりとしたリズムパターンがラップのトラックに取り入れられた。",
+"src": [
+[
+"https://premium.kai-you.net/article/558/page/2",
+"premium.kai-you.net"
+]
+]
+},
+"v": {
+"t": "レゲエDeeJayのトースティングの節回しが、ラッパーの語り口に取り入れられた。",
+"src": [
+[
+"https://premium.kai-you.net/article/558/page/2",
+"premium.kai-you.net"
+]
+]
+},
+"c": {
+"t": "地下シーンのMCコンテストでレゲエDeeJayと競い合う場が、日本のラッパーにとっても自分の語りの技を磨く場になった。",
+"src": [
+[
+"https://premium.kai-you.net/article/558",
+"premium.kai-you.net「ジャパニーズレゲエ再考」"
+],
+[
+"https://premium.kai-you.net/article/558/page/2",
+"premium.kai-you.net"
+]
+]
+}
+},
+"barbershop>gospel": {
+"h": {
+"t": "テナー・リード・バリトン・バスの4声構成と、和音を滑らかにつなぐ「スワイプ」と呼ばれる装飾技法という、バーバーショップの和音づけの手法が、ゴスペルのカルテットのハーモニーに取り入れられた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+]
+]
+},
+"v": {
+"t": "楽器を使わず声だけで和音を敷き詰めて仕上げる、バーバーショップの無伴奏の歌い方が、伝統的な無伴奏のゴスペルの歌唱に受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+]
+]
+},
+"c": {
+"t": "バーバーショップはもともと黒人の伝統だった。白人中心の団体が1938年に黒人歌手を締め出して以降、黒人のハーモニー文化の中心という役割は、バーバーショップ・カルテットからゴスペル・カルテットに受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+]
+]
+}
 }
 }
