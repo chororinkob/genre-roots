@@ -52296,5 +52296,446 @@
 "t": "オペレッタの大衆娯楽性とロマンチックな世界観が、シュラーガーの世界観の起源になった。",
 "src": []
 }
+},
+"kwaito>amapiano": {
+"r": {
+"t": "クワイトが持つ、ゆったりとしたテンポで間を大きく取ったハウスのビートが、アマピアノでログドラムを使ってゆっくり揺れるグルーヴを作る土台になった。",
+"src": [
+[
+"https://mixmag.net/feature/amapiano-second-wave-south-africa-apartheid-kwaito-evolution-series",
+"mixmag.net"
+]
+]
+},
+"v": {
+"t": "クワイトの歌い手に見られるラップ調の歌い回しが、アマピアノの楽曲のラップ表現に受け継がれている。あるアマピアノの曲のラップは、クワイトの歌い手ムドゥ・マシレラの歌い方に似ているとされる。",
+"src": [
+[
+"https://www.stereofox.com/articles/amapiano-the-story-of-the-sound-taking-over-the-world/",
+"stereofox.com"
+],
+[
+"https://www.tandfonline.com/doi/full/10.1080/02533952.2024.2526251",
+"tandfonline.com"
+]
+]
+},
+"c": {
+"t": "クワイトが育てた南アフリカの都市部(タウンシップ)のダンスパーティー文化が、アマピアノが生まれ広がっていく舞台になった。",
+"src": [
+[
+"https://mixmag.net/feature/amapiano-second-wave-south-africa-apartheid-kwaito-evolution-series",
+"mixmag.net"
+]
+]
+}
+},
+"denpa_song>vocaloid_music": {
+"r": {
+"t": "電波ソングの、せわしなく高速に展開しブレイクを畳みかけるテンポが、電波ソング系と呼ばれるボカロ曲の疾走感あるリズムに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "電波ソングで好まれる目まぐるしい転調とサビで一気に盛り上がるコード進行が、電波ソング系ボカロ曲の曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "電波ソングで多用される甲高く加工されたシンセの音が、電波ソング系ボカロ曲の伴奏の音作りに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "電波ソングの、わざと舌足らずに高音で叫ぶように歌う誇張された歌い方が、電波ソング系ボカロ曲の歌声表現に取り入れられた。",
+"src": []
+}
+},
+"choral>barbershop": {
+"v": {
+"t": "合唱で鍛えられる、複数の声部を正確な音程で重ねて響かせる歌い方が、バーバーショップの無伴奏四重唱の歌唱の土台になった。",
+"src": []
+}
+},
+"barbershop>choral": {
+"h": {
+"t": "バーバーショップの属七和音を連ねていく進行と、倍音を響かせる「ロック&リング」の響かせ方が、大人数で歌うバーバーショップコーラスという合唱の一分野に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "バーバーショップで重視される、ビブラートを抑えて倍音を響かせる歌い方が、バーバーショップコーラスの歌唱法として合唱の世界に広まった。",
+"src": []
+}
+},
+"vocaloid_music>doujin_music": {
+"v": {
+"t": "ピッチやビブラートを打ち込みで細かく調整して歌声を作るボーカロイドの手法が、人間の歌い手を探さなくても歌モノを作れる技術として同人音楽の制作現場に広まった。",
+"src": [
+[
+"https://av.watch.impress.co.jp/docs/topic/1028922.html",
+"av.watch.impress.co.jp「CD不況の今、音楽を買いたい人が集まるイベント「M3」って何?」"
+],
+[
+"https://www.musicman.co.jp/interview/19183",
+"musicman.co.jp"
+]
+]
+},
+"c": {
+"t": "ボーマスやM3といった同人即売会にボーカロイド楽曲を扱うサークルが新たに数多く参入し、ボカロPどうしが交流する場として即売会の性格を広げた。",
+"src": [
+[
+"https://av.watch.impress.co.jp/docs/topic/1028922.html",
+"av.watch.impress.co.jp「CD不況の今、音楽を買いたい人が集まるイベント「M3」って何?」"
+],
+[
+"https://ja.wikipedia.org/wiki/THE_VOC@LOiD_M@STER",
+"ウィキペディア（日本語）「THE VOC@LOiD M@STER」"
+]
+]
+}
+},
+"doujin_music>vocaloid_music": {
+"i": {
+"t": "同人音楽のDTM制作で培われたシンセサイザーや打ち込みによる音作りの技術が、ボカロ曲の伴奏制作にそのまま受け継がれた。",
+"src": []
+},
+"c": {
+"t": "同人音楽に根づいていた、誰もが自主制作で楽曲を発表できるというオープンソース的な創作の発想が、ボカロPが個人で曲を作って発表していく文化の土台になった。",
+"src": [
+[
+"https://www.musicman.co.jp/interview/19183",
+"musicman.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/THE_VOC@LOiD_M@STER",
+"ウィキペディア（日本語）「THE VOC@LOiD M@STER」"
+]
+]
+}
+},
+"gregorian_chant>choral": {
+"h": {
+"t": "グレゴリオ聖歌の単旋律に声部を加えるオルガヌムという最古の多声の試みが、のちに14世紀から15世紀にかけて合唱へ多声の響きが広まっていく出発点になった。",
+"src": [
+[
+"https://www.britannica.com/art/organum",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/choral-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "無伴奏のユニゾンで歌う斉唱や、独唱と合唱が交互に応答する形の歌い方が、のちの教会合唱の歌唱法に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/choral-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "典礼のために聖歌隊が祈りの言葉を声に出して歌うという営みが、合唱という文化の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/choral-music",
+"ブリタニカ"
+]
+]
+}
+},
+"choral>a_cappella": {
+"r": {
+"t": "ルネサンス合唱で培われた、複数の声部がずれて入ってくる模倣対位法の重なり方が、アカペラで複数パートを絡み合わせるリズムの基盤になった。",
+"src": []
+},
+"h": {
+"t": "ジョスカン・デ・プレからパレストリーナへと受け継がれたフランドル楽派の多声の和声書法が、アカペラでパートを重ねて和音を作る基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/a-cappella",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "複数の声部を正確な音程で合わせて歌う合唱の訓練が、アカペラグループが声部を重ねて歌う技術の基盤になった。",
+"src": []
+},
+"c": {
+"t": "教会の典礼で育まれた合唱の様式が、のちに世俗の音楽にも使われるようになり、声を中心に音楽を作るアカペラという文化の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/a-cappella",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+}
+},
+"a_cappella>choral": {
+"r": {
+"t": "現代アカペラで発展した、口で打楽器音を再現するボイスパーカッションのリズムが、ポップスを歌う合唱団の編曲にリズムパートとして取り入れられている。",
+"src": [
+[
+"https://acda-publications.s3.us-east-2.amazonaws.com/choral_journals/CJJu-Ju18.pdf",
+"acda-publications.s3.us-east-2.amazonaws.com"
+]
+]
+},
+"h": {
+"t": "現代アカペラがポップス楽曲をジャズのような厚みのあるコードで編み直す手法が、合唱のポップスアレンジのコードづけに取り入れられている。",
+"src": []
+},
+"i": {
+"t": "口だけでベースラインやドラム、シンセの音まで再現するアカペラの声による音作りが、合唱でも声だけで様々な楽器の音を模す試みとして取り入れられている。",
+"src": [
+[
+"https://acdaeast.org/2024/09/24/myth-busting-5-misconceptions-on-contemporary-pop-a-cappella-in-the-choral-classroom/",
+"acdaeast.org"
+]
+]
+},
+"c": {
+"t": "映画やテレビ番組で広まった現代アカペラの人気が、学校の合唱団でポップス曲を編曲して歌う需要を高めた。",
+"src": [
+[
+"https://acda-publications.s3.us-east-2.amazonaws.com/choral_journals/CJJu-Ju18.pdf",
+"acda-publications.s3.us-east-2.amazonaws.com"
+],
+[
+"https://www.rarb.org/features/2018/11/varsity-vocals-history-competitive-acappella/",
+"rarb.org"
+]
+]
+}
+},
+"choral>christmas_music": {
+"i": {
+"t": "伴奏なしの声だけで厳かに響かせる合唱の音作りが、キャロルを無伴奏または控えめな伴奏で歌う音作りに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "聖歌隊が声部を揃えて歌う合唱の歌唱法が、クリスマスキャロルを教会や街角で歌う際の歌い方の基盤になった。",
+"src": []
+},
+"c": {
+"t": "宗教改革によって典礼の外でも合唱曲を集団で歌う習慣が広がったことが、クリスマス讃美歌に親しむ土台の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/carol",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+]
+]
+}
+},
+"christmas_music>choral": {
+"h": {
+"t": "新しく書かれたクリスマスキャロルの親しみやすいコード進行が、合唱団のレパートリーの和音づくりに取り込まれた。",
+"src": []
+},
+"i": {
+"t": "キャロルで使われる鐘やハンドベルを思わせる澄んだ響きが、合唱編曲の音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "クリスマスの時期に特別な音楽を演奏する習慣が、キャロル礼拝という形式を生み、教会や学校の聖歌隊に広く採用される演奏機会として合唱文化に根づいた。",
+"src": [
+[
+"https://www.britannica.com/art/Christmas-carol",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+],
+[
+"https://en.wikipedia.org/wiki/Nine_Lessons_and_Carols",
+"ウィキペディア（英語）「Nine Lessons and Carols」"
+]
+]
+}
+},
+"vocaloid_music>gacha_pop": {
+"r": {
+"t": "ボカロ曲に特徴的な、早口の言葉を詰め込みながら目まぐるしく展開するリズムが、ガチャポップの曲作りのテンポ感に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ボカロ曲で好まれる、転調を重ねながらサビで一気に盛り上がるコード進行が、ガチャポップの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "打ち込みを基調にした電子音によるボカロ曲の音作りが、DTMやエレクトロサウンドを取り入れたガチャポップのサウンド作りに受け継がれた。",
+"src": [
+[
+"https://realsound.jp/2024/09/post-1777538_2.html",
+"realsound.jp"
+]
+]
+},
+"v": {
+"t": "ボーカロイドの歌声表現が、星街すいせいをはじめボーカロイドをルーツに持つガチャポップのアーティストの歌い方の原点になっている。",
+"src": [
+[
+"https://spotifynewsroom.jp/2024-08-30/gacha-pop/",
+"spotifynewsroom.jp「「Gacha Pop」ローンチから1年、日本の多様な音楽を世界へ届ける場に」"
+]
+]
+},
+"c": {
+"t": "ニコニコ動画を中心に個人がボカロPとして曲を発表してきた文化が、ガチャポップのアーティストが自身のルーツをボーカロイドに置くという背景を作った。",
+"src": [
+[
+"https://spotifynewsroom.jp/2024-08-30/gacha-pop/",
+"spotifynewsroom.jp「「Gacha Pop」ローンチから1年、日本の多様な音楽を世界へ届ける場に」"
+],
+[
+"https://ja.wikipedia.org/wiki/ガチャポップ",
+"ウィキペディア（日本語）「ガチャポップ」"
+]
+]
+}
+},
+"shoka>choral": {
+"v": {
+"t": "学校唱歌で行われた、全員で同じ旋律を声に出して合わせる斉唱の訓練が、日本で合唱のために声を重ねる歌い方の土台になった。",
+"src": []
+},
+"c": {
+"t": "明治以降の学校教育に唱歌の時間が組み込まれたことが、日本で合唱活動が学校を中心に広がっていく土台になった。",
+"src": []
+}
+},
+"doyo>choral": {
+"v": {
+"t": "童謡で培われた、子どもにも歌いやすい素朴な旋律をやさしい声で歌う歌い方が、児童合唱団の歌唱法の基盤になった。",
+"src": []
+},
+"c": {
+"t": "童謡を広める活動として設立された音羽ゆりかご会や、のちにNHKが組織した東京放送児童合唱団といった児童合唱団が、童謡を歌い継ぐ担い手になった。",
+"src": [
+[
+"https://doyo-gakkai.com/history-of-songs/",
+"doyo-gakkai.com「唱歌・童謡の歴史について」"
+]
+]
+}
+},
+"warabe_uta>choral": {
+"h": {
+"t": "わらべうたの素朴な旋律を生かしながら、信長貴富「7つの子ども歌」や間宮芳生「五つのわらべうた」のように立体的な響きやポリフォニーを加えて編曲する手法が、合唱曲としてのわらべうたのアレンジに取り入れられた。",
+"src": [
+[
+"https://www.editionkawai.jp/item/detail/92932/",
+"editionkawai.jp"
+],
+[
+"https://shop.zen-on.co.jp/music/126930027298/?page=1",
+"shop.zen-on.co.jp"
+]
+]
+},
+"v": {
+"t": "「ずいずいずっころばし」のようなわらべうたを間宮芳生が児童合唱(女声合唱)用に編曲する際には、原曲が持つ素朴な味わいを大切にして歌わせている。",
+"src": [
+[
+"https://shop.zen-on.co.jp/music/126930027298/?page=1",
+"shop.zen-on.co.jp"
+],
+[
+"https://www.editionkawai.jp/item/detail/92932/",
+"editionkawai.jp"
+]
+]
+},
+"c": {
+"t": "子どもの遊びの中で歌い継がれてきたわらべうたの伝承が、日本の合唱作品の題材として受け継がれている。",
+"src": [
+[
+"https://www.editionkawai.jp/item/detail/92932/",
+"editionkawai.jp"
+],
+[
+"https://doyo-gakkai.com/history-of-songs/",
+"doyo-gakkai.com「唱歌・童謡の歴史について」"
+]
+]
+}
+},
+"vocaloid_music>a_pop": {
+"r": {
+"t": "ボカロ曲に特徴的な、高速で言葉を詰め込みながら展開するリズムが、A-POPの中でダンスバトルのかけ曲として使われる楽曲のテンポ感に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ボカロ曲でよく使われる、転調を重ねながら盛り上げるコード進行が、A-POPに分類される楽曲の曲作りに加わった。",
+"src": []
+},
+"v": {
+"t": "ピッチを隅々まで打ち込みで調整して作るボーカロイドの歌声表現が、A-POPにボーカロイド楽曲というジャンルが加わることで、A-POPの歌声表現の幅を広げた。",
+"src": []
+},
+"c": {
+"t": "アニメソング中心だったA-POPに、ダンスバトル「あきばっか〜の」で使われる楽曲としてボーカロイド曲が加わり、A-POPソングの選択肢を広げた。",
+"src": [
+[
+"https://prtimes.com/main/html/rd/p/000000814.000060459.html",
+"prtimes.com"
+],
+[
+"https://dews365.com/archives/147953.html",
+"dews365.com"
+]
+]
+}
+},
+"gqom>amapiano": {
+"r": {
+"t": "ゴムの楽曲「タクシー・ゴム」を再編集して、アマピアノのサブジャンル「クアンタム・サウンド」が作られ、ゴムのリズムがそのまま受け継がれている。",
+"src": [
+[
+"https://mixmag.net/feature/amapiano-second-wave-black-south-africa-culture-innovation-townships",
+"mixmag.net"
+],
+[
+"https://mixmag.net/feature/amapiano-second-wave-south-africa-apartheid-kwaito-evolution-series",
+"mixmag.net"
+]
+]
+},
+"i": {
+"t": "ゴムなどの音を集めたサンプルパックが、アマピアノの制作に音源として使われている。プロデューサーのD'Athizは、ゴムのサンプルをアマピアノの楽曲に取り入れている。",
+"src": [
+[
+"https://mixmag.net/feature/amapiano-second-wave-black-south-africa-culture-innovation-townships",
+"mixmag.net"
+],
+[
+"https://mixmag.net/feature/amapiano-second-wave-south-africa-apartheid-kwaito-evolution-series",
+"mixmag.net"
+]
+]
+},
+"c": {
+"t": "クワイト文化からゴムを経てアマピアノへと続く、物語性や期待感といった主題や雰囲気の連続性がある。若い世代のプロデューサーは、ゴムをEDMやトラップと並ぶ手本にしている。",
+"src": [
+[
+"https://mixmag.net/feature/amapiano-second-wave-south-africa-apartheid-kwaito-evolution-series",
+"mixmag.net"
+]
+]
+}
 }
 }
