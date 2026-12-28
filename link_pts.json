@@ -62722,5 +62722,293 @@
 "t": "人種の融合を掲げるツートーンスカの価値観が、1980年代末から90年代のアメリカのスカパンクのシーンに受け継がれた。",
 "src": []
 }
+},
+"turkish_pop>anatolian_rock": {
+"h": {
+"t": "トルコポップは、欧米のポップスにならった長調・短調中心のコード進行と、ヴァースとサビからなる定型の曲構成をトルコの歌謡に定着させた。アナトリアンロックは、この西洋式の和声と曲構成を土台に、トルコ民謡由来の旋律やマカームの音階を重ねた。",
+"src": []
+},
+"i": {
+"t": "トルコポップは、エレキギター・エレキベース・ドラムセット・オルガンという西洋式バンド編成の音をトルコの流行歌に持ち込んだ。アナトリアンロックのバンドはこの電気楽器の編成を受け継ぎ、そこにバーラマ(サズ)や民族打楽器の音を重ねた。",
+"src": []
+}
+},
+"soukous>zouglou": {
+"r": {
+"t": "ズーグルーは学生による素朴な掛け合いの歌から始まったが、バンド編成を伴う音楽へと発展する過程で、当時西アフリカ一帯のダンスバンドに広く浸透していたスークース由来の軽快な四つ打ちのダンスビートを取り入れた。",
+"src": []
+},
+"i": {
+"t": "同じ発展の過程で、ズーグルーの演奏には、スークースを特徴づける、二本のエレキギターが絡み合う速いアルペジオ奏法(セベネ)が取り入れられた。",
+"src": []
+},
+"v": {
+"t": "スークスには、声を打楽器のように使ってダンスの掛け声を送る伝統がある。ズーグルーの女性グループ Les Avocates の曲にも、この掛け声の使い方が取り入れられている。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2019/09/women-femmes-zouglou-music-cote-d-ivoire/",
+"daily.redbullmusicacademy.com「In Search of the Women of Zouglou」"
+]
+]
+}
+},
+"soukous>taarab": {
+"r": {
+"t": "モダンタアラブは、コンゴのルンバ(スークース)の要素を取り入れ、ゆったりした伝統的なタアラブよりも踊りやすいリズムの音楽になった。",
+"src": [
+[
+"https://mg.co.za/news/south-africa/2011-02-25-rocking-the-swahili-coast/",
+"mg.co.za"
+],
+[
+"https://musicinafrica.net/fr/node/13671",
+"musicinafrica.net"
+]
+]
+},
+"c": {
+"t": "東アフリカ一帯で絶大な人気を誇るダンス音楽となったスークースの影響のもとで、タアラブは格式ある古典音楽という性格から、より大衆的でダンスホール向けの娯楽音楽という性格を強めた。",
+"src": []
+}
+},
+"afrobeats_modern>bongo_flava": {
+"r": {
+"t": "ナイジェリアのアフロビーツで多用されるドラムパターンが、ダイアモンド・プラトナムズらボンゴ・フラヴァのアーティストの曲にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アフロビーツで多用されるきらびやかなシンセサイザーのフックの音が、ボンゴ・フラヴァの楽曲にも使われるようになった。",
+"src": []
+}
+},
+"soukous>bongo_flava": {
+"r": {
+"t": "ボンゴ・フラヴァの基本のビートはヒップホップ由来のドラムマシンだが、その土台には、東アフリカのダンスバンド音楽が長年手本としてきたスークース系のルンバのリズム感も重なっている。",
+"src": []
+},
+"i": {
+"t": "ボンゴ・フラヴァのエレキギターの弾き方には、コンゴのルンバ(スークース)由来の、指で弾くアルペジオ主体の奏法と音色が流れ込んでいる。",
+"src": []
+},
+"c": {
+"t": "曲の中で有力な支援者や有名人の名を呼び込む「リバンガ」という、コンゴの音楽で生まれた慣習が、ボンゴ・フラヴァの中にも受け継がれている。",
+"src": []
+}
+},
+"soukous>ndombolo": {
+"r": {
+"t": "ンドンボロは、スークスが盛んだったキンシャサの場から生まれ、そのリズムをさらに速く、激しいものにした。",
+"src": [
+[
+"https://www.masterclass.com/articles/soukous-music-guide",
+"masterclass.com"
+],
+[
+"https://thesoundatlas.org/discover/ndombolo",
+"thesoundatlas.org"
+]
+]
+},
+"i": {
+"t": "ンドンボロの演奏にも、スークスと同じ高速のギター奏法(セベネ)が受け継がれている。そこにドラムマシンや生ドラム、コンガを重ねた密な打楽器、シンセサイザーの音が加わった。",
+"src": [
+[
+"https://thesoundatlas.org/discover/ndombolo",
+"thesoundatlas.org"
+],
+[
+"https://thesoundatlas.org/discover/soukous",
+"thesoundatlas.org"
+],
+[
+"https://www.masterclass.com/articles/soukous-music-guide",
+"masterclass.com"
+]
+]
+},
+"v": {
+"t": "ンドンボロの歌い方を特徴づける、アタラク(atalaku)と呼ばれる掛け声役は、スークス期のザイコ・ランガ・ランガの時代に広まった慣習であり、ンドンボロにも受け継がれている。",
+"src": [
+[
+"https://music.bluetreeaudio.com/countries/democratic_republic_of_the_congo/sebene-soukous-and-ndombolo",
+"music.bluetreeaudio.com「Sebene, Soukous and Ndombolo: Congolese 」"
+],
+[
+"https://en.wikipedia.org/wiki/Congolese_rumba",
+"ウィキペディア（英語）「Congolese rumba」"
+]
+]
+},
+"c": {
+"t": "ンドンボロは、スークスが盛んだったキンシャサの場から生まれた。ザイコ・ランガ・ランガのようなスークス期の若者バンドがダンスや服装、ファンの結束で築いたアイデンティティのあり方は、腰を激しく振るダンスを看板とするンドンボロにも受け継がれている。",
+"src": [
+[
+"https://thesoundatlas.org/discover/ndombolo",
+"thesoundatlas.org"
+],
+[
+"https://music.bluetreeaudio.com/countries/democratic_republic_of_the_congo/sebene-soukous-and-ndombolo",
+"music.bluetreeaudio.com「Sebene, Soukous and Ndombolo: Congolese 」"
+]
+]
+}
+},
+"j_pop_idol>denpa_song": {
+"r": {
+"t": "アイドル歌謡で定着した、シンセサイザーを用いた軽快でアップテンポなダンスビートが、電波ソングの忙しないテンポ感の基礎になった。",
+"src": []
+},
+"h": {
+"t": "アイドル歌謡で多用された、サビに向けて転調して盛り上げる和声の型や、J-POPのコード進行が、電波ソングにもそのまま受け継がれている。",
+"src": []
+},
+"v": {
+"t": "電波ソングは、アイドル歌謡が培った高めのキーで元気よく歌う歌唱法をさらに誇張し、舌足らずなアニメ声の発声として発展させた。",
+"src": []
+},
+"c": {
+"t": "アイドル歌謡を聴いた経験は、萌えソングのルーツの一つになったとされる。アイドルイベントで客が入れる合いの手は、アニソンの合いの手と組み合わさって電波ソングの文化に取り込まれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+}
+},
+"j_pop_idol>kawaii_metal": {
+"v": {
+"t": "BABYMETALは、1人がリードボーカルを務め、残る2人がハーモニーを担当するという役割分担をとっている。これは、センターと他のメンバーで役割を分けるアイドルグループの歌唱体制を受け継いだものである。",
+"src": [
+[
+"https://www.grammy.com/news/babymetal-legend-43-concert-film-japanese-kawaii-metal-group-facts/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Babymetal",
+"ウィキペディア（英語）「Babymetal」"
+]
+]
+},
+"c": {
+"t": "BABYMETALは、アイドルグループ「さくら学院」の派生ユニットとして生まれた。振り付けや衣装といったパフォーマンスの演出にも、日本のアイドルグループの文化が受け継がれている。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Babymetal",
+"ウィキペディア（英語）「Babymetal」"
+]
+]
+}
+},
+"j_pop_idol>a_pop": {
+"r": {
+"t": "アイドル歌謡で定着した、シンセサイザーを用いた明るくアップテンポなダンスビートは、アイドルがA-POPに含まれるようになったことで、A-POPを特徴づけるリズムの一つに加わった。",
+"src": []
+},
+"v": {
+"t": "アイドル特有の、高めの声域で元気よく歌う発声や、複数メンバーでのユニゾン・掛け合いの歌い方が、A-POPの歌唱スタイルの幅に加わった。",
+"src": []
+},
+"c": {
+"t": "アイドルのファンがイベントで声をそろえて送る合いの手や掛け声の文化が、A-POPのライブやイベントの楽しみ方の一つとして定着した。",
+"src": [
+[
+"https://www.timeout.com/tokyo/music/interview-dempagumi-inc",
+"timeout.com"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://en.wikipedia.org/wiki/A-pop",
+"ウィキペディア（英語）「A-pop」"
+]
+]
+}
+},
+"a_pop>j_pop_idol": {
+"r": {
+"t": "電波ソングやボーカロイド曲に見られる、めまぐるしく展開する速いテンポや細かく刻むビートが、2000年代以降のアイドルグループの楽曲にも取り入れられていった。",
+"src": []
+},
+"v": {
+"t": "萌えソングに見られる、誇張されたアニメ声や舌足らずな歌い方が、アニメとは無関係な女性アイドルグループの楽曲にも取り入れられていった。",
+"src": []
+},
+"c": {
+"t": "萌えや電波系の要素は、アニメとは無関係な女性アイドルグループの一部にも取り入れられていった。でんぱ組.incが一時期「電波ソングで世界に元気を発信」を掲げたことも、その表れである。",
+"src": [
+[
+"https://www.timeout.com/tokyo/music/interview-dempagumi-inc",
+"timeout.com"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+}
+},
+"zouk>soukous": {
+"i": {
+"t": "パリのスタジオで制作されたスークースの演奏では、セベネ・ギターの音に、ズークのドラムマシンとシンセサイザーの音が重ねられた。シンセサイザーを多用するズークの音作りが、こうしてスークースにも取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/11/studio-caroline/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.britannica.com/art/zouk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+}
+},
+"denpa_song>j_pop_idol": {
+"v": {
+"t": "電波ソングの、極端に誇張されたアニメ声や、早口でまくし立てるような歌い方が、アニメとは無関係な女性アイドルグループの楽曲にも取り入れられていった。",
+"src": []
+},
+"c": {
+"t": "電波ソングが持つキャラクター性を前面に出す要素は、アニメとは無関係な女性アイドルグループの一部にも取り入れられていった。",
+"src": [
+[
+"https://www.timeout.com/tokyo/music/interview-dempagumi-inc",
+"timeout.com"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+}
+},
+"soukous>funana": {
+"r": {
+"t": "1990年代から2000年代にかけて、フナナーはテンポを速める流行の中で、コンゴのスークスなど他のダンスのリズムと混ざり合った。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/funana/",
+"eng.caboverdeamusica.online「Funaná」"
+],
+[
+"https://en.wikipedia.org/wiki/Funaná",
+"ウィキペディア（英語）「Funaná」"
+]
+]
+}
 }
 }
