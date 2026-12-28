@@ -1,20 +1,127 @@
 {
 "chopped_and_screwed>cloud_rap": {
-"i": "ヒューストン流の遅いテンポ、シロップのように重い808のベース、声を遅く低く加工するやり方が土台になった。そこへクラウドラップ側が、ふわっと広がるシンセの音や、こだまのように残る音（ディレイ）を重ねた。",
-"desc_wrong": true
+"i": {
+"t": "チョップド&スクリュードのサンプルを刻んでピッチを下げる加工の手法が、クラウドラップの音を刻みピッチを変える制作手法に受け継がれた。",
+"src": [
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+],
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Chopped_and_screwed",
+"ウィキペディア（英語）「Chopped and screwed」"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+]
+]
+}
 },
 "chopped_and_screwed>phonk": {
-"r": "曲を重く引きずるように遅くし、小節をくり返す DJ Screw のやり方が、フォンクの遅く、かすんだような進み方のもとになった。",
-"v": "1990年代のメンフィスのラップの声を素材にして、高さを下げたり、くり返したりして使う。"
+"r": {
+"t": "チョップド&スクリュードのテンポを落として音を引き伸ばす技法が、フォンクの間延びしたビート感覚に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "チョップド&スクリュードをヒップホップのサンプルに施す技法が、フォンクの暗く陰鬱な音作りに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/jan/27/phonk-soundcloud-spaceghostpurrp-lil-uzi-vert",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Phonk",
+"ウィキペディア（英語）「Phonk」"
+],
+[
+"https://en.wikipedia.org/wiki/Memphis_rap",
+"ウィキペディア（英語）「Memphis rap」"
+]
+]
+},
+"v": {
+"t": "チョップド&スクリュードでサンプル素材を加工する技法が、フォンクのボーカルサンプルにも用いられ、ひどく歪め、フィルターをかける声の加工につながった。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/three-6-mafia-dj-paul-russia-1161400/",
+"rollingstone.com「Russian Producers Obsessed With Three 6 」"
+],
+[
+"https://www.theguardian.com/music/2017/jan/27/phonk-soundcloud-spaceghostpurrp-lil-uzi-vert",
+"ガーディアン"
+]
+]
+}
 },
 "chopped_and_screwed>vaporwave": {
-"r": "80〜90年代のダンス曲やポップスを遅くして、同じところをくり返す。先駆けの作品『Eccojams』は、80年代のポップスをチョップド&スクリュード風にしたものだった。",
-"i": "スムーズジャズ、エレベーター音楽、R&B、ラウンジの音源を遅くして使い、曲のほとんど全部をその素材で組み立てる。"
+"r": {
+"t": "チョップド&スクリュードの遅く引き伸ばされたテンポ感覚が、ヴェイパーウェイヴのスローダウンしたサンプリングのリズムに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+},
+"i": {
+"t": "チョップド&スクリュードの技法が、ヴェイパーウェイヴの、スムースジャズやR&Bなどのサンプルを刻みピッチを落とし強いリバーブをかける音作りに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+},
+"v": {
+"t": "チョップド&スクリュードのピッチを落として声を引き伸ばすボーカル処理が、ヴェイパーウェイヴのボーカルサンプルの使い方に受け継がれた。",
+"src": []
+}
 },
 "chopped_and_screwed>witch_house": {
-"r": "遅いテンポと、つっかえるように途切れるビート。",
-"i": "濁った重いベースと、音の高さを少しずらしたシンセ、ヒップホップ風のドラムマシンを組み合わせる。",
-"v": "声の高さを下げ、ゆがませ、深い残響（リバーブ）をかける。"
+"r": {
+"t": "チョップド&スクリュードの技法に強く触発され、ウィッチハウスはビートをつっかえるように刻む型を特徴とした。",
+"src": [
+[
+"https://www.complex.com/music/a/kyle-garb/witch-house-microgenre-halloween",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Witch_house",
+"ウィキペディア（英語）「Witch house」"
+]
+]
+},
+"i": {
+"t": "チョップド&スクリュードが土台となる影響を与え、ウィッチハウスはヒップホップのドラムマシンに重ねたベースライン、濃いリバーブ、ノイズの雰囲気を特徴とする音作りをした。",
+"src": [
+[
+"https://www.complex.com/music/a/kyle-garb/witch-house-microgenre-halloween",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Witch_house",
+"ウィキペディア（英語）「Witch house」"
+]
+]
+},
+"v": {
+"t": "チョップド&スクリュードのピッチを落として声を低く沈ませるボーカル処理が、ウィッチハウスの不気味に加工されたボーカルサンプルに受け継がれた。",
+"src": [
+[
+"https://www.complex.com/music/a/kyle-garb/witch-house-microgenre-halloween",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/Witch_house",
+"ウィキペディア（英語）「Witch house」"
+]
+]
+}
 },
 "funk>disco": {
 "r": {
@@ -51218,6 +51325,392 @@
 [
 "https://www.drownedinsound.org/archive-a-beginner-s-guide-shibuya-kei-4152186/",
 "drownedinsound.org"
+]
+]
+}
+},
+"memphis_rap>phonk": {
+"r": {
+"t": "メンフィスラップの、ハイハットを3連符で跳ねさせるビートの型と、テンポを落とした運び方が、フォンクの間延びしたビート感覚の土台になった。",
+"src": [
+[
+"https://splice.com/sounds/packs/dropgun-samples/vocal-phonk-3/story",
+"splice.com"
+],
+[
+"https://splice.com/blog/what-is-memphis-rap/",
+"splice.com"
+]
+]
+},
+"i": {
+"t": "メンフィスラップは、ホラー映画やソウルミュージックのサンプルを安価な機材で加工したローファイな質感と、TR-808による低く歪んだドラムの音を持つ。この音作りが、フォンクのピッチを落としたサンプルとテープノイズを残す音色に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/triple-six-mafia-underground-vol-1-1991-1994/",
+"Pitchfork「Triple Six Mafia: Underground Vol. 1: 19」"
+],
+[
+"https://www.tandfonline.com/doi/full/10.1080/03007766.2023.2282883",
+"tandfonline.com"
+],
+[
+"https://reverb.com/news/the-rise-of-memphis-rap-tapes",
+"reverb.com"
+],
+[
+"https://splice.com/sounds/packs/dropgun-samples/vocal-phonk-3/story",
+"splice.com"
+]
+]
+},
+"v": {
+"t": "メンフィスラップの抑揚の少ない語りやチャントのようなラップの節回しが、フォンクではボーカルサンプルとして取り込まれ、ピッチを落として加工される素材になった。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/triple-six-mafia-underground-vol-1-1991-1994/",
+"Pitchfork「Triple Six Mafia: Underground Vol. 1: 19」"
+],
+[
+"https://www.tandfonline.com/doi/full/10.1080/03007766.2023.2282883",
+"tandfonline.com"
+],
+[
+"https://splice.com/sounds/packs/dropgun-samples/vocal-phonk-3/story",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Phonk",
+"ウィキペディア（英語）「Phonk」"
+]
+]
+},
+"c": {
+"t": "メンフィスラップの粗いDIYのカセット文化の美学が、フォンクの制作者に受け継がれ、テープのヒスやディストーション、すり切れたカセットのジャケットを再現する形で表れている。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/03007766.2023.2282883",
+"tandfonline.com"
+],
+[
+"https://splice.com/blog/what-is-memphis-rap/",
+"splice.com"
+]
+]
+}
+},
+"new_jack_swing>urban_contemporary": {
+"r": {
+"t": "ニュージャックスウィングはヒップホップのビートとR&Bを融合させ、16分音符を3連符的に跳ねさせるスウィングビートを確立した。このリズムが、アーバン・コンテンポラリーのR&Bプロダクションに取り入れられた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/new-jack-swing",
+"timeline.carnegiehall.org「History of New Jack Swing」"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/teddy-riley-new-jack-swing-oral-history/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+]
+]
+},
+"i": {
+"t": "ニュージャックスウィングのドラムマシンによるパンチの効いたドラムとシンセベースの音色が、アーバン・コンテンポラリーの制作に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/New-jack-swing-1688519",
+"ブリタニカ"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/05/teddy-riley-new-jack-swing-oral-history/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"c": {
+"t": "ニュージャックスウィングの都会的なストリートファッションとクラブの空気感が、アーバン・コンテンポラリーの都会的なイメージに取り入れられた。",
+"src": []
+}
+},
+"urban_contemporary>new_jack_swing": {
+"c": {
+"t": "アーバン・コンテンポラリーという都会的な黒人音楽の放送文化が、ニュージャックスウィングの音楽性が育つ背景になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2017/05/teddy-riley-new-jack-swing-oral-history/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www1.udel.edu/nero/Radio/readings/urban.html",
+"www1.udel.edu「Urban Contemporary/Black」"
+]
+]
+}
+},
+"chopped_and_screwed>memphis_rap": {
+"r": {
+"t": "チョップド&スクリュードのテンポを大きく落として音を引き伸ばす技法が、後年のメンフィスラップのスローでヘヴィなビート感覚に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "チョップド&スクリュードに通じる、ボーカルサンプルを遅くして繰り返すフックの手法が、メンフィスラップのDJスパニッシュ・フライ「Trigga Man」のコーラスに表れた。",
+"src": [
+[
+"https://reverb.com/news/the-rise-of-memphis-rap-tapes",
+"reverb.com"
+]
+]
+},
+"c": {
+"t": "チョップド&スクリュードのヒューストンのスラブカーとコデイン入り飲料(リーン)の文化が、メンフィスラップのストリートのカーカルチャーに取り入れられた。",
+"src": []
+}
+},
+"impressionism_music>serialism": {
+"h": {
+"t": "ドビュッシーが伝統的な調性和声の拘束力を弱めた試みが、セリアリズムの作曲家であるベルク、ヴェーベルン、ブーレーズに影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/summary/Claude-Debussy",
+"ブリタニカ"
+],
+[
+"https://idaho.pressbooks.pub/introtomusic/chapter/chapter-6/",
+"idaho.pressbooks.pub"
+],
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ドビュッシーが和音を音色の響きとして扱った手法が、ヴェーベルンやブーレーズに影響を与えた。音色を重視するこの流れの先に、音色の変化によって旋律を構成する音色旋律の発想が生まれた。",
+"src": [
+[
+"https://www.britannica.com/summary/Claude-Debussy",
+"ブリタニカ"
+],
+[
+"https://timbreandorchestration.org/writings/timbre-lingo/klangfarbenmelodie",
+"timbreandorchestration.org"
+],
+[
+"https://www.britannica.com/biography/Pierre-Boulez",
+"ブリタニカ"
+]
+]
+}
+},
+"chamber_music>impressionism_music": {
+"h": {
+"t": "フランクが室内楽で確立した循環形式、複数の楽章にまたがって同じ主題を姿を変えて再登場させる書き方が、ドビュッシーの弦楽四重奏曲の循環的な構造に取り入れられた。",
+"src": [
+[
+"https://chambermusicsociety.org/about-the-music/compositions/debussy-string-quartet",
+"chambermusicsociety.org"
+],
+[
+"https://www.svmusicfestival.org/program_notes/french-impressions-program-notes/",
+"svmusicfestival.org"
+],
+[
+"https://www.laphil.com/works/string-quartet-debussy",
+"laphil.com"
+]
+]
+},
+"i": {
+"t": "ヴァイオリン2本・ヴィオラ・チェロという弦楽四重奏の編成が、ドビュッシーの弦楽四重奏曲にそのまま用いられ、その制約の中で四つの弦だけによる幅広い音色の変化を生み出す書き方につながった。",
+"src": [
+[
+"https://chambermusicsociety.org/about-the-music/compositions/debussy-string-quartet",
+"chambermusicsociety.org"
+],
+[
+"https://www.svmusicfestival.org/program_notes/french-impressions-program-notes/",
+"svmusicfestival.org"
+]
+]
+},
+"c": {
+"t": "国民音楽協会を中心に盛り上がったフランスの室内楽復興の気運が、ドビュッシーが弦楽四重奏曲を書く文化的な土壌になった。",
+"src": [
+[
+"https://www.svmusicfestival.org/program_notes/french-impressions-program-notes/",
+"svmusicfestival.org"
+],
+[
+"https://chambermusicsociety.org/about-the-music/compositions/debussy-string-quartet",
+"chambermusicsociety.org"
+],
+[
+"https://www.laphil.com/works/string-quartet-debussy",
+"laphil.com"
+]
+]
+}
+},
+"memphis_rap>crunk": {
+"r": {
+"t": "メンフィスラップの、まばらで低BPMのリズムが、クランクのドスの効いたビートの成立に結びついた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/three-6-mafia-dj-paul-russia-1161400/",
+"rollingstone.com「Russian Producers Obsessed With Three 6 」"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Memphis_rap",
+"ウィキペディア（英語）「Memphis rap」"
+]
+]
+},
+"i": {
+"t": "メンフィスラップのTR-808と反復するシンセのリフの型が、クランクの808と反復するシンセサウンドに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Memphis_rap",
+"ウィキペディア（英語）「Memphis rap」"
+]
+]
+},
+"v": {
+"t": "メンフィスラップの単純なチャントや叫ぶ合唱が、クランクのシャウトに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/crunk",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+]
+]
+},
+"c": {
+"t": "メンフィスラップのストリップクラブの文化が、クランクのクラブでハイプを煽る文化に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/rap",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+]
+]
+}
+},
+"rnb>urban_contemporary": {
+"c": {
+"t": "リズム・アンド・ブルースが持っていた黒人音楽としてのアイデンティティとラジオでの放送文化が、アーバン・コンテンポラリーという都会的な放送フォーマットの枠組みに受け継がれた。",
+"src": [
+[
+"https://www1.udel.edu/nero/Radio/readings/urban.html",
+"www1.udel.edu「Urban Contemporary/Black」"
+],
+[
+"https://www.britannica.com/topic/Frankie-Crocker-1688339",
+"ブリタニカ"
+]
+]
+}
+},
+"gamelan>impressionism_music": {
+"i": {
+"t": "ガムランの銅鑼や鐘のような金属的な響きと層になった質感が、ドビュッシーのピアノ曲『塔』や『木の葉を通る鐘の音』の音色表現に取り入れられた。",
+"src": [
+[
+"https://brenthugh.com/debnotes/debussy-gamelan-cdnotes.pdf",
+"brenthugh.com"
+],
+[
+"https://bpb-ap-se2.wpmucdn.com/blogs.unimelb.edu.au/dist/6/184/files/2016/08/02_Boyd-1ghndmp.pdf",
+"bpb-ap-se2.wpmucdn.com"
+]
+]
+},
+"c": {
+"t": "ガムランとの接触は、西洋音楽の言語に既にあった東洋を思わせる技法や素材を吸収し広げる触媒になった。ドビュッシーは西洋の耳の偏見を抜きにガムランの音楽に触れ、その打楽器的な魅力を認め、西洋音楽を旅回りのサーカスの騒音にすぎないと評した。",
+"src": [
+[
+"https://bpb-ap-se2.wpmucdn.com/blogs.unimelb.edu.au/dist/6/184/files/2016/08/02_Boyd-1ghndmp.pdf",
+"bpb-ap-se2.wpmucdn.com"
+],
+[
+"https://brenthugh.com/debnotes/debussy-gamelan-cdnotes.pdf",
+"brenthugh.com"
+]
+]
+}
+},
+"ragtime>impressionism_music": {
+"r": {
+"t": "ラグタイムのシンコペーションを多用して拍の表と裏をずらす跳ねるリズムが、ドビュッシーの「ゴリウォーグのケークウォーク」のリズムに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Golliwogg's_Cakewalk",
+"ウィキペディア（英語）「Golliwogg's Cakewalk」"
+],
+[
+"https://en.wikipedia.org/wiki/Claude_Debussy",
+"ウィキペディア（英語）「Claude Debussy」"
+]
+]
+}
+},
+"impressionism_music>contemporary_classical": {
+"r": {
+"t": "ドビュッシーのリズムの実践が、バルトークの作曲の基礎の一つになった。ドビュッシー風のリズムと旋律の小さな単位は、ブーレーズの『第1ソナタ』(1946年)の特徴にも表れた。",
+"src": [
+[
+"https://uh-ir.tdl.org/items/e26f47b6-5e16-4c6a-962f-d43bbe78ef33",
+"uh-ir.tdl.org"
+],
+[
+"https://www.paavalijumppanen.com/wordpress/debussy-bartok-boulez/",
+"paavalijumppanen.com"
+]
+]
+},
+"h": {
+"t": "ドビュッシーの機能和声を離れた色彩的な和音が、バルトークの和声に受け継がれ、そこに小さな音程や音色への関心、対位法的な動きが加えられた。",
+"src": [
+[
+"https://uh-ir.tdl.org/items/e26f47b6-5e16-4c6a-962f-d43bbe78ef33",
+"uh-ir.tdl.org"
+],
+[
+"https://www.paavalijumppanen.com/wordpress/debussy-bartok-boulez/",
+"paavalijumppanen.com"
+]
+]
+},
+"c": {
+"t": "ブーレーズはドビュッシーとバルトークを一貫してモダニズムの旗手と位置づけ、『牧神の午後への前奏曲』によって現代音楽が目覚めたと語り、ドビュッシーの音楽が近代性の最初の感覚を与えたと評した。",
+"src": [
+[
+"https://www.paavalijumppanen.com/wordpress/debussy-bartok-boulez/",
+"paavalijumppanen.com"
+],
+[
+"https://en.wikipedia.org/wiki/Claude_Debussy",
+"ウィキペディア（英語）「Claude Debussy」"
 ]
 ]
 }
