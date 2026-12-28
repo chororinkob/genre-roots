@@ -41212,5 +41212,192 @@
 ]
 ]
 }
+},
+"speed_metal>power_metal": {
+"r": {
+"t": "スピードメタルで多用されるツーバスドラムによる速いテンポの疾走感のあるビートが、パワーメタルの演奏に取り入れられた。",
+"src": [
+[
+"https://www.metalmusicarchives.com/musicguides",
+"metalmusicarchives.com"
+],
+[
+"https://www.allmusic.com/style/speed-thrash-metal-ma0000002874",
+"AllMusic"
+],
+[
+"https://metaltalk.net/kai-hansen-free-to-do-whatever-i-feel-like-on-born-with-a-hammer.php",
+"metaltalk.net"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_metal",
+"ウィキペディア（英語）「Speed metal」"
+]
+]
+},
+"i": {
+"t": "スピードメタルのパームミュートで刻む歯切れの良い硬いギターリフの音が、パワーメタルの演奏に取り入れられた。",
+"src": []
+}
+},
+"symphonic_metal>power_metal": {
+"h": {
+"t": "シンフォニックメタルが持つクラシック音楽由来の荘厳な和声進行(教会旋法やマイナーキーを使った大きな転調)が、一部のパワーメタルの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シンフォニックメタルのオーケストラ(ストリングスやブラス)の音が、一部のパワーメタルのオーケストラ編成やキーボードサウンドに取り入れられた。",
+"src": []
+}
+},
+"power_metal>symphonic_metal": {
+"h": {
+"t": "パワーメタルの明るく高揚感のある長調中心の分かりやすいコード進行が、シンフォニックメタルの管弦楽編曲を支える楽曲構成に取り入れられている。",
+"src": []
+},
+"i": {
+"t": "パワーメタルのキーボードの音が、シンフォニックメタルではギターに代わって主役となるキーボードサウンドに取り入れられている。",
+"src": [
+[
+"https://wnus.usz.edu.pl/rk/file/article/view/19147.pdf",
+"wnus.usz.edu.pl"
+]
+]
+},
+"c": {
+"t": "シンフォニックメタルの歌詞は、パワーメタルと同様にファンタジーや神話を題材とすることが多く、一部のバンドはパワーメタルの明るいファンタジーの要素を取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+}
+},
+"neoclassical_metal>power_metal": {
+"h": {
+"t": "ネオクラシカルメタルが持つバロック音楽由来の和声進行(副属和音やディミニッシュコードによる転調)が、パワーメタルの和声に取り入れられた。",
+"src": [
+[
+"https://eprints.hud.ac.uk/id/eprint/35584/1/Boddington",
+"eprints.hud.ac.uk"
+],
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ネオクラシカルメタルの正確で速いギター奏法が、パワーメタルの多くのギタリストに取り入れられた。クラシックの鍵盤楽器を思わせるキーボードの音を現代化した音色も、パワーメタルのキーボードパートに取り入れられた。",
+"src": [
+[
+"https://www.steinberg.net/stories/luca-turilli/",
+"steinberg.net"
+],
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+}
+},
+"power_metal>japanese_metal": {
+"r": {
+"t": "パワーメタルのツーバスドラムを使った疾走感のあるビートが、GALNERYUSなど日本のメタルバンドの演奏に取り入れられた。",
+"src": [
+[
+"https://metaltalk.net/kai-hansen-free-to-do-whatever-i-feel-like-on-born-with-a-hammer.php",
+"metaltalk.net"
+],
+[
+"https://ja.wikipedia.org/wiki/メロディックスピードメタル",
+"ウィキペディア（日本語）「メロディックスピードメタル」"
+],
+[
+"https://ja.wikipedia.org/wiki/GALNERYUS",
+"ウィキペディア（日本語）「GALNERYUS」"
+]
+]
+},
+"h": {
+"t": "パワーメタルの和声には、短調の曲でも相対長調(III和音)へ明るく転調する特徴がある。この特徴はGALNERYUSの楽曲にも受け継がれ、「Destiny」ではサビの頭でIII和音へ転調する構成が使われている。",
+"src": [
+[
+"https://eprints.hud.ac.uk/id/eprint/35584/1/Boddington",
+"eprints.hud.ac.uk"
+],
+[
+"https://openaccess.city.ac.uk/id/eprint/35219/1/Morris",
+"openaccess.city.ac.uk"
+]
+]
+},
+"i": {
+"t": "パワーメタル(RhapsodyやStratovariusなど)の音作りが、GALNERYUSのクラシカルなサウンドに受け継がれている。",
+"src": [
+[
+"https://www.jame-world.com/en/article/19322-exclusive-interview-with-syu.html",
+"jame-world.com"
+],
+[
+"https://gekirock.com/interview/2024/09/galneryus_2.php",
+"gekirock.com"
+],
+[
+"https://www.jame-world.com/en/article/121682-galneryus.html",
+"jame-world.com"
+]
+]
+},
+"c": {
+"t": "GALNERYUSは、Syuが「パワーメタルのバンドを作る」という考えから始まったバンドである。日本のネオクラシカル・パワーメタルのバンドは、ヨーロッパ風の様式を持つ。",
+"src": [
+[
+"https://www.jame-world.com/en/article/121682-galneryus.html",
+"jame-world.com"
+],
+[
+"https://cyberleninka.ru/article/n/refraction-of-rock-culture-through-a-prism-of-japanese-national-traditions-the-works-of-the-onmyo-za-j-rock-band",
+"cyberleninka.ru"
+]
+]
+}
+},
+"power_metal>kawaii_metal": {
+"r": {
+"t": "パワーメタルのツーバスドラムを使った速いテンポの疾走するビートが、カワイイ・メタルの速いソロやリフを伴う楽曲に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "パワーメタルで多用される短調(ナチュラルマイナー)の進行や半音階を使ったリフ展開が、カワイイ・メタルの重いヴァース部分の楽曲構成に取り入れられた。サビの明るい旋律自体はJ-pop由来とされる。",
+"src": []
+},
+"i": {
+"t": "パワーメタル(DragonForceなど)の高速なギターソロや重いリフが、カワイイ・メタルの演奏に取り入れられている。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://www.japantimes.co.jp/culture/2016/04/13/music/cd-reviews/resistance-futile-babymetals-ascent/",
+"japantimes.co.jp"
+]
+]
+},
+"c": {
+"t": "カワイイ・メタルは、音だけでなく題材の面でもパワーメタルに倣い、幻想的な世界観に傾く。BABYMETALは、幻想的でパワーメタル風の世界観とJ-popの愛らしさを組み合わせる狙いで結成された。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://www.revolvermag.com/music/unstoppable-rise-babymetal/",
+"revolvermag.com"
+]
+]
+}
 }
 }
