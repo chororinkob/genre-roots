@@ -42574,5 +42574,289 @@
 ]
 ]
 }
+},
+"salsa>flamenco_fusion": {
+"r": {
+"t": "サルサのクラーベに基づく裏打ちのシンコペーションとコンガのリズムパターンが、フラメンコフュージョンのパーカッションのアレンジに取り入れられた。手拍子中心だった従来のリズムに、ラテン音楽特有の躍動感が加わった。",
+"src": []
+}
+},
+"mambo>salsa": {
+"r": {
+"t": "マンボのクラーベを軸にした2拍3拍のシンコペーションと、ホーンセクションが煽るようなブレイクの構成が、サルサのリズムの基本形として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "マンボのビッグバンドが確立した、トランペットとサックスを中心とする金管の響きが、サルサの編成の出発点となった。サルサは当初ホーンを絞った小さな編成に移り、1960年代には従来なかったトロンボーンを前面に出す、より重く荒々しい音へと変化していった。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+],
+[
+"https://www.history.com/articles/salsa-music-origins-new-york-city-mambo-machito",
+"history.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mambo_(music)",
+"ウィキペディア（英語）「Mambo (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+]
+]
+},
+"c": {
+"t": "ニューヨークでサルサが形づくられていく出発点には、1940年代のマチート楽団などマンボ期の活動があった。マンボの時代に培われたラテン音楽家たちの活動の土壌から、サルサという新しい音楽文化が育っていった。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+],
+[
+"https://www.history.com/articles/salsa-music-origins-new-york-city-mambo-machito",
+"history.com"
+]
+]
+}
+},
+"boogaloo>salsa": {
+"c": {
+"t": "ブーガルーは、キューバ系の音楽をアフロキューバ音楽として捉え直す動きを生み、プエルトリコ文化に根づくアフリカ的な要素への意識を高めた。この時期に活動したウィリー・コロンやエクトル・ラボーを通じて、こうした意識はそのままサルサの世界観に引き継がれていった。",
+"src": [
+[
+"https://www.afrolatinoforum.org/cha-cha-with-a-backbeat",
+"afrolatinoforum.org"
+]
+]
+}
+},
+"merengue>salsa": {
+"r": {
+"t": "メレンゲの中でもやや遅めの型であるパンビチェが、サルサに取り入れられた。サルサの編成でパンビチェを演奏する際には、クラーベを加えるなど、キューバ音楽の枠組みに合わせて手が加えられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+],
+[
+"https://en.wikipedia.org/wiki/Merengue_music",
+"ウィキペディア（英語）「Merengue music」"
+]
+]
+},
+"i": {
+"t": "メレンゲのアンサンブルで鳴らされる、タンボーラなどの打楽器とホーンが重なる、密度の高い音の重なりが、サルサの管楽器アレンジに影響を与えた。",
+"src": []
+}
+},
+"cumbia>salsa": {
+"r": {
+"t": "コロンビアで演奏されるサルサは、大西洋岸に伝わるクンビアのリズムに触発され、独自の地域色を帯びるようになった。太平洋岸のクルラオのリズムと並んで、クンビアの要素がコロンビアならではのサルサの味わいを形づくった。",
+"src": [
+[
+"https://cora.ucc.ie/server/api/core/bitstreams/2bdad3ef-e404-4c51-a77b-5cafdab100c3/content",
+"cora.ucc.ie"
+]
+]
+},
+"c": {
+"t": "コロンビアのカリで育まれたサルサの踊りの様式は、複数の影響が重なり合って形づくられた。その一つが、1940年代に広まったクンビアとポロの踊りである。",
+"src": [
+[
+"https://folklife.si.edu/magazine/la-vieja-guardia-salsa-dancing-cali-colombia",
+"folklife.si.edu"
+]
+]
+}
+},
+"salsa>cumbia": {
+"r": {
+"t": "サルサのクラーベを基にした締まったアップテンポのリズムが、クンビアのアレンジの一部に取り入れられ、踊りのテンポを速める要因となった。",
+"src": []
+},
+"i": {
+"t": "サルサのトランペットやトロンボーンによるホーンセクションの響きが、アコーディオンやガイタ中心だった伝統のクンビアの編成に加えられた。",
+"src": []
+}
+},
+"son_cubano>salsa": {
+"r": {
+"t": "ソン・クバーノのクラーベを軸にした基本リズムと、終盤に即興の掛け合いへ展開するモントゥーノの構成が、サルサの曲の骨格としてそのまま受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+],
+[
+"https://latino.si.edu/exposiciones/puro-ritmo/qr/salsas-roots-case",
+"latino.si.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+]
+]
+},
+"i": {
+"t": "ソンのコンフント編成で使われるトレス、ボンゴ、トランペットの響きが、サルサのアンサンブルの基本編成として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+]
+]
+},
+"v": {
+"t": "ソン・クバーノが培ってきた、アフリカに由来するコール・アンド・レスポンドの歌の伝統は、サルサのルーツとなり、その歌い方に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/salsa-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "キューバ音楽を核としながら、その音楽はニューヨークに渡り、ヌヨリカン、さらには汎ラティーノの民族的アイデンティティを象徴する音楽として生まれ変わった。",
+"src": [
+[
+"https://www.history.com/articles/salsa-music-origins-new-york-city-mambo-machito",
+"history.com"
+]
+]
+}
+},
+"salsa>timba": {
+"r": {
+"t": "サルサで確立されたテンポ域や、大きなベルが刻むパターン、コンガの基本的なマルチャは、ティンバにもそのまま受け継がれた。ただしベースの型はティンバ独自のものに変わり、曲の途中で止まってはまた動き出す、「ギア」と呼ばれる切り替えを多用する自由な構成へと発展していった。",
+"src": [
+[
+"https://www.timba.life/en/music/genres/timba",
+"timba.life"
+],
+[
+"https://en.wikipedia.org/wiki/Timba",
+"ウィキペディア（英語）「Timba」"
+]
+]
+},
+"c": {
+"t": "ティンバは、1980年代からキューバ国内で唱えられてきた「反サルサ論」を引き継ぐものとして語られている。この論は、サルサを非キューバ人が演奏するキューバ音楽の商業的なラベルと見なす考え方である。ティンバは、国際的に広がったサルサの世界と自分たちを区別しようとする動きとして形づくられた。",
+"src": [
+[
+"https://www.sibetrans.com/trans/article/167/somos-cubanos-timba-cubana-and-the-construction-of-national-identity-in-cuban-popular-music",
+"sibetrans.com"
+]
+]
+}
+},
+"salsa>latin_pop": {
+"r": {
+"t": "サルサのクラーベに基づくリズムが、欧米のポップス寄りの曲構成を土台にしながら、ラテンポップに個性を添える脇役の要素として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "サルサの金管ホーンセクションやコンガの響きが、ラテンポップのアレンジに彩りを添える装飾として取り入れられた。",
+"src": []
+}
+},
+"cuban_rumba>salsa": {
+"r": {
+"t": "ルンバに由来するグアグアンコーの要素が、サルサの一部に取り入れられた。サルサの基本となるソン・クラーベとは異なり、音符をもう一つ多く刻むルンバのクラーベが曲中で使われると、より強く跳ねるような躍動感のあるリズムが生まれた。",
+"src": [
+[
+"https://dokumen.pub/the-latin-beat-the-rhythms-and-roots-of-latin-music-from-bossa-nova-to-salsa-and-beyond-9780306810183.html",
+"dokumen.pub"
+],
+[
+"https://latino.si.edu/exposiciones/puro-ritmo/qr/salsas-roots-case",
+"latino.si.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Salsa_music",
+"ウィキペディア（英語）「Salsa music」"
+]
+]
+},
+"i": {
+"t": "キントによる即興のスラップ奏法など、ルンバの打楽器の奏法が、サルサのパーカッションの演奏技法に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ルンバが体現してきたアフロ・キューバンの宗教儀礼や庶民の暮らしに根ざした背景が、サルサにおけるアフロ系ラテンの誇りや黒人性を前面に出す世界観として受け継がれた。",
+"src": []
+}
+},
+"bolero_latin>salsa": {
+"h": {
+"t": "ボレロで培われた、転調を交えたロマンティックなコード進行が、テンポを落として歌い上げる「サルサ・ロマンティカ」のバラード曲に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ボレロの滑らかで感情を込めて歌い上げる歌唱法が、サルサ・ロマンティカの甘く情熱のこもったボーカルスタイルに取り入れられた。",
+"src": []
+}
+},
+"rnb>salsa": {
+"r": {
+"t": "サルサは新しく速いアレンジを作り出していく中で、R&Bの影響を取り込んでいった。ただし、その後サルサがルーツに立ち返る方向に進むと、R&Bから受けた色合いは薄れていった。",
+"src": [
+[
+"https://dokumen.pub/the-latin-beat-the-rhythms-and-roots-of-latin-music-from-bossa-nova-to-salsa-and-beyond-9780306810183.html",
+"dokumen.pub"
+],
+[
+"https://www.afrolatinoforum.org/cha-cha-with-a-backbeat",
+"afrolatinoforum.org"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/06/visual-history-of-salsa/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"h": {
+"t": "R&Bのゴスペル由来のコード進行や、セブンスコードを多用する響きが、サルサのピアノのモントゥーノやホーンのハーモニーに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "マーク・アンソニーは、ソウルやR&Bを通じて培った歌唱技術を、サルサの歌い方に持ち込んだ。",
+"src": [
+[
+"https://dokumen.pub/the-latin-beat-the-rhythms-and-roots-of-latin-music-from-bossa-nova-to-salsa-and-beyond-9780306810183.html",
+"dokumen.pub"
+]
+]
+}
+},
+"salsa>merengue": {
+"i": {
+"t": "メレンゲの世界では、ベントゥーラが、アルベルティらの時代の甘いビッグバンド編成から離れ、サックスとトランペットを絞り込み、タンボーラを強調した引き締まったコンボ編成を作り上げた。このコンボ・ショーは、当時台頭していたサルサの影響を受けたものだった。",
+"src": [
+[
+"https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=1001&context=dsi_pubs",
+"academicworks.cuny.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Johnny_Ventura",
+"ウィキペディア（英語）「Johnny Ventura」"
+],
+[
+"https://en.wikipedia.org/wiki/Merengue_music",
+"ウィキペディア（英語）「Merengue music」"
+]
+]
+}
+},
+"salsa>reggaeton": {
+"r": {
+"t": "サルサのクラーベに由来するラテン特有のシンコペーションのリズム感覚が、ルニー・チューンズらによるバチャータやメレンゲとの融合トラックを通じて、レゲトンのリズムトラックの一部に取り入れられた。",
+"src": []
+}
 }
 }
