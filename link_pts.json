@@ -37603,5 +37603,399 @@
 ]
 ]
 }
+},
+"prog_rock>canterbury_scene": {
+"r": {
+"t": "プログレッシブロックで培われた変拍子や、曲中で拍子を頻繁に切り替える構成が、カンタベリーシーンの楽曲にも取り入れられた。",
+"src": []
+}
+},
+"prog_rock>neo_prog": {
+"r": {
+"t": "プログレッシブロックで培われた、曲の途中で拍子やテンポを切り替えながら展開する構成が、ネオプログレにも受け継がれた。",
+"src": [
+[
+"https://thequietus.com/opinion-and-essays/anniversary/marillion-twelfth-night-pallas-iq-pendragon-review-neo-prog/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+},
+"i": {
+"t": "プログレッシブロックで使われたメロトロンやアナログシンセサイザーに代わって、ネオプログレではデジタルシンセサイザーを多用する音色へと置き換わった。",
+"src": [
+[
+"https://thequietus.com/opinion-and-essays/anniversary/marillion-twelfth-night-pallas-iq-pendragon-review-neo-prog/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neo-prog",
+"ウィキペディア（英語）「Neo-prog」"
+]
+]
+},
+"c": {
+"t": "プログレッシブロックに見られた長尺でコンセプトを持つ曲作りや、衣装替えを伴う芝居がかったステージ演出、ピーター・ガブリエル期のジェネシスを手本にする姿勢が、ネオプログレに引き継がれた。",
+"src": [
+[
+"https://thequietus.com/opinion-and-essays/anniversary/marillion-twelfth-night-pallas-iq-pendragon-review-neo-prog/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+}
+},
+"prog_rock>djent": {
+"r": {
+"t": "プログレッシブロックで培われた変拍子や、複数の拍子を同時に重ねる発想が、ジェントの8弦ギターによるポリメトリックなリフへと発展した。",
+"src": []
+}
+},
+"prog_rock>zeuhl": {
+"r": {
+"t": "プログレッシブロックで培われた、変拍子を用いながら同じリフを反復して積み重ねていく構成が、ゼールに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "クリス・スクワイアに代表される、ベースの音を前面に押し出して歪ませる音作りの流れが、ゼールのジャニック・トップによる重厚なベースサウンドに受け継がれた。",
+"src": []
+}
+},
+"fusion>prog_rock": {
+"r": {
+"t": "ビル・ブルーフォードがイエスやキング・クリムゾンで見せた、ジャズに由来する複雑な変拍子やシンコペーションを駆使するドラミングが、プログレッシブロックに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ジャズフュージョンでの経歴を持つパトリック・モラーツがイエスに加入したことで、『リレイヤー』(1974年)に見られるような複雑な曲構成がプログレッシブロックにもたらされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Relayer",
+"ウィキペディア（英語）「Relayer」"
+]
+]
+},
+"i": {
+"t": "チック・コリアやハービー・ハンコックが使ったエレクトリックピアノやシンセサイザーの音色が、プログレッシブロックの鍵盤楽器編成に取り入れられた。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/prog-and-fusion-feature/",
+"udiscovermusic.com"
+]
+]
+},
+"c": {
+"t": "プログレッシブロックの演奏家の一部は、クラシック音楽よりもジャズに強く惹かれ、ジャズ寄りの方向へ進んだ。この流れが、カンタベリーシーンなどでプログレッシブロックとジャズフュージョンの接点を生んだ。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/prog-and-fusion-feature/",
+"udiscovermusic.com"
+]
+]
+}
+},
+"prog_rock>fusion": {
+"r": {
+"t": "プログレッシブロックで培われた、変拍子を多用し緻密に組み立てる作曲手法が、ブランドXなどジャズフュージョンのバンドに取り入れられた。",
+"src": []
+}
+},
+"prog_rock>space_rock": {
+"i": {
+"t": "プログレッシブロックで培われた、メロトロンやシンセサイザーを使った広がりと浮遊感のある音響処理が、スペースロックの音色に取り入れられた。",
+"src": []
+}
+},
+"canterbury_scene>prog_rock": {
+"r": {
+"t": "カンタベリーシーンで培われた、緩やかに展開しながら長尺の即興を支えるジャズに由来するスウィング感のある柔軟なリズム感覚が、プログレッシブロックに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ソフト・マシーンに代表されるカンタベリーシーンの、複雑なコードチェンジを重ねながら長い展開を聴かせる作曲が、プログレッシブロックの下地になった。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/canterbury-scene-prog/",
+"udiscovermusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+},
+"i": {
+"t": "ソフト・マシーンに代表される、オルガンを中心に据えた音作りが、カンタベリーシーンからプログレッシブロックの下地になった。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/canterbury-scene-prog/",
+"udiscovermusic.com"
+],
+[
+"https://www.britannica.com/biography/King-Crimson",
+"ブリタニカ"
+]
+]
+}
+},
+"zeuhl>prog_rock": {
+"r": {
+"t": "同じリフを少しずつ変化させながら反復し、緊張感を高めていくマグマ由来のリズム構成が、フランスの他のプログレッシブロック系バンドに取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/zeuhl-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://shindig-magazine.com/?p=3038",
+"shindig-magazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Zeuhl",
+"ウィキペディア（英語）「Zeuhl」"
+]
+]
+},
+"i": {
+"t": "ジャニック・トップが確立した、ベースを再チューニングして重く前に出す音作りの流れは、マグマ出身の音楽家たちを通じてフランスの他のプログレッシブロック系バンドにも受け継がれた。",
+"src": [
+[
+"https://shindig-magazine.com/?p=3038",
+"shindig-magazine.com"
+],
+[
+"https://daily.bandcamp.com/lists/zeuhl-list",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+}
+},
+"heavy_metal>prog_rock": {
+"i": {
+"t": "ラッシュは初期に、歪ませたギターを前面に出す重厚な音色を特徴とするヘビーメタルの影響を受けた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/interviews/the-ultimate-metal-guide-to-rush",
+"loudersound.com"
+],
+[
+"https://www.rollingstone.com/music/music-features/king-crimson-interview-writing-21st-century-schizoid-man-891600/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rush_(band)",
+"ウィキペディア（英語）「Rush (band)」"
+]
+]
+}
+},
+"prog_rock>heavy_metal": {
+"r": {
+"t": "プログレッシブロックで見られた、曲中でテンポや雰囲気を何度も切り替えながら展開する長い大作曲の構成が、アイアン・メイデンなどのバンドの楽曲に取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/features/the-prog-interview-steve-harris",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+},
+"i": {
+"t": "プログレッシブロックで培われた、キーボードを取り入れつつクリーントーンと歪んだトーンを曲中で使い分けるギターの音作りが、ヘビーメタルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "アイアン・メイデンのスティーヴ・ハリスは、プログレッシブロックから、何でも好きなようにやり、好きな方向へ進んでよいという考え方を学んだ。",
+"src": [
+[
+"https://www.loudersound.com/features/the-prog-interview-steve-harris",
+"loudersound.com"
+]
+]
+}
+},
+"prog_rock>math_rock": {
+"r": {
+"t": "キング・クリムゾンの『Red』『Discipline』に見られる変拍子やポリリズムを多用する複雑なリズム構造が、マスロックに取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/king-crimson-red/",
+"Pitchfork"
+],
+[
+"https://pitchfork.com/reviews/albums/king-crimson-discipline/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Math_rock",
+"ウィキペディア（英語）「Math rock」"
+]
+]
+},
+"i": {
+"t": "ディシプリン期のクリムゾンのような、硬質で金属質なギターが絡み合う音色が、マスロックに取り入れられた。",
+"src": []
+}
+},
+"art_rock>prog_rock": {
+"i": {
+"t": "アートロックで培われた、オーケストラ楽器や通常のロックにはない楽器編成を取り入れる凝った音作りが、プログレッシブロックに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/The_Nice",
+"ウィキペディア（英語）「The Nice」"
+]
+]
+},
+"c": {
+"t": "ビートルズの『サージェント・ペパーズ』に刺激されたアートロックの第一世代は、ロックを単なる娯楽ではなく芸術作品として高めようとし、ロックが成長するにはヨーロッパやクラシック音楽の要素が必要だという考え方を持った。この姿勢がプログレッシブロックに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Art_rock",
+"ウィキペディア（英語）「Art rock」"
+]
+]
+}
+},
+"prog_rock>progressive_metal": {
+"r": {
+"t": "プログレッシブロックで培われた、変拍子を多用し曲中で拍子を切り替える複雑なリズム構造が、プログレッシブメタルに取り入れられた。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.13.19.2/mto.13.19.2.mccandless.html",
+"mtosmt.org"
+],
+[
+"https://college.berklee.edu/dream-theater-where-metal-meets-road",
+"college.berklee.edu"
+]
+]
+},
+"h": {
+"t": "プログレッシブロックのバンドが長い曲を多く作っていたことを手本に、プログレッシブメタルはより重く味付けした楽曲構成を作った。また、プログレッシブロックの壮大で擬似クラシックを思わせる作曲の志向も受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/progressive-metal-ma0000002797",
+"AllMusic"
+],
+[
+"https://college.berklee.edu/dream-theater-where-metal-meets-road",
+"college.berklee.edu"
+]
+]
+},
+"i": {
+"t": "プログレッシブロックで培われた、シンセサイザーやキーボードを多用して管弦楽を思わせる響きを加える音作りが、プログレッシブメタルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "プログレッシブロックの技巧を重視する美学が、プログレッシブメタルにも引き継がれた。ドリーム・シアターのジョン・ペトルーシは、本来は組み合わせにくいプログレッシブロックとメタルを混ぜ合わせたことが自分たちの貢献だと語った。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.13.19.2/mto.13.19.2.mccandless.html",
+"mtosmt.org"
+],
+[
+"https://college.berklee.edu/dream-theater-where-metal-meets-road",
+"college.berklee.edu"
+]
+]
+}
+},
+"prog_rock>tech_death": {
+"r": {
+"t": "プログレッシブロックで培われた、拍子を次々に変える変拍子奏法やポリリズムを重ねる発想が、テクニカルデスメタルの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "プログレッシブロックで培われた、ギターのメロディラインを複数重ねてハーモナイズする奏法や、クリーントーンを曲中に挟み込む音作りが、テクニカルデスメタルに取り入れられた。",
+"src": []
+}
+},
+"prog_rock>instrumental_rock": {
+"r": {
+"t": "プログレッシブロックで培われた、曲中でテンポや拍子を次々と切り替えながら長尺の構成を聴かせる手法が、歌を伴わないインストゥルメンタル・ロックの楽曲にも取り入れられた。",
+"src": []
+},
+"h": {
+"t": "プログレッシブロックで培われた、クラシック音楽の主題やその変奏を取り入れる作曲手法が、インストゥルメンタル・ロックの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "プログレッシブロックで培われた、シンセサイザーやオルガンなどの鍵盤楽器を主役に据えて超絶技巧を聴かせる音作りが、インストゥルメンタル・ロックに取り入れられた。",
+"src": []
+}
+},
+"prog_rock>post_rock": {
+"c": {
+"t": "トーク・トークのマーク・ホリスは、キング・クリムゾンの70年代の作品に刺激を受け、クリムゾンが録音に使ったスタジオで『Spirit of Eden』(1988年)を制作した。この姿勢が、曲の基本的な構造よりも音の質感を重視するポストロックの作風につながった。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/interviews/talk-talk-prog-credentials",
+"loudersound.com"
+],
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-rock",
+"ウィキペディア（英語）「Post-rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+}
+},
+"prog_rock>symphonic_metal": {
+"h": {
+"t": "60〜70年代のプログレッシブロックで培われた、オーケストラを思わせる要素を取り入れる曲構成の発想が、シンフォニックメタルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+},
+"i": {
+"t": "プログレッシブロックで培われた、オーケストラを模した、あるいは実際に起用するシンセサイザーや管弦楽器の音作りが、シンフォニックメタルのオーケストラルな音色として発展した。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_rock",
+"ウィキペディア（英語）「Progressive rock」"
+]
+]
+}
 }
 }
