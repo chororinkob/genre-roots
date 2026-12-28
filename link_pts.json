@@ -34991,5 +34991,321 @@
 ]
 ]
 }
+},
+"chiptune>plugg": {
+"i": {
+"t": "チップチューンに通じる、『Paper Mario』のサウンドトラックのような、任天堂のレトロなゲーム機を思わせるビデオゲームの音が、プラグの旋律の音色に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Plugg",
+"ウィキペディア（英語）「Plugg」"
+]
+]
+}
+},
+"darksynth>cyberpunk_music": {
+"i": {
+"t": "ダークシンスで多用される、歪みをかけた太いアナログシンセベースや、ホラー映画を思わせる冷たいパッド音の音作りが、サイバーパンク音楽の音響表現に取り入れられている。",
+"src": []
+},
+"c": {
+"t": "ダークシンスが育てた、80年代のホラー映画やVHS時代の退廃した近未来を描く世界観が、サイバーパンク音楽の荒廃した都市像の表現に受け継がれている。",
+"src": []
+}
+},
+"chiptune>vocaloid_music": {
+"i": {
+"t": "チップチューンのファミコンやゲームボーイに由来する矩形波・三角波の音源チップ音が、一部のボーカロイド楽曲の伴奏の音作りに取り入れられた。",
+"src": [
+[
+"https://ch.piapro.jp/creator/2018/09/s1809261-1",
+"ch.piapro.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/チップチューン",
+"ウィキペディア（日本語）「チップチューン」"
+]
+]
+}
+},
+"cyberpunk_music>darksynth": {
+"c": {
+"t": "『ブレードランナー』などのSF映画や小説で描かれた、巨大企業が支配する荒廃した近未来都市や、人間と機械が溶け合う世界像が、ダークシンスの退廃した近未来の表現に受け継がれた。",
+"src": [
+[
+"https://regenmag.com/interviews/interview-carpenter-brut-hell-bent-for-leather/",
+"regenmag.com"
+]
+]
+}
+},
+"edm>jungle_terror": {
+"i": {
+"t": "EDMのシンセサイザーによる電子的な音作りが、ジャングルテラーの効果音やライザーの音色に取り入れられている。",
+"src": [
+[
+"https://www.theverge.com/2016/3/17/11254422/wiwek-producer-interview-sxsw",
+"theverge.com"
+]
+]
+}
+},
+"chiptune>vgm": {
+"h": {
+"t": "チップチューンでは、音源チップの同時発音数が少ないため、和音を一つの音の高速な切り替えで表せるアルペジオ奏法が特徴として培われ、この書き方がShovel KnightやUndertaleなど2000年代以降のレトロ志向のゲーム音楽に受け継がれた。",
+"src": [
+[
+"https://www.musicradar.com/tutorials/many-games-were-replete-with-quirky-arpeggios-an-abundance-of-pulse-wave-based-lead-melodies-and-generally-frantic-delivery-exploring-the-retro-video-game-inspired-chiptune-universe",
+"musicradar.com"
+],
+[
+"https://www.nintendolife.com/features/mega-man-shovel-knight-and-save-me-mr-tako-composers-on-getting-that-retro-sound",
+"nintendolife.com"
+],
+[
+"https://en.wikipedia.org/wiki/Chiptune",
+"ウィキペディア（英語）「Chiptune」"
+]
+]
+},
+"i": {
+"t": "矩形波や三角波などファミコンやゲームボーイの音源チップそのものの電子音が、現代のレトロ志向のゲーム音楽にそのまま取り入れられている。",
+"src": [
+[
+"https://www.nintendolife.com/features/mega-man-shovel-knight-and-save-me-mr-tako-composers-on-getting-that-retro-sound",
+"nintendolife.com"
+],
+[
+"https://en.wikipedia.org/wiki/Chiptune",
+"ウィキペディア（英語）「Chiptune」"
+]
+]
+}
+},
+"chiptune>denpa_song": {
+"r": {
+"t": "チップチューンのゲーム音楽に見られる、速いテンポで小刻みに反復するビートが、電波ソングの慌ただしいリズム感の源流の一つになっている。",
+"src": []
+},
+"i": {
+"t": "矩形波によるピコピコとした音色が、電波ソングの音作りの様式の起源の一つとして挙げられている。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+}
+},
+"big_beat>edm": {
+"r": {
+"t": "ビッグビートが打ち出した、静かな場面から盛り上げていくビルドアップとドロップを繰り返す楽曲構成が、ブログハウスやブロステップ、トラップなどEDMの楽曲構成に受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+],
+[
+"https://www.britannica.com/art/How-did-the-Prodigy-and-the-Chemical-Brothers-bring-techno-related-music-into-the-American-mainstream",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ビッグビートが打ち出した、ジャンルを問わず様々な音源をサンプリングする音作りの手法が、ブログハウスやブロステップ、トラップなどEDMの音作りへの道を開いた。",
+"src": [
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+]
+]
+},
+"c": {
+"t": "ビッグビートが築いた、ロックのライブ感を取り込んだ大音量のダンスフロア体験という文化が、フェスティバルを中心に展開するEDMの音楽体験のあり方に受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+],
+[
+"https://www.britannica.com/art/How-did-the-Prodigy-and-the-Chemical-Brothers-bring-techno-related-music-into-the-American-mainstream",
+"ブリタニカ"
+]
+]
+}
+},
+"chiptune>doujin_music": {
+"r": {
+"t": "チップチューンのゲーム音楽由来の速く小刻みなリズムが、チップチューンの技法で楽曲を作る同人サークルの作品にも取り入れられている。",
+"src": []
+},
+"i": {
+"t": "矩形波や三角波などファミコン・ゲームボーイの音源チップの音色が、同人音楽の中でチップチューンの技法を用いる作品に取り入れられている。",
+"src": [
+[
+"https://www.m3net.jp/attendance/circle2025s.php",
+"m3net.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/チップチューン",
+"ウィキペディア（日本語）「チップチューン」"
+]
+]
+},
+"c": {
+"t": "音源チップを使って楽曲を作るチップチューンの自主制作の文化が、同人音楽の制作者層とも重なり合い、M3のような同人即売会でチップチューンの技法を用いる同人サークルの作品が頒布されている。",
+"src": [
+[
+"https://www.m3net.jp/attendance/circle2025s.php",
+"m3net.jp"
+],
+[
+"https://sites.lsa.umich.edu/8bitmusic/chiptune-community/",
+"sites.lsa.umich.edu"
+],
+[
+"https://ja.wikipedia.org/wiki/チップチューン",
+"ウィキペディア（日本語）「チップチューン」"
+]
+]
+}
+},
+"doujin_music>chiptune": {
+"r": {
+"t": "同人音楽の場で数多く作られてきたJコア系の高速な四つ打ちビートが、同人出身の作り手を通してチップチューンの楽曲のリズムにも取り入れられるようになった。",
+"src": []
+},
+"i": {
+"t": "PC-8801やPC-9801など同人音楽で使われたパソコンのFM音源チップの音色が、チップチューンの音作りに取り入れられている。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/チップチューン",
+"ウィキペディア（日本語）「チップチューン」"
+]
+]
+}
+},
+"edm>electro_swing": {
+"r": {
+"t": "ハウスに見られる四つ打ちのキックや、踊らせるためのビート構成が、エレクトロスウィングのリズムの土台の一つになっている。",
+"src": [
+[
+"https://www.masterclass.com/articles/what-is-electro-swing",
+"masterclass.com"
+],
+[
+"https://www.native-instruments.com/blogs/blog/electro-swing",
+"native-instruments.com"
+]
+]
+},
+"i": {
+"t": "シンセベースやフィルター処理など電子的な音作りの手法が、スウィングジャズのサンプルと組み合わされる形でエレクトロスウィングに取り入れられた。",
+"src": [
+[
+"https://www.native-instruments.com/blogs/blog/electro-swing",
+"native-instruments.com"
+]
+]
+},
+"c": {
+"t": "EDMが育てたクラブやフェスティバルで踊るダンスミュージック文化が、スウィングジャズをクラブで踊るために作り変えるエレクトロスウィングの土台の一つになっている。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+]
+]
+}
+},
+"chiptune>a_pop": {
+"h": {
+"t": "チップチューンで培われた、一つの音を素早く切り替えて和音を表現するアルペジオ奏法が、アニメソングやゲームソングの間奏などに取り入れられている。",
+"src": []
+},
+"i": {
+"t": "矩形波によるリード音や細かく刻むアルペジオの音色が、アニメソングやゲームソングの一部に取り入れられている。",
+"src": []
+}
+},
+"edm>mahraganat": {
+"r": {
+"t": "結婚式のDJを通して、エレクトロやトランスなどEDMの要素がシャービのリズムと組み合わされ、マフラガナートの電子的なビートの作り方につながった。",
+"src": [
+[
+"https://norient.com/stories/electro-shaabi",
+"norient.com"
+],
+[
+"https://www.afropop.org/articles/mahraganat-the-establishment-of-a-genre",
+"afropop.org「Guest Bloggers Around the World: Mahraga」"
+],
+[
+"https://en.wikipedia.org/wiki/Mahraganat",
+"ウィキペディア（英語）「Mahraganat」"
+]
+]
+},
+"i": {
+"t": "EDMのシンセサイザーや打ち込み機材による電子的な音作りが、マフラガナートの音源に取り入れられた。",
+"src": [
+[
+"https://pomeps.org/transgressive-aspirations-regimes-of-mobility-and-the-multiple-geographies-of-mahraganat-dance-music-in-egypt",
+"pomeps.org"
+],
+[
+"https://norient.com/stories/electro-shaabi",
+"norient.com"
+]
+]
+}
+},
+"vgm>chiptune": {
+"h": {
+"t": "ファミコンやコモドール64など、同時発音数が少ないゲーム機の音源チップでは、和音を一つの音の高速な切り替えで表すアルペジオ奏法が使われ、これがチップチューンの最も特徴的な書き方の一つになった。",
+"src": [
+[
+"https://www.nesdev.org/wiki/Arpeggio",
+"nesdev.org"
+],
+[
+"https://theconversation.com/the-sound-of-sid-35-years-of-chiptunes-influence-on-electronic-music-74935",
+"theconversation.com"
+],
+[
+"https://journal.transformativeworks.org/index.php/twc/article/download/96/94?inline=1",
+"journal.transformativeworks.org"
+],
+[
+"https://sites.lsa.umich.edu/8bitmusic/consoles-sound-chips/",
+"sites.lsa.umich.edu"
+]
+]
+},
+"i": {
+"t": "矩形波・三角波・ノイズチャンネルなど、初期のゲーム機の音源チップそのものの電子音が、チップチューンの音色の基礎になった。",
+"src": [
+[
+"https://journal.transformativeworks.org/index.php/twc/article/download/96/94?inline=1",
+"journal.transformativeworks.org"
+],
+[
+"https://ja.wikipedia.org/wiki/チップチューン",
+"ウィキペディア（日本語）「チップチューン」"
+]
+]
+}
+},
+"chiptune>vaporwave": {
+"i": {
+"t": "チップチューンのファミコンやゲームボーイを思わせる矩形波の音色や、初期のパソコンゲームの効果音が、ヴェイパーウェーブの一部の楽曲で懐かしさを呼ぶ音素材として取り入れられている。",
+"src": []
+}
+},
+"chiptune>hyperpop": {
+"i": {
+"t": "チップチューンの軽くビットの粗さを感じさせる矩形波のリード音や、音質をわざと劣化させるビットクラッシュの処理が、ハイパーポップの誇張されたポップなシンセサウンドに取り入れられている。",
+"src": []
+}
 }
 }
