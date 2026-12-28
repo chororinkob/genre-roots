@@ -53523,5 +53523,440 @@
 ]
 ]
 }
+},
+"free_jazz>avant_garde": {
+"h": {
+"t": "フリージャズの、コード進行から離れた無調的で自由な和声の発想は、ペンデレツキやヘンツェら現代音楽の作曲家の作品にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フリージャズでサックスやトランペットを激しく吹き鳴らして出す絶叫のような音や、通常の奏法を外れたノイズ的な響きは、現代音楽の作品の音づかいに取り入れられた。",
+"src": []
+}
+},
+"avant_garde>free_jazz": {
+"h": {
+"t": "セシル・テイラーは、ニューイングランド音楽院でシェーンベルクやベルク、ウェーベルンら無調音楽の作曲家の作品に触れた。この経験が、テイラーがコード進行を離れて自由に即興するフリージャズの演奏スタイルを育む一因になった。",
+"src": [
+[
+"https://ccrma.stanford.edu/~blackrse/freejazz.html",
+"ccrma.stanford.edu"
+]
+]
+},
+"i": {
+"t": "ジョン・ケージが考案したプリペアド・ピアノの奏法を、セシル・テイラーが自身の演奏に取り入れた。ケージの音楽は、こうした形でフリージャズの着想源の一つになった。",
+"src": [
+[
+"https://ccrma.stanford.edu/~blackrse/freejazz.html",
+"ccrma.stanford.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Free_jazz",
+"ウィキペディア（英語）「Free jazz」"
+]
+]
+},
+"c": {
+"t": "フリージャズは、ジョン・ケージの音楽や、ムジカ・エレットロニカ・ヴィーヴァ、フルクサス運動といった前衛芸術の潮流に着想を求めた。既存の枠組みにとらわれない表現を追求するこれらの運動の姿勢が、フリージャズの文化的な土台の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Free_jazz",
+"ウィキペディア（英語）「Free jazz」"
+]
+]
+}
+},
+"soft_rock>adult_contemporary": {
+"i": {
+"t": "ソフトロックの穏やかで滑らかなサウンドは、1980年代にシンセサイザーやデジタル楽器を使った洗練された音作りへと変化し、アダルト・コンテンポラリーの音色の基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/adult-contemporary-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+]
+]
+},
+"c": {
+"t": "アダルト・コンテンポラリーは、1960年代から70年代にかけてのイージーリスニングとソフトロックの流れを受けて生まれた。若者に支持されたハードロックなどに対抗する、大人向けの聴きやすさを掲げる文化がそこから育った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Adult_contemporary_music",
+"ウィキペディア（英語）「Adult contemporary music」"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+]
+]
+}
+},
+"modal_jazz>free_jazz": {
+"r": {
+"t": "モーダルジャズで生まれた、速いコード進行に縛られないゆったりとした時間の流れは、フリージャズの、拍子にとらわれない自由なリズム表現の土台になった。",
+"src": []
+},
+"h": {
+"t": "モーダルジャズが切り開いた、コード進行ではなく旋法(スケール)にもとづいて即興する奏法は、フリージャズでコード進行そのものを手放す動きにつながった。",
+"src": []
+}
+},
+"free_jazz>spiritual_jazz": {
+"c": {
+"t": "スピリチュアルジャズは、フリージャズやアヴァンギャルド、モーダルジャズの要素に、超越や精神性という主題を重ねて生まれた。公民権運動の時代にアフリカ系の人々が自分たちの文化や宗教を表現する自由を得たことが、この精神性を重んじる世界観の背景にある。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/astral-jazz-music-on-a-higher-plane/",
+"udiscovermusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Spiritual_jazz",
+"ウィキペディア（英語）「Spiritual jazz」"
+],
+[
+"https://en.wikipedia.org/wiki/Free_jazz",
+"ウィキペディア（英語）「Free jazz」"
+]
+]
+}
+},
+"free_jazz>no_wave": {
+"h": {
+"t": "フリージャズの不協和音や無調の響きは、ノー・ウェイブの、機能和声から外れた不穏な音づかいに取り入れられた。",
+"src": [
+[
+"https://www.allaboutjazz.com/james-chance-and-the-contortions-buy-by-trevor-maclaren",
+"allaboutjazz.com"
+],
+[
+"https://www.jazztimes.com/features/profiles/punk-jazz-revisited/",
+"jazztimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+},
+"i": {
+"t": "ジェームズ・チャンスは、フリージャズのサックスの荒々しい即興の吹奏を、ファンクのリズムに乗せる形でロックの編成に持ち込んだ。",
+"src": [
+[
+"https://www.jazztimes.com/features/profiles/punk-jazz-revisited/",
+"jazztimes.com"
+],
+[
+"https://www.allaboutjazz.com/james-chance-and-the-contortions-buy-by-trevor-maclaren",
+"allaboutjazz.com"
+]
+]
+},
+"c": {
+"t": "既存の様式を壊すフリージャズの前衛的な姿勢は、ロックの型を否定するノー・ウェイブの反骨的な文化の土台になった。",
+"src": [
+[
+"https://www.jazztimes.com/features/profiles/punk-jazz-revisited/",
+"jazztimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"flamenco>gypsy_jazz": {
+"h": {
+"t": "フラメンコのラスゲアード奏法のように和音を連打して打楽器的に響かせる弾き方は、ジプシージャズのギター独奏に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フラメンコギターの、ボディを叩くゴルペ奏法のような打楽器的で鋭い音の出し方は、ジプシージャズのギター独奏の音づかいに取り入れられた。",
+"src": []
+}
+},
+"free_jazz>third_stream": {
+"r": {
+"t": "フリージャズの、一定の拍やスウィングのビートから離れた伸び縮みする時間感覚は、サードストリームの作品にも取り入れられた。",
+"src": []
+},
+"h": {
+"t": "オーネット・コールマンやエリック・ドルフィーの登場は、シュラーが提唱していたサードストリームの方向性を大きく転換させた。シュラーは1959年に『Abstraction』でコールマンと録音をともにし、この出会いを通じてジャズとクラシックの作曲様式は技術的・概念的に影響し合った。",
+"src": [
+[
+"https://www.jazztimes.com/archives/gunther-schuller-third-stream-from-the-source/",
+"jazztimes.com「Gunther Schuller: Third Stream from the 」"
+]
+]
+}
+},
+"medieval>gregorian_chant": {
+"h": {
+"t": "ビザンティンのオクトエコスに影響を受けて生まれたとされる八つの教会旋法が、中世音楽に共通する音階の体系として、グレゴリオ聖歌の旋律の骨組みになった。",
+"src": [
+[
+"https://www.britannica.com/art/echos",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/mode-music/Plainchant",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Gregorian_chant",
+"ウィキペディア（英語）「Gregorian chant」"
+]
+]
+},
+"v": {
+"t": "伴奏をつけず一つの旋律だけで歌う単旋律の歌い方や、言葉の抑揚に沿って節をつける中世の歌唱法は、グレゴリオ聖歌に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Gregorian_chant",
+"ウィキペディア（英語）「Gregorian chant」"
+]
+]
+},
+"c": {
+"t": "中世ラテン世界のキリスト教典礼という文化的な枠組みが、グレゴリオ聖歌が発達する土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+]
+]
+}
+},
+"gregorian_chant>medieval": {
+"h": {
+"t": "聖歌の旋律を土台(定旋律)にして別の声部を重ねるオルガヌムが生まれ、そこで生じた四度・五度の響きは中世ポリフォニーの和声の出発点になった。",
+"src": [
+[
+"https://www.britannica.com/art/organum",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-Gregorian-chant-provide-material-for-medieval-and-Renaissance-polyphonic-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "聖歌で培われた、一つの旋律を伸びやかに歌うメリスマ的な歌唱法は、オルガヌムの声部にも受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グレゴリオ聖歌を中心とした教会の典礼文化は、中世からルネサンスにかけての音楽全体を支える土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/Why-did-Gregorian-chant-serve-as-source-material-for-medieval-and-Renaissance-polyphony",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-Gregorian-chant-provide-material-for-medieval-and-Renaissance-polyphonic-music",
+"ブリタニカ"
+]
+]
+}
+},
+"adult_contemporary>ccm": {
+"v": {
+"t": "アダルト・コンテンポラリーで磨かれた、力みを抑え感情を丁寧に歌い上げる滑らかな発声は、CCMの、信仰を柔らかく語りかける歌い方に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "アダルト・コンテンポラリーが作り上げた、大人向けに角を立てずに聴かせるラジオ文化は、CCMが教会の外の一般リスナーにも届く音楽を目指す土台になった。",
+"src": []
+}
+},
+"gypsy_jazz>electro_swing": {
+"r": {
+"t": "ジプシージャズ特有の、ギターが刻む弾むようなラ・ポンプのリズムは、エレクトロスウィングのスウィング感のあるビートに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ジャンゴ・ラインハルトが多用した、ディミニッシュや半音階を交えた装飾的なコード進行は、エレクトロスウィングの和音づかいに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ジャンゴ・ラインハルト風のホットクラブ・ジャズの音づかいは、2008年にそれをハウスミュージックと混ぜたキャラヴァン・パレスなどを通じて、エレクトロスウィングに取り入れられた。",
+"src": [
+[
+"https://www.masterclass.com/articles/what-is-electro-swing",
+"masterclass.com"
+],
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+]
+]
+}
+},
+"medieval>christmas_music": {
+"r": {
+"t": "中世の輪舞(キャロル)で使われた、踊りに合わせた規則的ではずむリズムは、クリスマス・キャロルの拍子の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/carol",
+"ブリタニカ"
+],
+[
+"https://www.plymouth.ac.uk/discover/the-history-of-christmas-carols",
+"plymouth.ac.uk「The history of singing Christmas carols」"
+]
+]
+},
+"h": {
+"t": "クリスマス・キャロルの節回しには、中世に由来する独特の和音パターンが受け継がれていることが多く、それが独特の響きを生んでいる。",
+"src": [
+[
+"https://www.plymouth.ac.uk/discover/the-history-of-christmas-carols",
+"plymouth.ac.uk「The history of singing Christmas carols」"
+]
+]
+},
+"v": {
+"t": "中世のキャロルは、合いの手となる繰り返しの句(バーデン)と詩節が交互に来る歌い方を特徴とし、バーデンは独唱から三声合唱へ広がることもあった。この形式はもともと輪になって歌う輪舞歌(carole)に由来し、クリスマス・キャロルの歌唱法に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/carol",
+"ブリタニカ"
+],
+[
+"https://www.plymouth.ac.uk/discover/the-history-of-christmas-carols",
+"plymouth.ac.uk「The history of singing Christmas carols」"
+]
+]
+},
+"c": {
+"t": "戸別を回って祝いの歌を歌うワッセイリングなど、中世の冬の祝祭文化は、クリスマス・キャロルを歌う習慣の土台になった。",
+"src": [
+[
+"https://www.plymouth.ac.uk/discover/the-history-of-christmas-carols",
+"plymouth.ac.uk「The history of singing Christmas carols」"
+]
+]
+}
+},
+"free_jazz>onkyo": {
+"h": {
+"t": "コード進行や調の縛りを捨てて自由に音を重ねるフリージャズの発想は、音響系の、より静かで最小限の音の選び方の下地になった。",
+"src": []
+},
+"i": {
+"t": "フリージャズで広がった、楽器の通常の奏法にとらわれない音の出し方は、音響系の、微細な音をじっくり聴かせる音づかいに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "大友良英は、フリージャズの高柳昌行と阿部薫から個人的に大きな影響を受けたと述べている。音響系の実験的な音楽文化は、フリージャズという運動全体からではなく、こうした個々の演奏家を通じて形づくられた。",
+"src": [
+[
+"http://www.japanimprov.com/yotomo/interview01.html",
+"japanimprov.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2014/10/off-site-improvised-music-from-japan/",
+"daily.redbullmusicacademy.com「Off Site: Improvised Music From Japan」"
+]
+]
+}
+},
+"free_jazz>japanoise": {
+"c": {
+"t": "形式にとらわれず激しく即興するフリージャズの精神は、非常階段をはじめとするジャパノイズの、轟音による即興演奏という文化の土台の一つになった。",
+"src": []
+}
+},
+"baroque_pop>philly_soul": {
+"i": {
+"t": "バロックポップで広がった、弦楽器を厚く重ねる華やかなオーケストラ編成の音作りは、フィリー・ソウルの豊かなストリングスを使ったサウンドに取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/baroque-pop-ma0000012101",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/philly-soul-ma0000002776",
+"AllMusic"
+],
+[
+"https://www.theguardian.com/music/2007/nov/16/urban.popandrock",
+"ガーディアン"
+]
+]
+}
+},
+"free_jazz>post_rock": {
+"h": {
+"t": "フリージャズの無調的で不協和な響きは、ポストロックの、曲の緊張感を高める不穏な和音づかいに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "シカゴでは、AACM(創造的音楽家協会)やアート・アンサンブル・オブ・シカゴなど自由即興の流れと、トータスやガスター・デル・ソルなどポストロックの拠点が同じ土地で交差し、互いに影響し合った。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/chicago-post-rock-jazz/",
+"ondarock.com"
+]
+]
+}
+},
+"free_jazz>zeuhl": {
+"r": {
+"t": "クリスチャン・ヴァンデールは、コルトレーンのドラマーだったエルヴィン・ジョーンズからドラムを学んだ。フリージャズは、ヴァンデールの激しく入り組んだポリリズミックなドラミングを形づくった。",
+"src": [
+[
+"https://www.loudersound.com/features/magma-christian-vander-profile",
+"loudersound.com"
+],
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-zeuhl",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+]
+]
+},
+"h": {
+"t": "フリージャズは、マグマの器楽パートに見られる、型にはまらない風変わりな和音進行を形づくった。",
+"src": [
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-zeuhl",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+]
+]
+},
+"i": {
+"t": "フリージャズは、ブラスを加えた編成やジャズ的な響きのピアノといった音づかいを、ズールにもたらした。",
+"src": [
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-zeuhl",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+]
+]
+},
+"c": {
+"t": "クリスチャン・ヴァンデールは、1967年のコルトレーンの死に深く影響を受け、ジャンルを超えた精神的で癒やしと探求を目指す音楽を掲げて、1969年にマグマを結成した。コルトレーンが後期に追求した、型にとらわれない自由な音楽の姿勢が、この結成の着想になった。",
+"src": [
+[
+"https://www.loudersound.com/features/magma-christian-vander-profile",
+"loudersound.com"
+],
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-zeuhl",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+],
+[
+"https://www.furious.com/perfect/magma2.html",
+"furious.com「Magma interview- Christian Vander」"
+]
+]
+}
 }
 }
