@@ -40502,5 +40502,520 @@
 ]
 ]
 }
+},
+"doom_metal>sludge_metal": {
+"r": {
+"t": "ドゥームメタルの極端に遅く重いテンポが、スラッジメタルでは泥のように粘りつくグルーヴへと受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/doom-metal-a-brief-timeline",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルのダウンチューニングされた歪んだギターの音色が、スラッジメタルに受け継がれた。そこにハードコア・パンクの攻撃的な音が重なり、より荒々しい音像になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+}
+},
+"black_metal>viking_metal": {
+"i": {
+"t": "ブラックメタルの低音質でざらついた録音の質感が、ヴァイキングメタルの初期のサウンドに引き継がれた。そこにフォーク楽器や雰囲気づくりのキーボードが加わり、独自の音色を作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Viking_metal",
+"ウィキペディア（英語）「Viking metal」"
+]
+]
+},
+"v": {
+"t": "ブラックメタルのスクリームやグロウルといった唱法は、ヴァイキングメタルにもそのまま残った。そこにバソリーが導入したクリーンボーカルや合唱が加わり、両方の歌い方が使われるようになった。",
+"src": [
+[
+"https://www.sputnikmusic.com/blog/2013/01/22/bathory-chronology-of-a-legend/",
+"sputnikmusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Viking_metal",
+"ウィキペディア（英語）「Viking metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Bathory_(band)",
+"ウィキペディア（英語）「Bathory (band)」"
+]
+]
+},
+"c": {
+"t": "ブラックメタルの反キリスト教という考え方は、ヴァイキングメタルにも受け継がれた。一方でサタニズムやオカルト趣味は退けられ、北欧神話やヴァイキングの歴史、異教の世界観が主題として前面に出た。",
+"src": [
+[
+"https://www.loudersound.com/features/bathory-black-metal-viking-metal-quorthon",
+"loudersound.com「Bathory: the triumph and tragedy of the 」"
+],
+[
+"https://en.wikipedia.org/wiki/Viking_metal",
+"ウィキペディア（英語）「Viking metal」"
+]
+]
+}
+},
+"viking_metal>black_metal": {
+"h": {
+"t": "ヴァイキングメタルが持ち込んだ、短調でありながら開放的で壮大な和声進行やメロディが、後のペイガン系・フォーク系のブラックメタルに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ヴァイキングメタルの朗々とした詠唱に近い歌い方や合唱コーラスが、一部のブラックメタルのクリーンボーカルのパートに取り入れられた。",
+"src": []
+}
+},
+"doom_metal>stoner_rock": {
+"r": {
+"t": "ドゥームメタルの重いテンポとグルーヴが、ストーナーロックではスローからミッドテンポの反復的なノリへと受け継がれた。クイアスやスリープが、その音にサイケデリックな質感を加えた最初期のバンドとされる。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Stoner_rock",
+"ウィキペディア（英語）「Stoner rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルの重厚に歪んだギターリフが、ストーナーロックではファズペダルを使った温かみのあるヴィンテージな歪みとして受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/doom-metal-a-brief-timeline",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+}
+},
+"sludge_metal>doom_metal": {
+"i": {
+"t": "スラッジメタルの泥臭く粗いディストーションの音色が、エレクトリック・ウィザードなど一部のドゥームメタルのギターサウンドに取り入れられた。",
+"src": []
+}
+},
+"doom_metal>doomcore": {
+"r": {
+"t": "ドゥームメタルの極端に遅く重いテンポ感が、ドゥームコアでは電子音によるビートの遅さ・重さとして受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ドゥームメタルの陰鬱で重厚な音響が、ドゥームコアではシンセサイザーやサンプラーによる低音とノイズの音作りとして受け継がれた。",
+"src": []
+}
+},
+"black_metal>blackgaze": {
+"r": {
+"t": "ブラックメタルの高速で連打されるブラストビートが、ブラックゲイズに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2015/oct/05/blackgaze-bands-fusing-metal-and-shoegaze",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"i": {
+"t": "ブラックメタルのトレモロピッキングによる鋭く刺さるギターの音色が、ブラックゲイズではシューゲイザーの分厚い音の壁の中に組み込まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2015/oct/05/blackgaze-bands-fusing-metal-and-shoegaze",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"v": {
+"t": "ブラックメタルのシュリーク(絶叫)ボーカルが、ブラックゲイズに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2015/oct/05/blackgaze-bands-fusing-metal-and-shoegaze",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+}
+},
+"black_metal>war_metal": {
+"r": {
+"t": "第1波ブラックメタルのブラストビートが、ウォーメタルに受け継がれた。サルコファゴの『I.N.R.I.』(1987年)は、ブラストビートを多用し、その形成に強く影響したバンドとされる。",
+"src": [
+[
+"https://muuts.net/genre/war-metal/",
+"muuts.net"
+],
+[
+"https://en.wikipedia.org/wiki/War_metal",
+"ウィキペディア（英語）「War metal」"
+]
+]
+},
+"i": {
+"t": "第1波ブラックメタルの低音質で荒々しく歪んだギターと混沌としたノイズ感が、ウォーメタルに受け継がれた。",
+"src": [
+[
+"https://muuts.net/genre/war-metal/",
+"muuts.net"
+],
+[
+"https://www.heavyblogisheavy.com/2015/08/13/starter-kit-war-metalbestial-black-metal/",
+"heavyblogisheavy.com"
+],
+[
+"https://en.wikipedia.org/wiki/War_metal",
+"ウィキペディア（英語）「War metal」"
+]
+]
+},
+"c": {
+"t": "ブラックメタルの悪魔崇拝や暴力を賛美する世界観が、ウォーメタルの好戦的なテーマに受け継がれた。",
+"src": [
+[
+"https://www.heavyblogisheavy.com/2015/08/13/starter-kit-war-metalbestial-black-metal/",
+"heavyblogisheavy.com"
+],
+[
+"https://muuts.net/genre/war-metal/",
+"muuts.net"
+]
+]
+}
+},
+"doom_metal>drone_metal": {
+"r": {
+"t": "ドゥームメタルの極端に遅いテンポが、ドローンメタルでは拍の輪郭がほとんど消えるほど引き延ばされた。",
+"src": [
+[
+"https://www.masterclass.com/articles/drone-metal-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Drone_metal",
+"ウィキペディア（英語）「Drone metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Earth_2_(album)",
+"ウィキペディア（英語）「Earth 2 (album)」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルの重さと、リバーブやフィードバックを多用したギターの音が、ドローンメタルに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/drone-metal-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Drone_metal",
+"ウィキペディア（英語）「Drone metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+}
+},
+"doom_metal>funeral_doom": {
+"r": {
+"t": "ドゥームメタルの遅いテンポが、フューネラルドゥームではデスドゥームを経てさらに極限まで引き伸ばされた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-guide-to-the-glorious-miserable-world-of-funeral-doom",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Funeral_doom",
+"ウィキペディア（英語）「Funeral doom」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルの重厚に歪んだギターの音色が、フューネラルドゥームではデスメタル由来の低く沈んだギターと組み合わされ、葬送曲のような荘厳な響きになった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-guide-to-the-glorious-miserable-world-of-funeral-doom",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Funeral_doom",
+"ウィキペディア（英語）「Funeral doom」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"c": {
+"t": "ドゥームメタルの悲観的な雰囲気が、デスドゥームを経てフューネラルドゥームに受け継がれた。そこでは空虚さや絶望、悲嘆や喪失といった主題が前面に出された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Funeral_doom",
+"ウィキペディア（英語）「Funeral doom」"
+]
+]
+}
+},
+"black_metal>atmospheric_bm": {
+"r": {
+"t": "ブラックメタルの高速なブラストビートは、アトモスフェリックブラックメタルでは抑えられ、遅め〜中速で反復するリフへと変化した。その反復的で催眠的な性格は、バーズムの『Filosofem』が先行例とされる。",
+"src": [
+[
+"https://www.decibelmagazine.com/2011/04/25/buzrum-filosofem/",
+"decibelmagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Atmospheric_black_metal",
+"ウィキペディア（英語）「Atmospheric black metal」"
+]
+]
+},
+"i": {
+"t": "ブラックメタルのトレモロピッキングと歪んだギターの音色が、アトモスフェリックブラックメタルでは攻撃性を抑え、残響や音の層を重ねた雰囲気重視の音作りへと変化した。",
+"src": [
+[
+"https://www.decibelmagazine.com/2011/04/25/buzrum-filosofem/",
+"decibelmagazine.com"
+],
+[
+"https://decibelmagazine.com/2016/10/14/hall-of-fame-countdown-emperor-s-in-the-nightside-eclipse/",
+"decibelmagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Atmospheric_black_metal",
+"ウィキペディア（英語）「Atmospheric black metal」"
+]
+]
+}
+},
+"black_metal>symphonic_bm": {
+"r": {
+"t": "ブラックメタルの速いテンポとブラストビートが、シンフォニックブラックメタルに受け継がれた。",
+"src": [
+[
+"https://www.angrymetalguy.com/retro-spective-review-emperor-nightside-eclipse/",
+"angrymetalguy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_black_metal",
+"ウィキペディア（英語）「Symphonic black metal」"
+]
+]
+},
+"i": {
+"t": "ブラックメタルのトレモロピッキングによるギターの音色が、シンフォニックブラックメタルに受け継がれた。",
+"src": [
+[
+"https://www.angrymetalguy.com/retro-spective-review-emperor-nightside-eclipse/",
+"angrymetalguy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_black_metal",
+"ウィキペディア（英語）「Symphonic black metal」"
+]
+]
+},
+"v": {
+"t": "ブラックメタルのシュリーク(高音の叫び声)ボーカルが、シンフォニックブラックメタルに受け継がれた。",
+"src": [
+[
+"https://www.angrymetalguy.com/retro-spective-review-emperor-nightside-eclipse/",
+"angrymetalguy.com"
+],
+[
+"https://daily.bandcamp.com/lists/dimmu-borgir-album-guide",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_black_metal",
+"ウィキペディア（英語）「Symphonic black metal」"
+]
+]
+},
+"c": {
+"t": "ブラックメタルシーンが持つ原始的な荒々しさを、シンフォニックブラックメタルは、より広いメタルファン層にも通じる洗練された音楽性へと作り替えた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/dimmu-borgir-album-guide",
+"daily.bandcamp.com"
+]
+]
+}
+},
+"black_metal>dungeon_synth": {
+"r": {
+"t": "ブラックメタルの楽曲に時おり挟まれる低速で単調に反復するパートの感覚が、ダンジョンシンセの淡々と反復するビートに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ブラックメタルの冷たく薄いローファイな録音の質感が、ダンジョンシンセでは安価なシンセサイザーやキーボードによる荒涼とした音色として受け継がれた。",
+"src": [
+[
+"https://www.sweetwater.com/insync/genres-youve-probably-never-heard-dungeon-synth/",
+"sweetwater.com"
+],
+[
+"https://www.metalcrypt.com/interviews/159/varg-vikernes-interview-varg-vikernes",
+"metalcrypt.com"
+],
+[
+"https://www.decibelmagazine.com/2011/04/25/buzrum-filosofem/",
+"decibelmagazine.com"
+]
+]
+},
+"c": {
+"t": "ブラックメタルの北欧の自然・異教・陰鬱な孤独感といった世界観が、ダンジョンシンセの中世ファンタジーや地下牢を思わせる世界観に受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/dungeon-synth-list",
+"daily.bandcamp.com"
+],
+[
+"https://decibelmagazine.com/2017/10/16/mortiis-black-metal-dungeon-synth-beyond/",
+"decibelmagazine.com"
+],
+[
+"https://www.sweetwater.com/insync/genres-youve-probably-never-heard-dungeon-synth/",
+"sweetwater.com"
+]
+]
+}
+},
+"doom_metal>gothic_metal": {
+"r": {
+"t": "ドゥームメタルの遅く重いテンポが、デスドゥームを経てゴシックメタルの叙情的で緩やかな楽曲展開の土台になった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/goth-metal-list-2",
+"daily.bandcamp.com"
+],
+[
+"https://decibelmagazine.com/2021/03/19/paradise-losts-gothic-turns-30-celebrate-with-our-classic-hall-of-fame-story/",
+"decibelmagazine.com"
+],
+[
+"https://www.allmusic.com/style/doom-metal-ma0000004496",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルのダウンチューニングされた重いギターの音色が、パラダイス・ロストやマイ・ダイイング・ブライドを通じてゴシックメタルに引き継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/goth-metal-list-2",
+"daily.bandcamp.com"
+],
+[
+"https://decibelmagazine.com/2021/03/19/paradise-losts-gothic-turns-30-celebrate-with-our-classic-hall-of-fame-story/",
+"decibelmagazine.com"
+]
+]
+},
+"c": {
+"t": "ドゥームメタルの陰鬱で惨めな雰囲気が、ゴシックメタルでは荘厳な響きと結びついた。",
+"src": [
+[
+"https://decibelmagazine.com/2021/03/19/paradise-losts-gothic-turns-30-celebrate-with-our-classic-hall-of-fame-story/",
+"decibelmagazine.com"
+],
+[
+"https://www.allmusic.com/style/doom-metal-ma0000004496",
+"AllMusic"
+]
+]
+}
+},
+"black_metal>post_metal": {
+"r": {
+"t": "ブラックメタルの高速で激しいブラストビートが、ポストメタルでは、より遅く幻想的な楽曲パートとの対比として取り入れられた。ウルブズ・イン・ザ・スローン・ルームなどがこの手法を用いる。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-brief-history-of-post-metal",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+},
+"i": {
+"t": "ブラックメタルのトレモロピッキングによる冷たく鋭いギターの音色が、ポストメタルの重厚な音の壁の中に取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-brief-history-of-post-metal",
+"daily.bandcamp.com"
+],
+[
+"https://www.theguardian.com/music/2015/aug/25/deafheaven-review-roaring-love-for-us-black-metal-populists",
+"ガーディアン"
+]
+]
+},
+"v": {
+"t": "ブラックメタルのシュリーク(絶叫)ボーカルが、ポストメタルの静と動を対比させる構成の中に取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-brief-history-of-post-metal",
+"daily.bandcamp.com"
+],
+[
+"https://www.theguardian.com/music/2015/aug/25/deafheaven-review-roaring-love-for-us-black-metal-populists",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "ノルウェーのブラックメタルの先駆者たちが築いた神秘的な世界観が、アガロックの『ザ・マントル』を通じてポストメタルに受け継がれた。",
+"src": [
+[
+"https://www.loudersound.com/features/the-bluffer-s-guide-post-metal",
+"loudersound.com"
+]
+]
+}
 }
 }
