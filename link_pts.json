@@ -33223,5 +33223,376 @@
 "t": "ガバの歪んだキックドラムの音が、ハードコアパンクやスラッシュメタルのノイジーな音色と組み合わされ、デジタルハードコアのサウンドを作った。",
 "src": []
 }
+},
+"hardstyle>mainstream_hardcore": {
+"h": {
+"t": "ハードスタイルの、短調の緊張感からメジャーキーの解放感へ展開する高揚感のあるコード進行が、メインストリームハードコアのメロディーラインに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードスタイルの影響で、メインストリームハードコアのキックドラムの音は、立ち上がりと余韻が深く長いものへと変化した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"c": {
+"t": "ハードスタイルや産業的ハードコアの影響を受け、DJ Promoやレーベル「The Third Movement」を中心とする新しいシーンが育ち、2000年代初頭にメインストリームハードコアとして現れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+}
+},
+"mainstream_hardcore>hardstyle": {
+"r": {
+"t": "メインストリームハードコアの、速いテンポで休みなく連打するように刻むキックのリズムパターンが、ロウスタイル寄りのハードスタイルに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "メインストリームハードコアの、強く歪ませた攻撃的なキックドラムの音が、ロウスタイルの硬いキックサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+],
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+}
+},
+"hardstyle>hardcore_edm": {
+"h": {
+"t": "ハードスタイルのメロディ様式は、ハードコアEDMの一角であるフレンチコアにも取り入れられた。2016年ごろ、Peacock Recordsの制作陣がハードスタイルに触発され、メロディを重視した作風を強めた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Frenchcore",
+"ウィキペディア（英語）「Frenchcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"i": {
+"t": "ハードスタイルの、ピッチを歪ませて作る重厚なキックドラムの音響設計が、ハードコアEDMのキックサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Frenchcore",
+"ウィキペディア（英語）「Frenchcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardcore_edm>hardstyle": {
+"r": {
+"t": "ガバのDJ（Prophetなど）が、レコードを約150BPMまで落とし、パーティー向けの要素を加えたテンポとノリが、ハードスタイルの基礎になった。",
+"src": [
+[
+"https://www.laweekly.com/is-america-ready-for-rawstyle-the-hardest-offshoot-of-edm-yet",
+"laweekly.com"
+]
+]
+},
+"i": {
+"t": "ガバをはじめとする初期のハードコア系音楽の、激しく歪ませたキックドラムの音作りが、ハードスタイルの基本的なキックサウンドの土台になった。",
+"src": [
+[
+"https://www.laweekly.com/is-america-ready-for-rawstyle-the-hardest-offshoot-of-edm-yet",
+"laweekly.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"c": {
+"t": "ガバのシーンが衰えた後、オランダのハードダンス・シーンはハードスタイルによって立て直された。ハードスタイルの担い手には、ガバ出身のDJも多く加わった。",
+"src": [
+[
+"https://www.laweekly.com/is-america-ready-for-rawstyle-the-hardest-offshoot-of-edm-yet",
+"laweekly.com"
+],
+[
+"https://www.insomniac.com/music/we-got-some-hardstyle-history-and-an-exclusive-edc-las-vegas-2017-mix-from-brennan-heart/",
+"insomniac.com"
+]
+]
+}
+},
+"hardstyle>dubstyle": {
+"i": {
+"t": "ハードスタイルの、ピッチを歪ませて作る重いキックドラムの音響設計が、ダブスタイルのキックサウンドの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardstyle>subground": {
+"i": {
+"t": "ハードスタイルの、重く持続するサブベースの音作りが、サブグラウンドで緊張感を高めるクレッシェンドやビルドアップの音響に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "サブグラウンドは、ハードスタイルの代わりとなる新しい音楽として生まれ、イタリアのハードスタイルのイベントで初めて披露された。",
+"src": [
+[
+"https://relentlessbeats.com/2015/08/rb-bpm-boost-exploring-subground/",
+"relentlessbeats.com「RB BPM Boost: Exploring Subground · Rele」"
+]
+]
+}
+},
+"hardstyle>euphoric_hardstyle": {
+"r": {
+"t": "ハードスタイルの、キックの音程を大きく上下させるピッチシフトの技法を使った四つ打ちのビートパターンが、ユーフォリック・ハードスタイルに引き継がれた。",
+"src": []
+},
+"h": {
+"t": "もともとメロディを重視していたハードスタイルの作風が、2010年ごろから一段と感情に訴えるメロディーラインへと発展し、ユーフォリック・ハードスタイルの特徴になった。",
+"src": [
+[
+"https://www.insomniac.com/music/we-got-some-hardstyle-history-and-an-exclusive-edc-las-vegas-2017-mix-from-brennan-heart/",
+"insomniac.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"i": {
+"t": "ハードスタイルのキックの音程を変化させる技法は、ユーフォリック・ハードスタイルでさらに大きなピッチシフトとして受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardstyle>rawstyle": {
+"r": {
+"t": "ハードスタイルの四つ打ちキックを基調にした強く刻むビートパターンが、テンポを保ったままロウスタイルに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードスタイルの、ピッチを歪ませたキックの音作りと鋭いスクリーチ系シンセの音色が、ロウスタイルの硬く荒い音響に取り入れられた。",
+"src": [
+[
+"https://www.laweekly.com/is-america-ready-for-rawstyle-the-hardest-offshoot-of-edm-yet",
+"laweekly.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"c": {
+"t": "ユーフォリックな作風の人気が高まる一方で、より暗い曲を求める声がハードスタイルのシーン内で強まり、2009年ごろからプロデューサーたちがより単純で暗い曲を作るようになった。",
+"src": [
+[
+"https://www.laweekly.com/is-america-ready-for-rawstyle-the-hardest-offshoot-of-edm-yet",
+"laweekly.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardstyle>hard_trap": {
+"i": {
+"t": "ハードスタイルの鋭いスクリーチ系シンセの音色や、ピッチを歪ませたキックの音が、ハードトラップに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/EDM_trap_music",
+"ウィキペディア（英語）「EDM trap music」"
+]
+]
+}
+},
+"hardstyle>hard_bass_genre": {
+"h": {
+"t": "ハードスタイルの、短調からメジャーキーの解放感へ展開する高揚感のあるメロディーラインが、ハードベースの反復的なシンセフレーズに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードスタイルの、ピッチを歪ませた重いキックドラムの音作りが、ハードベースのキックサウンドに取り入れられた。",
+"src": []
+}
+},
+"hardstyle>jumpstyle": {
+"r": {
+"t": "ハードスタイルの、音程を上下させるピッチドベースラインのリズムパターンが、ジャンプスタイルのビートに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ジャンプスタイルは、2002〜03年ごろからハードスタイルの影響を受けて、メロディックな構造を取り入れるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jumpstyle",
+"ウィキペディア（英語）「Jumpstyle」"
+]
+]
+},
+"i": {
+"t": "ハードスタイルの、マルチバンドディストーションで歪ませたベース音や矩形波シンセの硬い音色が、ジャンプスタイルの音作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jumpstyle",
+"ウィキペディア（英語）「Jumpstyle」"
+]
+]
+},
+"c": {
+"t": "ハードスタイルのレイヴやクラブで激しく身体を動かして楽しむ文化が、足技で跳ねるジャンプスタイル特有の踊り方に引き継がれた。",
+"src": []
+}
+},
+"hard_trance>hardstyle": {
+"r": {
+"t": "ハードトランスの、拍の裏でベースを鳴らすリバースベースのオフビートなリズムパターンが、ハードスタイルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"i": {
+"t": "ハードトランスの、強く硬いキックと共鳴するベースの音作りから、ハードスタイルでは歪みやEQ、ピッチ調整によってキックがベースの役割も兼ねる音作りが生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hard_trance",
+"ウィキペディア（英語）「Hard trance」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardstyle>hands_up": {
+"r": {
+"t": "ハードスタイルの四つ打ちキックを強く刻むビートパターンが、2000年代以降のより激しいハンズアップの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハードスタイルの、歪ませたキックの音作りや激しいギターリフの要素が、2000年代後半のハンズアップに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+"ウィキペディア（英語）「Hands up (music genre)」"
+]
+]
+}
+},
+"hardstyle>hardwave": {
+"h": {
+"t": "ハードウェイヴの制作者Skelerは、ハードスタイルのメロディがウェイヴの音楽とよく合うと考え、クラブ向けの作風にこの要素を取り入れたと語っている。",
+"src": [
+[
+"https://www.ticketfairy.com/word/2023/10/16/skeler-to-head-to-berlin-for-his-light-fades-tour",
+"ticketfairy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardwave",
+"ウィキペディア（英語）「Hardwave」"
+]
+]
+},
+"i": {
+"t": "ハードスタイルの、複数ののこぎり波を重ねて広がりを作るスーパーソウ系シンセの音色が、ハードウェイヴの音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "2017年、SkelerとYthoは、フェスやクラブに集うレイヴ客に向けて、トランスとともにハードスタイルの要素をウェーブに取り入れ、ハードウェイヴを生み出した。",
+"src": [
+[
+"https://mtiid.calarts.edu/wp-content/uploads/2020/03/Taking-Wave-Offline-Oliver-Jung-Final.pdf",
+"mtiid.calarts.edu"
+],
+[
+"https://www.ticketfairy.com/word/2023/10/16/skeler-to-head-to-berlin-for-his-light-fades-tour",
+"ticketfairy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardwave",
+"ウィキペディア（英語）「Hardwave」"
+]
+]
+}
+},
+"hardstyle>frenchcore": {
+"h": {
+"t": "ハードスタイルで使われる、ベースの音程をキーに合わせるピッチドベースの奏法によって、メロディアスな和声進行を作る技法がフレンチコアに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Frenchcore",
+"ウィキペディア（英語）「Frenchcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"i": {
+"t": "ハードスタイルの、キックの音程を曲のキーに合わせるピッチングの技法が、2010年代半ば以降のフレンチコアのキックサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Frenchcore",
+"ウィキペディア（英語）「Frenchcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"hardstyle>lento_violento": {
+"i": {
+"t": "ハードスタイルの、ピッチを歪ませた硬いキックドラムの音が、非常に遅いテンポで鳴らされることでレント・ヴィオレントの音作りに取り入れられた。",
+"src": [
+[
+"https://revistakuadro.com/que-es-lento-violento-el-genero-que-trino-nos-presentara-en-edc-mexico-2022/",
+"revistakuadro.com"
+],
+[
+"https://en.wikipedia.org/wiki/Lento_Violento",
+"ウィキペディア（英語）「Lento Violento」"
+]
+]
+}
+},
+"lento_violento>hardstyle": {
+"i": {
+"t": "レント・ヴィオレントの、重厚で遅いテンポのキックドラムの音作りが、同様に重く遅いキックを使う『lento』系のハードスタイルの楽曲に取り入れられた。",
+"src": []
+}
 }
 }
