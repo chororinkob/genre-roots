@@ -60414,5 +60414,494 @@
 ]
 ]
 }
+},
+"gospel>rnb": {
+"r": {
+"t": "ゴスペルの教会で発達した、手拍子や足踏みでオフビートを強く刻むリズム感と、歌い手と会衆が掛け合うコール・アンド・レスポンスの構造が、R&Bのビートの基礎になった。",
+"src": []
+},
+"h": {
+"t": "ボーカル・グループが重ねて歌う密集した和声が、ゴスペルからR&Bのコーラスワークに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/summary/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/question/How-has-gospel-music-influenced-other-music-genres",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "節をくずして自由に装飾するメリスマやシャウトなど、ゴスペル歌手の即興的な唱法が、R&Bのボーカルスタイルの土台になった。",
+"src": [
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/summary/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/soul-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "黒人教会の礼拝で培われた、感情を強く込めて歌い上げる信仰表現の文化が、R&Bの情感豊かな歌唱文化に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/summary/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/soul-music",
+"ブリタニカ"
+]
+]
+}
+},
+"rnb>contemporary_rnb": {
+"r": {
+"t": "R&Bの裏拍を強調するバックビートの感覚を土台に、ドラムマシンやシーケンサーで組まれた、より機械的で正確なビートへと洗練された。",
+"src": [
+[
+"https://www.britannica.com/topic/New-jack-swing-1688519",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+]
+]
+},
+"i": {
+"t": "ピアノとサックスを中心としたR&Bのバンドサウンドに、シンセサイザーや打ち込みによる電子音が加わった。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+]
+]
+},
+"v": {
+"t": "1音節に複数の音を当てて節をくずすメリスマの歌唱法が、R&Bからコンテンポラリーr&Bに受け継がれ、より技巧的に発展した。",
+"src": [
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/soul-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Contemporary_R%26B",
+"ウィキペディア（英語）「Contemporary R&B」"
+]
+]
+}
+},
+"marabi>kwela": {
+"r": {
+"t": "マラビが鍵盤楽器で同じ短いコード進行を延々と繰り返すヴァンプ奏法のループ感が、クウェラのペニーホイッスルによる軽快な反復フレーズに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ヨハネスブルグなど南アフリカ都市部の酒場(シェビーン)で育まれた、庶民の娯楽音楽という性格がクウェラにも受け継がれた。",
+"src": [
+[
+"https://researchspace.ukzn.ac.za/items/3641da70-180d-43ee-9aee-0d39b88af6b3",
+"researchspace.ukzn.ac.za"
+],
+[
+"https://www.sahistory.org.za/article/music-and-culture-forms-resistance",
+"sahistory.org.za"
+],
+[
+"https://www.britannica.com/art/kwela",
+"ブリタニカ"
+]
+]
+}
+},
+"rnb>bongo_flava": {
+"r": {
+"t": "R&Bのミッドテンポで裏拍を強調するドラムプログラミングが、ボンゴ・フラヴァのビートの基礎になった。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーを中心とした滑らかな打ち込みサウンドが、R&Bからボンゴ・フラヴァに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "節回しを滑らかに歌い上げるメロディアスなR&Bの歌唱スタイルが、ボンゴ・フラヴァの歌い方に取り入れられた。",
+"src": [
+[
+"https://www.blogs.uni-mainz.de/fb07-ifeas/files/2019/07/AP127.pdf",
+"blogs.uni-mainz.de"
+]
+]
+},
+"c": {
+"t": "1990年代初頭にヒップホップとR&Bがダルエスサラームに入り、都市の中間層の若者がその音楽文化を受け入れたことで、現地色を帯びたボンゴ・フラヴァが生まれた。",
+"src": [
+[
+"https://musicinafrica.net/magazine/history-bongo-flava/",
+"musicinafrica.net"
+],
+[
+"https://www.blogs.uni-mainz.de/fb07-ifeas/files/2019/07/AP127.pdf",
+"blogs.uni-mainz.de"
+]
+]
+}
+},
+"rnb>swamp_rock": {
+"r": {
+"t": "ニューオーリンズのR&Bの影響が、ケイジャン音楽のリズムとともに、スワンプロックのリズムに受け継がれた。",
+"src": [
+[
+"https://americana-uk.com/ten-top-swamp-rock-tracks",
+"americana-uk.com"
+],
+[
+"https://www.liveabout.com/what-is-swamp-rock-2522008",
+"liveabout.com"
+]
+]
+},
+"v": {
+"t": "しゃがれた声で情感を込めて歌い上げるソウルフルなR&Bの歌唱法が、スワンプロックのボーカルスタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ルイジアナ南部の黒人コミュニティで育まれた、泥臭く情熱的な音楽文化が、スワンプロックの土着的な雰囲気に受け継がれた。",
+"src": []
+}
+},
+"chinese_traditional>gagaku": {
+"r": {
+"t": "唐楽に由来する早拍子・延拍子・只拍子・八多良拍子といった拍子型が、打楽器の周期と反復回数で曲を進める雅楽のリズムの仕組みに受け継がれた。",
+"src": [
+[
+"https://kotobank.jp/word/雅楽-43291",
+"コトバンク「雅楽」"
+],
+[
+"https://www.britannica.com/art/gagaku",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "三分損益法による五声を基本とする音階の考え方と十二律の理論が、中国から伝わり、雅楽の音階構成の基礎になった。",
+"src": [
+[
+"https://kotobank.jp/word/旋法-88932",
+"コトバンク「旋法」"
+],
+[
+"https://kotobank.jp/word/雅楽-43291",
+"コトバンク「雅楽」"
+]
+]
+},
+"i": {
+"t": "琵琶・箏・笙といった楽器とその響きが中国から伝わり、雅楽の楽器編成の基礎になった。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/gagaku/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://gagaku.stanford.edu/jp/repertoire/",
+"gagaku.stanford.edu"
+],
+[
+"https://www.nihongagakukai.gr.jp/about_gagaku/gagaku.html",
+"nihongagakukai.gr.jp"
+],
+[
+"https://www.britannica.com/art/gagaku",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "唐の宮廷で宴の場に用いられていた俗楽が日本に伝わり、8世紀までに宮廷の伝統として定着したことが、雅楽における位置づけの基礎になった。",
+"src": [
+[
+"https://kotobank.jp/word/雅楽-43291",
+"コトバンク「雅楽」"
+],
+[
+"https://www.britannica.com/art/gagaku",
+"ブリタニカ"
+]
+]
+}
+},
+"chinese_traditional>honkyoku": {
+"c": {
+"t": "中国唐代の禅僧・普化を祖と仰ぐ普化宗の吹禅という思想が、本曲の文化的背景になった。ただし楽器や宗派そのものは、言い伝えより後の16世紀末から17世紀にかけて日本で形づくられたとされている。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/sankyoku/syakuhachi/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.tozanryu.com/introduction/shakuhachi/shakuhachi01/",
+"tozanryu.com「尺八について（歴史）｜公益財団法人 都山流尺八楽会」"
+]
+]
+}
+},
+"chinese_traditional>sokyoku": {
+"i": {
+"t": "中国の箏(そう)系の撥弦楽器が7〜8世紀に伝わり、13弦の構造や柱(じ)で弦を調律する仕組みが、箏曲の箏に受け継がれた。",
+"src": [
+[
+"https://kotobank.jp/word/箏-89096",
+"コトバンク「箏」"
+]
+]
+}
+},
+"chinese_traditional>gigaku": {
+"i": {
+"t": "横笛・腰鼓・鉦盤という中国系の楽器編成が百済を経て伝わり、伎楽の音色の基礎になった。",
+"src": [
+[
+"https://kotobank.jp/word/伎楽-50020",
+"コトバンク「伎楽」"
+],
+[
+"https://www.britannica.com/art/gigaku",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "仮面をつけて無言で演じる楽舞という、中国南部(呉)に由来するとされる形式が、伎楽の仮面劇の文化的背景に受け継がれた。",
+"src": [
+[
+"https://kotobank.jp/word/伎楽-50020",
+"コトバンク「伎楽」"
+],
+[
+"https://www.britannica.com/art/gigaku",
+"ブリタニカ"
+]
+]
+}
+},
+"chinese_traditional>meiji_shinkyoku": {
+"h": {
+"t": "明清楽などの影響のもとで大阪を中心に新形式の箏曲が生まれ、陽音階を含む新しい調弦法が明治新曲の音階構成に取り入れられた。",
+"src": [
+[
+"https://kotobank.jp/word/箏曲-89221",
+"コトバンク「箏曲」"
+],
+[
+"https://kotobank.jp/word/明治新曲-141082",
+"コトバンク「明治新曲」"
+]
+]
+},
+"c": {
+"t": "明治時代に中国の俗謡である明清楽が流行した時代背景が、大阪を中心に新形式の箏曲が生まれる文化的土壌になった。",
+"src": [
+[
+"https://kotobank.jp/word/箏曲-89221",
+"コトバンク「箏曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/箏",
+"ウィキペディア（日本語）「箏」"
+],
+[
+"https://ja.wikipedia.org/wiki/明清楽",
+"ウィキペディア（日本語）「明清楽」"
+]
+]
+}
+},
+"chinese_traditional>okinawan_music": {
+"i": {
+"t": "中国の三弦(サンシエン)という楽器が14世紀後半から末ごろに伝わり、蛇皮を張った胴に三本の弦を張る構造が、琉球音楽の三線の音色の基礎になった。",
+"src": [
+[
+"https://kotobank.jp/word/三線-70873",
+"コトバンク「三線」"
+],
+[
+"https://www.shimacul.okinawa/okinawa/culture/entertain/sanshinmusic/",
+"shimacul.okinawa"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Samisen-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "1392年に中国福建から渡来した閩人三十六姓が明の礼楽を伝え、冊封使や進貢使節を通じて御座楽・路次楽が琉球王府の儀礼に取り入れられた。農村に伝わった路次楽や打花鼓は沖縄の音楽と融合し、今も伝承されている。",
+"src": [
+[
+"https://www.isc.meiji.ac.jp/~katotoru/singaku-15.html",
+"isc.meiji.ac.jp"
+],
+[
+"https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-23K00147/",
+"kaken.nii.ac.jp"
+]
+]
+}
+},
+"andean>nueva_cancion": {
+"r": {
+"t": "アルゼンチン・チリのクエカや、ペルー・ボリビア・エクアドルのワイニョといったアンデス地域の舞曲のリズムが、ヌエバ・カンシオンのリズムに多く取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/nueva-cancion",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "五音音階に基づく旋律と、長調と短調を行き来するアンデス音楽の伝統の性質が、ヌエバ・カンシオンの旋律に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/nueva-cancion",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ケーナ・サンポーニャ・チャランゴといったアンデス先住民の楽器とその音色が、ヌエバ・カンシオンの楽器編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/nueva-cancion",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "アンデスなど農村の伝統や民族衣装といった先住民文化の要素が、周縁化された人々の文化的尊厳と社会正義を象徴するものとして、ヌエバ・カンシオンに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/nueva-cancion",
+"ブリタニカ"
+]
+]
+}
+},
+"rnb>group_sounds": {
+"r": {
+"t": "R&Bの裏拍を強調する8ビートのリズム感が、グループサウンズの演奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ブルース進行やセブンスコードを用いたR&Bのコード進行が、グループサウンズの楽曲づくりに受け継がれた。",
+"src": []
+}
+},
+"swing_jazz>rnb": {
+"r": {
+"t": "ルイ・ジョーダンらのジャンプ・ブルースが、スウィングの要素とブルース・ブギウギの要素を融合し、シャッフルのリズムやホーンの短いリフを用いたビートとして、戦後のR&Bのリズムの基礎になった。",
+"src": [
+[
+"https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"folklife.si.edu"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "スウィングの大編成バンドで培われたホーンセクションのリフの手法が、ジョーダンによる小編成化を経て、R&Bのバンドサウンドに受け継がれた。",
+"src": [
+[
+"https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"folklife.si.edu"
+],
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ボールルームで踊るためのダンス音楽という性格が、スウィングからR&Bに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"folklife.si.edu"
+]
+]
+}
+},
+"rnb>zydeco": {
+"r": {
+"t": "シェニエがR&Bやブルース、初期ロックンロールの要素を伝統的なクレオール音楽に混ぜ、シャッフルやツーステップといったダンス向きのリズムが、ザディコに取り入れられた。",
+"src": [
+[
+"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Bogalusa-Boogie.pdf",
+"loc.gov"
+],
+[
+"https://64parishes.org/entry/clifton-chenier-3",
+"64parishes.org"
+],
+[
+"https://www.britannica.com/biography/Clifton-Chenier",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ブルース進行を基にしたシンプルなコード展開が、R&Bからザディコの楽曲構成に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "シェニエが現代のR&Bバンドの編成を取り入れ、ドラム・エレキギター・ベース・サックスがザディコの楽器編成に加わった。",
+"src": [
+[
+"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Bogalusa-Boogie.pdf",
+"loc.gov"
+],
+[
+"https://www.britannica.com/biography/Clifton-Chenier",
+"ブリタニカ"
+]
+]
+}
 }
 }
