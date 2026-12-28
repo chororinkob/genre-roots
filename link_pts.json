@@ -45943,5 +45943,206 @@
 ]
 ]
 }
+},
+"highlife>afropop": {
+"r": {
+"t": "ハイライフのバンドは、カリブ・ブラジル・ラテン、特にキューバのリズムを自分たちの演奏に取り込んだ。この混じり合ったリズムの感覚が、その後の西アフリカのポピュラー音楽全般のリズムのあり方を方向づけた。",
+"src": [
+[
+"https://www.npr.org/2016/08/24/491216230/king-of-highlife-anthology-finally-does-justice-to-african-bandleader-mensah",
+"npr.org"
+]
+]
+},
+"h": {
+"t": "ハイライフが用いた、ジャズに通じる明るいメジャーキーのコード進行は、西アフリカのダンスバンドに広く受け継がれ、アフロポップと総称される音楽群に共通する都会的な和声感の土台の一つになった。",
+"src": []
+}
+},
+"highlife>juju_music": {
+"h": {
+"t": "ハイライフのパームワインギター由来の、単純な三和音を軽快に繰り返すコード進行が、ジュジュのギターによる和声の土台になった。",
+"src": []
+},
+"i": {
+"t": "ジュジュは、ギター中心のパームワイン・ハイライフから初期の音作りを受け継いだ。パームワインのギター奏法を取り込み、ごく初期のハイライフとジュジュのギターバンドは、どちらも枠太鼓（フレームドラム）を使う編成だった。",
+"src": [
+[
+"https://www.theafricareport.com/242602/nigerias-juju-music-a-genres-centenary-timeline/",
+"theafricareport.com"
+],
+[
+"https://quod.lib.umich.edu/p/passages/4761530.0003.011/--juju?rgn=main;view=fulltext",
+"quod.lib.umich.edu"
+],
+[
+"https://www.researchgate.net/publication/365565028_WEST_AFRICAN_POPULAR_MUSIC_TEXBOOK_BY_JOHN_COLLINS_ROUGH_2015_VERSION_Nov'22",
+"researchgate.net"
+]
+]
+},
+"c": {
+"t": "ジュジュは、1920年代から30年代にかけてのラゴスで、アシコ、アパラ、ハイライフ、ブラスバンド、サカラ、パームワインなど複数の音楽が合流する中から生まれた。ハイライフが担っていた都市の音楽文化が、この合流の中でジュジュを育てる土壌の一つになった。",
+"src": [
+[
+"https://quod.lib.umich.edu/p/passages/4761530.0003.011/--juju?rgn=main;view=fulltext",
+"quod.lib.umich.edu"
+],
+[
+"https://www.britannica.com/art/juju-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/highlife-African-music",
+"ブリタニカ"
+]
+]
+}
+},
+"highlife>fuji_music": {
+"i": {
+"t": "フジはもともと太鼓を中心とした演奏だったが、そこにハイライフのダンスバンドで使われていたトランペットやサクソフォンなどの金管楽器の音と、エレキギターの音が取り入れられた。",
+"src": []
+}
+},
+"highlife>mbalax": {
+"i": {
+"t": "ハイライフが広めた、トランペットやサクソフォンによるブラスセクションを使うダンスバンド編成が、ムバラックスの前身となったセネガルのオーケストラの楽器編成にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ハイライフが体現した、独立前後の西アフリカ都市部でバンド演奏を楽しむ近代的な社交ダンス文化のあり方が、セネガルの都市部のダンスホール文化にも広まった。",
+"src": []
+}
+},
+"highlife>hiplife": {
+"r": {
+"t": "ヒップライフの制作者は、ハイライフの演奏を録音から取り出したギターのループやドラムのサンプルを使い、曲のビートを組み立てた。",
+"src": [
+[
+"https://pam-magazine.com/a-brief-guide-to-hiplife",
+"pam-magazine.com"
+]
+]
+},
+"h": {
+"t": "ハイライフのメジャーキーを基調にした明るいコード進行と、循環する和音の流れが、ヒップホップのビートに乗せる歌メロを支える和声の土台としてヒップライフに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ヒップライフのアーティストは、サンプリングしたハイライフの楽器演奏の音を使い、さらに自分たちでハイライフ風の楽器演奏も作るようになった。",
+"src": [
+[
+"https://www.ajhssr.com/wp-content/uploads/2020/01/C20411829.pdf",
+"ajhssr.com"
+],
+[
+"https://pam-magazine.com/a-brief-guide-to-hiplife",
+"pam-magazine.com"
+]
+]
+},
+"c": {
+"t": "ヒップライフは、ハイライフの要素と現地語によるラップを組み合わせ、ガーナならではの都会的な現代アイデンティティを打ち出した。ハイライフの古典曲を歌詞の中で引用する手法も使われた。",
+"src": [
+[
+"https://pam-magazine.com/a-brief-guide-to-hiplife",
+"pam-magazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Makaa_Maka",
+"ウィキペディア（英語）「Makaa Maka」"
+]
+]
+}
+},
+"highlife>kwela": {
+"r": {
+"t": "ハイライフのダンスバンドが生んだ、跳ねるようなシンコペーションを伴う軽快なダンスビートが、クウェラの歩くようなスキッフル風のリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ハイライフのシンプルな三和音を中心とした循環コードの進行が、クウェラの簡潔な和声の土台になった。",
+"src": []
+},
+"i": {
+"t": "ハイライフのダンスバンドで使われたエレキギターやブラス楽器の明るい音色が、クウェラのペニーホイッスルを中心とするバンド編成に取り入れられた。",
+"src": []
+}
+},
+"kwela>highlife": {
+"r": {
+"t": "クウェラのペニーホイッスルによる軽快なスキッフル風の弾むリズムが、ナイジェリアのハイライフバンドのジャジーな演奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "クウェラの簡潔な三和音中心のコード進行が、ハイライフの軽快な和声感に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "クウェラのペニーホイッスルによる明るく軽い音色が、ハイライフの管楽器やギターの使い方に取り入れられた。",
+"src": []
+}
+},
+"highlife>zouglou": {
+"r": {
+"t": "ハイライフのダンスバンドが広めた、跳ねるシンコペーションのダンスビートが、ズーグルーの陽気なダンスリズムの土台の一つになった。",
+"src": []
+},
+"i": {
+"t": "ハイライフが広めた、エレキギターによる軽快なアルペジオ奏法が、ズーグルーの明るいギターサウンドに取り入れられた。",
+"src": []
+}
+},
+"highlife>afrobeats_modern": {
+"r": {
+"t": "ハイライフのダンスバンドが持つ、跳ねるようなシンコペーションのグルーヴが、ヒップライフやダンスホールの要素と結びつき、モダン・アフロビーツの弾むビート感の土台の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/Afrobeats",
+"ブリタニカ"
+],
+[
+"https://www.billboard.com/music/features/afrobeats-history-rise-west-africa-diaspora-1950-2010-1235047715/",
+"billboard.com"
+],
+[
+"https://en.wikipedia.org/wiki/Afrobeats",
+"ウィキペディア（英語）「Afrobeats」"
+]
+]
+},
+"h": {
+"t": "ハイライフのメジャーキーを中心とした明るいコード進行が、アフロビーツのポップなメロディを支える和声の土台になった。",
+"src": []
+}
+},
+"soukous>highlife": {
+"r": {
+"t": "スークースのダンスリズムは、関連するコンゴのリクール・リクールの速いテンポとともに、1970年代以降のナイジェリアのイボ系ギターバンドによるハイライフに取り入れられた。",
+"src": [
+[
+"https://www.njh.com.ng/admin/img/paper/NJH-30-1-2022-1-20.pdf",
+"njh.com.ng"
+],
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+},
+"i": {
+"t": "コンゴ系の、力強く曲芸的なギターの奏法が、ナイジェリアのイボ系ギターバンドによるハイライフのギター奏法に取り入れられた。",
+"src": [
+[
+"https://www.njh.com.ng/admin/img/paper/NJH-30-1-2022-1-20.pdf",
+"njh.com.ng"
+],
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+}
 }
 }
