@@ -54896,5 +54896,499 @@
 ]
 ]
 }
+},
+"motown>philly_soul": {
+"i": {
+"t": "モータウンの専属スタジオバンド、ファンク・ブラザーズの仕組みを手本に、フィリーソウルはMFSBという専属バンドを組んだ。ストリングスやホーンを重ねた洗練された音作りをした。",
+"src": [
+[
+"https://www.smithsonianmag.com/arts-culture/forty-years-of-philadelphia-sound-326818/",
+"smithsonianmag.com"
+],
+[
+"https://www.theguardian.com/music/2011/mar/03/philadelphia-philly-soul-1970s",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "モータウンは、レーベル専属の作家・プロデューサー・バンドを抱えてヒット曲を量産する工場型の制作体制を作った。フィリーソウルのギャンブル&ハフは、この体制を受け継いだ。",
+"src": [
+[
+"https://magazine.waxpoetics.com/article/gamble-and-huff-the-main-ingredient/",
+"magazine.waxpoetics.com"
+],
+[
+"https://www.smithsonianmag.com/arts-culture/forty-years-of-philadelphia-sound-326818/",
+"smithsonianmag.com"
+],
+[
+"https://www.theguardian.com/music/2011/mar/03/philadelphia-philly-soul-1970s",
+"ガーディアン"
+]
+]
+}
+},
+"motown>northern_soul": {
+"r": {
+"t": "モータウンサウンドに特徴的な、力強いバックビートと踊りやすいアップテンポのビートを、ノーザンソウルは土台にした。",
+"src": [
+[
+"https://davidbuckingham.net/growing-up-modern/young-soul-rebels-soul-scenes-in-seventies-britain/northern-soul-making-a-scene/",
+"davidbuckingham.net「Northern soul: making a scene」"
+],
+[
+"https://kids.britannica.com/students/article/Motown/607036",
+"kids.britannica.com"
+],
+[
+"https://en.wikipedia.org/wiki/Northern_soul",
+"ウィキペディア（英語）「Northern soul」"
+]
+]
+}
+},
+"barbershop>doo_wop": {
+"h": {
+"t": "バーバーショップ四重唱の、四つの声部を密集させて重ねるクローズハーモニーを、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://curriculum.teachrock.org/lessons/the-musical-roots-of-doo-wop",
+"curriculum.teachrock.org"
+],
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+]
+]
+},
+"v": {
+"t": "楽器を使わず、声部ごとに役割を分けて和音を組み立てる四重唱の歌い方を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+]
+]
+},
+"c": {
+"t": "仲間内で楽器なしに集まって歌う、アマチュアの合唱という文化を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://curriculum.teachrock.org/lessons/the-musical-roots-of-doo-wop",
+"curriculum.teachrock.org"
+],
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+]
+]
+}
+},
+"doo_wop>a_cappella": {
+"h": {
+"t": "ドゥーワップの四声・五声によるクローズハーモニーのコード進行は、現代アカペラのアレンジの基本形として受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ドゥーワップの歌い手は、最低音域の声でベースラインを担い、同じ母音を重ねたハーモニーでギターやブラスの和音の響きを模した。この声だけで楽器の音を再現する歌い方を、現代アカペラは受け継いだ。",
+"src": [
+[
+"https://union.wisc.edu/visit/wisconsin-union-theater/the-green-room/a-cappella-music",
+"union.wisc.edu"
+]
+]
+}
+},
+"a_cappella>doo_wop": {
+"r": {
+"t": "伴奏となる楽器がない無伴奏合唱では、声やハミングでリズムを刻む必要があった。ドゥーワップは、この拍を取るための歌い方の型を受け継いだ。",
+"src": [
+[
+"https://curriculum.teachrock.org/lessons/the-musical-roots-of-doo-wop",
+"curriculum.teachrock.org"
+],
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+]
+]
+},
+"h": {
+"t": "楽器なしで和音を鳴らす無伴奏合唱では、四声・五声の密集した声のハーモニーを組み立てる書法が発達した。ドゥーワップは、この書法を受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+],
+[
+"https://curriculum.teachrock.org/lessons/the-musical-roots-of-doo-wop",
+"curriculum.teachrock.org"
+]
+]
+},
+"v": {
+"t": "声部ごとに役割を分けて和音を支える無伴奏合唱の歌い方を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+]
+]
+},
+"c": {
+"t": "楽器を買う余裕のない若者が街角で声だけで歌う、都市部の無伴奏合唱の文化を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+],
+[
+"https://curriculum.teachrock.org/lessons/the-musical-roots-of-doo-wop",
+"curriculum.teachrock.org"
+]
+]
+}
+},
+"waltz>polka": {
+"r": {
+"t": "ポルカは、舞踏会で踊るための均等なテンポという舞曲の性格をワルツから受け継いだ。その上で3拍子を2拍子に変え、テンポをより速くした。",
+"src": [
+[
+"https://www.britannica.com/art/waltz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/polka",
+"ブリタニカ"
+],
+[
+"https://daily.jstor.org/the-rebellious-scandalous-origins-of-polka/",
+"daily.jstor.org"
+]
+]
+},
+"i": {
+"t": "舞踏会で使われたヴァイオリンなどの管弦楽編成を、ポルカも受け継いだ。",
+"src": []
+}
+},
+"doo_wop>merseybeat": {
+"h": {
+"t": "マージービートのビートグループは、ドゥーワップのグループの曲を数多くカバーした。そのハーモニーには、ドゥーワップの影響が色濃く表れた。",
+"src": [
+[
+"https://slate.com/culture/2013/03/the-beatles-and-the-mersey-beat-in-the-latest-blogging-the-beatles-how-the-beatles-popularized-the-sound-of-liverpool.html",
+"slate.com"
+]
+]
+},
+"v": {
+"t": "意味を持たない音節をバッキングに使い、ヴァースからコーラスまでクローズハーモニーで歌うドゥーワップの歌い方を、マージービートのビートグループは受け継いだ。",
+"src": [
+[
+"https://slate.com/culture/2013/03/the-beatles-and-the-mersey-beat-in-the-latest-blogging-the-beatles-how-the-beatles-popularized-the-sound-of-liverpool.html",
+"slate.com"
+],
+[
+"https://en.wikipedia.org/wiki/Beat_music",
+"ウィキペディア（英語）「Beat music」"
+]
+]
+}
+},
+"doo_wop>christmas_music": {
+"h": {
+"t": "ドゥーワップのクローズハーモニーによるコーラスワークを、1960年代のガールグループはクリスマスの定番曲にも使った。",
+"src": []
+},
+"v": {
+"t": "リードとバックコーラスが掛け合うドゥーワップの歌い方を、ガールグループはクリスマスソングの録音で使った。",
+"src": []
+}
+},
+"christmas_music>motown": {
+"i": {
+"t": "クリスマス音楽で定番のスレイベル(鈴)の音を、モータウンはクリスマス楽曲のアレンジに取り入れた。シュプリームスの「マイ・フェイバリット・シングス」のアレンジにその例が見られる。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/motown-christmas-album-soulful-seasonal/",
+"udiscovermusic.com"
+]
+]
+},
+"c": {
+"t": "クリスマスシーズンに合わせて特別な音源を出す欧米の商業的な慣習を、モータウンは受け継いだ。1963年のミラクルズによるクリスマス・アルバムを皮切りに、シュプリームスやスティーヴィー・ワンダー、ジャクソン5など、数年おきにクリスマス盤を出した。",
+"src": [
+[
+"https://classic.motown.com/story/motown-christmas/",
+"classic.motown.com"
+],
+[
+"https://www.udiscovermusic.com/stories/motown-christmas-album-soulful-seasonal/",
+"udiscovermusic.com"
+]
+]
+}
+},
+"doo_wop>motown": {
+"v": {
+"t": "リードとバックコーラスが掛け合うドゥーワップのグループコーラスの歌い方を、ミラクルズなど初期のモータウンのグループは受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+]
+]
+},
+"c": {
+"t": "ドゥーワップ時代の声楽グループ文化から育ったスモーキー・ロビンソンらのミラクルズを、ベリー・ゴーディが見出したことがモータウン設立のきっかけになった。テンプテーションズの歌声も、ドゥーワップの様式を土台にしている。",
+"src": [
+[
+"https://www.britannica.com/biography/Smokey-Robinson",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+]
+]
+}
+},
+"gospel>motown": {
+"i": {
+"t": "黒人教会のゴスペル聖歌隊は、リズムを保ち会衆を高揚させるためにタンバリンをよく使った。モータウンはこの手法を取り入れ、多くのヒット曲でタンバリンを使った。",
+"src": [
+[
+"https://www.americamagazine.org/from-our-archives/2009/02/16/motown-sound/",
+"americamagazine.org"
+]
+]
+},
+"v": {
+"t": "リードが歌いかけ、コーラスが応答するゴスペルのコール&レスポンスの歌い方を、モータウンは受け継いだ。",
+"src": [
+[
+"https://www.motownmuseum.org/legacy/",
+"motownmuseum.org"
+],
+[
+"https://en.wikipedia.org/wiki/Motown_sound",
+"ウィキペディア（英語）「Motown sound」"
+]
+]
+}
+},
+"rnb>doo_wop": {
+"r": {
+"t": "ドゥーワップの伴奏は単純で重く、2拍目と4拍目を強調するリズムをR&Bから受け継いだ。ベース声部は、ジャズの「歩く」ストリングベースの動きを声でなぞった。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/rhythm-blues",
+"timeline.carnegiehall.org「History of Rhythm & Blues」"
+],
+[
+"https://profiles.shsu.edu/lis_fwh/book/roots_of_rock/Doo-Wop2.htm",
+"profiles.shsu.edu"
+]
+]
+},
+"v": {
+"t": "ドゥーワップは、レイヴンズやオリオールズなどR&Bの声楽ハーモニー・グループが持つ、なめらかで叙情的な「ロマンティック」なリード唱法とグループ・ハーモニーを受け継いだ。これらのグループの歌い方は、1950年代の十代によるドゥーワップグループの手本になった。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/rhythm-blues",
+"timeline.carnegiehall.org「History of Rhythm & Blues」"
+],
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "アフリカ系アメリカ人の都市コミュニティの中で育まれた音楽文化という位置づけを、ドゥーワップはR&Bから受け継いだ。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/rhythm-blues",
+"timeline.carnegiehall.org「History of Rhythm & Blues」"
+],
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+],
+[
+"https://profiles.shsu.edu/lis_fwh/book/roots_of_rock/Doo-Wop2.htm",
+"profiles.shsu.edu"
+]
+]
+}
+},
+"gospel>doo_wop": {
+"h": {
+"t": "黒人ゴスペルの四重唱で使われる密集したクローズハーモニーを、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/gospel-quartet",
+"timeline.carnegiehall.org"
+],
+[
+"https://timeline.carnegiehall.org/genres/rhythm-blues",
+"timeline.carnegiehall.org「History of Rhythm & Blues」"
+],
+[
+"https://profiles.shsu.edu/lis_fwh/book/roots_of_rock/Doo-Wop2.htm",
+"profiles.shsu.edu"
+]
+]
+},
+"v": {
+"t": "感情を込めて節をうねらせるゴスペルの歌い方を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://profiles.shsu.edu/lis_fwh/book/roots_of_rock/Doo-Wop2.htm",
+"profiles.shsu.edu"
+],
+[
+"https://www.britannica.com/art/gospel-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "教会の黒人ゴスペル四重唱団という形式と伝統を、ドゥーワップは受け継いだ。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/gospel-quartet",
+"timeline.carnegiehall.org"
+],
+[
+"https://profiles.shsu.edu/lis_fwh/book/roots_of_rock/Doo-Wop2.htm",
+"profiles.shsu.edu"
+]
+]
+}
+},
+"doo_wop>rockabilly": {
+"v": {
+"t": "プレスリーはジョーダネアーズと組み、ドゥーワップ伝統のハーモニーをバックコーラスの付け方として多くの曲に取り入れた。",
+"src": [
+[
+"https://www.elvisinfonet.com/spotlight_elvis_doo-wop.html",
+"elvisinfonet.com"
+],
+[
+"https://www.britannica.com/art/rockabilly",
+"ブリタニカ"
+]
+]
+}
+},
+"waltz>norteno": {
+"r": {
+"t": "ワルツの3拍子を、ノルテーニョは取り入れた。ワルツ形式の曲として定着させた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://soundsofca.actaonline.org/stories/norteno",
+"soundsofca.actaonline.org"
+],
+[
+"https://en.wikipedia.org/wiki/Norteño_(music)",
+"ウィキペディア（英語）「Norteño (music)」"
+]
+]
+},
+"c": {
+"t": "ドイツやポーランドなどヨーロッパからの移民が持ち込んだ舞踏音楽の文化が、メキシコ北部のノルテーニョの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/norteno",
+"ブリタニカ"
+],
+[
+"https://soundsofca.actaonline.org/stories/norteno",
+"soundsofca.actaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://www.npr.org/2015/03/11/392141073/how-mexico-learned-to-polka",
+"npr.org"
+]
+]
+}
+},
+"doo_wop>pop_rock": {
+"h": {
+"t": "ドゥーワップで多用された循環コード進行(I-vi-IV-Vなど)を、ポップロックは受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Doo-wop",
+"ウィキペディア（英語）「Doo-wop」"
+],
+[
+"https://en.wikipedia.org/wiki/'50s_progression",
+"ウィキペディア（英語）「'50s progression」"
+]
+]
+},
+"v": {
+"t": "甘いハーモニーを乗せたドゥーワップのグループコーラスの歌い方を、ポップロックは取り入れた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Four-Seasons-American-music-group",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/early-pop-rock-ma0000002763",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/doo-wop-music",
+"ブリタニカ"
+]
+]
+}
+},
+"waltz>ranchera": {
+"r": {
+"t": "ワルツの3拍子(4分の3拍子)を、ランチェラはそのまま取り入れた。「ランチェラ・バルス」という形式を生んだ。",
+"src": [
+[
+"https://worldmusiccentral.org/rancheras-a-passionate-traditional-mexican-music-genre/",
+"worldmusiccentral.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://en.wikipedia.org/wiki/Ranchera",
+"ウィキペディア（英語）「Ranchera」"
+]
+]
+}
 }
 }
