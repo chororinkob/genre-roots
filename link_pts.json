@@ -55390,5 +55390,529 @@
 ]
 ]
 }
+},
+"singer_songwriter>soft_rock": {
+"v": {
+"t": "シンガーソングライターの、自分の内面を一人称で率直に語る素朴な歌い方が、ソフトロックの柔らかいバンドアレンジの上で歌われる歌唱表現に受け継がれた。",
+"src": []
+}
+},
+"blues_rock>hard_rock": {
+"i": {
+"t": "ブルースロックで確立された、歪ませたエレキギターで同じフレーズを繰り返すリフの音色が、ハードロックの重いギターサウンドの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+]
+]
+}
+},
+"blues_rock>southern_rock": {
+"h": {
+"t": "ブルースロックの三コードのブルース進行を軸に即興を重ねる型を、アルマン・ブラザーズがクリームなどの即興性を踏まえて受け継ぎ、長いジャム演奏の曲の形に仕立てた。",
+"src": [
+[
+"https://www.allmusic.com/style/southern-rock-ma0000002872",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "ブルースロックの基本となるブルース・リフが、サザンロックのギターの音作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/southern-rock-ma0000002872",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/Southern-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/The_Allman_Brothers_Band",
+"ウィキペディア（英語）「The Allman Brothers Band」"
+]
+]
+}
+},
+"blues_rock>classic_rock": {
+"i": {
+"t": "ブルースロックの歪ませたエレキギターの音色が、クラシックロックの中心的なサウンドとして受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Classic_rock",
+"ウィキペディア（英語）「Classic rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Blues_rock",
+"ウィキペディア（英語）「Blues rock」"
+]
+]
+}
+},
+"soft_rock>yacht_rock": {
+"i": {
+"t": "LAのスタジオ・ミュージシャンを通じて、ソフトロックの柔らかい音作りが、ヨットロックのエレクトリックピアノを使った磨き上げられたスタジオサウンドに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/blog/post/allmusic-s-yacht-rock",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Yacht_rock",
+"ウィキペディア（英語）「Yacht rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+]
+]
+}
+},
+"soft_rock>aor": {
+"h": {
+"t": "ソフトロックのメジャーセブンスなどを多用した滑らかなコード進行が、アダルト・オリエンテッド・ロックの洗練された和声表現に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ソフトロックの柔らかいバンドサウンドが、アダルト・オリエンテッド・ロックの磨き上げられたスタジオ録音の音作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/soft-rock-ma0000011841",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Yacht_rock",
+"ウィキペディア（英語）「Yacht rock」"
+]
+]
+}
+},
+"blues_rock>jam_band": {
+"h": {
+"t": "ブルースロックの三コードのブルース進行を軸にした長い即興の型が、アルマン・ブラザーズのブルース基調の即興を経て、90年代のジャムバンドの曲の形の原型になった。",
+"src": [
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/the-Allman-Brothers-Band",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/At-Fillmore-East",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ブルースロックのブルーススケールを使ったギターの即興ソロの音色が、ジャムバンドの長い即興演奏の中の音作りに受け継がれた。",
+"src": []
+}
+},
+"surf_rock>chicha": {
+"i": {
+"t": "サーフロックのスプリングリバーブと高速トレモロピッキングをかけたエレキギターの音色が、チチャのエレキギター奏法に取り入れられた。",
+"src": [
+[
+"https://www.latimes.com/entertainment/music/la-xpm-2011-may-22-la-ca-peruvian-rock-20110522-story.html",
+"latimes.com"
+],
+[
+"https://www.allmusic.com/album/the-roots-of-chicha-psychedelic-cumbias-from-peru-mw0000489894",
+"AllMusic"
+],
+[
+"https://worldmusiccentral.org/chicha-the-psychedelic-cumbia-of-peru/",
+"worldmusiccentral.org"
+]
+]
+}
+},
+"british_blues>blues_rock": {
+"h": {
+"t": "ブリティッシュブルースの三コードの伝統的なブルース進行と器楽の即興を重んじる型が、クリームなどのバンドを通じてブルースロックに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ブリティッシュブルースのエレキギターで弾く歪んだブルースサウンドが、ブルースロックのギター表現の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "イギリスの白人ミュージシャンが、アメリカのブルースを自分たちの手で再解釈して演奏するという姿勢が、ブルースロックの演奏文化の基盤になった。",
+"src": [
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/blues-rock-ma0000002468",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/British_blues",
+"ウィキペディア（英語）「British blues」"
+]
+]
+}
+},
+"surf_rock>instrumental_rock": {
+"r": {
+"t": "サーフロックの高速なオルタネイトピッキングで刻むリズムが、インストゥルメンタル・ロックの演奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "サーフロックの単純なパワーコードやマイナーキーのコード進行が、インストゥルメンタル・ロックの楽曲構成の型として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ディック・デイルが確立した、スプリングリバーブと高速トレモロピッキングによるフェンダー・ストラトキャスターの音が、インストゥルメンタル・ロックの定番の音色として広まった。",
+"src": [
+[
+"https://www.premierguitar.com/artists/dick-dale-1937-2019",
+"premierguitar.com「Dick Dale: 1937–2019」"
+],
+[
+"https://www.britannica.com/art/surf-music",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/thepitch/how-dick-dale-changed-the-sound-of-rock-guitar/",
+"Pitchfork"
+]
+]
+}
+},
+"instrumental_rock>surf_rock": {
+"r": {
+"t": "歌を伴わず楽器演奏だけでリズムを前面に出すインストゥルメンタル・ロックの演奏形態が、サーフロックの演奏の土台になった。",
+"src": []
+},
+"h": {
+"t": "インストゥルメンタル・ロックのリンク・レイ「Rumble」のコード進行にディック・デイルが惹かれたことが、サーフロックの楽曲に受け継がれた。",
+"src": [
+[
+"https://www.fretboardjournal.com/features/dick-dale-destroyer-of-amps/",
+"fretboardjournal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Instrumental_rock",
+"ウィキペディア（英語）「Instrumental rock」"
+]
+]
+},
+"i": {
+"t": "インストゥルメンタル・ロックのエレキギター主体の音作りを土台に、ディック・デイルがフェンダー・ストラトキャスター、スプリングリバーブ、高速トレモロピッキングによるサーフ・サウンドを発展させた。",
+"src": [
+[
+"https://www.britannica.com/art/surf-music",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/thepitch/how-dick-dale-changed-the-sound-of-rock-guitar/",
+"Pitchfork"
+],
+[
+"https://www.guitarworld.com/artists/guitarists/when-dick-dale-met-leo-fender",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/Surf_music",
+"ウィキペディア（英語）「Surf music」"
+]
+]
+},
+"c": {
+"t": "ベンチャーズなどインストゥルメンタル・ロックを聴いていた南カリフォルニアの若者層が、サーフィンを始めた新しい世代と重なっていたことが、サーフロックを受け入れる土壌になった。",
+"src": [
+[
+"https://www.fretboardjournal.com/features/dick-dale-destroyer-of-amps/",
+"fretboardjournal.com"
+]
+]
+}
+},
+"soft_rock>new_music": {
+"h": {
+"t": "ソフトロックのメジャーセブンスや分数コードを交えた洗練されたコード進行が、ニューミュージックの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エレキを抑えて生ギターやピアノを中心に鳴らすソフトロックの柔らかい音作りが、ニューミュージックの音色に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "力みのない繊細なソフトロックの歌い方が、ニューミュージックの歌唱表現に取り入れられた。",
+"src": []
+}
+},
+"surf_rock>rhythm_kayo": {
+"r": {
+"t": "サーフィンを模したサーフロックのダンスビートが、リズム歌謡「恋をするなら」のビートに取り入れられた。",
+"src": [
+[
+"https://news.1242.com/article/181595",
+"news.1242.com「1964年の本日、8月5日に橋幸夫「恋をするなら」がリリース～ここから始まるリズ」"
+],
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"i": {
+"t": "サーフロックのエレキギターの音色が、リズム歌謡の洋風サウンドに取り入れられた。",
+"src": [
+[
+"https://news.1242.com/article/181595",
+"news.1242.com「1964年の本日、8月5日に橋幸夫「恋をするなら」がリリース～ここから始まるリズ」"
+],
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"c": {
+"t": "アメリカの流行をいち早く取り入れて日本語の歌に仕立て直すという国際的な感覚が、リズム歌謡という和製ポップスの成立を支える文化的背景になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+}
+},
+"surf_rock>eleki": {
+"i": {
+"t": "ザ・ベンチャーズのモズライト・ギターによるエレキの音色が、日本のエレキブームの音作りに直接取り入れられた。",
+"src": [
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+],
+[
+"https://ja.wikipedia.org/wiki/モズライト・ギター",
+"ウィキペディア（日本語）「モズライト・ギター」"
+]
+]
+},
+"c": {
+"t": "海外のバンドに憧れてギターを手にする若者文化が、日本のエレキブームという社会現象の背景になった。",
+"src": [
+[
+"https://amass.jp/193489/",
+"amass.jp"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/29127",
+"mikiki.tokyo.jp"
+],
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+]
+]
+}
+},
+"surf_rock>shonan_sound": {
+"r": {
+"t": "サーフィンを模したサーフロックのビートが、加山雄三の海を題材にした曲のリズムに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ザ・ベンチャーズ由来のエレキギターの音色が、ショウナンサウンドの音作りに取り入れられた。",
+"src": [
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+],
+[
+"https://www.shonan-sh.jp/columns/chihaku_umitoongaku/",
+"shonan-sh.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/加山雄三",
+"ウィキペディア（日本語）「加山雄三」"
+]
+]
+},
+"c": {
+"t": "アメリカ西海岸のサーフィン文化とサーフロックの流行が進駐軍を通じて日本に伝わり、同じ頃に湘南で広まり始めたサーフィンとともに、ショウナンサウンドの世界観の背景になった。",
+"src": [
+[
+"https://www.shonan-sh.jp/columns/chihaku_umitoongaku/",
+"shonan-sh.jp"
+],
+[
+"https://j7p.jp/85700",
+"j7p.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/湘南サウンド",
+"ウィキペディア（日本語）「湘南サウンド」"
+],
+[
+"https://ja.wikipedia.org/wiki/加山雄三",
+"ウィキペディア（日本語）「加山雄三」"
+]
+]
+}
+},
+"surf_rock>hard_rock": {
+"i": {
+"t": "ディック・デイルが音量の限界を押し広げるために使った大出力のアンプが、ハードロックのオーバードライブ・ギターサウンドの前身になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Dick-Dale",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/thepitch/how-dick-dale-changed-the-sound-of-rock-guitar/",
+"Pitchfork"
+],
+[
+"https://www.fretboardjournal.com/features/dick-dale-destroyer-of-amps/",
+"fretboardjournal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+}
+},
+"pop_rock>soft_rock": {
+"h": {
+"t": "ポップロックのシンプルで旋律的な曲作りが、角を滑らかにする形でソフトロックの楽曲に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/soft-rock-ma0000011841",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+]
+]
+},
+"i": {
+"t": "ポップロックのクリーンなギターサウンドの角を滑らかにする形で、ソフトロックの柔らかい音作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/soft-rock-ma0000011841",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Soft_rock",
+"ウィキペディア（英語）「Soft rock」"
+]
+]
+}
+},
+"space_rock>post_rock": {
+"i": {
+"t": "スペースロックのドローンを多用した浮遊感のある音作りが、ポストロックの音響的な曲展開の中の音作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Space_rock",
+"ウィキペディア（英語）「Space rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-rock",
+"ウィキペディア（英語）「Post-rock」"
+]
+]
+}
+},
+"neo_psychedelia>dream_pop": {
+"i": {
+"t": "ネオサイケデリアのコーラスやリバーブを深くかけたギターの音色が、ドリームポップの音の壁のような音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ネオサイケデリアの、声をエフェクトの中に埋もれさせるようなささやき気味の歌い方が、ドリームポップのヴォーカル表現に取り入れられた。",
+"src": []
+}
+},
+"surf_rock>garage_rock": {
+"r": {
+"t": "サーフロックのシンプルな反復ビートが、ガレージロックの演奏に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フェンダー系の機材とリバーブを使ったサーフロックの潤いのあるギターの音が、ガレージロックの音作りの土台になった。",
+"src": [
+[
+"https://pitchfork.com/thepitch/how-dick-dale-changed-the-sound-of-rock-guitar/",
+"Pitchfork"
+],
+[
+"https://www.britannica.com/art/surf-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+]
+]
+},
+"c": {
+"t": "バンドを組めば誰でも音楽ができるというサーフロックの広がりが、数千人の若者をバンド結成に向かわせ、ガレージロックが広がる文化的土壌になった。",
+"src": [
+[
+"https://www.fretboardjournal.com/features/dick-dale-destroyer-of-amps/",
+"fretboardjournal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+]
+]
+}
 }
 }
