@@ -54518,5 +54518,383 @@
 "t": "子供が繰り返し歌い継ぐ中で磨かれた、抑揚の少ない素朴な節回しが、子守唄のような民謡の歌い方にも受け継がれている。",
 "src": []
 }
+},
+"neo_soul>alternative_rnb": {
+"i": {
+"t": "ネオソウルが重んじた生のエレクトリックピアノやベースの温かい音色、アナログ機材特有の粗い質感が、オルタナティブR&Bの落ち着いた音作りに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ネオソウルのメリスマを多用した、柔らかく揺れるソウルフルな歌い方が、オルタナティブR&Bの歌唱にも受け継がれた。",
+"src": []
+}
+},
+"rnb>alternative_rnb": {
+"i": {
+"t": "R&Bが様式上の源流となり、深いエコーと浮遊感のある音作り、シンセと多くのフィルターをかけたドラムの音色が、オルタナティブR&Bに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Alternative_R%26B",
+"ウィキペディア（英語）「Alternative R&B」"
+]
+]
+},
+"v": {
+"t": "R&Bのメリスマやファルセットを多用したソウルフルな歌唱法が、オルタナティブR&Bの歌い方の土台になった。",
+"src": []
+}
+},
+"gangsta_rap>drill": {
+"v": {
+"t": "ギャングスタラップの、感情を抑えて淡々と現実を突きつける硬質なラップの口調が、ドリルの冷ややかで脅すようなモノトーンの口調に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ギャング同士の対立や抗争を描く、ギャングスタラップの威圧感のある世界観が、ドリルの歌詞に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+],
+[
+"https://en.wikipedia.org/wiki/Gangsta_rap",
+"ウィキペディア（英語）「Gangsta rap」"
+]
+]
+}
+},
+"boom_bap>conscious_rap": {
+"r": {
+"t": "ブームバップの重いキックと切れのあるスネアを強調したドラムパターンが、コンシャスラップのビートの土台になった。",
+"src": [
+[
+"https://www.grammy.com/news/how-native-tongues-expanded-hip-hop-eclectic-sounds-vision/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Boom_bap",
+"ウィキペディア（英語）「Boom bap」"
+]
+]
+},
+"i": {
+"t": "ソウルやジャズのレコードから切り出したループをサンプリングする手法、ヴィニール特有のざらついた質感の音色がコンシャスラップに受け継がれた。",
+"src": [
+[
+"https://www.grammy.com/news/how-native-tongues-expanded-hip-hop-eclectic-sounds-vision/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Boom_bap",
+"ウィキペディア（英語）「Boom bap」"
+]
+]
+}
+},
+"boom_bap>abstract_hip_hop": {
+"r": {
+"t": "ブームバップの重いキックとスネアのパンチの効いたドラムパターンが、アブストラクトヒップホップでより崩された変拍子寄りのビートの土台になった。",
+"src": []
+},
+"i": {
+"t": "サンプリングによるざらついたヴィニールの質感、ループを切り刻んで使う手法がアブストラクトヒップホップに受け継がれた。",
+"src": []
+}
+},
+"southern_hiphop>crunk": {
+"r": {
+"t": "メンフィスのスリー・シックス・マフィアに代表されるサザンヒップホップの、音数を絞ったゆったりとしたリズムパターンが、クランクの基盤の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+]
+]
+},
+"v": {
+"t": "スリー・シックス・マフィアなどメンフィス勢が行っていた、叫ぶように繰り返すチャント(かけ声)の歌い方がクランクに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+]
+]
+},
+"c": {
+"t": "ストリップクラブやパーティーを中心にした、南部ヒップホップの浮かれ騒ぐ場の空気がクランクに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Crunk",
+"ウィキペディア（英語）「Crunk」"
+]
+]
+}
+},
+"drill>uk_drill": {
+"r": {
+"t": "シカゴドリルのハーフタイムのビートが土台になり、UKドリルではハイハットが3拍・3拍・2拍に区切るポリリズムへと形を変えた。",
+"src": [
+[
+"https://www.masterclass.com/articles/drill-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+],
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+]
+]
+},
+"i": {
+"t": "シカゴドリルのシンセブラスやベル系の音を使った陰鬱な旋律が、UKドリルのダークな旋律に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drill_music",
+"ウィキペディア（英語）「Drill music」"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+},
+"c": {
+"t": "貧困や縄張り争い、過剰な男らしさの誇示といった、シカゴドリルを育てた都市部の若者の生活環境が、UKドリルが根づいたロンドン南部の団地にも引き継がれた。",
+"src": [
+[
+"https://www.factmag.com/2017/04/27/uk-drill-chicago-brixton/",
+"factmag.com"
+]
+]
+}
+},
+"grime>uk_drill": {
+"r": {
+"t": "グライムのエスキビートに見られる、140bpm前後で細かく跳ねるシンコペーションのリズムパターンがUKドリルに受け継がれた。",
+"src": [
+[
+"https://www.grammy.com/news/what-is-the-future-of-uk-drill-censorship-international-popularity/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grime_(music_genre)",
+"ウィキペディア（英語）「Grime (music genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+},
+"i": {
+"t": "グライムで使われていた重い808ベースと、速く刻まれるスネアの音色が、UKドリルの制作に受け継がれた。",
+"src": [
+[
+"https://www.grammy.com/news/what-is-the-future-of-uk-drill-censorship-international-popularity/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+},
+"v": {
+"t": "グライムで使われていた、英国・カリブ・アフリカの言葉が混ざったスラングの語彙が、UKドリルのラップにも受け継がれた。",
+"src": [
+[
+"https://www.factmag.com/2017/04/27/uk-drill-chicago-brixton/",
+"factmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+},
+"c": {
+"t": "グライムが育んだ、反抗する空気や服装、スラング、警察から向けられる厳しい目が、UKドリルにも受け継がれた。",
+"src": [
+[
+"https://www.factmag.com/2017/04/27/uk-drill-chicago-brixton/",
+"factmag.com"
+],
+[
+"https://www.complex.com/music/a/james-keith/jammer-neron-power-top-producer-interview",
+"complex.com"
+],
+[
+"https://en.wikipedia.org/wiki/UK_drill",
+"ウィキペディア（英語）「UK drill」"
+]
+]
+}
+},
+"jazz_funk>neo_soul": {
+"r": {
+"t": "ジャズファンクのシンコペーションの効いたファンキーなグルーヴ、ブレイクビートに近いドラムのノリがネオソウルに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ジャズ由来のセブンスコードやテンションを多用した複雑なコード進行が、ネオソウルの楽曲の骨格になった。",
+"src": []
+},
+"c": {
+"t": "即興演奏とバンドでの生演奏を重んじるジャズクラブの文化が、ネオソウルの有機的な音楽作りの世界観に受け継がれた。",
+"src": []
+}
+},
+"cloud_rap>alternative_rnb": {
+"i": {
+"t": "クラウドラップで多用された過剰なリバーブと、霧がかかったような曖昧な音像、ピッチを加工したサンプルの音色がオルタナティブR&Bに受け継がれた。",
+"src": []
+}
+},
+"electronic_music>alternative_rnb": {
+"r": {
+"t": "電子音楽のドラムマシンによる打ち込みのビートパターンが、オルタナティブR&Bの制作に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "残響を多く使った浮遊感のあるシンセサイザーの音色、フィルターをかけて加工したドラムの音がオルタナティブR&Bに受け継がれた。",
+"src": [
+[
+"https://www.spinmagazine.com/2012/08/frank-ocean-miguel-and-holy-other-usher-in-pbrb-20/",
+"spinmagazine.com"
+],
+[
+"https://www.okayplayer.com/the-2010s-the-evolution-of-cloud-rb-in-18-mixtapes/791568",
+"okayplayer.com"
+]
+]
+},
+"c": {
+"t": "クラブミュージックの制作者と協働して作品を作るという電子音楽の現場のつながりが、オルタナティブR&Bの制作スタイルに受け継がれた。",
+"src": [
+[
+"https://spinmagazine.com/articles/trend-of-the-year-alt-rb-2012-frank-ocean-weeknd-miguel",
+"spinmagazine.com"
+],
+[
+"https://www.theguardian.com/music/2013/aug/15/timbaland-future-stars-experimental-cassie",
+"ガーディアン「Beyond Timbaland: the future stars of ex」"
+]
+]
+}
+},
+"boom_bap>jazz_rap": {
+"r": {
+"t": "ブームバップの重いキックと乾いたスネアを強調したミドルテンポのドラムパターンが、ジャズラップのビートに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "サンプリングによってレコードの質感をそのまま活かす手法が、ジャズラップのジャズのレコードを切り出して使う音色作りに受け継がれた。",
+"src": [
+[
+"https://repository.uwl.ac.uk/id/eprint/5150/1/Boom",
+"repository.uwl.ac.uk"
+],
+[
+"https://research-information.bris.ac.uk/ws/portalfiles/portal/7210840/JM2704_02_Williams.pdf",
+"research-information.bris.ac.uk"
+]
+]
+}
+},
+"bounce_music>crunk": {
+"r": {
+"t": "ニューオーリンズバウンスで使われた、打楽器のように反復するトライガービートのリズムパターンがクランクに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "バウンスのコール&レスポンス形式の掛け合いのスタイルが、クランクのかけ声を応酬する歌唱に受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20120810003919/http://www.southernspaces.org/2008/dirty-decade-rap-music-and-us-south-1997–2007",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Bounce_music",
+"ウィキペディア（英語）「Bounce music」"
+]
+]
+}
+},
+"crunk>jersey_club": {
+"r": {
+"t": "クランクの単純で反復するアグレッシブなキックパターンが、ジャージークラブの速いテンポで弾むようなキックパターンの土台の一つになった。",
+"src": []
+},
+"i": {
+"t": "クランク系グループの楽曲に使われた「ベッドのきしみ」の音のサンプルが、ジャージークラブの曲で特徴となる音として使われるようになった。",
+"src": [
+[
+"https://www.vice.com/en/article/you-think-you-know-but-you-have-no-idea-the-difference-between-baltimore-philly-and-jersey-club-2/",
+"vice.com"
+]
+]
+}
+},
+"grime>deconstructed_club": {
+"r": {
+"t": "ボールルームやヴォーグ・ハウスの要素と混ざり合いながら、グライムのシンコペーションの効いたビートが、デコンストラクテッド・クラブが試みる新しいリズムの組み立ての要素の一つになった。",
+"src": [
+[
+"https://www.thefader.com/2015/07/09/system-focus-cybernetic-club-music",
+"thefader.com"
+]
+]
+},
+"c": {
+"t": "グライムが育んだロンドンのアンダーグラウンドのクラブとレーベルの文化が、デコンストラクテッド・クラブのシーンに受け継がれた。",
+"src": []
+}
+},
+"contemporary_rnb>alternative_rnb": {
+"r": {
+"t": "ティンバランドが築いた、風変わりでずれたリズム感を特徴とするコンテンポラリーR&Bの作り方が、オルタナティブR&Bのリズムに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2013/aug/15/timbaland-future-stars-experimental-cassie",
+"ガーディアン「Beyond Timbaland: the future stars of ex」"
+]
+]
+},
+"h": {
+"t": "コンテンポラリーR&Bで多用されたセブンスコードを中心にした滑らかなコード進行が、オルタナティブR&Bに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "コンテンポラリーR&Bのスムースなシンセパッドやメロウなプロダクションの音色が、オルタナティブR&Bに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "コンテンポラリーR&Bのメリスマを多用したソウルフルな歌唱法が、オルタナティブR&Bの歌い方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "かつて個性的なR&Bがラジオで流れていた時代の空気を取り戻したいという思いが、コンテンポラリーR&BからオルタナティブR&Bの作り手に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2013/aug/15/timbaland-future-stars-experimental-cassie",
+"ガーディアン「Beyond Timbaland: the future stars of ex」"
+]
+]
+}
 }
 }
