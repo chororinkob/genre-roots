@@ -32524,5 +32524,284 @@
 ]
 ]
 }
+},
+"hardcore_edm>j_core": {
+"r": {
+"t": "ハードコアEDMに連なるロッテルダム・ガバや欧州のハードテクノの速いビートが混ざり合い、Jコアの基盤となるリズムを形作った。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://data.technorch.com/data/page/gbn93.html",
+"data.technorch.com「DJ TECHNORCH & 九十九音夢」"
+]
+]
+},
+"h": {
+"t": "ハードコアEDMで多用される、トランスの影響を受けた明るい長調のコード進行とビルドアップの構成が、近年のJコアの曲作りにも取り入れられている。",
+"src": []
+},
+"i": {
+"t": "ハードコアEDMのきらびやかなスーパーソウ系シンセリードや、打ち込みならではの音圧感のある音作りが、Jコアにも取り入れられている。",
+"src": []
+}
+},
+"j_core>vocaloid_music": {
+"r": {
+"t": "Jコアの高速な四つ打ちと細かく刻んだブレイクのパターンが、ボカロ曲の忙しいビートに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "Jコアで培われた派手なシンセリードや硬いキックの音色が、ボカロ曲の音作りに取り入れられた。",
+"src": []
+}
+},
+"vocaloid_music>j_core": {
+"v": {
+"t": "ボーカロイド曲の歌声がサンプルとして取り込まれ、Jコアの楽曲制作に使われるようになった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+}
+},
+"j_core>mashcore": {
+"i": {
+"t": "Jコアで培われた、アニメやゲームの音源をサンプリングして硬いキックと組み合わせる音作りの手法が、マッシュコアに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "Jコアが持つ、オタク文化・同人シーンと結びついた世界観が、マッシュコアにも受け継がれた。",
+"src": []
+}
+},
+"doujin_music>j_core": {
+"r": {
+"t": "同人の即売会で個人が自主制作する中で、既存のハードコア曲を自分で作り替えて速さと密度を増していった手法が、Jコアの高速なビートの型を形作った。",
+"src": []
+},
+"c": {
+"t": "プロのレーベルを介さず、個人や小さなサークルが自主制作・自主販売する同人音楽の文化が、Jコアが即売会を主な発表の場とする土台になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://daily.bandcamp.com/scene-report/j-core-japanese-electronic",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://data.technorch.com/data/page/gbn93.html",
+"data.technorch.com「DJ TECHNORCH & 九十九音夢」"
+]
+]
+}
+},
+"j_core>artcore": {
+"c": {
+"t": "レイヴでの高揚感を重視するJコアの、同人即売会やゲーム音楽シーンを拠点とする発表の場と、オタク文化の世界観が、アートコアにも共有された。",
+"src": []
+}
+},
+"artcore>j_core": {
+"c": {
+"t": "アートコアが同人即売会やゲーム音楽シーンの中で培った、美しさや情感を重視する方向性が、Jコア全体の中にも多様な作風の一つとして取り込まれていった。",
+"src": []
+}
+},
+"nerdcore_techno>j_core": {
+"r": {
+"t": "ナードコア・テクノが持つ、テクノ系の電子音楽を広く取り込む流れを受けて、Jコアはハードコア・テクノの一形態としてまとまりのあるビートの型を作り上げた。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+],
+[
+"https://data.technorch.com/data/page/gbn93.html",
+"data.technorch.com「DJ TECHNORCH & 九十九音夢」"
+]
+]
+},
+"i": {
+"t": "ナードコア・テクノで確立された、アニメやゲームの音源を無断でサンプリングして電子音と組み合わせる手法が、Jコアの音作りの基礎になった。",
+"src": [
+[
+"https://data.technorch.com/data/page/gbn93.html",
+"data.technorch.com「DJ TECHNORCH & 九十九音夢」"
+],
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ナードコア",
+"ウィキペディア（日本語）「ナードコア」"
+]
+]
+},
+"c": {
+"t": "ナードコアの作り手が持つ独特の感覚が、日本のハードコア・テクノ全体に浸透し、当たり前のものになっていった。",
+"src": [
+[
+"https://data.technorch.com/data/page/gbn93.html",
+"data.technorch.com「DJ TECHNORCH & 九十九音夢」"
+],
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+}
+},
+"j_core>nightcore": {
+"r": {
+"t": "Jコアの高速な四つ打ちビートが、曲の再生速度を上げて作るナイトコアのテンポ感の手本になった。",
+"src": []
+},
+"v": {
+"t": "Jコアで使われる、ピッチを上げて高く可愛らしく聞こえるように加工したボーカルの手法が、ナイトコアの声の加工に受け継がれた。",
+"src": []
+}
+},
+"gabber>j_core": {
+"r": {
+"t": "ガバの持つ速いBPMと、キックを連打するビートの型が、Jコアのリズムの土台になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://daily.bandcamp.com/scene-report/j-core-japanese-electronic",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.researchgate.net/publication/392253623_Feature_Analysis_of_J-core_Music_Based_on_Statistics_of_Python",
+"researchgate.net"
+]
+]
+},
+"i": {
+"t": "ガバで使われる、ディストーションをかけて潰した音色のキックドラムが、Jコアの音作りに取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/scene-report/j-core-japanese-electronic",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+},
+"c": {
+"t": "1990年代初頭にガバがオランダから日本に伝わり、東京・大阪のアンダーグラウンドで支持者を生んだ。当時の日本のフライヤーはロッテルダムのものを手本にしており、この視覚表現の系統が地元の好みと混ざり合いながらJコアの文化につながった。",
+"src": [
+[
+"https://www.huckmag.com/article/japan-90s-gabber-hardcore-scene-toky-osaka-manga-corps-never-sleep-gabber-eleganza",
+"huckmag.com"
+]
+]
+}
+},
+"vgm>j_core": {
+"r": {
+"t": "音楽ゲームの楽曲が持つ、短い時間に音符を詰め込み展開が目まぐるしく変わる精密なリズム構成が、Jコアの忙しいビートの組み立て方に取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"h": {
+"t": "音楽ゲームの楽曲が持つ、劇的に盛り上がる曲の展開と、力強く印象に残るメロディが、Jコアの曲作りに取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"i": {
+"t": "ゲーム音楽由来のサンプルや、ピッチを上げたチップチューン調の音色が、Jコアの音作りに取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/J-core",
+"ウィキペディア（英語）「J-core」"
+]
+]
+},
+"c": {
+"t": "音楽ゲームのプレイヤー文化やその周辺にある同人シーンが、Jコアが育つ場になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://daily.bandcamp.com/scene-report/j-core-japanese-electronic",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+}
+},
+"speedcore>j_core": {
+"r": {
+"t": "スピードコアの高速なビートが、Jコアの一部の楽曲の土台として取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.researchgate.net/publication/392253623_Feature_Analysis_of_J-core_Music_Based_on_Statistics_of_Python",
+"researchgate.net"
+],
+[
+"https://en.wikipedia.org/wiki/Speedcore",
+"ウィキペディア（英語）「Speedcore」"
+],
+[
+"https://ja.wikipedia.org/wiki/スピードコア",
+"ウィキペディア（日本語）「スピードコア」"
+]
+]
+},
+"i": {
+"t": "スピードコアの、キックを歪ませたガバキックの音色が、Jコアの音作りに取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Speedcore",
+"ウィキペディア（英語）「Speedcore」"
+],
+[
+"https://ja.wikipedia.org/wiki/スピードコア",
+"ウィキペディア（日本語）「スピードコア」"
+]
+]
+}
 }
 }
