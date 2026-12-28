@@ -32803,5 +32803,425 @@
 ]
 ]
 }
+},
+"gabber>speedcore": {
+"r": {
+"t": "ガバの性急な四つ打ちキックの型を土台に、テンポを300BPM前後からさらに上の領域まで極端に引き上げた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Speedcore",
+"ウィキペディア（英語）「Speedcore」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、スピードコアではキックを方形波に近い形まで駆動させ、硬い音色に発展させた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Speedcore",
+"ウィキペディア（英語）「Speedcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+}
+},
+"gabber>hardstyle": {
+"r": {
+"t": "ガバの四つ打ちキックのパターンを土台に、オフビートのリバースベースを組み合わせ、キックとベースが絡み合う跳ねるリズムを加えた。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-Rotterdam-contribute-to-the-development-of-gabber-and-hardcore-techno",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+},
+"h": {
+"t": "ガバの反復するマイナーキーのシンセリフの作り方を土台に、ハードスタイルのメロディックなリードシンセのリフを作り上げた。",
+"src": []
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、ピッチを変化させながら長く伸びるエンベロープを持たせ、キック自体でベースラインを奏でる音色に作り変えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"gabber>mainstream_hardcore": {
+"r": {
+"t": "ガバのテンポを土台に、165〜180BPMまでさらに落とし、キックに跳ねるような効果を加えた。",
+"src": [
+[
+"https://music.ishkur.com/?query=Hardcore",
+"music.ishkur.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、テンポを落としながらキックをより深く太い音に作り変えた。過駆動で方形波化する際にピッチが下がる長いエンベロープを持たせ、暗く成熟したインダストリアル調の音色にした。",
+"src": [
+[
+"https://music.ishkur.com/?query=Hardcore",
+"music.ishkur.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+},
+"c": {
+"t": "ガバの現場で踊られていたダンス「ハッケン」をそのまま受け継ぎ、オールドスクールとニュースタイルという2つの流派に分かれた。暴力・ドラッグ・下品さといったテーマも共通して引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+}
+},
+"gabber>breakcore": {
+"i": {
+"t": "ガバの歪んだキックドラムの音が、ジャングルやドラムンベース由来の高速なブレイクビート編集の素材として、ブレイクコアにそのまま取り込まれた。",
+"src": []
+},
+"c": {
+"t": "ガバを含む、ノイズ・ブレイクス・ラガジャングルといった複数のジャンルが入り混じる中から、ブレイクコアのシーンとコミュニティが生まれた。",
+"src": [
+[
+"http://www.xlr8r.com/features/2006/07/breakcore-live-fast/",
+"xlr8r.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+}
+},
+"gabber>hardvapour": {
+"r": {
+"t": "ガバのような速いキックの連打と熱狂的なテンポを受け継ぎ、ヴェイパーウェイヴよりもガバやテクノに近い強烈なビートになった。",
+"src": [
+[
+"https://www.vice.com/en/article/what-is-hardvapour-vaporwave-essay-hke-sandtimer/",
+"vice.com「Inside Hardvapour, an Aggressive, Wry Re」"
+],
+[
+"https://daily.bandcamp.com/lists/vaporwave-genres-list",
+"daily.bandcamp.com"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、角張ったシンセの刺し音を組み合わせ、速いテンポで鳴らすハードヴェイパーの暗く過激なサウンドを作った。",
+"src": [
+[
+"https://www.vice.com/en/article/what-is-hardvapour-vaporwave-essay-hke-sandtimer/",
+"vice.com「Inside Hardvapour, an Aggressive, Wry Re」"
+],
+[
+"https://daily.bandcamp.com/lists/vaporwave-genres-list",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardvapour",
+"ウィキペディア（英語）「Hardvapour」"
+]
+]
+}
+},
+"gabber>nu_style": {
+"r": {
+"t": "ガバより遅いテンポにしながら、キックの音を重く沈む「ドゥン」から跳ねる「ゾイン」に変えた。",
+"src": [
+[
+"https://music.ishkur.com/?query=Hardcore",
+"music.ishkur.com"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、テンポを落としながらキックを太く長いエンベロープに作り変え、スーパーソウのメロディックなリードを加えた、暗く成熟したサウンドにした。",
+"src": [
+[
+"https://music.ishkur.com/?query=Hardcore",
+"music.ishkur.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+},
+"c": {
+"t": "ガバから続くダンス「ハッケン」の中に、ニュースタイルという流派が生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+}
+},
+"gabber>acidcore": {
+"i": {
+"t": "ガバの歪んだキックドラムの音に、TB-303由来のレゾナンスの効いたうねるアシッドシンセの音色を組み合わせ、アシッドコア特有の短く歪んだキックを作った。",
+"src": [
+[
+"https://fr.wikipedia.org/wiki/Acidcore",
+"fr.wikipedia.org「Acidcore」"
+]
+]
+}
+},
+"gabber>doomcore": {
+"r": {
+"t": "ガバの四つ打ちキックのパターンを受け継ぎながら、テンポをやや落とし、重く引きずるようなビートにした。",
+"src": []
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、より深く暗い音色のキックへと作り変えた。",
+"src": []
+}
+},
+"gabber>lento_violento": {
+"r": {
+"t": "ガバを含むハードコアの硬いキックのリズムを土台に、イタリアのシーンで非常に遅いテンポまで落とし、最小限で遅く感じるリズム構造にした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Lento_violento",
+"ウィキペディア（英語）「Lento violento」"
+]
+]
+},
+"i": {
+"t": "ガバを含むハードコアの硬く歪んだキックドラムの音を、テンポを落とした上でそのまま鳴らし、暗いアシッド音と組み合わせた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Lento_violento",
+"ウィキペディア（英語）「Lento violento」"
+]
+]
+}
+},
+"gabber>hard_bass_genre": {
+"i": {
+"t": "ガバの歪んだキックドラムの音が、ロシアのハードベースの土台となるキックの音色に取り入れられた。",
+"src": []
+}
+},
+"gabber>frenchcore": {
+"r": {
+"t": "ガバの影響を受けながら、フランスのシーンでテンポを200〜220BPMまでさらに引き上げ、歪んだオフビートのベースラインを長く鳴らす独自のリズムを作った。",
+"src": [
+[
+"https://www.hardcultr.com/guides/frenchcore-vs-hardcore-explained-2026/",
+"hardcultr.com"
+],
+[
+"https://www.hardcultr.com/culture/frenchcore-scene-2026/",
+"hardcultr.com"
+],
+[
+"https://en.wikipedia.org/wiki/Frenchcore",
+"ウィキペディア（英語）「Frenchcore」"
+]
+]
+},
+"i": {
+"t": "ガバのキックを歪ませるオーバードライブの手法を取り入れながら、フレンチコアでは長く転がるオフビートのベースラインを歪ませる音作りへと発展させた。",
+"src": [
+[
+"https://www.hardcultr.com/guides/frenchcore-vs-hardcore-explained-2026/",
+"hardcultr.com"
+]
+]
+}
+},
+"gabber>uptempo_hardcore": {
+"r": {
+"t": "ガバを含むハードコアの既存曲をピッチアップ・高速化してかけたことから、ガバよりさらに速い四つ打ちのリズムが生まれた。",
+"src": [
+[
+"https://www.hardcultr.com/guides/hardcore-vs-uptempo-explained-2026/",
+"hardcultr.com"
+],
+[
+"https://underowl.net/en/genre/uptempo-hardcore",
+"underowl.net"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの、速い側に見られる荒さを受け継ぎ、ざらついて噛みつくようなローファイな音色へと作り変えた。",
+"src": [
+[
+"https://underowl.net/en/genre/uptempo-hardcore",
+"underowl.net"
+],
+[
+"https://www.hardcultr.com/guides/hardcore-vs-uptempo-explained-2026/",
+"hardcultr.com"
+]
+]
+}
+},
+"gabber>terrorcore": {
+"r": {
+"t": "ガバを原型とするハードコアの150〜190BPMというテンポを大きく超え、約200〜300BPMまで引き上げた。",
+"src": [
+[
+"https://www.hardcultr.com/guides/hardcore-explained/",
+"hardcultr.com「What Is Hardcore Music? BPM, Gabber Root」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"i": {
+"t": "ガバの強く歪ませたオーバードライブのキック音を核に、ホラー映画やメタルのサンプリングを組み合わせた、過激な音色へと発展させた。",
+"src": [
+[
+"https://www.hardcultr.com/guides/hardcore-explained/",
+"hardcultr.com「What Is Hardcore Music? BPM, Gabber Root」"
+]
+]
+}
+},
+"gabber>crossbreed": {
+"r": {
+"t": "ガバ的な4/4のキックに、ニューロファンク系の高速なブレイクビートを重ね、同じドロップの中で両者を交互に切り替えたり同時に鳴らしたりするリズムを作った。",
+"src": [
+[
+"https://sonaa.ca/en/styles/breaks/crossbreed/",
+"sonaa.ca"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、909キックのディケイを約400ミリ秒まで伸ばしてチューニングした尾を持たせ、ブレイクビートの下で鳴らす音色に作り変えた。",
+"src": [
+[
+"https://sonaa.ca/en/styles/breaks/crossbreed/",
+"sonaa.ca"
+]
+]
+}
+},
+"gabber>hardtek": {
+"c": {
+"t": "ガバのアンダーグラウンドなレイヴ文化が、フランスのフリーパーティー(テクニヴァル)文化に合流した。",
+"src": []
+}
+},
+"gabber>nerdcore_techno": {
+"r": {
+"t": "ガバを含むハードコア・テクノの速いビートパターンが、電気グルーヴらの紹介を通じて日本に伝わり、ナードコアのリズムの一部に取り入れられた。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音が、ナードコアのサウンドの素材として取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ガバを含むハードコア・テクノが電気グルーヴらによって1992〜93年ごろに日本へいち早く紹介されたことが、おたく文化やゲーム音楽と結びつくナードコアが生まれるきっかけの一つになった。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+}
+},
+"gabber>jumpstyle": {
+"r": {
+"t": "ガバの弾むキックのリズムが、ユーロトランスの行進的なメロディと混ざり合い、ジャンプスタイルの四つ打ちのダンスビートに取り入れられた。",
+"src": [
+[
+"https://xlr8r.com/features/what-is-it-jumpstyle/",
+"xlr8r.com"
+],
+[
+"https://www.masterclass.com/articles/jumpstyle-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jumpstyle",
+"ウィキペディア（英語）「Jumpstyle」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音を土台に、909・808の歪んだ弾むキックを四つ打ちで鳴らす音色へと受け継がれた。",
+"src": [
+[
+"https://xlr8r.com/features/what-is-it-jumpstyle/",
+"xlr8r.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jumpstyle",
+"ウィキペディア（英語）「Jumpstyle」"
+]
+]
+}
+},
+"gabber>rawstyle": {
+"i": {
+"t": "ガバの歪んだキックドラムの音が、メインストリーム・ハードコアや初期ハードスタイルの要素とともに取り入れられ、ロウスタイルの強く歪ませたキックや、スクリーチ・インダストリアルな質感を持つ音色を作った。",
+"src": [
+[
+"https://www.thesoundatlas.org/discover/rawstyle",
+"thesoundatlas.org"
+],
+[
+"https://en.wikipedia.org/wiki/Hardstyle",
+"ウィキペディア（英語）「Hardstyle」"
+]
+]
+}
+},
+"gabber>digital_hardcore": {
+"r": {
+"t": "ガバを含むハードコア・テクノのビートを土台の一つに、それを速くしたブレイクビートを作り、ハードコアパンクの攻撃的なビートと組み合わせた。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://www.treblezine.com/34779-atari-teenage-riot-start-riot-20-years-hall-fame/",
+"treblezine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音が、ハードコアパンクやスラッシュメタルのノイジーな音色と組み合わされ、デジタルハードコアのサウンドを作った。",
+"src": []
+}
 }
 }
