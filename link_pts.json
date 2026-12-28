@@ -48907,5 +48907,549 @@
 ]
 ]
 }
+},
+"hip_hop_soul>neo_soul": {
+"r": {
+"t": "ヒップホップソウルが培った、ビートの拍をわずかに後ろにずらして乗せるルーズなタイム感は、生演奏中心のネオソウルのグルーヴにも引き継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/neo-soul",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Hip_hop_soul",
+"ウィキペディア（英語）「Hip hop soul」"
+]
+]
+}
+},
+"neo_soul>hip_hop_soul": {
+"h": {
+"t": "ネオソウルが取り戻した、ジャズ由来のセブンスコードやテンションを多用する複雑なコード進行は、打ち込み中心だったヒップホップソウルの和音づくりにも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "生ドラムや生ベース、エレクトリックピアノといった生演奏ならではの揺らぎのある音色が、ヒップホップソウルの打ち込みサウンドに加わった。",
+"src": []
+},
+"v": {
+"t": "ネオソウルのジャジーで即興性の高い歌い回しが、ヒップホップソウルの歌唱にも取り入れられた。",
+"src": []
+}
+},
+"alternative_rnb>trap_soul": {
+"i": {
+"t": "オルタナティブR&Bが確立した、深いリバーブをかけた空間的で暗いシンセサウンドの作り方が、トラップソウルの音作りに取り入れられた。",
+"src": []
+}
+},
+"new_jack_swing>hip_hop_soul": {
+"r": {
+"t": "ファンク由来のシンコペーションを効かせたニュージャックスウィングのダンスビートから、ヒップホップソウルはサンプリングを使ったブーンバップ系の重心の低いビートへと移っていった。",
+"src": [
+[
+"https://www.britannica.com/topic/New-jack-swing-1688519",
+"ブリタニカ"
+],
+[
+"https://www.npr.org/2020/05/10/853524792/remembering-andre-harrell",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Hip_hop_soul",
+"ウィキペディア（英語）「Hip hop soul」"
+],
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+]
+]
+},
+"c": {
+"t": "ニュージャックスウィングを手がけたアンドレ・ハレルは、ヒップホップソウルでR&Bとヒップホップを結びつけ、歌手の服装や振る舞いまで含めたライフスタイルとしてこの音楽を打ち出した。",
+"src": [
+[
+"https://www.npr.org/2020/05/10/853524792/remembering-andre-harrell",
+"npr.org"
+]
+]
+}
+},
+"funk_metal>nu_metal": {
+"r": {
+"t": "ファンクのスラップベースによるシンコペーションの効いたグルーヴが、ニューメタルの低音を強調したリズムの土台になった。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/interviews/korns-head-on-faith-no-more-the-real-thing",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metal",
+"ウィキペディア（英語）「Nu metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Faith_No_More",
+"ウィキペディア（英語）「Faith No More」"
+]
+]
+},
+"h": {
+"t": "ファンクメタルのバンドであるミスター・バングルが用いたトライトーン(減5度)のコードは、ニューメタルのコーンにも取り入れられ、初期の代表曲の響きを特徴づけた。",
+"src": [
+[
+"https://newnoisemagazine.com/the-reluctant-godfather-mike-patton-and-the-unwanted-legacy-of-nu-metal/",
+"newnoisemagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Funk_metal",
+"ウィキペディア（英語）「Funk metal」"
+]
+]
+},
+"i": {
+"t": "ファンクのスラップ奏法によるパーカッシブで弾けるようなベースの音色が、ニューメタルのベースにも取り入れられ、重い低音の中で音を際立たせる役割を担った。",
+"src": [
+[
+"https://www.guitarworld.com/features/korns-fieldy-i-want-it-to-be-an-almost-percussion-sounding-instrument-rather-than-a-bass",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/Fieldy",
+"ウィキペディア（英語）「Fieldy」"
+]
+]
+},
+"v": {
+"t": "ラップと歌を混ぜて叫ぶように歌うファンクメタルのボーカルスタイルが、ニューメタルのラップ混じりのボーカルに受け継がれた。",
+"src": [
+[
+"https://newnoisemagazine.com/the-reluctant-godfather-mike-patton-and-the-unwanted-legacy-of-nu-metal/",
+"newnoisemagazine.com"
+],
+[
+"https://www.loudersound.com/bands-artists/interviews/korns-head-on-faith-no-more-the-real-thing",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Faith_No_More",
+"ウィキペディア（英語）「Faith No More」"
+]
+]
+},
+"c": {
+"t": "ファンクメタルのバンドであるフェイス・ノー・モアのアルバム『ザ・リアル・シング』を聴いたことで、コーンのメンバーは旧来のロックのやり方にこだわらなくてよいという発想を得て、ニューメタルの方向性を定めた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/interviews/korns-head-on-faith-no-more-the-real-thing",
+"loudersound.com"
+],
+[
+"https://newnoisemagazine.com/the-reluctant-godfather-mike-patton-and-the-unwanted-legacy-of-nu-metal/",
+"newnoisemagazine.com"
+]
+]
+}
+},
+"latin_trap>latin_rnb": {
+"r": {
+"t": "アレックス・ローズは、既存のR&Bヒット曲の編曲を土台にしながら、ラテントラップ特有の不穏なドラムループを重ね、ラテンR&Bのリズムに加えた。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-new-boricua-wave/1-55390",
+"tidal.com"
+]
+]
+},
+"h": {
+"t": "ラテントラップのコード進行は英語圏のポップスに近いものとされ、スペイン語ポップと英語ポップの距離を縮め、ラテンR&Bのコード作りが広がる土台になった。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+]
+]
+},
+"i": {
+"t": "808による重く沈み込むベースの音色が、ラテンR&Bのトラックにも取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ラテントラップで使われるオートチューンによるボーカル処理と、歌とラップを行き来する構造が、ラテンR&Bの歌い方にも取り入れられた。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-new-boricua-wave/1-55390",
+"tidal.com"
+],
+[
+"https://tidal.com/magazine/article/the-rise-of-spanish-language-rb/1-56504",
+"tidal.com"
+]
+]
+},
+"c": {
+"t": "ラテントラップの広がりによってレゲトンの一強状態が緩み、R&Bなど他の音楽を聴いて育った世代が自分たちの居場所を見つけられるようになった。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+]
+]
+}
+},
+"latin_rnb>latin_trap": {
+"i": {
+"t": "滑らかに響くシンセパッドというラテンR&Bの音色が、ラテントラップのサウンドにも取り入れられた。",
+"src": []
+},
+"v": {
+"t": "甘く流れるように歌うラテンR&Bのスムースな歌唱法が、ラテントラップのメロディックなパートに取り入れられた。",
+"src": []
+}
+},
+"plugg>cloud_rap": {
+"h": {
+"t": "浮遊感のあるマイナー調のシンセメロディーというプラグのコード感覚が、クラウドラップのコード作りと通じ合っている。",
+"src": []
+},
+"i": {
+"t": "軽く反響するシンセというプラグの音色が、クラウドラップの浮遊感のあるシンセパッドの音色と通じ合っている。",
+"src": []
+}
+},
+"cloud_rap>plugg": {
+"h": {
+"t": "霧がかったリバーブの深いシンセパッドというクラウドラップのコード進行が、プラグのシンセメロディーの和音感覚と通じ合っている。",
+"src": []
+},
+"i": {
+"t": "クラウドラップが作り出した、空気感のある雰囲気的な音の作り方が、プラグをはじめとする後のサウンドクラウド系トラップの音色にも影響した。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Plugg",
+"ウィキペディア（英語）「Plugg」"
+]
+]
+}
+},
+"rnb>latin_rnb": {
+"r": {
+"t": "ゆったりとしたミッドテンポのグルーヴとバックビートを効かせるR&Bのリズムが、ダンスホール由来のリズムと組み合わさってラテンR&Bのリズムの土台になった。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-rise-of-spanish-language-rb/1-56504",
+"tidal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Latin_R%26B",
+"ウィキペディア（英語）「Latin R&B」"
+]
+]
+},
+"h": {
+"t": "アレックス・ローズは『Sexflix』で、マリオの『レット・ミー・ラブ・ユー』など既存のR&Bヒット曲の編曲を枠組みにし、ラテンR&Bの和音の作り方を形づくった。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-new-boricua-wave/1-55390",
+"tidal.com"
+],
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+]
+]
+},
+"i": {
+"t": "90年代後半から2000年代初頭のR&Bで多用されたシンプルなギターのフレーズが、ラテンR&Bの音作りにも取り入れられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+]
+]
+},
+"v": {
+"t": "メリスマを交えて滑らかに歌うR&Bのボーカル表現が、ラテンR&Bの歌い方の土台になった。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+],
+[
+"https://tidal.com/magazine/article/the-rise-of-spanish-language-rb/1-56504",
+"tidal.com"
+]
+]
+},
+"c": {
+"t": "アフロキューバンのルーツやブーガルー、ラテンソウルを通じて、ラテン系コミュニティはもともとR&Bとのつながりを持っており、それがラテンR&Bの背景になった。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-rise-of-spanish-language-rb/1-56504",
+"tidal.com"
+]
+]
+}
+},
+"samba_genre>pagode": {
+"r": {
+"t": "シンコペーションの効いたサンバのパーカッションアンサンブルのリズムパターンを土台に、パゴーヂの演奏スタイルが形成された。",
+"src": [
+[
+"https://www.scielo.br/j/interc/a/zN9H6tDnMcbGYqtnv7pyS5v/?lang=en",
+"scielo.br"
+],
+[
+"https://en.wikipedia.org/wiki/Pagode",
+"ウィキペディア（英語）「Pagode」"
+]
+]
+},
+"i": {
+"t": "サンバのパーカッションの音色を土台にしながら、カヴァキーニョ調弦の4弦バンジョーや、スルドの代わりとなるタンタン、手で叩くヘピキといった楽器を加えることで、パゴーヂの音色が形成された。",
+"src": [
+[
+"https://www.scielo.br/j/interc/a/zN9H6tDnMcbGYqtnv7pyS5v/?lang=en",
+"scielo.br"
+],
+[
+"https://en.wikipedia.org/wiki/Samba",
+"ウィキペディア（英語）「Samba」"
+],
+[
+"https://en.wikipedia.org/wiki/Fundo_de_Quintal",
+"ウィキペディア（英語）「Fundo de Quintal」"
+]
+]
+},
+"c": {
+"t": "パゴーヂは、サンバ学校の外で開かれるサンバの集まりを指す語として広まり、サンバにもとからあった自発的で祝祭的な和解の気風を引き継いだ。",
+"src": [
+[
+"https://www.scielo.br/j/interc/a/zN9H6tDnMcbGYqtnv7pyS5v/?lang=en",
+"scielo.br"
+],
+[
+"https://en.wikipedia.org/wiki/Samba",
+"ウィキペディア（英語）「Samba」"
+]
+]
+}
+},
+"medieval>renaissance": {
+"h": {
+"t": "中世の単旋律のグレゴリオ聖歌や、オルガヌムに始まる多声音楽の書法を土台にしながら、3度や6度の協和音と三和音を重視する方向へ洗練させることで、ルネサンス音楽の和声が形成された。",
+"src": [
+[
+"https://www.britannica.com/art/harmony-music/Harmony-before-the-common-practice-period",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/The-Middle-Ages",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "中世の教会典礼で中心だったミサ曲とモテットという宗教声楽の形式は、ルネサンスでも主要な形式として引き継がれ、テノール・ミサや平唱ミサといった以前からの慣行もそのまま続いた。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/Vocal-music-in-the-16th-century",
+"ブリタニカ"
+]
+]
+}
+},
+"neoclassicism_music>serialism": {
+"h": {
+"t": "シェーンベルクは十二音技法に入る直前の作品で、組曲やセレナードといった新古典主義の古い形式を取り入れ、聴き手が拠り所にできる構造を作った。後の作品では、バロックのカンタータ形式やフーガ、カノンを十二音列と組み合わせた。",
+"src": [
+[
+"https://www.schoenberg150.at/images/stories/pdf/op28-intro-e.pdf",
+"schoenberg150.at"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassicism_(music)",
+"ウィキペディア（英語）「Neoclassicism (music)」"
+]
+]
+},
+"c": {
+"t": "調性への回帰を志向する新古典主義と、調性に代わる十二音技法を追求するシェーンベルクの立場との対立は、シェーンベルクの風刺作品やアドルノの論を通じて際立たせられ、セリアリズムの思想の輪郭を明確にする役割を果たした。",
+"src": [
+[
+"https://www.schoenberg150.at/images/stories/pdf/op28-intro-e.pdf",
+"schoenberg150.at"
+],
+[
+"https://news.ku.edu/news/article/2021/04/14/author-illuminates-feud-between-classical-composers",
+"news.ku.edu"
+]
+]
+}
+},
+"gregorian_chant>renaissance": {
+"h": {
+"t": "教会旋法に基づく旋律の動きと、定旋律として用いるグレゴリオ聖歌の手法は、オルガヌムや13世紀のモテットを経て、ルネサンスのミサ曲やモテットの書法に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/cantus-firmus",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Why-did-Gregorian-chant-serve-as-source-material-for-medieval-and-Renaissance-polyphony",
+"ブリタニカ"
+],
+[
+"https://oyc.yale.edu/music/musi-112/lecture-15",
+"oyc.yale.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Renaissance_music",
+"ウィキペディア（英語）「Renaissance music」"
+]
+]
+},
+"v": {
+"t": "グレゴリオ聖歌が持つ穏やかで激しさのない表情と、楽器を伴わずに歌うアカペラの伝統が、ルネサンスの教会音楽の歌い方にも受け継がれた。",
+"src": [
+[
+"https://oyc.yale.edu/music/musi-112/lecture-15",
+"oyc.yale.edu"
+],
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "カトリック教会の典礼というグレゴリオ聖歌が担っていた場と役割が、ルネサンスのミサ曲やモテットにも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Why-did-Gregorian-chant-serve-as-source-material-for-medieval-and-Renaissance-polyphony",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Western-music/Vocal-music-in-the-16th-century",
+"ブリタニカ"
+]
+]
+}
+},
+"electronic_music>neotango": {
+"r": {
+"t": "打ち込みによる正確で反復するビートパターンという電子音楽のリズムが、タンゴのリズムと組み合わさってネオタンゴのリズムを形作った。",
+"src": [
+[
+"https://globalist.yale.edu/in-the-magazine/theme/a-tale-of-two-tangos/",
+"globalist.yale.edu"
+],
+[
+"https://www.npr.org/2010/05/18/126908524/gotan-project-an-international-spin-on-argentinas-tango",
+"npr.org"
+]
+]
+},
+"i": {
+"t": "シンセサイザーやサンプリングによる電子音楽の音色が、アコースティックなタンゴの楽器にはなかった要素としてネオタンゴに加わった。",
+"src": [
+[
+"https://globalist.yale.edu/in-the-magazine/theme/a-tale-of-two-tangos/",
+"globalist.yale.edu"
+],
+[
+"https://www.npr.org/2010/05/18/126908524/gotan-project-an-international-spin-on-argentinas-tango",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Tango_music",
+"ウィキペディア（英語）「Tango music」"
+]
+]
+},
+"c": {
+"t": "ゴタン・プロジェクトやバホフォンドは、ドラムンベースやハウス、チルアウト、トリップホップといった電子音楽をアコースティックなタンゴに混ぜ、若い世代や国際的な聴き手に向けたネオタンゴを生み出した。",
+"src": [
+[
+"https://globalist.yale.edu/in-the-magazine/theme/a-tale-of-two-tangos/",
+"globalist.yale.edu"
+]
+]
+}
+},
+"contemporary_rnb>plugg": {
+"h": {
+"t": "ジョデシやドゥルー・ヒルなど90年代コンテンポラリーR&Bのヴォーカル・コーラスの和声を参照しながら、エレピのブロックコードに短7度や付加9度の拡張音を重ねる作り方が、プラグの和音づくりに取り入れられ、プラグンビーと呼ばれる響きを生んだ。",
+"src": [
+[
+"https://splice.com/blog/what-is-pluggnb/",
+"splice.com"
+]
+]
+},
+"i": {
+"t": "滑らかでリバーブの効いたコンテンポラリーR&Bのシンセサウンドの音色が、プラグに取り入れられ、プラグンビーという新しいスタイルを生んだ。",
+"src": [
+[
+"https://splice.com/blog/what-is-pluggnb/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Plugg",
+"ウィキペディア（英語）「Plugg」"
+]
+]
+},
+"v": {
+"t": "ジョデシやドゥルー・ヒルなど90年代コンテンポラリーR&Bのヴォーカル・ハーモニーのスタイルが、プラグンビーの歌い方に生きている。",
+"src": [
+[
+"https://splice.com/blog/what-is-pluggnb/",
+"splice.com"
+]
+]
+}
+},
+"cyberpunk_music>vaporwave": {
+"c": {
+"t": "巨大企業が支配する社会をディストピアとして描くサイバーパンクの世界観は、ヴェイパーウェイヴのジャケットやミュージックビデオの意匠、そして資本主義社会への批判的な読み方として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cyberpunk",
+"ウィキペディア（英語）「Cyberpunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+}
+},
+"film_score>cyberpunk_music": {
+"i": {
+"t": "ヴァンゲリスがヤマハCS-80を中心に作り上げた、荒涼とした未来像を情感豊かなシンセサイザーの音で描く『ブレードランナー』のスコアが、サイバーパンク・ミュージックの音色の基盤になった。",
+"src": [
+[
+"https://ondarock.com/reviews/milestones/1982-vangelis-blade-runner/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cyberpunk",
+"ウィキペディア（英語）「Cyberpunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Blade_Runner_(soundtrack)",
+"ウィキペディア（英語）「Blade Runner (soundtrack)」"
+]
+]
+}
 }
 }
