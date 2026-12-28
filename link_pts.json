@@ -63010,5 +63010,509 @@
 ]
 ]
 }
+},
+"hardcore_punk>post_hardcore": {
+"r": {
+"t": "ハードコアパンクの高速で直線的な8ビートと疾走感を土台にしつつ、テンポを落として溜めを作るパートも取り入れ、速度の幅を広げた。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Fugazi",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"h": {
+"t": "パンクのシンプルな3コード・パワーコード進行を土台にしつつ、不協和音や変則的なコード展開、静かな部分と激しい部分を行き来する曲の構成へと発展させた。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Fugazi",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだパワーコード中心のギター音を引き継ぎながら、クリーントーンやディレイ、リバーブを使った音の幅を広げた。",
+"src": []
+},
+"v": {
+"t": "シャウトを基本とする攻撃的な歌い方を土台にしつつ、語りかけるような声やささやきを織り交ぜる表現を加えた。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "パンクの自主制作・自主流通によるDIYの姿勢と、既存の体制に異議を唱える態度を受け継いだ。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Fugazi",
+"ブリタニカ"
+]
+]
+}
+},
+"rockabilly>roots_rock": {
+"r": {
+"t": "ロカビリーのスラップベースが刻む跳ねるシャッフルのリズムが取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ロカビリーのホロウボディギターにスラップバック・エコーをかけた音作りが取り入れられた。",
+"src": []
+}
+},
+"nu_disco>future_funk": {
+"c": {
+"t": "ニューディスコが体現する、過去のダンスミュージックの録音を掘り起こして現代のクラブ向けに作り替える文化が、フューチャーファンクがシティポップをネット上でリミックスして聴かせる文化の土台になった。",
+"src": []
+}
+},
+"p_funk>jazz_funk": {
+"r": {
+"t": "Pファンクのうねるベースを前面に出したシンコペーションの効いたグルーヴが、ジャズ・ファンクの演奏に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ブーツィー・コリンズ流のうねるエレクトリックベースや、クラビネット・シンセサイザーを多用する音作りが、ジャズ・ファンクの編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "Pファンクが体現した踊って楽しむ享楽主義のファンク文化が、それまでの生真面目なジャズ・フュージョンから離れ、グルーヴ重視へ向かうジャズ・ファンクの方向性に影響した。",
+"src": []
+}
+},
+"rockabilly>merseybeat": {
+"r": {
+"t": "ロカビリーのアップテンポで跳ねるダンスビートが、マージービートの軽快な8ビートの土台になった。",
+"src": []
+},
+"i": {
+"t": "ロカビリーのギタリスト、カール・パーキンスのギター奏法が、マージービートのギタープレイに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Carl-Perkins",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ロカビリーのジーン・ヴィンセントに代表される黒革の装いのスタイルが、ビートルズのハンブルク期のステージ衣装に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/The_Beatles_in_Hamburg",
+"ウィキペディア（英語）「The Beatles in Hamburg」"
+],
+[
+"https://en.wikipedia.org/wiki/Rockabilly",
+"ウィキペディア（英語）「Rockabilly」"
+]
+]
+}
+},
+"nu_disco>electro_swing": {
+"r": {
+"t": "ニューディスコが定着させた現代的な四つ打ちのダンスビートの上に過去の録音を乗せるという発想が、エレクトロスウィングでスウィングジャズのシャッフル感のあるリズムをクラブ向けの四つ打ちと組み合わせる手法に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューディスコのハウス寄りでクリーンな電子音のビートメイキングが、エレクトロスウィングで生のブラスや往年の録音と電子音を組み合わせる音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ニューディスコが切り開いた、過去のダンスミュージックの録音を現代のクラブ向けに作り替えて聴かせる発想が、エレクトロスウィングが往年のスウィングジャズをクラブ仕様に仕立てる発想の下敷きになった。",
+"src": []
+}
+},
+"hardcore_punk>japanese_hardcore": {
+"r": {
+"t": "ハードコアパンクの速いビートが、ジャパニーズ・ハードコアの基本リズムとして取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2025/dec/25/japan-hardcore-punk-scene-society-lip-cream-nurse",
+"ガーディアン"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"h": {
+"t": "パンクのシンプルな3コード・パワーコード進行が土台として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "簡素な機材構成で歪んだギターを鳴らす米国ハードコアの荒々しい音作りが土台になった。",
+"src": []
+},
+"v": {
+"t": "シャウトを基本とする攻撃的な歌い方が取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"c": {
+"t": "パンクのDIYの姿勢と既存の体制への異議申し立てという態度が取り入れられ、日本では社会変化への異議申し立てという独自の文脈に結びついた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://www.theguardian.com/music/2025/dec/25/japan-hardcore-punk-scene-society-lip-cream-nurse",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_hardcore",
+"ウィキペディア（英語）「Japanese hardcore」"
+]
+]
+}
+},
+"japanese_hardcore>post_hardcore": {
+"r": {
+"t": "エンヴィに見られる、静かなパートから激しい疾走パートへ一気にテンポを切り替える展開が、海外のポストハードコアのシーンに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "エンヴィの、残響を伴うアルペジオと不協和な歪みを行き来するコード展開が取り入れられた。",
+"src": []
+},
+"i": {
+"t": "エンヴィがディレイやリバーブを多用して作るギターの音の壁と、轟音との落差を生かした音作りが取り入れられた。",
+"src": []
+},
+"v": {
+"t": "エンヴィの絶叫型のスクリームと、日本語詞特有の感情的な叫び方が、海外のスクリーモ/ポストハードコアのボーカルスタイルに取り入れられた。",
+"src": []
+}
+},
+"hardcore_punk>burning_spirits": {
+"r": {
+"t": "ハードコアパンクの突進するドラムと疾走感が土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock_subgenres",
+"ウィキペディア（英語）「Punk rock subgenres」"
+]
+]
+},
+"v": {
+"t": "シャウトしてがなり立てるボーカルスタイルが取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Punk_rock_subgenres",
+"ウィキペディア（英語）「Punk rock subgenres」"
+]
+]
+},
+"c": {
+"t": "パンクの反骨精神を、苦難を乗り越える不屈さや仲間との絆、自由といった前向きなテーマへ結びつける姿勢が取り入れられた。",
+"src": []
+}
+},
+"neo_acoustic>shibuya_kei": {
+"r": {
+"t": "ネオアコ特有の、タメを作らないドライで軽快なリズムの刻み方が取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ネオアコで好まれた、明るく澄んだギターポップ寄りのコード進行が取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ネオアコのクリーントーンのギターやアコースティック楽器を基調とした軽やかな音作りが取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ネオアコ",
+"ウィキペディア（日本語）「ネオアコ」"
+],
+[
+"https://en.wikipedia.org/wiki/Flipper's_Guitar",
+"ウィキペディア（英語）「Flipper's Guitar」"
+]
+]
+},
+"c": {
+"t": "ネオアコの影響を強く受けたフリッパーズ・ギターの、おしゃれな洋楽志向の感性が渋谷系の導火線になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/渋谷系",
+"ウィキペディア（日本語）「渋谷系」"
+],
+[
+"https://ja.wikipedia.org/wiki/ネオアコ",
+"ウィキペディア（日本語）「ネオアコ」"
+]
+]
+}
+},
+"shibuya_kei>akishibu_kei": {
+"r": {
+"t": "渋谷系で好まれた、ボサノヴァやソフトロックに通じる軽快なリズムがタイアップ曲のアレンジに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "渋谷系特有の、ジャズやボサノヴァ由来の洒落たコード進行が取り入れられた。",
+"src": []
+},
+"i": {
+"t": "渋谷系のエレクトロニカやソウルを思わせる音作りが取り入れられた。",
+"src": [
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+]
+]
+},
+"v": {
+"t": "渋谷系特有のウィスパーボイスやスキャットの歌い方が取り入れられた。",
+"src": [
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+]
+]
+},
+"c": {
+"t": "渋谷系の作家陣に影響を受けたプロデューサー福田正夫が、その作家陣をアニメ作品の音楽に起用した。",
+"src": [
+[
+"https://spice.eplus.jp/articles/83472",
+"spice.eplus.jp「アニメマクロスΔ、ワルキューレの仕掛け人に直撃！アキシブ系創始者福田正夫に聞く。」"
+],
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+]
+]
+}
+},
+"hardcore_punk>screamo": {
+"v": {
+"t": "ハードコアパンクの叫ぶような歌い方が、スクリーモの絶叫型ボーカルの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクのDIYのシーンの中から、スクリーモという新しい表現が生まれた。",
+"src": [
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Screamo",
+"ウィキペディア（英語）「Screamo」"
+]
+]
+}
+},
+"p_funk>post_disco": {
+"r": {
+"t": "Pファンクのうねるファンクのグルーヴが、ポストディスコのリズムの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"i": {
+"t": "サイケデリックなギターとジャズ寄りのホーンを組み合わせた音作りが取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+},
+"v": {
+"t": "グループでハーモニーを聴かせる歌い方が取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+},
+"c": {
+"t": "ジョージ・クリントンが率いたバンド群のサイケデリックで奇抜な衣装やステージ演出が、ポストディスコ/ポストパンクのグループのビジュアルやステージ表現の方向性を定めた。",
+"src": []
+}
+},
+"post_hardcore>screamo": {
+"r": {
+"t": "ポストハードコアの、静かな部分と激しい部分を切り替えるテンポの変化が取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"h": {
+"t": "ポストハードコアの、3コードを超える不協和なコード使いとダイナミクスの変化が取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"v": {
+"t": "ポストハードコアのシャウトとささやくような声を使い分けるスタイルが、スクリーモの絶叫とクリーンボーカルを交互に使う歌い方の土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/screamo-ma0000004448",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "ポストハードコアの、感情を露わにする内省的な歌詞の姿勢が取り入れられた。",
+"src": []
+}
+},
+"rockabilly>group_sounds": {
+"r": {
+"t": "ロカビリーのアップテンポで跳ねるダンスビートが取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ロカビリーのエレキギターによる動き回るリードプレイと、歪みの少ないクリーンなトーンが取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ウエスタンカーニバルやロカビリーの出身者から、グループサウンズの多くのバンドが育った。",
+"src": [
+[
+"https://hi-hyou.com/archives/3087",
+"hi-hyou.com"
+],
+[
+"https://hicbc.com/magazine/article/?id=news-ronsetsu-post-3552",
+"hicbc.com"
+],
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+]
+]
+}
+},
+"hardcore_punk>d_beat": {
+"r": {
+"t": "ハードコアパンクの疾走するビートが、ディスチャージが生み出した跳ねるような連打のドラムパターンへとさらに先鋭化された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの強く歪んだギターサウンドが、D-ビートの歪んでうなるようなギター音の土台になり、ヘヴィメタルにも通じる音作りへと向かった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"v": {
+"t": "シャウトを基本とする攻撃的な歌い方が取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/hardcore-punk-ma0000002641",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+]
+]
+}
 }
 }
