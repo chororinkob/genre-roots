@@ -42858,5 +42858,901 @@
 "t": "サルサのクラーベに由来するラテン特有のシンコペーションのリズム感覚が、ルニー・チューンズらによるバチャータやメレンゲとの融合トラックを通じて、レゲトンのリズムトラックの一部に取り入れられた。",
 "src": []
 }
+},
+"country>bluegrass": {
+"r": {
+"t": "カントリーの前身にあたるオールドタイム・ストリングバンドが持つ、裏拍を効かせた推進力のあるリズムを土台に、ブルーグラスは奏者が順番にソロを取るブレイクダウン形式のリズム感を作り上げた。",
+"src": [
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/bluegrass/",
+"loc.gov"
+]
+]
+},
+"i": {
+"t": "カントリーの前身にあたるストリングバンド編成のバンジョー・マンドリン・フィドルが受け継がれ、ブルーグラスではスクラッグス式の3フィンガー奏法によるバンジョーの響きや、マンドリンとフィドルを大きく扱う編成が独自の音となった。",
+"src": [
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "初期カントリーに見られた、独唱や高音域で声を重ねる密な3度ハーモニーの歌い方を、モンローのバンドが復活させ、ブルーグラス特有のハイ・ロンサムと呼ばれる高く張りつめた歌唱を生み出した。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "カントリーが新しい楽器やリズムを次々取り入れていく中で、モンローたちはその流れに逆らい、素朴だった頃の音楽の価値を取り戻そうとする動きとしてブルーグラスを打ち立てた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+}
+},
+"folk>country": {
+"i": {
+"t": "イギリス諸島系移民が伝えたバラッドやフォークソングがカントリーの源流となり、フィドルとギターを中心とした楽器編成の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/appalachian/",
+"loc.gov"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/traditional-ballads/",
+"loc.gov"
+]
+]
+},
+"v": {
+"t": "旋律を伴って歌われるフォークのバラッドやフォークソングがカントリーの源流となり、初期のカントリーは独唱や高音域で声を重ねる密なハーモニーとして歌われた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/traditional-ballads/",
+"loc.gov"
+]
+]
+},
+"c": {
+"t": "英国諸島から移住しアパラチアなど南部に定住した人々が伝えたバラッドやフォークソングの伝統が、カントリーの題材と世界観の源流になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/collections/songs-of-america/articles-and-essays/musical-styles/traditional/appalachian/",
+"loc.gov"
+]
+]
+}
+},
+"country>americana": {
+"i": {
+"t": "カントリーのアコースティックギターやフィドルといった楽器編成が、フォークやブルース、ブルーグラス、ゴスペルなど他のルーツ音楽と混ざり合いながら、アメリカーナの音作りの土台の一つになった。",
+"src": [
+[
+"https://www.udiscovermusic.com/in-depth-features/americana-music-country-roots-history/",
+"udiscovermusic.com「Americana: A Short History Of The Roots 」"
+],
+[
+"https://en.wikipedia.org/wiki/Americana_music",
+"ウィキペディア（英語）「Americana music」"
+]
+]
+},
+"v": {
+"t": "カントリーの飾らず物語を語るように歌う歌唱法が、アメリカーナの素朴なボーカルスタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "カントリーが主流化し商業化していく流れに逆らい、素朴なルーツに立ち返ろうとする意識が、アメリカーナを生み出す土壌になった。",
+"src": [
+[
+"https://www.udiscovermusic.com/in-depth-features/americana-music-country-roots-history/",
+"udiscovermusic.com「Americana: A Short History Of The Roots 」"
+]
+]
+}
+},
+"country>bro_country": {
+"h": {
+"t": "カントリーの定型的なヴァース・コーラス形式とメジャーキー中心の単純な進行が、ブロカントリーのポップス寄りの曲作りの土台として保たれている。",
+"src": []
+},
+"i": {
+"t": "カントリーのバンジョーやマンドリンの響きが、ブロカントリーではヒップホップ由来の打ち込みビートやアリーナ・ロック風のサウンドと組み合わされる形で残っている。",
+"src": [
+[
+"https://time.com/5523763/floria-georgia-line-cant-say-i-aint-country-album-review-music/",
+"time.com"
+],
+[
+"https://www.npr.org/2013/12/27/257393669/cruise-was-one-of-2013s-biggest-musical-hits",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Bro-country",
+"ウィキペディア（英語）「Bro-country」"
+]
+]
+},
+"v": {
+"t": "フロリダ・ジョージア・ラインの代表曲のように、カントリーの伝統的なハーモニーを前面に出す歌い方が、ブロカントリーにも取り入れられている。",
+"src": [
+[
+"https://time.com/5523763/floria-georgia-line-cant-say-i-aint-country-album-review-music/",
+"time.com"
+]
+]
+},
+"c": {
+"t": "田舎道のトラックや小さな町といったカントリーに典型的な南部の記号は受け継がれたが、寡黙で苦悩を隠す男という従来の人物像は、ブロカントリーではパーティーを楽しむ陽気な男の像に置き換えられた。",
+"src": [
+[
+"https://time.com/5523763/floria-georgia-line-cant-say-i-aint-country-album-review-music/",
+"time.com"
+],
+[
+"https://www.npr.org/2013/12/27/257393669/cruise-was-one-of-2013s-biggest-musical-hits",
+"npr.org"
+]
+]
+}
+},
+"country>honky_tonk": {
+"i": {
+"t": "カントリーのスティールギターとフィドルの音色が、ホンキートンクの中心的な楽器として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/steel-guitar",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/honky-tonk-branches-of-country-music",
+"pbs.org"
+]
+]
+},
+"v": {
+"t": "カントリーの父と呼ばれるジミー・ロジャースのヨーデルを交えた歌い方を、ホンキートンクの先駆者アーネスト・タブは当初まねていたが、のちに声の質が変わったことをきっかけに独自の歌唱スタイルへと移っていった。",
+"src": [
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/ernest-tubb",
+"countrymusichalloffame.org"
+],
+[
+"https://www.pbs.org/kenburns/country-music/honky-tonk-branches-of-country-music",
+"pbs.org"
+],
+[
+"https://encyclopediaofalabama.org/article/hank-williams-sr/",
+"encyclopediaofalabama.org"
+]
+]
+},
+"c": {
+"t": "カントリーの労働者階級の暮らしを歌う伝統が、ホンキートンクでは酒場で夜ごと演奏されるという具体的な場に根付いた。",
+"src": [
+[
+"https://www.britannica.com/art/honky-tonk-music",
+"ブリタニカ"
+],
+[
+"https://encyclopediaofalabama.org/article/hank-williams-sr/",
+"encyclopediaofalabama.org"
+]
+]
+}
+},
+"country>dark_country": {
+"i": {
+"t": "カントリーのスタンドアップベースやスティールギター、バンジョー、オートハープといった楽器編成がダークカントリーに受け継がれ、そこへアコーディオンやチェロなどの楽器が加えられている。",
+"src": [
+[
+"https://savingcountrymusic.com/five-essential-dark-gothic-country-and-roots-albums/",
+"savingcountrymusic.com"
+],
+[
+"https://www.cpr.org/2015/01/29/yes-there-is-a-denver-sound-and-heres-a-brief-history/",
+"cpr.org"
+]
+]
+},
+"v": {
+"t": "殺人を題材にした物語を淡々と語るように歌うカントリーの殺人バラッドの歌唱法が、ダークカントリーでは低く沈んだ不穏な声色の語りへと変化して受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ジョニー・キャッシュやルーヴィン・ブラザーズ、カーター・ファミリーが歌ってきた殺人バラッドや、死・病・悪魔を題材にする歌の系譜が、ダークカントリーの暗い世界観の土台になった。",
+"src": [
+[
+"https://savingcountrymusic.com/five-essential-dark-gothic-country-and-roots-albums/",
+"savingcountrymusic.com"
+]
+]
+}
+},
+"bluegrass>country": {
+"r": {
+"t": "ブルーグラスの速いテンポで駆け抜けるようなリズム感が、1980年代のニュー・トラディショナリストと呼ばれるカントリー歌手たちの演奏にも取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+],
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/ricky-skaggs",
+"countrymusichalloffame.org"
+]
+]
+},
+"i": {
+"t": "ドリー・パートンらがブルーグラスの様式をカントリーに取り入れ、一方でリッキー・スキャッグスのように、ブルーグラスの音を基にしながらバンジョーを外してドラムやエレクトリック・ベースを加える演奏も現れた。",
+"src": [
+[
+"https://www.britannica.com/art/bluegrass-music",
+"ブリタニカ"
+],
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/ricky-skaggs",
+"countrymusichalloffame.org"
+]
+]
+},
+"v": {
+"t": "ブルーグラスの歌唱様式がルーヴィン・ブラザーズのゴスペル調の澄んだ響きと独特のハーモニーに影響を与え、スキャッグスはそのハーモニーを甘く豊かな響きに整えてメインストリーム向けに調整した。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/ricky-skaggs",
+"countrymusichalloffame.org"
+]
+]
+}
+},
+"americana>country": {
+"i": {
+"t": "アメリカーナの生楽器中心でルーツ志向の音作りが、主流のカントリーの一部の制作にも取り入れられた。",
+"src": []
+},
+"v": {
+"t": "アメリカーナの素朴で飾らない歌い方が、主流のカントリー歌手の一部のボーカルスタイルに取り入れられた。",
+"src": []
+}
+},
+"hawaiian>country": {
+"i": {
+"t": "ハワイアンのスティールギターを横に寝かせ、金属棒(スティールバー)を弦の上で滑らせて音程を変えるスライド奏法が、カントリーに導入されペダルスティールギターの基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/steel-guitar",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/slide-guitar",
+"ブリタニカ"
+],
+[
+"https://www.smithsonianmag.com/smithsonian-institution/how-hawaiian-steel-guitar-changed-american-music-180972028/",
+"smithsonianmag.com「How the Hawaiian Steel Guitar Changed Am」"
+]
+]
+}
+},
+"country>hawaiian": {
+"h": {
+"t": "カントリーの主要三和音を中心としたシンプルな和声進行が、戦後のハワイの演奏者による楽曲に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "カントリーのヨーデルや、語るように歌う歌唱法が、ハワイの演奏者の歌い方に取り入れられた。",
+"src": []
+}
+},
+"country>southern_rock": {
+"i": {
+"t": "ウェスタンスウィングなどカントリー系バンドの複数の弦楽器が同時に旋律やハーモニーを奏でる奏法が、サザンロックのツインリードギターによるハーモニー奏法に受け継がれた。",
+"src": [
+[
+"https://www.duaneallman.info/jasobrecht/dickeybetts/the1981dickeybettsinterview.htm",
+"duaneallman.info"
+],
+[
+"https://www.guitarplayer.com/features/dickey-betts-interview-2019",
+"guitarplayer.com"
+],
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "カントリーの物語を語るように歌う歌唱法が、サザンロックの歌詞を歌い込む歌い方に取り入れられた。",
+"src": []
+}
+},
+"country>outlaw_country": {
+"i": {
+"t": "カントリーの楽器編成が、ストリングスやコーラス隊を加えるナッシュビル・サウンドの豪華な制作を排した形で、アウトロー・カントリーに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "カントリーの歌い手だったジェニングスらは、ロックバンドが当然のように持っていた、曲やスタジオ、演奏者を自分で選ぶ権利をナッシュビルに対して求めて勝ち取り、アウトローと呼ばれるようになった。従来のカントリーが好んだ失恋や田舎暮らしへの郷愁という題材から離れ、カウンターカルチャーの体験を歌うようになった。",
+"src": [
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/waylon-jennings",
+"countrymusichalloffame.org"
+],
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+]
+]
+}
+},
+"country>alt_country": {
+"i": {
+"t": "カントリーのフィドルやラップスティール、バンジョー、ドブロ、ペダルスティールといった楽器の音色が、ポストパンク由来の荒々しいロックのバンドサウンドと組み合わさり、オルタナティヴ・カントリーの音作りとなった。",
+"src": [
+[
+"https://www.encyclopedia.com/education/news-wires-white-papers-and-books/tupelo-uncle",
+"encyclopedia.com"
+],
+[
+"https://en.wikipedia.org/wiki/Uncle_Tupelo",
+"ウィキペディア（英語）「Uncle Tupelo」"
+]
+]
+},
+"c": {
+"t": "カーター・ファミリーに代表される素朴で伝統的なアメリカ音楽の荒々しさを、Uncle Tupelo がポストパンクと結びつけ、スタジオで磨き上げず感情の正直さを重んじる最小限の制作姿勢をオルタナティヴ・カントリーに持ち込んだ。",
+"src": [
+[
+"https://www.encyclopedia.com/education/news-wires-white-papers-and-books/tupelo-uncle",
+"encyclopedia.com"
+]
+]
+}
+},
+"country>country_rock": {
+"i": {
+"t": "カントリーのペダルスティールギターの響きが、カントリーロックのロックバンドサウンドの中に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Gram-Parsons",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "カントリーの歌い方がロックに取り入れられ、グラム・パーソンズに導かれたエミルー・ハリスは、その土着的な歌唱表現をオペラ的な真剣さと強度を持つ芸術の域にまで追求した。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Country_rock",
+"ウィキペディア（英語）「Country rock」"
+]
+]
+},
+"c": {
+"t": "ハンク・ウィリアムズやジョニー・キャッシュ、ジョージ・ジョーンズら地方色豊かなカントリーがロックンロールの源泉だという確信から、バーズらはカントリーの語彙や楽器編成をカウンターカルチャーの探求に持ち込み、カントリーロックを生み出した。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+]
+]
+}
+},
+"country>western_swing": {
+"h": {
+"t": "カントリーのストリングバンド音楽のシンプルな和声進行に、ジャズのスウィング感のあるコードやブルーノートが加わり、ウェスタンスウィング独自の複雑な進行となった。",
+"src": []
+},
+"i": {
+"t": "カントリーのフィドルやギターを中心としたストリングバンドの楽器編成が、ウェスタンスウィングのダンスバンドの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.tshaonline.org/handbook/entries/wills-james-robert",
+"tshaonline.org"
+]
+]
+}
+},
+"country>rockabilly": {
+"r": {
+"t": "カントリーのアップテンポなビートがリズム・アンド・ブルースのバックビートと融合し、ロカビリーの跳ねるようなリズムとなった。",
+"src": []
+},
+"c": {
+"t": "ブラック・ミュージックにすでに親しんでいたウェスタンスウィングやヒルビリー・ブギ、ブルーグラス、ホンキートンクといったカントリーの系譜が混ざり合い、南部の白人労働者階級の若者たちの音楽としてロカビリーが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/rockabilly",
+"ブリタニカ"
+]
+]
+}
+},
+"country>bakersfield_sound": {
+"i": {
+"t": "カントリーのホンキートンクで使われたスティールギターとテレキャスターの音色が、ロックンロールやロカビリーの影響を受けながら、ピアノも加えた鋭く大音量で高音域の強い響きへと変化し、ベーカーズフィールド・サウンド独自の音作りとなった。",
+"src": [
+[
+"https://www.visitbakersfield.com/blog/history-of-the-bakersfield-sound/",
+"visitbakersfield.com「History of the Bakersfield Sound」"
+],
+[
+"https://www.britannica.com/biography/Buck-Owens",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ベーカーズフィールド・サウンドのリードとハーモニーの歌唱は、ロックンロールやロカビリーとともに、伝統的なカントリーの歌い方の影響も受け継いでいる。",
+"src": [
+[
+"https://www.visitbakersfield.com/blog/history-of-the-bakersfield-sound/",
+"visitbakersfield.com「History of the Bakersfield Sound」"
+]
+]
+},
+"c": {
+"t": "1930〜40年代にオクラホマなどからカリフォルニアへ移住した農民たちがベーカーズフィールドに持ち込んだホンキートンクの場で演奏が磨かれ、オーエンズらはナッシュビルが音を甘く整えていく流れに逆らい、ハードなホンキートンクの伝統を蘇らせた。",
+"src": [
+[
+"https://www.visitbakersfield.com/blog/history-of-the-bakersfield-sound/",
+"visitbakersfield.com「History of the Bakersfield Sound」"
+],
+[
+"https://www.britannica.com/biography/Buck-Owens",
+"ブリタニカ"
+]
+]
+}
+},
+"country>cowpunk": {
+"h": {
+"t": "パンクの大きなビートや速いテンポ、重いリフに、ブルースやフォークに由来するカントリーの曲の構造が組み合わさり、カウパンク独自の曲作りとなった。",
+"src": [
+[
+"https://www.masterclass.com/articles/cowpunk-music-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "カントリーのアコースティックギターやペダルスティールの音色が、パンクの速いテンポや重いリフと混ざり合い、カウパンクの音作りとなった。",
+"src": [
+[
+"https://www.masterclass.com/articles/cowpunk-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+]
+]
+},
+"v": {
+"t": "カーター・ファミリーに由来する高音のハーモニーを重ねる歌い方が、カウパンクにもそのまま受け継がれ、よく聴かれる要素になっている。",
+"src": [
+[
+"https://www.masterclass.com/articles/cowpunk-music-guide",
+"masterclass.com"
+]
+]
+},
+"c": {
+"t": "カントリーの田舎暮らしや労働者階級を歌う題材と反骨的な態度が、カウパンクではパンクロックの体制に逆らう姿勢と結びついた。",
+"src": [
+[
+"https://www.allmusic.com/style/cowpunk-ma0000012106",
+"AllMusic"
+],
+[
+"https://www.masterclass.com/articles/cowpunk-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+]
+]
+}
+},
+"old_time>country": {
+"i": {
+"t": "アパラチア山脈地方に伝わるオールドタイムミュージックのフィドルとバンジョーによる演奏スタイルが、カントリーの楽器編成の主要な源流になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "オールドタイムミュージックの初期録音に見られた、独唱や高音域で声を重ねる近接ハーモニーの歌い方が、カントリーの歌唱法の基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "オールドタイムミュージックを育んだアパラチア山脈地方の移民たちの暮らしと民謡の伝統が、カントリーの題材と世界観の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+}
+},
+"country>sertanejo": {
+"h": {
+"t": "カントリーのシンプルな和声進行が、カイピーラ由来の素朴な和声にポップス寄りの響きを加える形でセルタネージョに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "1980年代以降のセルタネージョの音作りには、ロックとともにカントリーの響きの影響も取り入れられるようになった。",
+"src": [
+[
+"https://dicionariompb.com.br/termo/musica-sertaneja/",
+"dicionariompb.com.br「Música Sertaneja」"
+]
+]
+}
+},
+"cajun>country": {
+"r": {
+"t": "2拍子のツーステップをはじめとするケイジャンのダンスリズムが、ハンク・ウィリアムズが『Grand Texas』の旋律とリズムを基に書いた『Jambalaya』のように、カントリーの楽曲に取り入れられた。",
+"src": [
+[
+"https://64parishes.org/entry/cajun-music",
+"64parishes.org"
+],
+[
+"https://balladofamerica.org/cajun-music/",
+"balladofamerica.org「Cajun Music: About the Genre」"
+],
+[
+"https://www.louisianafolklife.org/LT/Articles_Essays/creole_art_country_chamele.html",
+"louisianafolklife.org"
+]
+]
+},
+"i": {
+"t": "ケイジャンのフィドルの音色が、ウェスタンスウィング楽団に参加したケイジャン風フィドラーを通じてカントリーの演奏に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "フランス語と英語の歌詞をケイジャンのグルーヴに乗せた『Jambalaya』のような楽曲が、ケイジャンの精神と美意識を主流のカントリーの聴き手に向けて伝え、ケイジャン文化がカントリーに与えた大きな貢献となった。",
+"src": [
+[
+"https://www.louisianafolklife.org/LT/Articles_Essays/creole_art_country_chamele.html",
+"louisianafolklife.org"
+]
+]
+}
+},
+"country>roots_rock": {
+"h": {
+"t": "カントリーの三和音を中心としたシンプルな進行が、ルーツロックの飾らない曲作りに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "カントリーのペダルスティールギターの響きが、グラム・パーソンズやイーグルスを経由してルーツロックのサウンドに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Roots_rock",
+"ウィキペディア（英語）「Roots rock」"
+]
+]
+},
+"c": {
+"t": "カントリーが持つアメリカの土着的な暮らしの世界観が、原点回帰を志向するルーツロックの音楽観に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/roots-rock-ma0000004457",
+"AllMusic"
+]
+]
+}
+},
+"country>swamp_rock": {
+"h": {
+"t": "カントリーのI-IV-Vを中心としたシンプルな和声進行が、スワンプロックの泥臭い曲作りの一部になった。",
+"src": []
+},
+"i": {
+"t": "カントリーのギターの音色が、スワンプブルースやソウル、ファンクといった他のルーツ音楽と混ざり合う形でスワンプロックに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "カントリーのなまりを帯びた素朴な歌い方が、スワンプロックのしゃがれた歌い回しの下地になった。",
+"src": []
+}
+},
+"country>morlam": {
+"r": {
+"t": "カントリーのアップテンポなダンスビートが、電化されたモーラム・シンの軽快なリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "カントリーのシンプルな和声進行が、電化されたモーラム・シンの伴奏に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "カントリーのエレキギターやスティールギターの音色が、電化されたモーラム・シンの伴奏に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "西洋のポピュラー音楽であるカントリーの流入が、ラオスの伝統的な語り歌だったモーラム・シンを電化された近代的なポップスへと変えていく一因になった。",
+"src": []
+}
+},
+"christmas_music>country": {
+"i": {
+"t": "クリスマス音楽の鈴の音やそりのベルといった、祝祭の雰囲気を伝える効果音やアレンジが、カントリー歌手によるクリスマスソングに取り入れられた。",
+"src": [
+[
+"https://www.desertsun.com/story/life/2020/12/20/history-gene-autrys-influence-popular-christmas-music/3977418001/",
+"desertsun.com"
+],
+[
+"https://tidal.com/magazine/article/country-christmas/1-75939",
+"tidal.com"
+]
+]
+},
+"v": {
+"t": "ジーン・オートリーに代表される、温かく親しみやすいクルーナー風の歌い方が、カントリー歌手によるクリスマスソングの定番の歌唱スタイルとして受け継がれた。",
+"src": []
+},
+"c": {
+"t": "家族や故郷を思う祝祭の世界観が、ジーン・オートリーのカウボーイ風クリスマスソングのようにカントリーの題材に取り入れられた。",
+"src": [
+[
+"https://tidal.com/magazine/article/country-christmas/1-75939",
+"tidal.com"
+]
+]
+}
+},
+"country>japanese_folk": {
+"r": {
+"t": "カントリーのアコースティックギターによる素朴なストラミングのリズムが、日本のフォークのギター伴奏の基礎になった。",
+"src": []
+},
+"h": {
+"t": "カントリーのシンプルな三和音中心の進行が、日本のフォークの弾き語りにおける和音の基礎になった。",
+"src": []
+},
+"i": {
+"t": "カントリーのアコースティックギターの音色が、日本のフォークの弾き語りの音作りの基礎になった。",
+"src": []
+},
+"c": {
+"t": "戦後の日本の学生たちはラジオで流れるカントリーをコピーする中でアコースティックギターの弾き語りに親しむようになり、やがてその関心は米国のフォークソングへと移っていき、日本のフォークが広まる土壌になった。",
+"src": [
+[
+"https://www.researchgate.net/publication/350005865_Assessing_the_Impact_of_1960s_American_Folk_Music_on_the_Baby_Boom_College_Experience_and_Japanese_Popular_Music",
+"researchgate.net"
+],
+[
+"https://www.researchgate.net/publication/235737714_American_Country_Music_in_Japan_Lost_Piece_in_the_Popular_Music_History_Puzzle",
+"researchgate.net"
+],
+[
+"https://ja.wikipedia.org/wiki/フォークソング",
+"ウィキペディア（日本語）「フォークソング」"
+]
+]
+}
+},
+"western_swing>country": {
+"r": {
+"t": "ウェスタンスウィングが持ち込んだドラムと、ダンスに適した力強いリズムが、ウィルズが1944年にグランド・オール・オープリーへドラムを携えて出演したことをきっかけに、カントリー音楽のリズムセクションに取り入れられていった。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://americansongwriter.com/on-this-day-in-1944-bob-wills-his-texas-playboys-made-grand-ole-opry-history-by-breaking-multiple-major-rules-in-one-set/",
+"americansongwriter.com「On This Day in 1944, Bob Wills & His Tex」"
+]
+]
+},
+"i": {
+"t": "ウェスタンスウィングで普及したエレキギターやアンプ付きのスティールギターといった電気増幅楽器の音が、カントリー音楽の主流の音作りになった。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ドラムやホーン、電気楽器を『ポップ』な楽器として禁じていたグランド・オール・オープリーで、ウィルズが1944年にその禁を破って出演し、幅広い音楽家がオープリーの舞台に立つ道を開いた。",
+"src": [
+[
+"https://americansongwriter.com/on-this-day-in-1944-bob-wills-his-texas-playboys-made-grand-ole-opry-history-by-breaking-multiple-major-rules-in-one-set/",
+"americansongwriter.com「On This Day in 1944, Bob Wills & His Tex」"
+]
+]
+}
+},
+"honky_tonk>country": {
+"r": {
+"t": "ホンキートンクの酒場で踊るための、リズム隊が刻む2ビートにくっきりしたバックビートが乗るリズムが、カントリー音楽全体のリズムの基礎として定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Honky-tonk",
+"ウィキペディア（英語）「Honky-tonk」"
+]
+]
+},
+"i": {
+"t": "ホンキートンクのスティールギターとフィドル、エレキギターの音色が、カントリー音楽の中心的なサウンドとなった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Ernest-Tubb",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ホンキートンクで磨かれた、ウィリアムズの哀愁を帯びたブルージーな節回しと誠実な歌いぶりが、カントリー音楽の歌い方の基準として定着した。",
+"src": [
+[
+"https://www.britannica.com/biography/Hank-Williams",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Honky-tonk",
+"ウィキペディア（英語）「Honky-tonk」"
+]
+]
+},
+"c": {
+"t": "ホンキートンクの労働者階級の酒場文化が、失恋や酒を題材にするカントリー音楽全体の雰囲気の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Honky-tonk",
+"ウィキペディア（英語）「Honky-tonk」"
+]
+]
+}
+},
+"gospel>country": {
+"v": {
+"t": "ゴスペル音楽の声を重ねる緊密なクローズハーモニーの歌い方が、カーター・ファミリーなどを通じてカントリーの重唱スタイルの基礎になった。",
+"src": [
+[
+"https://www.countrymusichalloffame.org/hall-of-fame/carter-family",
+"countrymusichalloffame.org"
+],
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ゴスペル音楽のキリスト教の信仰と救いを歌う世界観が、カントリーの題材と精神性の土台の1つになった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/gospel-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Hank-Williams",
+"ブリタニカ"
+]
+]
+}
+},
+"country>heartland_rock": {
+"i": {
+"t": "カントリーのアコースティックギターを中心とした素朴な音作りが、ハートランドロックの飾らないロックサウンドの土台の1つになった。",
+"src": [
+[
+"https://library.rockhall.com/heartland_rock",
+"library.rockhall.com"
+]
+]
+},
+"v": {
+"t": "カントリーの飾らず訴えかけるように歌う歌唱法が、ハートランドロックのボーカルスタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "カントリーをはじめとする素朴な音楽的ルーツに立ち返りながら、ハートランドロックはラストベルトや中西部のブルーカラーの暮らし、失業や産業の衰退、小さな町の暮らしの魅力を題材にした世界観を描いた。",
+"src": [
+[
+"https://library.rockhall.com/heartland_rock",
+"library.rockhall.com"
+]
+]
+}
 }
 }
