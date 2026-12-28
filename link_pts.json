@@ -59579,34 +59579,34 @@
 },
 "merengue>bachata": {
 "r": {
-"t": "1980年代半ば以降、バチャータはメレンゲの速くはねる2拍子のダンスリズムを取り込み、恋愛の嘆き歌として生まれた頃より踊りやすい速いテンポの曲が増えた。",
+"t": "1980年代半ばから、バチャータはメレンゲのリズムを取り入れた楽曲を演奏するようになり、メレンゲのリズムの型がバチャータのレパートリーに加わった。",
 "src": [
 [
-"https://musiccultures2015.files.wordpress.com/2015/10/bachata-thesis.pdf",
-"musiccultures2015.files.wordpress.com"
+"https://revista.drclas.harvard.edu/dominican-bachata/",
+"revista.drclas.harvard.edu「Dominican Bachata」"
 ],
 [
-"https://en.wikipedia.org/wiki/Bachata_(music)",
-"ウィキペディア（英語）「Bachata (music)」"
+"https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514",
+"ich.unesco.org「Music and dance of Dominican Bachata」"
 ],
-[
-"https://en.wikipedia.org/wiki/Merengue_music",
-"ウィキペディア（英語）「Merengue music」"
-]
-]
-},
-"i": {
-"t": "バチャータの中にはメレンゲ調(バチャータ・メレンゲ)と呼ばれる曲調があり、その曲を演奏するときには、それまでのボンゴに代えてメレンゲの象徴であるタンボーラ(両面太鼓)が使われ、メレンゲ譲りの太い打音がバチャータの音に加わった。",
-"src": [
 [
 "https://en.wikipedia.org/wiki/Bachata_(music)",
 "ウィキペディア（英語）「Bachata (music)」"
 ]
 ]
 },
-"c": {
-"t": "当時のドミニカ共和国でダンスホールの主役だったメレンゲの陽気な踊りの文化にバチャータが近づき、バーで静かに聴く嘆き歌から、人前で踊れる曲へと位置づけが広がった。",
-"src": []
+"i": {
+"t": "メレンゲ系のバチャータを演奏する際には、打楽器がボンゴからメレンゲのタンボーラに持ち替えられ、バチャータの音色に変化が生まれた。",
+"src": [
+[
+"https://revista.drclas.harvard.edu/dominican-bachata/",
+"revista.drclas.harvard.edu「Dominican Bachata」"
+],
+[
+"https://en.wikipedia.org/wiki/Bachata_(music)",
+"ウィキペディア（英語）「Bachata (music)」"
+]
+]
 }
 },
 "cumbia>vallenato": {
@@ -61837,6 +61837,453 @@
 [
 "https://www.britannica.com/topic/Iggy-and-the-Stooges",
 "ブリタニカ"
+]
+]
+}
+},
+"mento>ska": {
+"r": {
+"t": "メントのリズムは、スカの中核を成すリズムとして受け継がれた。裏拍を強調するアップストロークの奏法は、メントやカリプソにも見られる要素である。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Ska",
+"ウィキペディア（英語）「Ska」"
+]
+]
+},
+"i": {
+"t": "バンジョーやアコースティックギター、ルンバボックスといったメントの牧歌的な楽器の響きが、初期スカのサウンドの基盤の一つになった。",
+"src": []
+},
+"c": {
+"t": "メントが持つジャマイカの農村的・庶民的な音楽文化が、都市部で発展したスカにも受け継がれた。",
+"src": []
+}
+},
+"ska>ska_punk": {
+"r": {
+"t": "スカのオフビートを刻むギター・カッティングのリズムが、パンク・ロックの速いテンポと組み合わされ、スカパンクのリズムになった。",
+"src": [
+[
+"https://www.altpress.com/ska-reggae-punk-influence/",
+"altpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Third-wave_ska",
+"ウィキペディア（英語）「Third-wave ska」"
+]
+]
+},
+"i": {
+"t": "旋律を担うホーンセクションの音色が、パンク・ロックの硬いギター・サウンドに加えられた。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Ska_punk",
+"ウィキペディア（英語）「Ska punk」"
+]
+]
+},
+"c": {
+"t": "アメリカのハードコア・パンクの音楽家たちが、白人色の強まったパンクの音に根と躍動感を取り戻す手段としてスカに向かい、その動きからスカパンクが生まれた。",
+"src": [
+[
+"https://www.altpress.com/ska-reggae-punk-influence/",
+"altpress.com"
+]
+]
+}
+},
+"folk_rock>country_rock": {
+"h": {
+"t": "フォークロックが受け継いだトラディショナル・フォーク由来のシンプルな三和音中心のコード進行が、カントリー・ロックの楽曲構造の土台になった。",
+"src": []
+},
+"i": {
+"t": "フォークロックのジャングリーな12弦エレキギターの響きに、ペダルスティールギターなどカントリー音楽特有の楽器の音色が加わり、カントリー・ロックの音色になった。",
+"src": []
+},
+"c": {
+"t": "ザ・バーズやバッファロー・スプリングフィールドなどフォークロック系のバンドが活動していたカウンターカルチャーの気風の中に、カントリーの要素が持ち込まれ、カントリー・ロックが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+]
+]
+}
+},
+"balearic_beat>downtempo": {
+"i": {
+"t": "バレアリック・ビートの、エレクトロニックで環境音楽的な、ゆったりとしたシンセサイザーとパーカッションの音色が、ダウンテンポのトラック制作に取り込まれた。",
+"src": []
+},
+"c": {
+"t": "イビサ島のクラブで培われた、折衷的な選曲をするバレアリックのDJスタイルが、ダウンテンポ・チルアウトの聴取文化に吸収された。",
+"src": [
+[
+"https://djmag.com/features/state-of-mind-story-of-balearic-beat",
+"djmag.com「State of mind: the story of Balearic bea」"
+],
+[
+"https://en.wikipedia.org/wiki/Balearic_beat",
+"ウィキペディア（英語）「Balearic beat」"
+]
+]
+}
+},
+"ska>two_tone_ska": {
+"r": {
+"t": "スカの裏拍を刻むギター・カッティングのリズムは2 Toneに引き継がれ、そこにパンクやポップの要素が加えられてリズムが作られた。",
+"src": [
+[
+"https://www.britannica.com/topic/Two-Tone-Movement-1688309",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "旋律を担うホーンセクションを前面に出す編成の音色が、2 Toneのサウンドにも引き継がれた。",
+"src": []
+},
+"c": {
+"t": "2 Toneは、1960年代半ばにジャマイカ移民が英国に持ち込み、英国のモッズに好まれたスカの文化を土台にして生まれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Two-Tone-Movement-1688309",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/2-tone-music",
+"ブリタニカ"
+]
+]
+}
+},
+"son_cubano>ndombolo": {
+"r": {
+"t": "ソン・クバーノのクラーベのリズムは、コンゴ・ルンバでベースによって補強される形で受け継がれ、1960年代にテンポが速くなるとスネアへ移された。この系譜がスークースを経て、さらに高速化したンドンボロのダンスビートにつながっている。",
+"src": [
+[
+"https://www.britannica.com/art/African-popular-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Congolese_rumba",
+"ウィキペディア（英語）「Congolese rumba」"
+],
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+},
+"v": {
+"t": "ソン・クバーノのソロと合唱が掛け合うコール・アンド・レスポンスの歌唱スタイルが、コンゴ・ルンバの合唱と掛け合いの歌い方として受け継がれ、ンドンボロにもその様式が残っている。",
+"src": []
+},
+"c": {
+"t": "キューバのソン楽団の放送やレコードはコンゴで人気を集め、新しい楽器や編曲を学ぶ手本として使われた。この受容の文化が、コンゴの都市部のダンス音楽の発展を支え、ンドンボロにまで続く流れの一部になっている。",
+"src": [
+[
+"https://www.britannica.com/art/African-popular-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Congolese_rumba",
+"ウィキペディア（英語）「Congolese rumba」"
+],
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+}
+},
+"country_rock>roots_rock": {
+"i": {
+"t": "グラム・パーソンズらが取り入れたペダルスティールギターなどカントリー的な楽器の音色が、ルーツ・ロックのアメリカーナ的なサウンドの基盤の一つになった。",
+"src": []
+},
+"c": {
+"t": "カントリー・ロックが打ち出した、ロックの中にアメリカの伝統音楽への回帰を持ち込むという姿勢が、ルーツ・ロックのルーツ志向の美学の基盤になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+]
+]
+}
+},
+"footwork>deconstructed_club": {
+"r": {
+"t": "シカゴ・フットワークは、ジャージークラブやボルチモア・クラブなどとともに、ニューヨークのクラブシーンで混ぜ合わされる素材の一つになった。そこから、静かな部分と高速で激しいビートの部分を行き来する、デコンストラクテッド・クラブの幅広いテンポ設計が生まれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/deconstructed-music-post-club-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Deconstructed_club",
+"ウィキペディア（英語）「Deconstructed club」"
+]
+]
+},
+"i": {
+"t": "フットワークに特徴的な、ヴォーカルや楽曲の断片を細かく刻んで繰り返すサンプリングの手法が、デコンストラクテッド・クラブの音作りに取り込まれた。",
+"src": []
+}
+},
+"chillwave>future_funk": {
+"i": {
+"t": "チルウェイヴの淡く残響するシンセサイザー・パッドと、過去のポップスを素材に加工するサンプリングの手法が、ヴェイパーウェイヴを経て、フューチャーファンクがディスコやファンクのサンプルをフィルターで加工する音作りの土台になった。",
+"src": []
+},
+"c": {
+"t": "チルウェイヴに特徴的な、インターネット上で過去のポップカルチャーを懐かしむノスタルジアの感覚が、ヴェイパーウェイヴを経てフューチャーファンクの美学の根底に受け継がれた。",
+"src": []
+}
+},
+"son_cubano>cuban_rumba": {
+"h": {
+"t": "ソン・クバーノが持つトレスやコントラバスによる機能和声が、本来は太鼓と歌だけで和声を持たなかったルンバに持ち込まれ、舞台で演奏されるルンバにも和声的な伴奏が加わった。",
+"src": [
+[
+"https://web.archive.org/web/20160821094547/http://www.lameca.org/dossiers/rumba/eng/p3.htm",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Cuban_rumba",
+"ウィキペディア（英語）「Cuban rumba」"
+]
+]
+},
+"i": {
+"t": "トレス、トランペット、ピアノといったソン・クバーノの旋律楽器の音色が、舞台で演奏されるルンバの編成に加わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cuban_rumba",
+"ウィキペディア（英語）「Cuban rumba」"
+]
+]
+},
+"v": {
+"t": "ソン・クバーノの歌い手がグアグアンコーに持ち込んだ、3度のハーモニーで歌う歌唱法は、舞台用に編成し直されたルンバの歌唱にも取り入れられた。",
+"src": [
+[
+"https://web.archive.org/web/20160821094547/http://www.lameca.org/dossiers/rumba/eng/p5.htm",
+"web.archive.org"
+]
+]
+}
+},
+"cuban_rumba>son_cubano": {
+"r": {
+"t": "ルンバの基本型であるクラーベのリズムパターンが、ソン・クバーノの演奏を貫く基本的なリズムの骨格として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Son_cubano",
+"ウィキペディア（英語）「Son cubano」"
+],
+[
+"https://en.wikipedia.org/wiki/Cuban_rumba",
+"ウィキペディア（英語）「Cuban rumba」"
+]
+]
+},
+"i": {
+"t": "ルンバで使われるカホン(木箱の打楽器)などの打楽器の響きが、ソン・クバーノの打楽器編成に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Son_cubano",
+"ウィキペディア（英語）「Son cubano」"
+]
+]
+},
+"v": {
+"t": "ルンバの、歌い手と合唱が掛け合うコール・アンド・レスポンスの歌唱形式が、ソン・クバーノのソロと合唱が交代する歌い方の基礎になった。",
+"src": []
+},
+"c": {
+"t": "ハバナでは、農村のルンバと都市のルンバの担い手たちがカホンやクラベを持ち寄って出会い、その融合が今日のソン・クバーノの成り立ちにつながった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Son_cubano",
+"ウィキペディア（英語）「Son cubano」"
+]
+]
+}
+},
+"cuban_rumba>timba": {
+"r": {
+"t": "ティンバの奏者たちは、作曲や編曲の主要な着想源の一つとしてルンバを挙げている。打楽器のパターンやキントに通じる即興性、ルンバ・クラーベに寄ったリズムの傾向が、ティンバの複雑なリズムアレンジに取り入れられている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Cuban_rumba",
+"ウィキペディア（英語）「Cuban rumba」"
+],
+[
+"https://en.wikipedia.org/wiki/Timba",
+"ウィキペディア（英語）「Timba」"
+]
+]
+},
+"i": {
+"t": "ルンバで使われるコンガやクラベスといった伝統的な打楽器の音色が、ティンバの編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ルンバが持つアフロ・キューバンのフォークロア(民俗芸能)としての性格が、ティンバの音楽的アイデンティティを支える重要な柱になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Timba",
+"ウィキペディア（英語）「Timba」"
+],
+[
+"https://en.wikipedia.org/wiki/Cuban_rumba",
+"ウィキペディア（英語）「Cuban rumba」"
+]
+]
+}
+},
+"polka>western_swing": {
+"r": {
+"t": "ポルカの2拍子の舞曲のリズムが、ウエスタン・スウィングのダンス音楽としてのレパートリーに取り入れられた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/czech-music",
+"tshaonline.org"
+],
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ポルカ楽団で使われるアコーディオンの音色が、ウエスタン・スウィングの楽器編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "チェコ系・ドイツ系移民のポルカの文化は、アドルフ・ホフナーをはじめとする音楽家を通じて、ウエスタン・スウィングに取り入れられた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/czech-music",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/hofner-adolph",
+"tshaonline.org"
+],
+[
+"https://en.wikipedia.org/wiki/Western_swing",
+"ウィキペディア（英語）「Western swing」"
+]
+]
+}
+},
+"ska>japanese_reggae": {
+"r": {
+"t": "スカが生み出した、拍の裏を短く切るオフビートのリズム型が、ロックステディ、レゲエを経て受け継がれ、ジャパニーズレゲエのリズムの型の源流の一つになっている。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/reggae",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_reggae",
+"ウィキペディア（英語）「Japanese reggae」"
+]
+]
+}
+},
+"ska>japanese_ska": {
+"r": {
+"t": "ホーンセクションを中心に据えた裏打ちのスカの語法は、日本のスカにも受け継がれた。ただし、そのまま模すのではなく、ジャズやラテン、ロックなどを取り入れた独自のリズムとして演奏されている。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://tokyoska.net/tokyoskaen/profile/",
+"tokyoska.net"
+],
+[
+"https://toneglow.substack.com/p/tone-glow-168-asa-chang",
+"toneglow.substack.com"
+],
+[
+"https://en.wikipedia.org/wiki/Tokyo_Ska_Paradise_Orchestra",
+"ウィキペディア（英語）「Tokyo Ska Paradise Orchestra」"
+]
+]
+},
+"h": {
+"t": "スカにジャズやラテンを混ぜた和声感・コード進行が、東京スカパラダイスオーケストラなど日本のスカバンドの楽曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "トロンボーンやサックスなどホーン楽器を前面に出す編成の音色が、日本のスカバンドにも受け継がれた。",
+"src": [
+[
+"https://toneglow.substack.com/p/tone-glow-168-asa-chang",
+"toneglow.substack.com"
+],
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_ska",
+"ウィキペディア（英語）「Japanese ska」"
+],
+[
+"https://en.wikipedia.org/wiki/Tokyo_Ska_Paradise_Orchestra",
+"ウィキペディア（英語）「Tokyo Ska Paradise Orchestra」"
+]
+]
+}
+},
+"swing_jazz>western_swing": {
+"r": {
+"t": "1930年代のテキサス・オクラホマで、田舎のフィドル・バンドが黒人オーケストラのスウィング・ジャズに触れ、そこから強いダンスのリズムを持つウエスタン・スウィングが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ボブ・ウィルズは、フィドルなど弦楽器中心のストリング・バンド編成に、ドラムや増幅したスティールギター、ホーンを加えた。これらはスウィング・ジャズのビッグバンドなどから学んだ楽器であり、ウエスタン・スウィングの音色に加わった。",
+"src": [
+[
+"https://www.britannica.com/biography/Bob-Wills",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Western_swing",
+"ウィキペディア（英語）「Western swing」"
 ]
 ]
 }
