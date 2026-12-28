@@ -49772,5 +49772,645 @@
 ]
 ]
 }
+},
+"renaissance>baroque": {
+"h": {
+"t": "ルネサンス期の教会旋法にもとづく多声の音楽は、17世紀のバロック期に入ると、低音から和音を組み立てて音階を運用する発想へと移り変わった。中世以来の旋法は長調・短調による調性の体系に置き換わり、属和音から主和音へ解決する機能和声の感覚がラモーの理論によって整理された。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/The-tonal-era-and-after-1600-to-the-present",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/harmony-music/Classical-Western-harmony",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/monody",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Structural-elements",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ルネサンスの人文主義がもっていた、古代の音楽理念を蘇らせようとする理想は、フィレンツェのカメラータに受け継がれ、言葉を音楽よりも優先させるという考え方を生んだ。この考え方が、バロック初期のモノディや初期オペラといった、語りに近い歌をつうじて物語を伝える新しい様式を生み出した。",
+"src": [
+[
+"https://www.britannica.com/art/Western-music/The-tonal-era-and-after-1600-to-the-present",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/monody",
+"ブリタニカ"
+]
+]
+}
+},
+"drone_music>minimalism_classical": {
+"h": {
+"t": "ラ・モンテ・ヤングらのドローン作品は、解決を持たない純正律の持続和音を長時間鳴らし続ける手法を用いた。この変化の少ない持続的な和声の扱いが、ミニマル・ミュージックの基本語法の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/Minimalism",
+"ブリタニカ"
+],
+[
+"https://musicmavericks.publicradio.org/features/interview_young.html",
+"musicmavericks.publicradio.org"
+]
+]
+},
+"i": {
+"t": "ラ・モンテ・ヤングは、わずかな数の音を電子的に作り出し、数日から数週間にわたって鳴らし続ける持続音の環境を作った。この音そのものの質感に耳を向けるドローンの手法が、ミニマル・ミュージックにおいて音色とリズムの探究を曲の形式や展開に代わる中心に据える姿勢へとつながった。",
+"src": [
+[
+"https://www.britannica.com/art/Minimalism",
+"ブリタニカ"
+]
+]
+}
+},
+"minimalism_classical>drone_music": {
+"r": {
+"t": "ミニマル・ミュージックが持っていた、単純な変化の過程を一定の速さで聴き手に示すというプロセス音楽の考え方が、静止した持続音の中にゆるやかで規則的な変化の歩みを与えるドローン作品の組み立て方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ミニマル・ミュージックが同時代の美術のミニマル・アート(単純な形の反復によって知覚そのものを問う造形思想)と問題意識を共有していたことから、単純な要素の持続によって知覚のあり方を問うという考え方が、持続音を知覚体験として差し出すドローン作品の姿勢に受け継がれた。",
+"src": []
+}
+},
+"romantic>film_score": {
+"r": {
+"t": "ウィーンの舞踏文化で育まれたワルツや行進曲のリズムは、ロマン派の時代を通じて磨き上げられた。コルンゴルトやスタイナーの映画音楽には、こうしたワルツや行進曲のリズムが数多く取り入れられている。",
+"src": [
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+]
+]
+},
+"h": {
+"t": "ワーグナーがオペラで広めた示導動機(ライトモティーフ)の技法と、ブラームス・マーラー・R.シュトラウスへと連なる後期ロマン派の濃密な半音階的和声の語法が、ウィーンで育ったマックス・スタイナーやエーリヒ・コルンゴルトを通じてハリウッドに持ち込まれた。登場人物や感情ごとに主題を割り当て、和声の動きで心理を描写するという映画音楽のスコアリング技法が、この流れから生まれた。",
+"src": [
+[
+"https://www.britannica.com/biography/Erich-Wolfgang-Korngold",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Max-Steiner",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/How-did-Richard-Wagners-musical-innovations-influence-later-composers-and-film-music",
+"ブリタニカ"
+],
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+]
+]
+},
+"i": {
+"t": "ワーグナーやR.シュトラウスに連なる後期ロマン派の拡大された管弦楽法は、映画という新しい媒体に合わせて形を変えながら、クラシック期のハリウッド映画音楽を特徴づける響きとして受け継がれた。",
+"src": [
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+]
+]
+},
+"c": {
+"t": "ウィーンの歌劇場や交響詩の伝統で育ったコルンゴルトやスタイナーは、1930年代にハリウッドで映画音楽の仕事に携わるようになった。物語を音楽で描き出すロマン派オペラ・交響詩の美学は、この流れを通じて映画音楽という新しい大衆メディアに移された。",
+"src": [
+[
+"https://www.britannica.com/biography/Erich-Wolfgang-Korngold",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Max-Steiner",
+"ブリタニカ"
+],
+[
+"https://transatlantic-cultures.org/en/records/de-l-europe-a-hollywood-et-retour-le-symphonisme-hollywoodien/",
+"transatlantic-cultures.org"
+]
+]
+}
+},
+"baroque>baroque_pop": {
+"h": {
+"t": "バロック音楽の対位法的な旋律の重なりと機能和声の型が、バロック・ポップの楽曲における対旋律の重ね方や古風な響きの和声進行に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Baroque_pop",
+"ウィキペディア（英語）「Baroque pop」"
+]
+]
+},
+"i": {
+"t": "ハープシコード特有の金属的で減衰の速い音色や、オーボエ・フレンチホルンといった後期バロックから古典派初期にかけての楽器編成が、ザ・ゾンビーズやビーチ・ボーイズらバロック・ポップの楽曲にそのまま用いられ、荘厳で古風な響きを生んだ。",
+"src": [
+[
+"https://www.allmusic.com/style/baroque-pop-ma0000012101",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Baroque_pop",
+"ウィキペディア（英語）「Baroque pop」"
+]
+]
+}
+},
+"gamelan>minimalism_classical": {
+"r": {
+"t": "バリ・ガムランには、二つの声部が休符をはさんで交互に組み合わさり、絶え間ない脈動を生み出すコテカン(インターロッキング)奏法がある。スティーヴ・ライヒはこの組み方の基本をバリ音楽から学び、複数の奏者が反復パターンを組み合わせて複合的なリズムを織り上げるミニマル・ミュージックのインターロッキング奏法に取り入れた。",
+"src": [
+[
+"https://www.artforum.com/features/an-interview-with-composer-steve-reich-210053/",
+"artforum.com"
+],
+[
+"https://www.drownedinsound.org/archive-balinese-music-and-steve-reich-4142570/",
+"drownedinsound.org"
+],
+[
+"https://www.britannica.com/biography/Steve-Reich",
+"ブリタニカ"
+],
+[
+"https://music.ubc.ca/publications/thats-all-it-does-steve-reich-and-balinese-gamelan/",
+"music.ubc.ca"
+]
+]
+},
+"c": {
+"t": "ガムラン合奏では、太鼓奏者が特定の音を鳴らして奏者全員に場面の切り替えを知らせる。ライヒは『18人の音楽家のための音楽』で、この合図の出し方をはじめとするガムランの合奏の仕組みを取り入れ、指揮者を立てずに奏者どうしの合図だけで進行するミニマル・ミュージックの演奏のあり方を作った。",
+"src": [
+[
+"https://music.ubc.ca/publications/thats-all-it-does-steve-reich-and-balinese-gamelan/",
+"music.ubc.ca"
+],
+[
+"https://stevereich.com/composition/music-for-18-musicians/",
+"stevereich.com"
+]
+]
+}
+},
+"serialism>minimalism_classical": {
+"r": {
+"t": "音の長さにまで数列を適用し、拍節感のない複雑で予測しにくいリズムを生んだトータル・セリアリズムへの反動として、ミニマリズムの作曲家たちは一定のパルスをひたすら反復させる単純で聴き取りやすいリズムを選び取った。",
+"src": [
+[
+"https://www.allclassical.org/the-story-of-minimalism-part-one-a-new-way-of-listening/",
+"allclassical.org"
+],
+[
+"https://www.artforum.com/features/an-interview-with-composer-steve-reich-210053/",
+"artforum.com"
+],
+[
+"https://stevereich.com/composition/music-for-18-musicians/",
+"stevereich.com"
+],
+[
+"https://www.britannica.com/art/Minimalism",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "セリアリズムの複雑な無調の音高組織を退け、ライヒやグラスは単一の和音や短い動機をひたすら反復させる、調性にもとづく単純で協和的な和音の扱いへと転じた。グラスは、無調音楽を学んだのちにラヴィ・シャンカールと出会ったことを転機として、この単純な和声の反復へと向かった。",
+"src": [
+[
+"https://www.britannica.com/biography/Steve-Reich",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Philip-Glass",
+"ブリタニカ"
+],
+[
+"https://musicmavericks.publicradio.org/features/interview_young.html",
+"musicmavericks.publicradio.org"
+]
+]
+},
+"c": {
+"t": "ダルムシュタット楽派に象徴される、大学の作曲科を中心とした難解で専門家向けのセリアリズムの新音楽文化への反動として、ミニマリズムはニューヨークのロフトやギャラリーで演奏される、美術の文脈に近い反アカデミズム的な音楽文化を築いた。",
+"src": [
+[
+"https://www.artforum.com/columns/steve-reich-201198/",
+"artforum.com"
+],
+[
+"https://www.allclassical.org/the-story-of-minimalism-part-one-a-new-way-of-listening/",
+"allclassical.org"
+]
+]
+}
+},
+"baroque>chamber_music": {
+"r": {
+"t": "バロックのソナタ・ダ・カメラは、楽章ごとに異なる舞曲のリズムとの関わりを示す組曲であり、フランス式の舞曲組曲は後の室内楽形式の原型になった。1750年以降の弦楽四重奏に置かれたメヌエット、のちにスケルツォの楽章も、この舞曲のリズムに由来する。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/Structural-elements",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "バロック期のトリオ・ソナタが持つ、通奏低音の和声的な支えの上に二つの旋律声部が対等に絡み合うという書法が、通奏低音を省いた後の弦楽四重奏などで、四つの声部がそれぞれ独立しながら和声的に対等に機能するという室内楽の書法の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Structural-elements",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/trio-sonata",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "バロックのトリオ・ソナタは、ヴァイオリン2挺とチェロによる通奏低音を軸とした編成だった。ここから鍵盤楽器の通奏低音を外してヴィオラを加えるという弦の編成の系譜が、1750年ごろから室内楽の主要な媒体となった弦楽四重奏の音色に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/trio-sonata",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "宮廷の控えの間や貴族の私邸で、演奏者と聴き手がごく近い距離で向き合って演奏されたバロック室内楽の演奏習慣が、公開演奏会向けの大規模な音楽とは異なる、少数の聴き手に向けた親密な室内楽の演奏文化を方向づけた。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Structural-elements",
+"ブリタニカ"
+]
+]
+}
+},
+"romantic>chamber_music": {
+"h": {
+"t": "フランクは、一つの主題を曲全体で姿を変えながら反復させる循環形式と、和声の操作にもとづく楽曲構成を好んだ。この技法は、フランク自身のピアノ五重奏曲・弦楽四重奏曲・ヴァイオリン・ソナタといったロマン派の室内楽作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/Early-Romantic-period-c-1825-55",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Johannes-Brahms",
+"ブリタニカ"
+],
+[
+"https://arts.duke.edu/beethovens-string-quartets/",
+"arts.duke.edu"
+]
+]
+},
+"i": {
+"t": "ロマン派は弦楽四重奏にピアノを加えたピアノ五重奏・四重奏を好んで用い、ピアノの幅広い強弱と色彩を弦楽器群に組み合わせることで、古典派の室内楽よりも豊かで交響的な響きを室内楽にもたらした。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Early-Romantic-period-c-1825-55",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Style",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "啓蒙主義時代の、対等な者どうしの対話を理想とした古典派の室内楽観に対し、ロマン派は室内楽を作曲家個人の内面の苦悩や情熱を打ち明ける親密な表現の器として位置づけ直した。",
+"src": [
+[
+"https://arts.duke.edu/beethovens-string-quartets/",
+"arts.duke.edu"
+],
+[
+"https://www.britannica.com/art/Western-music/Establishment-of-the-Romantic-idiom",
+"ブリタニカ"
+]
+]
+}
+},
+"chamber_music>romantic": {
+"h": {
+"t": "ベートーヴェンの後期弦楽四重奏に見られるフーガや対位法を含む、幅広い和声と声部の織り方は、メンデルスゾーンやファニー・ヘンゼル、シューマンらごく初期の作曲家に取り込まれた。シューマンの弦楽四重奏曲第1番は、ベートーヴェンの後期四重奏を思わせる対位法的な序奏で始まっている。",
+"src": [
+[
+"https://arts.duke.edu/beethovens-string-quartets/",
+"arts.duke.edu"
+],
+[
+"https://www.earsense.org/article/Schumann-String-Quartet-in-a-minor-Op-41-No-1/",
+"earsense.org"
+],
+[
+"https://www.britannica.com/biography/Ludwig-van-Beethoven/Reputation-and-influence",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Style",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ベートーヴェンまでの弦楽四重奏が確立した、通奏低音の助けを借りずに弦楽器だけで声部を完結させる透明な響きが、ロマン派の室内楽が音を厚く拡張していく際の出発点となる基本の音色として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Structural-elements",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/chamber-music/Early-Romantic-period-c-1825-55",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "通奏低音や大規模な管弦楽を伴わず、少数の奏者の対話だけで完結させるというベートーヴェンまでの室内楽の様式的な達成が、19世紀のロマン派の作曲家たちにとって、自らの作品の深みや完成度を測る基準になった。",
+"src": [
+[
+"https://arts.duke.edu/beethovens-string-quartets/",
+"arts.duke.edu"
+],
+[
+"https://www.britannica.com/biography/Johannes-Brahms",
+"ブリタニカ"
+],
+[
+"https://www.earsense.org/article/Schumann-String-Quartet-in-a-minor-Op-41-No-1/",
+"earsense.org"
+]
+]
+}
+},
+"chamber_music>minimalism_classical": {
+"r": {
+"t": "バルトークの後期弦楽四重奏に見られるような、室内楽のカノンや模倣対位法の書法は、ライヒ自身が「カノン技法の変種」と呼ぶフェイジングの下敷きの一つになった。フェイジングは、短い旋律パターンを演奏する声部どうしのずれを少しずつ変えていく手法である。",
+"src": [
+[
+"https://stevereich.com/from-new-york-to-vermont-conversation-with-steve-reich-rebecca-y-kim/",
+"stevereich.com"
+],
+[
+"https://ressources.ircam.fr/en/composer/steve-reich/workcourse",
+"ressources.ircam.fr"
+],
+[
+"https://www.artforum.com/features/an-interview-with-composer-steve-reich-210053/",
+"artforum.com"
+],
+[
+"https://en.wikipedia.org/wiki/Phase_music",
+"ウィキペディア（英語）「Phase music」"
+]
+]
+},
+"h": {
+"t": "室内楽における、一人一パートの独立した声部が重なり合うことで和音を結果的に形作るという対位法的な和声の作り方が、ミニマル・ミュージックにおいて個々の奏者が演奏する反復旋律線の重なりから和声の響きが生まれるという作曲の手法に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "室内楽は、指揮者を置かず奏者どうしが互いに聴き合い、合図を出し合いながら演奏を進める気風を持つ。ライヒは『18人の音楽家のための音楽』をこの気風にもとづく「完全な室内楽」と位置づけ、奏者どうしの合図だけで進行する演奏のあり方をミニマル・ミュージックに取り入れた。",
+"src": [
+[
+"https://stevereich.com/from-new-york-to-vermont-conversation-with-steve-reich-rebecca-y-kim/",
+"stevereich.com"
+],
+[
+"https://jarijuhanikallio.wordpress.com/2021/09/30/keep-on-working-itll-get-you-through-anything-interview-with-steve-reich/",
+"jarijuhanikallio.wordpress.com"
+]
+]
+}
+},
+"baroque>christmas_music": {
+"h": {
+"t": "ルター派コラールの旋律を四声でハモらせるというバロック期の和声づけの様式が、賛美歌調のクリスマス・キャロルにおける、明快な主和音と属和音を基本としたハーモニーの型として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "バッハの『クリスマス・オラトリオ』のように、通奏低音による弦とオルガンの編成にトランペットとティンパニを加えて祝祭感を出すバロック期の管弦楽法が、クリスマス音楽に金管楽器や鐘の音を重ねて華やかに彩る定番の音色の組み合わせとして受け継がれた。",
+"src": []
+},
+"v": {
+"t": "独唱者が装飾を凝らして旋律を歌う技巧的なアリアと、会衆が斉唱するように簡素に歌うコラールとを対比させるバロック声楽の構成が、独唱によるキャロルの歌い回しと、斉唱で歌われる賛美歌調のクリスマス音楽という、歌い方の使い分けに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "教会暦の降誕祭に合わせて、会衆になじみのあるコラール旋律を大曲に組み込むというルター派の礼拝の習慣が、クリスマス音楽を教会の典礼と結びつけ、聴き手がよく知る旋律を分かち合う行事として性格づけた。",
+"src": [
+[
+"https://marshillaudio.org/christmas-music-from-luther-to-bach/",
+"marshillaudio.org"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_Oratorio",
+"ウィキペディア（英語）「Christmas Oratorio」"
+]
+]
+}
+},
+"romantic>christmas_music": {
+"h": {
+"t": "サン=サーンスの『Oratorio de Noël』に見られる、バロックよりも柔らかく彩り豊かな和声づけが、クリスマスの宗教音楽により叙情的な響きを与えた。",
+"src": []
+},
+"i": {
+"t": "サン=サーンスは、バッハの『クリスマス・オラトリオ』第2部やグノーの『聖セシリアのミサ』に強く影響を受け、『Oratorio de Noël』を声楽・オルガン・ハープ・弦楽器という抑えた編成で書いた。トランペットやティンパニを用いないこの静かな編成が、クリスマスの宗教音楽に親密で叙情的な音色をもたらした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Oratorio_de_Noël",
+"ウィキペディア（英語）「Oratorio de Noël」"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_Oratorio",
+"ウィキペディア（英語）「Christmas Oratorio」"
+]
+]
+},
+"v": {
+"t": "メンデルスゾーンが得意とした、歌いやすく感情に直接訴える旋律線を書く様式が、彼のカンタータ『Festgesang』の旋律がのちに賛美歌『Hark! The Herald Angels Sing』に転用されたように、親しみやすく歌いやすいクリスマス・キャロルの旋律の歌い方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ベルリオーズの『L'enfance du Christ』のように、聖書の物語を題材にした大規模なオラトリオ・カンタータを教会の典礼にとどまらず演奏会場で披露するという19世紀の習慣が、クリスマス音楽を演奏会文化とも結びつけた。この曲は1854年にパリの演奏会場で初演されている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Christus_(Mendelssohn)",
+"ウィキペディア（英語）「Christus (Mendelssohn)」"
+],
+[
+"https://en.wikipedia.org/wiki/L'enfance_du_Christ",
+"ウィキペディア（英語）「L'enfance du Christ」"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+]
+]
+}
+},
+"minimalism_classical>onkyo": {
+"c": {
+"t": "物語的な展開や個人の感情表現を切り詰め、音そのものと静寂にじっと耳を傾けるミニマル・ミュージックの姿勢は、ヴァンデルヴァイザー楽派を通じて音響系に伝わった。杉本拓はヴァンデルヴァイザー楽派の強い影響のもとで、沈黙や「間」を重んじる極めて切り詰めた作曲をした。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/10/off-site-improvised-music-from-japan/",
+"daily.redbullmusicacademy.com「Off Site: Improvised Music From Japan」"
+],
+[
+"https://en.wikipedia.org/wiki/Onkyokei",
+"ウィキペディア（英語）「Onkyokei」"
+]
+]
+}
+},
+"minimalism_classical>no_wave": {
+"r": {
+"t": "グラスやライヒに連なるミニマル・ミュージックの反復するパルスは、ライヒとグラスに深く影響を受けたと語るリーズ・チャタムや、ライヒ・ライリー・ヤングの影響を受けたグレン・ブランカのギター合奏作品を介して、ノー・ウェイブに取り入れられた。チャタムは、一つの和音を反復し続ける『Guitar Trio』の延長線上にある『Drastic Classicism』が、ノー・ウェイブに影響を与えたと語っている。",
+"src": [
+[
+"https://bombmagazine.org/articles/2008/10/17/rhys-chatham/",
+"bombmagazine.org"
+],
+[
+"https://ondarock.com/interviews/rhys-chatham/",
+"ondarock.com"
+],
+[
+"https://ondarock.com/monographs/glenn-branca/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+},
+"i": {
+"t": "チャタムとブランカは、倍音を引き出す変則チューニングやユニゾン調弦のギターを使った。チャタムは自作の『Guitar Trio』を、ミニマリズムとノー・ウェイブを結びつける曲として位置づけている。",
+"src": [
+[
+"https://thequietus.com/interviews/rhys-chatham-interview/",
+"thequietus.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/p=11054",
+"thewire.co.uk"
+],
+[
+"https://ondarock.com/interviews/rhys-chatham/",
+"ondarock.com"
+]
+]
+},
+"c": {
+"t": "ニューヨークのロフトやギャラリーを拠点に、美術と音楽の境界をまたいで活動したミニマル・ミュージックのダウンタウンの芸術シーンが、同じニューヨークのダウンタウンで美術と音楽が交差するノー・ウェイブのDIY的な芸術運動の土壌になった。",
+"src": [
+[
+"https://ondarock.com/interviews/rhys-chatham/",
+"ondarock.com"
+],
+[
+"https://bombmagazine.org/articles/2008/10/17/rhys-chatham/",
+"bombmagazine.org"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"baroque>neoclassical_metal": {
+"h": {
+"t": "ヴィヴァルディやバッハに見られる、属七や減七の和音を連ねて緊張感を高める和声的な連続進行(セクエンス)や、ハーモニック・マイナー・スケール特有の響きが、イングヴェイ・マルムスティーンらネオクラシカル・メタルのギター・ソロの和声的な語法になった。",
+"src": [
+[
+"http://martingoulding.com/lessons/special-features/malmsteen-interview/index.html",
+"martingoulding.com"
+],
+[
+"https://eprints.hud.ac.uk/id/eprint/35584/1/Boddington",
+"eprints.hud.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+]
+]
+}
+},
+"romantic>neoclassical_metal": {
+"h": {
+"t": "パガニーニの『24の奇想曲』に見られる、減七の和音を駆使した劇的な分散和音の進行が、ネオクラシカル・メタルのギター・ソロにおける減七アルペジオを多用した和声的な語法に取り入れられた。",
+"src": [
+[
+"http://martingoulding.com/lessons/special-features/malmsteen-interview/index.html",
+"martingoulding.com"
+],
+[
+"https://www.guitarworld.com/lessons/yngwie-malmsteen-pays-tribute-worlds-first-shredder-niccolo-paganini",
+"guitarworld.com"
+]
+]
+},
+"i": {
+"t": "パガニーニが確立した、ヴァイオリンで超絶技巧の速い走句を弾き切るという独奏楽器の音色的な理想が、エレクトリック・ギターでヴァイオリンのような滑らかで速い運指を目指すシュレッド・ギターの音色的な目標として受け継がれた。",
+"src": [
+[
+"https://www.guitarworld.com/magazine/relentless-yngwie-malmsteen-recounts-his-rebellious-teen-years-and-how-he-found-inspiration-through-niccol-paganini",
+"guitarworld.com"
+],
+[
+"http://martingoulding.com/lessons/special-features/malmsteen-interview/index.html",
+"martingoulding.com"
+]
+]
+},
+"c": {
+"t": "マルムスティーンは、パガニーニを「世界初の本物のロックスター」と呼んでいる。超絶技巧と見た目の魅せ方は両立できるとパガニーニから学び、自身のステージも視覚的に魅せるよう努めてきたと語っている。",
+"src": [
+[
+"https://www.guitarworld.com/lessons/yngwie-malmsteen-pays-tribute-worlds-first-shredder-niccolo-paganini",
+"guitarworld.com"
+]
+]
+}
 }
 }
