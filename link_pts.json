@@ -49451,5 +49451,326 @@
 ]
 ]
 }
+},
+"grindcore>mathcore": {
+"r": {
+"t": "グラインドコアの、通常のビートよりもさらに速いブラストビートという超高速の連打奏法が、マスコアの複雑な曲展開の中にも取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/mathcore-guide",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.altpress.com/best-mathcore-albums-of-all-time/",
+"altpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+}
+},
+"mathcore>grindcore": {
+"r": {
+"t": "マスコアで多用される複雑な変拍子のリズムチェンジが、後のグラインドコアの楽曲構成にも取り入れられ、単純な高速連打だけでない展開が増えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"i": {
+"t": "マスコア由来の、不協和音を強調したディストーションギターの刻み方が、グラインドコアのギターサウンドにも取り入れられた。",
+"src": []
+}
+},
+"mathcore>djent": {
+"r": {
+"t": "マスコアの変拍子を多用したポリリズミックなリズムパターンが、ジェントの拍子をずらして刻むリフの構成に取り入れられた。",
+"src": [
+[
+"https://www.altpress.com/best-djent-bands/",
+"altpress.com"
+],
+[
+"https://www.masterclass.com/articles/what-is-djent-music",
+"masterclass.com"
+],
+[
+"https://www.masterclass.com/articles/mathcore-music-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "マスコアのバンド、SikThが鳴らした引き締まって弾むような音と、ドロップチューニングによる重い編成が、ジェントの初期の音作りに取り入れられた。",
+"src": [
+[
+"https://www.altpress.com/best-djent-bands/",
+"altpress.com"
+],
+[
+"https://www.theguardian.com/music/2011/mar/03/djent-metal-geeks",
+"ガーディアン「Djent, the metal geek's microgenre」"
+],
+[
+"https://www.masterclass.com/articles/what-is-djent-music",
+"masterclass.com"
+]
+]
+},
+"v": {
+"t": "マスコアのバンド、SikThの風変わりな歌い方が、ジェントの歌唱に広く見られる要素の一つになった。",
+"src": [
+[
+"https://www.altpress.com/best-djent-bands/",
+"altpress.com"
+]
+]
+}
+},
+"djent>mathcore": {
+"r": {
+"t": "ジェントのようにグルーヴを重視するリズムの路線に、マスコアのバンド、Ion Dissonanceが曲作りで踏み出した。",
+"src": [
+[
+"https://www.altpress.com/best-mathcore-albums-of-all-time/",
+"altpress.com"
+]
+]
+},
+"i": {
+"t": "ジェント特有の、低音弦を使ったミュートカッティングで刻むギターの音作りが、マスコアのギターサウンドにも取り入れられた。",
+"src": []
+}
+},
+"grime>uk_bass": {
+"i": {
+"t": "グライムの、低音の効いた8ビットゲーム機風の電子音やダークなシンセのベースラインが、UKベースの多様なサブジャンルを束ねるビートメイキングの一部として受け継がれた。",
+"src": []
+},
+"v": {
+"t": "グライムの、まくし立てるように早口で言葉を詰め込むMCのラップが、UKベースで使われるボーカルスタイルの一つとして受け継がれた。",
+"src": []
+}
+},
+"trip_hop>illbient": {
+"r": {
+"t": "トリップホップの、ヒップホップ由来のゆったりとしたブレイクビートが、イルビエントの重く沈み込むようなビートの土台になった。",
+"src": []
+},
+"i": {
+"t": "トリップホップで多用されたサンプリングとダブのエコー処理、レコードのノイズを含んだ質感が、イルビエントの不穏な音響づくりに受け継がれた。",
+"src": []
+}
+},
+"qawwali>asian_underground": {
+"r": {
+"t": "カッワーリー歌手ヌスラット・ファテ・アリ・ハーンが使う音節のリズムの要素が、アジアンアンダーグラウンドのThe Dhol Foundationの曲作りに取り入れられた。",
+"src": [
+[
+"https://realworldrecords.com/releases/star-rise/",
+"realworldrecords.com"
+]
+]
+},
+"h": {
+"t": "カッワーリーで使われる、ハルモニウムが持続する和音の上に同じフレーズを繰り返すコール・アンド・レスポンスの構造が、アジアンアンダーグラウンドの楽曲構成に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "カッワーリー歌手ヌスラット・ファテ・アリ・ハーンの歌声の録音が、アジアンアンダーグラウンドの主要なアーティストたちによってリミックスされ、その楽曲の中に取り込まれた。",
+"src": [
+[
+"https://realworldrecords.com/releases/star-rise/",
+"realworldrecords.com"
+]
+]
+}
+},
+"trip_hop>asian_underground": {
+"r": {
+"t": "トリップホップの、ヒップホップ由来でテンポを落としたブレイクビートが、アジアンアンダーグラウンドのクラブビートの土台の一つとして取り入れられた。",
+"src": []
+},
+"i": {
+"t": "トリップホップで多用されたダブ処理とサンプリングによる重厚な音の層が、アジアンアンダーグラウンドのトラックメイキングに取り入れられた。",
+"src": []
+}
+},
+"math_rock>mathcore": {
+"r": {
+"t": "マスロックの、5拍子や7拍子など非対称な変拍子を多用するリズム構成が、マスコアの不規則な曲展開に取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://www.masterclass.com/articles/mathcore-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Math_rock",
+"ウィキペディア（英語）「Math rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"i": {
+"t": "マスロックで使われたタッピングなど技巧を凝らしたギター奏法が、マスコアの激しく歪んだディストーションギターの音作りに組み込まれた。",
+"src": []
+}
+},
+"future_garage>uk_bass": {
+"r": {
+"t": "フューチャーガレージの、2ステップ由来のシャッフルした裏打ちをテンポダウンさせた浮遊感のあるグルーヴが、UKベースのビートの型の一つとして取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フューチャーガレージの、深いリバーブをかけてかすんだように響かせるパッドやボーカルチョップの処理が、UKベースの音響づくりに受け継がれた。",
+"src": []
+}
+},
+"post_hardcore>mathcore": {
+"r": {
+"t": "メタリックな音を鳴らしたポストハードコアのバンド、Dazzling KillmenとCrawが、絶えず拍子を変える演奏を行い、マスコアの前史となった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"h": {
+"t": "ポストハードコアのバンド、Drive Like Jehuが鳴らした、散弾のように展開する曲の構成と不協和なコードが、マスコアの土台の一つになった。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"c": {
+"t": "ポストハードコアが持っていた、既存の型にとらわれない実験の精神が、マスコアによってさらに一歩進められた。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Rorschach_(band)",
+"ウィキペディア（英語）「Rorschach (band)」"
+]
+]
+}
+},
+"progressive_metal>mathcore": {
+"r": {
+"t": "プログレッシブメタルのメシュガーの影響が、Botch、ディリンジャー・エスケープ・プラン、コンヴァージなどマスコアのバンドの作品に表れた。",
+"src": [
+[
+"https://daily.bandcamp.com/2019/06/12/mathcore-guide/",
+"daily.bandcamp.com"
+],
+[
+"https://www.loudersound.com/bands-artists/biographies/how-converge-redefined-metalcore-for-a-generation",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+}
+},
+"metalcore>mathcore": {
+"h": {
+"t": "メタルコアのバンド、ロールシャッハが持ち込んだ不協和でノイズ寄りの路線が、のちのマスコアの方向性を決める要素になった。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/biographies/how-converge-redefined-metalcore-for-a-generation",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Rorschach_(band)",
+"ウィキペディア（英語）「Rorschach (band)」"
+]
+]
+},
+"c": {
+"t": "メタルコアが確立した、ハードコアパンクの攻撃性とヘヴィメタルの重さを組み合わせる音楽の枠組みと、そのシーンの考え方が、マスコアにも共有された。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/biographies/how-converge-redefined-metalcore-for-a-generation",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+}
+},
+"uk_funky>uk_bass": {
+"r": {
+"t": "UKファンキーの、ソカやアフロビート由来の跳ねるパーカッシブなリズムパターンが、UKベースのダンスミュージックとしてのビートの型の一つに取り入れられた。",
+"src": [
+[
+"https://www.beatportal.com/articles/399902-the-lasting-legacy-of-uk-funky",
+"beatportal.com「The Lasting Legacy of UK Funky」"
+],
+[
+"https://en.wikipedia.org/wiki/UK_funky",
+"ウィキペディア（英語）「UK funky」"
+],
+[
+"https://en.wikipedia.org/wiki/UK_bass",
+"ウィキペディア（英語）「UK bass」"
+]
+]
+}
+},
+"downtempo>illbient": {
+"r": {
+"t": "ダウンテンポの、ゆったりとしたテンポを保ちながら刻まれるビートの作り方が、イルビエントの重く沈んだ時間感覚のグルーヴの土台になった。",
+"src": []
+}
+},
+"glitch_music>folktronica": {
+"i": {
+"t": "グリッチの、CDの読み取りエラーやデジタル機器の誤作動音をあえて使うノイズ処理が、フォークトロニカで生楽器の録音に施される繊細なデジタル加工の音作りに取り入れられた。",
+"src": [
+[
+"https://www.soundonsound.com/people/four-tet",
+"soundonsound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Folktronica",
+"ウィキペディア（英語）「Folktronica」"
+]
+]
+}
 }
 }
