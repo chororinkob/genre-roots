@@ -63514,5 +63514,401 @@
 ]
 ]
 }
+},
+"tropicalia>mpb": {
+"i": {
+"t": "トロピカリアは、歪ませたエレキギターの音やオーケストラ編曲など、ロックやポップス由来の音響表現の手法をブラジル音楽に持ち込んだ。この音響実験の感覚は、ムジカ・ポプラール・ブラジレイラの編曲に受け継がれた。",
+"src": [
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mpb-musica-popular-brasileira",
+"encyclopedia.com「MPB: Música Popular Brasileira」"
+],
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tropicalismo",
+"encyclopedia.com"
+],
+[
+"https://www.britannica.com/topic/Tropicalia",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "トロピカリアは、外国の文化を取り込んで独自に作り変える「アントロポファギア」の理念のもと、ブラジル的なものと外国的なものを混ぜ合わせる折衷の姿勢を打ち出した。この、異なる文化を自由に混ぜ合わせる姿勢は、国民的か外国的かを問うムジカ・ポプラール・ブラジレイラの価値観そのものに影響を与えた。",
+"src": [
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tropicalismo",
+"encyclopedia.com"
+],
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mpb-musica-popular-brasileira",
+"encyclopedia.com「MPB: Música Popular Brasileira」"
+],
+[
+"https://en.wikipedia.org/wiki/Tropicália",
+"ウィキペディア（英語）「Tropicália」"
+]
+]
+}
+},
+"idm>glitch_music": {
+"i": {
+"t": "アイディーエムで培われたビットクラッシュやノイズ処理などのデジタル加工の手法が、グリッチの音響素材の一部として取り込まれた。",
+"src": []
+}
+},
+"samba_genre>coladeira": {
+"r": {
+"t": "サンバの、パンデイロなどの打楽器が刻む跳ねるようなシンコペーションのリズム感覚が、コラデイラのリズムの土台の一つになった。",
+"src": []
+},
+"h": {
+"t": "サンバで使われる、長調と短調を素直に行き来するポピュラー和声の進行が、コラデイラの和声感覚に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "サンバで使われるパンデイロやクイーカなどのブラジル打楽器、ギターの奏法が、コラデイラの楽器編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "録音技術や放送の発達と、1950年代から70年代にかけての移民の増加を通じて、サンバを核とするブラジルの大衆文化が、コラデイラを取り巻く社会や世界観に影響を与えた。その影響は、「コラ・サンバ」のように派生したジャンルの名前にも表れている。",
+"src": [
+[
+"https://www.scielo.br/j/vb/a/7BvFj5M6QYjCFNnfQfM6crQ/?lang=en",
+"scielo.br「Brazil」"
+],
+[
+"https://pdfs.semanticscholar.org/7818/b6b8a9aaeab131b6884750cb4d4c02b5bb29.pdf",
+"pdfs.semanticscholar.org"
+]
+]
+}
+},
+"glitch_music>deconstructed_club": {
+"r": {
+"t": "グリッチが確立した、ビートを規則的に刻まずに断片化・途切れさせる手法が、デコンストラクテッド・クラブの不安定で予測しにくいビート構築に通じている。",
+"src": []
+},
+"i": {
+"t": "グリッチが切り開いた、CDスキップ音やデジタルエラー音を楽曲の素材として前面に出す音響の感覚が、デコンストラクテッド・クラブのノイジーで壊れたような音響に受け継がれている。",
+"src": []
+}
+},
+"flamenco>latin_jazz": {
+"r": {
+"t": "フラメンコには、コンパスと呼ばれる非対称な拍の数え方がある。例えば12拍を3+3+2+2+2に割るブレリアである。この数え方が、パコ・デ・ルシアらの共演を通じて、ラテン・ジャズの即興のリズム語法に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "フラメンコのフリギア旋法に基づくアンダルシア風の和声感覚が、ラテン・ジャズの即興演奏の和声語法に影響を与えた。",
+"src": []
+},
+"i": {
+"t": "パコ・デ・ルシアのラスゲアードやピカードといったフラメンコギター特有の奏法が、ラテン・ジャズのギター音色に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "パコ・デ・ルシアがチック・コリア、アル・ディ・メオラ、ジョン・マクラフリンらジャズミュージシャンと共演したことで、フラメンコの世界観がジャズの即興文化と結びついた。",
+"src": [
+[
+"https://www.ohjazz.tv/mag/flamenco-jazz",
+"ohjazz.tv"
+],
+[
+"https://en.wikipedia.org/wiki/Paco_de_Lucía",
+"ウィキペディア（英語）「Paco de Lucía」"
+]
+]
+}
+},
+"samba_genre>choro": {
+"v": {
+"t": "サンバの人気が高まったことを受けて、1930年代、器楽中心だったショーロの演奏に歌詞を乗せて歌う形式が加わった。この形式はサンバ・ショーロと呼ばれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Samba",
+"ウィキペディア（英語）「Samba」"
+],
+[
+"https://en.wikipedia.org/wiki/Choro",
+"ウィキペディア（英語）「Choro」"
+]
+]
+},
+"c": {
+"t": "ラジオの普及によってサンバが都市の大衆の間で人気を集めたことを受けて、音楽産業が、器楽中心だったショーロにサンバの要素を加えた形式を生み出した。",
+"src": [
+[
+"https://www.marilynnmair.com/articles/choro/2000/history-of-choro/",
+"marilynnmair.com「A History of Choro in Context」"
+],
+[
+"https://en.wikipedia.org/wiki/Samba",
+"ウィキペディア（英語）「Samba」"
+]
+]
+}
+},
+"choro>samba_genre": {
+"r": {
+"t": "ショーロで発達した、複数の楽器が絡み合うシンコペーションの強いリズム構造が、サンバの基礎になるグルーヴに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ショーロで多用されるセブンスコードやディミニッシュコードを含む和声の動きが、サンバの伴奏の和声感覚に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ショーロで使われていたカバキーニョと伴奏用ギターの奏法が、サンバの伴奏楽器の音色として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Samba",
+"ウィキペディア（英語）「Samba」"
+]
+]
+},
+"c": {
+"t": "ショーロの演奏家たちが集ったティア・シアータの家では、客間でショーロが、裏庭でサンバが演じられていた。この共通の土壌から、最初期のサンバ録音とされる「ペロ・テレフォーネ」が生まれ、ショーロの文化がサンバに受け継がれた。",
+"src": [
+[
+"https://www.choromusic.com/catalogo/compositores/pixinguinha/biography.html",
+"choromusic.com"
+],
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/samba",
+"encyclopedia.com"
+],
+[
+"https://www.marilynnmair.com/articles/choro/2004/pixinguinha/",
+"marilynnmair.com"
+]
+]
+}
+},
+"choro>mpb": {
+"r": {
+"t": "1970年代にブラジルの音楽家たちがショーロの名曲を演奏・録音し直す中で、ショーロのシンコペーションするリズム感覚が、ムジカ・ポプラール・ブラジレイラの編曲に取り込まれた。",
+"src": []
+},
+"h": {
+"t": "ショーロで培われたセブンスコードや半音階の動きを含む和声の語法が、ムジカ・ポプラール・ブラジレイラの作編曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "カバキーニョやバンドリン、七弦ギターといったショーロ特有の楽器の音色が、ムジカ・ポプラール・ブラジレイラのアレンジに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "1970年代半ば、政治的・社会的に混乱した時期に、様々なジャンルの音楽家たちが子供の頃に親しんだショーロの名曲を演奏し直した。この動きを通じて、ショーロはブラジルのアイデンティティを再建する土台となり、ムジカ・ポプラール・ブラジレイラの音楽家たちにもブラジル音楽としてのルーツを再確認させる契機になった。",
+"src": [
+[
+"https://www.marilynnmair.com/articles/choro/2000/history-of-choro/",
+"marilynnmair.com「A History of Choro in Context」"
+]
+]
+}
+},
+"choro>latin_jazz": {
+"r": {
+"t": "ショーロのシンコペーションと対位法を多用するリズム構造が、ラテン・ジャズのブラジル系の潮流における即興のリズム語法に受け継がれている。",
+"src": []
+},
+"h": {
+"t": "ショーロで発達した、セブンスコードや転調を多用する和声の動きが、ラテン・ジャズのブラジル系の和声感覚に受け継がれている。",
+"src": []
+},
+"i": {
+"t": "パンデイロやカバキーニョといったショーロの楽器の奏法が、ラテン・ジャズのブラジル系の潮流の音色に取り入れられている。",
+"src": []
+},
+"c": {
+"t": "ショーロで培われたブラジルの器楽の伝統が、ラテン・ジャズのブラジル系の潮流にそのまま受け継がれている。",
+"src": []
+}
+},
+"maracatu>mpb": {
+"r": {
+"t": "マラカトゥ・ナサォンのアルファイアなどの打楽器が刻む重厚なポリリズムが、1990年代初頭からのナサォン・ズンビの演奏を通じて、ムジカ・ポプラール・ブラジレイラの中に取り入れられた。",
+"src": [
+[
+"https://www.afropop.org/articles/music-from-the-mangroves-a-mangue-bit-primer",
+"afropop.org"
+],
+[
+"https://www.noize.com.br/como-maracatu-atomico-se-transformou-em-um-icone-da-musica-nacional",
+"noize.com.br「Como \"Maracatu Atômico\" se transformou e」"
+],
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mpb-musica-popular-brasileira",
+"encyclopedia.com「MPB: Música Popular Brasileira」"
+],
+[
+"https://en.wikipedia.org/wiki/Nacao_Zumbi",
+"ウィキペディア（英語）「Nacao Zumbi」"
+]
+]
+},
+"i": {
+"t": "マラカトゥで使われる民族打楽器の音色が、チコ・サイエンスらナサォン・ズンビによる「マラカトゥ・アトミコ」の演奏を通じて、ムジカ・ポプラール・ブラジレイラに取り入れられた。",
+"src": [
+[
+"https://www.noize.com.br/como-maracatu-atomico-se-transformou-em-um-icone-da-musica-nacional",
+"noize.com.br「Como \"Maracatu Atômico\" se transformou e」"
+],
+[
+"https://www.afropop.org/articles/music-from-the-mangroves-a-mangue-bit-primer",
+"afropop.org"
+]
+]
+},
+"c": {
+"t": "ペルナンブコ州に根付くアフロ・ブラジルの民俗文化やカーニバルの世界観が、1990年代のレシフェ発のマンギ・ビート運動を通じて、ムジカ・ポプラール・ブラジレイラの中に組み込まれた。",
+"src": [
+[
+"https://www.afropop.org/articles/music-from-the-mangroves-a-mangue-bit-primer",
+"afropop.org"
+],
+[
+"https://www.noize.com.br/como-maracatu-atomico-se-transformou-em-um-icone-da-musica-nacional",
+"noize.com.br「Como \"Maracatu Atômico\" se transformou e」"
+]
+]
+}
+},
+"cuban_rumba>latin_jazz": {
+"r": {
+"t": "ルンバの奏者チャノ・ポソが、ディジー・ガレスピー楽団の「マンテカ」にクラーベに基づくオスティナートを書き込み、ビバップの即興と結びついた。これは、クラーベに基づく最初のジャズ・スタンダードとなった。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.thejazzarts.org/news/artist-stories/dizzy-gillespie-chano-pozo-and-afro-cuban-jazz/",
+"thejazzarts.org"
+],
+[
+"https://wolfsonianfiulibrary.wordpress.com/2022/11/09/turning-the-beat-around-spotlight-on-chano-pozo/",
+"wolfsonianfiulibrary.wordpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Manteca_(song)",
+"ウィキペディア（英語）「Manteca (song)」"
+]
+]
+},
+"i": {
+"t": "コンガなどのアフロ・キューバン系打楽器の音色が、ルンバからラテン・ジャズの編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://wolfsonianfiulibrary.wordpress.com/2022/11/09/turning-the-beat-around-spotlight-on-chano-pozo/",
+"wolfsonianfiulibrary.wordpress.com"
+]
+]
+},
+"c": {
+"t": "チャノ・ポソとディジー・ガレスピーの共演に象徴される、キューバとアメリカのジャズシーンの交流が、アフロ・キューバン・ジャズという世界観を生み出した。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+]
+]
+}
+},
+"polka>old_time": {
+"r": {
+"t": "アパラチアのオールドタイム音楽のフィドル奏法は、19世紀に、ニール・ゴウに由来する短い弓の奏法から変化した。この変化には、ワルツとともにポルカが最も大きく影響した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Old-time_music",
+"ウィキペディア（英語）「Old-time music」"
+]
+]
+}
+},
+"glitch_music>onkyo": {
+"i": {
+"t": "オーヴァルらが確立した、CDスキップ音やデジタルエラー音を音楽素材として前面に出すグリッチの音響言語が、日本の音響系における静寂を基調にしたミニマルな電子音響操作に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "1999年、ICCで開かれた「Mego@ICC」で、Megoのフェンネスやレーベルグらと、池田亮司や大友良英が共演した。こうしたヨーロッパのグリッチ系シーンとの交流が、日本の音響系ミュージシャンたちのネットワーク形成につながった。",
+"src": [
+[
+"https://www.remaiin.eu/2022/01/off-site-on-site-reflecting-on-the-early-2000s-alternative-scene-through-the-venue-off-site/",
+"remaiin.eu"
+]
+]
+}
+},
+"onkyo>glitch_music": {
+"i": {
+"t": "日本の音響系の即興音楽家たちが培った、極小音や沈黙を活用する音響操作の感覚が、ヨーロッパのグリッチ系アーティストの音響言語に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "日本の音響系ミュージシャンとの共演や交流が、ヨーロッパのグリッチ系シーンのネットワークを広げた。",
+"src": []
+}
+},
+"samba_genre>mpb": {
+"r": {
+"t": "ムジカ・ポプラール・ブラジレイラは、ジャジーな洗練から離れて自国の音楽的遺産に由来する編曲へ向かう動きの中で生まれた。その中で、サンバのパーカッシブなシンコペーションを基調にしたリズム感覚が、北東部の伝統やアフロ・バイーア民俗とともに取り込まれた。",
+"src": [
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mpb-musica-popular-brasileira",
+"encyclopedia.com「MPB: Música Popular Brasileira」"
+]
+]
+},
+"c": {
+"t": "ブラジルの大衆音楽としてのサンバのルーツを見直す姿勢が、ムジカ・ポプラール・ブラジレイラという音楽運動の方向性を支える土台になった。",
+"src": [
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mpb-musica-popular-brasileira",
+"encyclopedia.com「MPB: Música Popular Brasileira」"
+],
+[
+"https://bibliolore.org/2024/03/12/the-emergence-of-musica-popular-brasileira-mpb/",
+"bibliolore.org「The emergence of “música popular brasile」"
+]
+]
+}
+},
+"samba_genre>latin_jazz": {
+"r": {
+"t": "サンバの16分音符を基調にしたシンコペーションの強いグルーヴが、ボサノヴァを経てブラジリアン・ジャズのリズム語法の基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/bossa-nova",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-the-drum-kit/drum-kit-beyond-the-anglosphere/3B20EF178AD943A17CBF8CA0E6F45F53",
+"cambridge.org"
+],
+[
+"https://en.wikipedia.org/wiki/Samba-jazz",
+"ウィキペディア（英語）「Samba-jazz」"
+]
+]
+},
+"i": {
+"t": "パンデイロやクイーカ、スルドといったサンバの打楽器の音色が、ブラジリアン・ジャズの編成に取り入れられた。",
+"src": []
+}
 }
 }
