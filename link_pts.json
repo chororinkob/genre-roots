@@ -46673,5 +46673,429 @@
 "t": "社会批評とユーモアを歌に込めるという文化的な伝統が、ズーグルーの文化にも受け継がれた。",
 "src": []
 }
+},
+"raga>bollywood": {
+"h": {
+"t": "ラーガが規定する特定の音階と装飾音の型が、ボリウッド映画音楽のメロディー作りの基盤になった。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-Indian-film-music-combine-classical-folk-devotional-and-Western-musical-influences",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/List_of_film_songs_based_on_ragas",
+"ウィキペディア（英語）「List of film songs based on ragas」"
+]
+]
+},
+"v": {
+"t": "ラーガを学ぶ古典声楽の訓練を受けた歌手が、ボリウッド映画音楽の歌唱を担うようになった。発声技法と旋律を装飾する歌い方が、曲にインドの響きを与える要素として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Why-do-Indian-film-songs-often-maintain-an-Indian-sound-despite-Western-orchestral-influences",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Playback_singer",
+"ウィキペディア（英語）「Playback singer」"
+]
+]
+}
+},
+"bollywood>bhangra": {
+"i": {
+"t": "ボリウッド映画音楽の楽曲の録音がサンプリングされ、シンセサイザーの音やドラムマシンのビートと組み合わされて、バングラーのリミックスに取り入れられた。",
+"src": []
+}
+},
+"bhangra>asian_underground": {
+"r": {
+"t": "バングラーの中心楽器であるドール(両面太鼓)が刻む跳ねるようなリズムパターンが、エイジアン・アンダーグラウンドのブレイクビートに組み込まれた。",
+"src": [
+[
+"https://www.britannica.com/art/bhangra",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Asian_Underground",
+"ウィキペディア（英語）「Asian Underground」"
+]
+]
+},
+"i": {
+"t": "ドールをはじめとするバングラーの打楽器の音が、電子音と混ぜ合わせるサンプリング素材としてエイジアン・アンダーグラウンドに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "パンジャーブ語によるかけ声や、呼びかけと応答を繰り返す歌い方が、エイジアン・アンダーグラウンドの楽曲の歌唱に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "英国で育った南アジア系移民の若者が持つ、二つの文化の間で生きるアイデンティティが、エイジアン・アンダーグラウンドという音楽の世界観全体の土台になった。",
+"src": []
+}
+},
+"bollywood>dangdut": {
+"r": {
+"t": "インド映画音楽の特徴がオルケス・ムラユの演奏に取り入れられ、インド由来のリズムの性格が加わった。タブラが刻む反復リズムは「ダン・ドゥット」と呼ばれ、ジャンル名の由来になった。",
+"src": [
+[
+"https://www.britannica.com/art/dangdut",
+"ブリタニカ"
+],
+[
+"https://www.iias.asia/the-review/dangdut-sound-indonesia",
+"iias.asia「Dangdut, the sound of Indonesia」"
+]
+]
+},
+"h": {
+"t": "1950年代にオルケス・ムラユがボリウッド映画音楽を大幅に取り入れ、その旋律や和声の性格がダンドゥットの楽曲づくりの基盤の一つになった。インド風の旋律装飾も、ダンドゥットの特徴として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/dangdut",
+"ブリタニカ"
+],
+[
+"https://www.iias.asia/the-review/dangdut-sound-indonesia",
+"iias.asia「Dangdut, the sound of Indonesia」"
+],
+[
+"https://en.wikipedia.org/wiki/Dangdut",
+"ウィキペディア（英語）「Dangdut」"
+]
+]
+},
+"i": {
+"t": "インドのタブラが、ダンドゥットの楽器編成にそのまま取り入れられた。この太鼓の音が、曲にインドの音色を加える要素になった。",
+"src": [
+[
+"https://www.britannica.com/art/dangdut",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Dangdut",
+"ウィキペディア（英語）「Dangdut」"
+]
+]
+}
+},
+"qawwali>bollywood": {
+"h": {
+"t": "カッワーリーは1940年代から映画に取り入れられ、「フィルミー・カッワーリー」と呼ばれる下位ジャンルになった。この映画版は、ヒンドゥスターニー音楽のラーガとターラに基づいて、あらかじめ短く作曲される形に変わった。",
+"src": [
+[
+"https://www.kajalmag.com/bollywood-qawwali-multiculturalism/",
+"kajalmag.com"
+],
+[
+"https://apnaorg.com/books/english/sufi-music-of-india-and-pakistan/sufi-music-of-india-and-pakistan.pdf",
+"apnaorg.com"
+],
+[
+"https://en.wikipedia.org/wiki/Filmi_qawwali",
+"ウィキペディア（英語）「Filmi qawwali」"
+]
+]
+},
+"i": {
+"t": "カッワーリーの伝統の楽器であるハルモニウム、タブラ、ドーラク、手拍子の音が、映画の中のカッワーリー楽曲にもそのまま取り入れられた。そこへ西洋楽器や弦楽器の音が加わり、新たな響きが生まれた。",
+"src": [
+[
+"https://www.kajalmag.com/bollywood-qawwali-multiculturalism/",
+"kajalmag.com"
+]
+]
+},
+"v": {
+"t": "ヌスラト・ファテ・アリ・ハーンのようなカッワーリー出身の歌手が、ボリウッド映画音楽のサウンドトラックの歌唱に参加した。映画の中では、カッワーリー本来の深く荒々しい声ではなく、感傷を帯びた声色で歌われるようになった。",
+"src": [
+[
+"https://www.kajalmag.com/bollywood-qawwali-multiculturalism/",
+"kajalmag.com"
+],
+[
+"https://www.britannica.com/art/qawwali",
+"ブリタニカ"
+],
+[
+"https://www.bbc.co.uk/programmes/articles/5Plm8bBlBd7wXjZN2zdb8Fm/a-beginners-guide-to-qawwali-music",
+"bbc.co.uk"
+]
+]
+},
+"c": {
+"t": "スーフィーの宗教の伝統であるカッワーリーが、1940年代以降のボリウッド映画に目立つ要素として取り入れられた。映画の中では、近代的で大衆向けの世俗の形に描き直され、宗教色の薄い娯楽としての性格を帯びるようになった。",
+"src": [
+[
+"https://www.kajalmag.com/bollywood-qawwali-multiculturalism/",
+"kajalmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Music_of_Bollywood",
+"ウィキペディア（英語）「Music of Bollywood」"
+]
+]
+}
+},
+"bollywood>qawwali": {
+"i": {
+"t": "映画用に簡略化・西洋化されたカッワーリーの楽器編成(弦楽器やシンセサイザーの導入)が、実演の場でのカッワーリーの音作りにも取り入れられることがある。",
+"src": []
+}
+},
+"bhangra>bollywood": {
+"r": {
+"t": "ドールによる跳ねるバングラーのリズムパターンが、1990年代以降のボリウッド映画音楽のダンスナンバーに取り入れられた。",
+"src": [
+[
+"https://www.hindustantimes.com/music/talvin-singh-the-man-who-started-a-music-revolution/story-uj5sesStkpfhMjA4z3MWVN.html",
+"hindustantimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/Music_of_Punjab",
+"ウィキペディア（英語）「Music of Punjab」"
+]
+]
+},
+"c": {
+"t": "パンジャーブ地方の祝祭文化を背景に持つバングラーが、ヒンディー語映画の主流に取り込まれた。当初は民族の祝祭を示す記号として扱われ、のちには地域を超えて楽しさを表す全国規模の記号へと意味を広げた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Music_of_Punjab",
+"ウィキペディア（英語）「Music of Punjab」"
+]
+]
+}
+},
+"bollywood>asian_underground": {
+"h": {
+"t": "ラーガに基づくボリウッド映画音楽のメロディーラインが、エイジアン・アンダーグラウンドの楽曲の旋律素材として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "プロデューサーのバリー・サグーが、ボリウッド映画音楽の楽曲をサンプリングしてリミックスし、その音源をエイジアン・アンダーグラウンドの楽曲に組み込んだ。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Asian_Underground",
+"ウィキペディア（英語）「Asian Underground」"
+]
+]
+},
+"v": {
+"t": "ボリウッド映画音楽の歌手の歌声を録音からサンプリングする手法が、エイジアン・アンダーグラウンドの楽曲作りに取り入れられた。その歌声は、ジャズやダブ、ドラムンベースなど他の音の要素と混ぜ合わされ、楽曲を構成する一部になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "ディアスポラのアーティストの多くが、ボリウッド映画音楽から触発を受けてエイジアン・アンダーグラウンドの音楽活動に取り組んだ。コーナーショップの楽曲「Brimful of Asha」は、ボリウッドのプレイバック歌手アーシャー・ボースレーへの賛辞として作られている。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Bollywood",
+"ウィキペディア（英語）「Bollywood」"
+]
+]
+}
+},
+"asian_underground>bollywood": {
+"i": {
+"t": "エイジアン・アンダーグラウンドで培われたブレイクビートや電子音響の加工が、一部のボリウッド映画音楽のサントラ曲の音作りに取り入れられた。",
+"src": [
+[
+"https://www.hindustantimes.com/music/talvin-singh-the-man-who-started-a-music-revolution/story-uj5sesStkpfhMjA4z3MWVN.html",
+"hindustantimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/Asian_Underground",
+"ウィキペディア（英語）「Asian Underground」"
+]
+]
+}
+},
+"asian_underground>bhangra": {
+"r": {
+"t": "エイジアン・アンダーグラウンドで多用されたブレイクビートのリズムパターンが、現代のバングラーのリミックスに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "サンプリングやリミックスで培われたエコーやスクラッチなどの電子音響の加工の手法が、バングラーの制作に取り入れられた。",
+"src": []
+}
+},
+"ghazal>bollywood": {
+"h": {
+"t": "ガザルの詩の形式である二行連句(シェール)の型と韻律が、ボリウッド映画音楽の「フィルミー・ガザル」と呼ばれる楽曲にもそのまま受け継がれた。ただし間奏は即興ではなく、あらかじめ作られた楽曲として組み込まれる形に変わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Filmi-ghazal",
+"ウィキペディア（英語）「Filmi-ghazal」"
+]
+]
+},
+"v": {
+"t": "ガザルで培われた、ウルドゥー語の詩の抑揚に寄り添う繊細な節回しの歌唱技法が、ボリウッド映画音楽の情感を込めたバラードの歌い方に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "恋愛や別離、憧れを描くガザルの詩の世界観が、ボリウッド映画音楽の恋愛ソングが表す情緒の方向性の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/South-Asian-arts/Urdu",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Music_of_Bollywood",
+"ウィキペディア（英語）「Music of Bollywood」"
+],
+[
+"https://en.wikipedia.org/wiki/Filmi-ghazal",
+"ウィキペディア（英語）「Filmi-ghazal」"
+]
+]
+}
+},
+"bollywood>indian_pop": {
+"h": {
+"t": "ラーガに基づく旋律進行や曲の構成といったボリウッド映画音楽の作曲の型が、インディアンポップの楽曲制作の基盤になった。",
+"src": []
+},
+"i": {
+"t": "ボリウッド映画音楽で培われたオーケストラやシンセサイザーを用いたサウンドメイキングが、インディアンポップの音作りの土台になった。",
+"src": []
+}
+},
+"carnatic>bollywood": {
+"h": {
+"t": "カルナータカ音楽の特定のラーガ(旋法)に基づく旋律が、ボリウッド映画音楽の一部の楽曲のメロディー作りに取り入れられた。",
+"src": [
+[
+"https://www.indulgexpress.com/culture/music/2024/Dec/21/influence-of-carnatic-music-in-bollywood",
+"indulgexpress.com"
+]
+]
+},
+"v": {
+"t": "K.J.イェスダースなど、カルナータカ音楽の伝統に根ざした歌手がボリウッド映画音楽に参加し、古典の発声や節回しの歌い方をボリウッドの歌唱に持ち込んだ。",
+"src": [
+[
+"https://www.indulgexpress.com/culture/music/2024/Dec/21/influence-of-carnatic-music-in-bollywood",
+"indulgexpress.com"
+]
+]
+}
+},
+"bollywood>taarab": {
+"h": {
+"t": "インディアン・タアラブは、既存のヒンディー映画歌曲の旋律にスワヒリ語の詞を載せる形式として作られた。ボリウッド映画音楽の旋律そのものが、新しい歌詞の土台として丸ごと使われた。",
+"src": [
+[
+"https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/23414/files/2022/01/eisenberg-indian-taarab.pdf.pdf",
+"bpb-us-e1.wpmucdn.com"
+],
+[
+"https://read.dukeupress.edu/cssaame/article/37/2/336/129464/The-Swahili-Art-of-Indian-TaarabA-Poetics-of",
+"read.dukeupress.edu"
+],
+[
+"https://www.afropop.org/articles/interview-kelly-askew",
+"afropop.org"
+]
+]
+},
+"i": {
+"t": "ヒンディー映画音楽で使われる弦楽器の音色に似ているという理由から、大正琴がインディアン・タアラブの楽器編成に取り入れられた。この音色の近さが、両者をつなぐ要素になった。",
+"src": [
+[
+"https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/23414/files/2022/01/eisenberg-indian-taarab.pdf.pdf",
+"bpb-us-e1.wpmucdn.com"
+],
+[
+"https://diplomatist.com/bollywood-taarab-and-cultural-diplomacy-indias-engagement-with-zanzibar/",
+"diplomatist.com"
+]
+]
+},
+"v": {
+"t": "ボリウッド映画音楽の歌手による、節を装飾する歌唱スタイルが、インディアン・タアラブの歌い方に取り入れられた。",
+"src": [
+[
+"https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/23414/files/2022/01/eisenberg-indian-taarab.pdf.pdf",
+"bpb-us-e1.wpmucdn.com"
+]
+]
+},
+"c": {
+"t": "インド映画音楽を通じて育まれた東アフリカのインド系コミュニティとインド文化への親しみが、インディアン・タアラブという独自のサブジャンルが生まれる文化の土台になった。",
+"src": [
+[
+"https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/4/23414/files/2022/01/eisenberg-indian-taarab.pdf.pdf",
+"bpb-us-e1.wpmucdn.com"
+],
+[
+"https://diplomatist.com/bollywood-taarab-and-cultural-diplomacy-indias-engagement-with-zanzibar/",
+"diplomatist.com"
+]
+]
+}
+},
+"raga>asian_underground": {
+"r": {
+"t": "インド古典音楽の伴奏で使われるタブラのリズムパターンが、エイジアン・アンダーグラウンドのジャングルやドラムンベース系の高速ビートと組み合わされた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+},
+"h": {
+"t": "ラーガの旋法に基づく旋律の進行が、エイジアン・アンダーグラウンドのメロディーの素材として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シタールやタブラといったインド古典音楽の楽器の音色が、エイジアン・アンダーグラウンドの電子のサウンドに組み込まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "ニティン・ソーニーは、1990年代にインド古典音楽を意図して自身の作品全体に組み込んだ。この音楽は、英国に暮らすアジア系移民が自らのアイデンティティを表現する場にもなった。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+}
+},
+"bollywood>grime": {
+"h": {
+"t": "ボリウッド映画音楽のストリングスやシタールによる旋律フレーズのサンプルが、グライムのトラックの中に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ラッパーのPremzが、ボリウッド映画音楽のサンプルをUKヒップホップに融合させ、グライム風のサウンドに仕立てた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+}
 }
 }
