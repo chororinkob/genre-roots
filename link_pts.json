@@ -68421,5 +68421,418 @@
 ]
 ]
 }
+},
+"eleki>shonan_sound": {
+"i": {
+"t": "モズライトのパキパキとした鋭い音や、弦高を下げたフェンダー・ジャズマスターのペケペケとした音といった、エレキギターならではの音色が、湘南サウンドの演奏に受け継がれた。",
+"src": [
+[
+"https://natalie.mu/music/column/381138",
+"natalie.mu"
+],
+[
+"https://ja.wikipedia.org/wiki/湘南サウンド",
+"ウィキペディア（日本語）「湘南サウンド」"
+],
+[
+"https://ja.wikipedia.org/wiki/ザ・ワイルドワンズ",
+"ウィキペディア（日本語）「ザ・ワイルドワンズ」"
+]
+]
+},
+"c": {
+"t": "加山雄三らが体現した、海とサーフィンを楽しむ湘南の若者文化という開放的な世界観がそのまま受け継がれた。",
+"src": []
+}
+},
+"japanese_hardcore>burning_spirits": {
+"r": {
+"t": "ジャパニーズ・ハードコアの激しさを土台に、速く力強いドラムで前へ押し続ける推進力と、鋭く展開を切り替えるビートが受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"i": {
+"t": "激しく歪ませたギターのメタリックで硬い音の質感が受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+]
+]
+},
+"v": {
+"t": "怒鳴るように声を張り上げ続けるシャウト主体の歌い方が受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"c": {
+"t": "ライブハウスを拠点にツアーで横のつながりを作る、反骨的でDIYな姿勢が受け継がれた。",
+"src": [
+[
+"https://note.com/ishiya148/n/nfddde689735a",
+"note.com「BURNING SPIRITS｜ISHIYA」"
+],
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+]
+]
+}
+},
+"japanese_metal>kawaii_metal": {
+"r": {
+"t": "スピードメタル由来の、ツーバスドラムを多用した高速で疾走感のあるリズムが受け継がれた。",
+"src": []
+},
+"h": {
+"t": "パワーメタル由来の明るく勇壮なメジャー調の和音進行と、わかりやすく力強いメロディラインが受け継がれた。",
+"src": []
+},
+"i": {
+"t": "速弾きのツインリードギターと厚く歪ませたギターサウンドが受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ジャパニーズ・メタルの様式美に連なる、非日常的で華やかな舞台演出が、聖飢魔IIやX JAPANを下敷きにしながら、アイドルという形と結び付く形で受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/BABYMETAL",
+"ウィキペディア（日本語）「BABYMETAL」"
+],
+[
+"https://ja.wikipedia.org/wiki/カワイイメタル",
+"ウィキペディア（日本語）「カワイイメタル」"
+],
+[
+"https://en.wikipedia.org/wiki/Babymetal",
+"ウィキペディア（英語）「Babymetal」"
+]
+]
+}
+},
+"japanese_reggae>japanese_ska": {
+"c": {
+"t": "ジャマイカ発の音楽への関心が日本で高まる中で、互いの存在が知られていく土壌を分かち合った。",
+"src": []
+}
+},
+"japanese_ska>japanese_reggae": {
+"i": {
+"t": "スカのホーンセクションを前に出す編成が、トランペットなどの管楽器を交えたジャパレゲのサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ジャマイカ発の音楽への関心が日本で高まる中で、互いの存在が知られていく土壌を分かち合った。",
+"src": []
+}
+},
+"ondo>chindon": {
+"r": {
+"t": "太鼓が刻む明快な拍を繰り返して場を盛り上げる音頭のリズムの型が、チンドン屋が通りで足を止めさせるために打ち鳴らす太鼓のリズムに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "太鼓や笛といった鳴り物中心の編成が、チンドン屋の鉦や太鼓を主体にした賑やかな演奏編成に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "独唱者の呼びかけに民衆が合いの手で応じる掛け合いの発声が、チンドン屋の口上や呼び込みの掛け合い的な声の出し方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "祭りの場で人を集めて盛り上げるという役割が、街頭で人目を引き店先に客を呼び込むチンドン屋の役割に受け継がれた。",
+"src": []
+}
+},
+"okinawan_music>shima_uta": {
+"h": {
+"t": "沖永良部島以南や与論島のシマ唄には、沖縄で使われる琉球音階が取り入れられた。",
+"src": [
+[
+"https://amami-horizon.com/culture/island-song/about-island-song",
+"amami-horizon.com「奄美の島唄とは」"
+],
+[
+"https://e-magazine.latina.co.jp/n/nf4331c3b1240",
+"e-magazine.latina.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/島唄",
+"ウィキペディア（日本語）「島唄」"
+]
+]
+},
+"i": {
+"t": "三線という弦楽器が沖縄から奄美に伝わり、奄美では細い弦に張り替え、薄い竹べらを使ってアップピッキングや叩きつけるような弾き方をする独自の音色に変化した。",
+"src": [
+[
+"https://e-magazine.latina.co.jp/n/nf4331c3b1240",
+"e-magazine.latina.co.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/ryuukyuu/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/島唄",
+"ウィキペディア（日本語）「島唄」"
+]
+]
+},
+"c": {
+"t": "唄を掛け合って楽しむ唄遊びの文化と、島の暮らしに根ざした唄の位置づけが受け継がれた。",
+"src": []
+}
+},
+"warabe_uta>doyo": {
+"v": {
+"t": "北原白秋は、話し言葉に近く単純な節回しを持つわらべうたを念頭に、童謡を子供が自然に歌い出す単純な節回しのものと考えた。「赤い鳥小鳥」は、わらべうた「ねんねの寝た間に」を元歌にして作られている。",
+"src": [
+[
+"https://www.onbunso.or.jp/wp-content/uploads/2021/02/07_akaitori.pdf",
+"onbunso.or.jp"
+]
+]
+},
+"c": {
+"t": "子供の暮らしの中で自然に歌い継がれてきたわらべうたの在り方が、芸術性の高い子供の歌を目指す童謡運動の理想像として取り入れられた。",
+"src": [
+[
+"https://www.onbunso.or.jp/wp-content/uploads/2021/02/07_akaitori.pdf",
+"onbunso.or.jp"
+]
+]
+}
+},
+"japanese_hardcore>japanoise": {
+"c": {
+"t": "パンク出身の演奏者たちが、既成の枠にとらわれない反骨的な精神を携えてノイズのシーンに加わり、ノイズ側で照明を割ったり消火器を噴いたりする過激なライブ演出が生まれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/10/birth-of-noise-in-japan-feature/",
+"daily.redbullmusicacademy.com「The Birth of Noise in Japan」"
+],
+[
+"https://mixmag.asia/feature/japanoise-genre-history-japan-noise-metal-rock-electronica",
+"mixmag.asia"
+]
+]
+}
+},
+"shoka>gunka": {
+"r": {
+"t": "唱歌の音楽形式が軍歌にもそのまま使われ、2拍子を基本に、付点のリズムで弾むように刻むピョンコ節の拍取りが受け継がれた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"h": {
+"t": "4番目と7番目の音を抜いたヨナ抜き長音階が、唱歌から軍歌へと取り入れられた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"v": {
+"t": "学校で皆ではっきりと声をそろえて歌う斉唱の発声が、軍歌にも受け継がれた。",
+"src": []
+},
+"c": {
+"t": "学校教育を通じて国民全体に歌を広め浸透させるという仕組みが、唱歌から軍歌に受け継がれた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/雪の進軍",
+"ウィキペディア（日本語）「雪の進軍」"
+]
+]
+}
+},
+"gunka>shoka": {
+"r": {
+"t": "「雪の進軍」のように、軍楽隊由来の勇ましい行進曲調の拍取りが唱歌にも取り入れられた。",
+"src": []
+},
+"h": {
+"t": "軍歌が持つ勇壮で力強い旋律の性格が、唱歌の旋律にも取り入れられた。",
+"src": []
+},
+"v": {
+"t": "声を張り力強く歌う軍歌調の発声が、学校で歌われる唱歌にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "日清戦争や日露戦争の時期には、「雪の進軍」のような軍歌が文部省検定済みの学校唱歌の教材として取り入れられ、唱歌も戦意を高める役割を担うようになった。",
+"src": [
+[
+"https://www.catherine.ac.jp/wp-content/uploads/2023/05/4a9aa1f172843e48c58d186ab7f61063.pdf",
+"catherine.ac.jp"
+],
+[
+"https://www.shitennoji.ac.jp/assets/images/research/library/repo/kiyo45/kiyo45-14.pdf",
+"shitennoji.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/雪の進軍",
+"ウィキペディア（日本語）「雪の進軍」"
+]
+]
+}
+},
+"ryukoka>gunka": {
+"r": {
+"t": "流行歌の影響で、軍歌にも付点のリズムで跳ねるピョンコ節より跳ねのない滑らかなリズムが広まり、4拍子で中くらいから遅いテンポの曲が増えた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"h": {
+"t": "レコード会社が量産した流行歌の影響で、軍歌にも4番目と7番目の音を抜いたヨナ抜き短音階を使う歌謡曲調の旋律が取り入れられた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+]
+]
+},
+"v": {
+"t": "藤山一郎らに代表される、訓練された声でよく通る節回しを聴かせるリュウコウカの歌い方が、同じ歌手が歌う軍歌調の曲にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "レコード会社と専属作曲家・歌手による商業的な音楽産業の仕組みが、リュウコウカから軍歌の大量生産・普及にも取り入れられた。",
+"src": [
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/61833/29184_論文.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/流行歌",
+"ウィキペディア（日本語）「流行歌」"
+]
+]
+}
+},
+"gunka>ryukoka": {
+"r": {
+"t": "『抜刀隊』のような行進曲調の規則正しい拍取りが、最初の流行歌の拍取りとして広まった。",
+"src": []
+},
+"h": {
+"t": "軍楽隊由来の勇壮な旋律線が、軍歌調の流行歌の節回しに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "声を張り上げて力強く歌う軍歌調の歌い方が、軍歌調の流行歌の歌唱にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "愛国心を鼓舞する軍歌の役割が、戦時下で量産された軍歌調の流行歌にも取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/流行歌",
+"ウィキペディア（日本語）「流行歌」"
+]
+]
+}
+},
+"gunka>chindon": {
+"r": {
+"t": "行進曲が刻む規則正しい拍の繰り返しが、チンドン屋の太鼓が打つ三つ打ちや七つ打ちといった単純な反復リズムに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "軍楽隊由来のクラリネットなど管楽器の音が、チンドン屋の鳴り物編成に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "日清戦争の時期に軍歌が流行すると、出征する軍人を送り出す場で楽隊による宣伝が広まり、「軍艦マーチ」のような軍歌や行進曲がチンドン屋の定番の演奏曲になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/チンドン屋",
+"ウィキペディア（日本語）「チンドン屋」"
+]
+]
+}
+},
+"eleki>rhythm_kayo": {
+"r": {
+"t": "エレキギターのブームとともに、踊れるダンスビートのリズムが歌謡曲に取り入れられた。橋幸夫の「恋をするなら」はその一例である。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"i": {
+"t": "エレキギターの音そのものが歌謡曲のサウンドに取り入れられ、日本的な音階とも相性がよいことが分かった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"c": {
+"t": "若者文化として盛り上がったエレキブームの勢いが、歌謡曲の世界に持ち込まれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+}
+},
+"shoka>doyo": {
+"h": {
+"t": "西洋音楽の長調を基本にした素直な和声感覚と旋律の作り方が、唱歌から童謡にそのまま受け継がれた。",
+"src": [
+[
+"https://www.shitennoji.ac.jp/assets/images/research/library/repo/kiyo45/kiyo45-14.pdf",
+"shitennoji.ac.jp"
+]
+]
+},
+"c": {
+"t": "学校教育を通じて子供に歌を広めるという唱歌の枠組みが、理想を批判しながらも童謡運動に受け継がれた。",
+"src": [
+[
+"https://www.shitennoji.ac.jp/assets/images/research/library/repo/kiyo45/kiyo45-14.pdf",
+"shitennoji.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/童謡",
+"ウィキペディア（日本語）「童謡」"
+]
+]
+}
 }
 }
