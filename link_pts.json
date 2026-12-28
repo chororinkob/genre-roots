@@ -53958,5 +53958,565 @@
 ]
 ]
 }
+},
+"gagaku>minyo": {
+"h": {
+"t": "雅楽「越天楽」の旋律がほぼそのままの形で使われ、黒田節の節回しの骨格になった。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/hirogari/ongaku/index02.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/黒田節",
+"ウィキペディア（日本語）「黒田節」"
+]
+]
+},
+"c": {
+"t": "宮中の儀礼で演奏されていた雅楽「越天楽」の旋律に歌詞を当てた「越天楽今様」が福岡地方に伝わり、黒田家の武士が酒宴の逸話を歌詞にした「筑前今様」を生み、これが黒田節になった。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/hirogari/ongaku/index02.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/黒田節",
+"ウィキペディア（日本語）「黒田節」"
+]
+]
+}
+},
+"minyo>trot": {
+"r": {
+"t": "単純な2拍子を強調するポンチャックのリズムは、日本の新民謡・演歌に見られる行進曲調やワルツ調の拍の取り方から受け継がれた。",
+"src": []
+},
+"v": {
+"t": "語尾を震わせ小節を効かせて歌う装飾的な歌い方が、日本の演歌・民謡の歌唱法からトロットに受け継がれた。",
+"src": []
+}
+},
+"minyo>kagura": {
+"r": {
+"t": "盆踊りで輪になって踊るための、太鼓を中心とした単調な反復のリズムが、里神楽の囃子のリズムにも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "民謡の伴奏に使う篠笛や締太鼓といった鳴り物が、里神楽の囃子の楽器編成にも共通して使われている。",
+"src": []
+},
+"v": {
+"t": "音頭取りが歌い出し周りが囃子言葉で応える掛け合いの歌い方が、里神楽の歌の唱え方にも通じている。",
+"src": []
+},
+"c": {
+"t": "豊作祈願や悪霊払いといった信仰的な意味合いを持つ祭礼の場という民謡の背景が、里神楽にも共通して受け継がれている。",
+"src": []
+}
+},
+"kagura>minyo": {
+"r": {
+"t": "神楽で笛や太鼓によって刻まれる祭り囃子の拍の運びが、盆踊り歌の囃子のリズムに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "神楽の採物舞で使われる篠笛や締太鼓の澄んだ音色が、民謡の祭り囃子の楽器編成に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "神楽歌にみられる、神に呼びかけるように節をつけて唱える歌い方が、民謡の祝い歌の節回しに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "神社の祭礼で神を迎えまつるという神楽の信仰的な性格が、豊作や無病息災を願う民謡の祭り歌の背景として受け継がれている。",
+"src": []
+}
+},
+"minyo>imayo": {
+"v": {
+"t": "遊女や傀儡女、白拍子が担っていた、七五調四句を長く伸ばして複雑に歌い、即興や歌い替えも加える歌い方が、今様の歌唱法の基礎になった。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/imayou/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/bunka05.html",
+"www2.city.kyoto.lg.jp「文化史05 今様」"
+]
+]
+},
+"c": {
+"t": "身分の低い遊芸の民が担っていた民間の歌謡という背景が、後白河法皇らの貴族社会にまで広がり、身分を超えて愛好される歌謡文化を生んだ。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/hirogari/ongaku/index02.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/bunka05.html",
+"www2.city.kyoto.lg.jp「文化史05 今様」"
+]
+]
+}
+},
+"minyo>nagauta": {
+"h": {
+"t": "角兵衛獅子が故郷の名物や民謡を歌うという趣向にもとづき、越後地方の俗謡の旋律が長唄「越後獅子」の唄の部分に取り入れられた。",
+"src": [
+[
+"https://research.piano.or.jp/series/bma/2008/08/zadan_7.html",
+"research.piano.or.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/越後獅子",
+"ウィキペディア（日本語）「越後獅子」"
+]
+]
+},
+"v": {
+"t": "門付け芸人たちの素朴な節回しが、「越後獅子」の俗曲を模した部分の歌い方に反映された。",
+"src": []
+},
+"c": {
+"t": "各戸を回る門付け芸という庶民の大道芸の情景が、歌舞伎の伴奏音楽である長唄の題材として取り込まれた。",
+"src": [
+[
+"https://research.piano.or.jp/series/bma/2008/08/zadan_7.html",
+"research.piano.or.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/越後獅子",
+"ウィキペディア（日本語）「越後獅子」"
+]
+]
+}
+},
+"jiuta>minyo": {
+"r": {
+"t": "歌の間を自在に伸び縮みさせる地歌特有の間合いの取り方が、民謡の三味線伴奏の呼吸に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "地歌の三味線の手事(間奏部分)で発達した旋律型が、民謡の前弾きや合いの手の旋律に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "さわりを効かせて豊かに響かせる地歌三味線の奏法が、民謡の三味線伴奏の音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "こぶしを効かせて声を装飾する地歌の節回しが、民謡の歌い方に取り入れられた。",
+"src": []
+}
+},
+"joruri>minyo": {
+"i": {
+"t": "義太夫節などで使われる太棹三味線の重厚な音色と力強い撥さばきが、後の民謡の三味線伴奏に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "浄瑠璃の語りにみられる抑揚を効かせて物語を聴かせる節付けが、口説節のような語り物系の民謡の歌い方に取り入れられた。",
+"src": [
+[
+"https://www.city.uwajima.ehime.jp/site/sizen-bunka/96kawachikudoki.html",
+"city.uwajima.ehime.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/クドキ",
+"ウィキペディア（日本語）「クドキ」"
+]
+]
+},
+"c": {
+"t": "盆踊りの河内口説は、熊谷敦盛や忠臣蔵「山崎街道」といった浄瑠璃や歌舞伎の一場面を題材にすることが多く、浄瑠璃の物語が民謡の踊り歌の内容として取り込まれた。",
+"src": [
+[
+"https://www.city.uwajima.ehime.jp/site/sizen-bunka/96kawachikudoki.html",
+"city.uwajima.ehime.jp"
+]
+]
+}
+},
+"kouta>minyo": {
+"h": {
+"t": "民謡の歌詞は、小唄形式と呼ばれる575・5575・7775、または77を続ける口説形式に定型化した。",
+"src": [
+[
+"https://kotobank.jp/word/日本民謡-1574367",
+"コトバンク「日本民謡」"
+]
+]
+}
+},
+"minyo>saimon_ondo": {
+"r": {
+"t": "太鼓に合わせて輪になって踊る盆踊りの単純な反復のリズムが、祭文音頭の演奏にそのまま受け継がれた。",
+"src": []
+},
+"c": {
+"t": "盂蘭盆会に伴う死者供養の行事として発展し、輪になって踊るという盆踊りの民俗的な場が、盆踊歌として成立した祭文音頭にも受け継がれている。",
+"src": [
+[
+"https://kotobank.jp/word/盆踊り-385405",
+"コトバンク「盆踊り」"
+],
+[
+"https://ja.wikipedia.org/wiki/祭文音頭",
+"ウィキペディア（日本語）「祭文音頭」"
+]
+]
+}
+},
+"minyo>tsugaru_jamisen": {
+"r": {
+"t": "津軽三味線の独奏は、じょんから節やよされ節といった津軽民謡で弾かれる前奏部分が独立したもので、よされ節に見られる三拍子に近いリズムにタメを付けて弾く奏法が受け継がれた。",
+"src": [
+[
+"https://www.senzoku-online.jp/TMDL/j/07-tsugaru.html",
+"senzoku-online.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/津軽三味線",
+"ウィキペディア（日本語）「津軽三味線」"
+]
+]
+},
+"h": {
+"t": "津軽三味線は、じょんから節・よされ節・小原節といった津軽三大民謡や、あいや節を加えた五大民謡の旋律をそのまま受け継いで演奏する。あいや節は奏者によって長音階と短音階を弾き分ける特殊な音階を持つ。",
+"src": [
+[
+"https://www.senzoku-online.jp/TMDL/j/07-tsugaru.html",
+"senzoku-online.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/津軽三味線",
+"ウィキペディア（日本語）「津軽三味線」"
+]
+]
+},
+"i": {
+"t": "民謡の伴奏楽器として使われていた三味線という位置づけが、独奏楽器としての津軽三味線にも受け継がれた。",
+"src": [
+[
+"https://www.gllc.or.jp/llm/magazine/wagakki/wagakki-05/",
+"gllc.or.jp"
+],
+[
+"https://www.senzoku-online.jp/TMDL/j/07-tsugaru.html",
+"senzoku-online.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/津軽三味線",
+"ウィキペディア（日本語）「津軽三味線」"
+]
+]
+},
+"c": {
+"t": "ボサマと呼ばれた盲目の門付け芸人が各地を回って唄い弾いていたという、厳しい生活に根ざした芸能の背景が、津軽三味線にも受け継がれている。",
+"src": [
+[
+"https://www.gllc.or.jp/llm/magazine/wagakki/wagakki-05/",
+"gllc.or.jp"
+],
+[
+"https://web-japan.org/kidsweb/ja/meet/shamisen/shamisen02.html",
+"web-japan.org"
+],
+[
+"https://ja.wikipedia.org/wiki/津軽三味線",
+"ウィキペディア（日本語）「津軽三味線」"
+]
+]
+}
+},
+"minyo>ondo": {
+"r": {
+"t": "太鼓を中心に据え、盆踊りの輪踊りに合わせて同じ拍を繰り返す単純なリズムが、民謡から音頭へ受け継がれた。",
+"src": []
+},
+"h": {
+"t": "土地ごとに異なる節回しという、地域性豊かな旋律のあり方が、民謡から音頭へ受け継がれた。",
+"src": []
+},
+"i": {
+"t": "民謡の祭り囃子にみられる笛と太鼓を中心とした楽器編成は、鉦を加えた形で音頭の伴奏にも受け継がれ、櫓の上の囃子方によって演奏される。",
+"src": [
+[
+"https://kotobank.jp/word/盆踊り-385405",
+"コトバンク「盆踊り」"
+]
+]
+},
+"v": {
+"t": "音頭取りが歌い出し、踊り手や周りの者が囃子言葉で唱和するという掛け合いの歌い方が、民謡の形式から受け継がれた。",
+"src": [
+[
+"https://kotobank.jp/word/音頭-41984",
+"コトバンク「音頭」"
+]
+]
+},
+"c": {
+"t": "盆踊りや祭という、共同体が輪になって踊る民衆行事と結びついた歌という性格が、民謡から音頭へ受け継がれた。",
+"src": [
+[
+"https://kotobank.jp/word/音頭-41984",
+"コトバンク「音頭」"
+],
+[
+"https://kotobank.jp/word/盆踊り-385405",
+"コトバンク「盆踊り」"
+]
+]
+}
+},
+"okinawan_music>minyo": {
+"i": {
+"t": "蛇皮を張った琉球の三線が、本土で猫皮や犬皮を張った胴に改良されて三味線となり、各地の民謡の主要な伴奏楽器として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Samisen-music",
+"ブリタニカ"
+],
+[
+"https://www.historist.jp/word_j_shi/entry/034354/",
+"historist.jp"
+],
+[
+"https://kotobank.jp/word/日本民謡-1574367",
+"コトバンク「日本民謡」"
+]
+]
+},
+"c": {
+"t": "交易を通じて琉球からもたらされた楽器文化が、本土の芸能に取り込まれて独自の発展を遂げ、各地の民謡の伴奏文化を形作った。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Samisen-music",
+"ブリタニカ"
+],
+[
+"https://kotobank.jp/word/日本民謡-1574367",
+"コトバンク「日本民謡」"
+]
+]
+}
+},
+"minyo>ryukoka": {
+"r": {
+"t": "三味線や太鼓に乗った民謡の素朴な拍の取り方が、「波浮の港」のような流行歌の伴奏リズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "中山晋平が野口雨情らと行った民謡調査の旅をもとにした新民謡運動を通じて、民謡の要素が取り入れられ、その第一作となった「船頭小唄」はヨナ抜き短音階にユリを加えた旋律を持つ。",
+"src": [
+[
+"http://www5e.biglobe.ne.jp/spkmas/sub7.html",
+"www5e.biglobe.ne.jp"
+],
+[
+"https://www.dynax.co.jp/sinsen/shinano/minyoo/top_shinminyoo.html",
+"dynax.co.jp"
+]
+]
+},
+"v": {
+"t": "江戸以来の邦楽・民謡を受け継いだ日本橋葭町の鶯芸者、二三吉や勝太郎らが新民謡と流行歌の両方を歌うようになったことで、民謡由来の歌い方が流行歌の歌い方に取り入れられた。",
+"src": [
+[
+"https://cir.nii.ac.jp/crid/1573387451843350272",
+"cir.nii.ac.jp"
+]
+]
+},
+"c": {
+"t": "地方の風土や人々の暮らしを歌にするという新民謡運動の発想が、地名や土地の情景を歌う流行歌を生み出す土台になった。",
+"src": [
+[
+"https://cir.nii.ac.jp/crid/1573387451843350272",
+"cir.nii.ac.jp"
+],
+[
+"https://ir.library.osaka-u.ac.jp/repo/ouka/all/11835/mra_043_025.pdf",
+"ir.library.osaka-u.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/新民謡",
+"ウィキペディア（日本語）「新民謡」"
+]
+]
+}
+},
+"minyo>kayo_roukyoku": {
+"r": {
+"t": "炭坑節のような民謡の軽快な盆踊りのリズムが、歌謡浪曲の囃子の部分にそのまま取り入れられた。",
+"src": []
+},
+"h": {
+"t": "既存の民謡の親しみやすい旋律そのものが、歌謡浪曲の歌の部分のメロディとして直接使われた。",
+"src": []
+},
+"v": {
+"t": "浪曲師が民謡や他の伝統芸能から節回しを取り入れて独自の小節やこぶしを作り上げてきた浪曲の節調が、洋楽器の伴奏で歌うことを重視する歌謡浪曲にも引き継がれている。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/浪曲",
+"ウィキペディア（日本語）「浪曲」"
+]
+]
+}
+},
+"minyo>eleki": {
+"r": {
+"t": "寺内タケシのアルバム『津軽じょんから節』に収められた「津軽花笠」は、民謡の花笠音頭からヒントを得たとされるハネ気味のリズムを持つ。",
+"src": [
+[
+"https://turntokyo.com/features/serirs-bptf37/",
+"turntokyo.com"
+]
+]
+},
+"h": {
+"t": "「津軽じょんから節」や「ソーラン節」といった民謡の旋律そのものが、エレキギターの奏でるメロディラインとして使われた。",
+"src": [
+[
+"https://mikiki.tokyo.jp/articles/-/29127",
+"mikiki.tokyo.jp"
+],
+[
+"https://turntokyo.com/features/serirs-bptf37/",
+"turntokyo.com"
+],
+[
+"https://ja.wikipedia.org/wiki/寺内タケシ",
+"ウィキペディア（日本語）「寺内タケシ」"
+]
+]
+},
+"c": {
+"t": "郷土の民謡を題材にするという発想が、エレキギターという洋楽器による演奏スタイルに持ち込まれ、「エレキ民謡」という和洋折衷の芸能を生んだ。",
+"src": [
+[
+"https://turntokyo.com/features/serirs-bptf37/",
+"turntokyo.com"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/29127",
+"mikiki.tokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/寺内タケシ",
+"ウィキペディア（日本語）「寺内タケシ」"
+]
+]
+}
+},
+"minyo>chindon": {
+"h": {
+"t": "「炭坑節」のような民謡の旋律そのものが、チンドン屋の演奏レパートリーに取り入れられた。",
+"src": [
+[
+"https://features.japantimes.co.jp/chindonya/",
+"features.japantimes.co.jp"
+],
+[
+"https://tozaiya.co.jp/shop02/",
+"tozaiya.co.jp"
+]
+]
+},
+"v": {
+"t": "こぶしを効かせる民謡の節回しが、チンドン屋の楽士が歌う際の節回しに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "庶民に親しまれてきた民謡という芸能のレパートリーが、街頭で人目を引くチンドン屋の大衆芸能に取り込まれた。",
+"src": [
+[
+"https://features.japantimes.co.jp/chindonya/",
+"features.japantimes.co.jp"
+]
+]
+}
+},
+"minyo>doyo": {
+"r": {
+"t": "童謡作曲家の藤井清水は、民謡やわらべうたが本来備えていたリズムを生かし、野口雨情の自作民謡の自由な節回しから音の進行やリズムのヒントを得て童謡を作った。",
+"src": [
+[
+"https://www.jstage.jst.go.jp/article/seec/13/0/13_51/_pdf/-char/ja",
+"jstage.jst.go.jp"
+]
+]
+},
+"h": {
+"t": "大正期の童謡作曲家である藤井清水は、民謡やわらべうたに多く見られるテトラコルドの音の動きを童謡の旋律に取り入れた。",
+"src": [
+[
+"https://www.jstage.jst.go.jp/article/seec/13/0/13_51/_pdf/-char/ja",
+"jstage.jst.go.jp"
+],
+[
+"https://www.aomori-akenohoshi.ac.jp/wp-content/uploads/2022/05/kiyo30.pdf",
+"aomori-akenohoshi.ac.jp"
+],
+[
+"https://www.shitennoji.ac.jp/assets/images/research/library/repo/kiyo45/kiyo45-14.pdf",
+"shitennoji.ac.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/jmes/15/0/15_19/_pdf/-char/ja",
+"jstage.jst.go.jp"
+]
+]
+},
+"c": {
+"t": "詩人の北原白秋は、日本人としての純粋な郷土的な民謡を童謡の基盤に据えようとした。雑誌『金の星』に載った野口雨情の童謡も、土くさい民俗性など民謡に通じる民族的な性格を強く持っていた。",
+"src": [
+[
+"https://www.jstage.jst.go.jp/article/seec/13/0/13_51/_pdf/-char/ja",
+"jstage.jst.go.jp"
+]
+]
+}
+},
+"minyo>warabe_uta": {
+"r": {
+"t": "手まり遊びの動作に合わせて同じ拍を繰り返す、民謡の仕事歌や遊び歌にみられるリズムが、わらべうたにもそのまま流れ込んでいる。",
+"src": []
+},
+"h": {
+"t": "完全4度の両端を核音とするテトラコルドという旋律の骨格が、民謡からわらべうたへと受け継がれている。",
+"src": []
+},
+"v": {
+"t": "抑揚を抑えて同じ節を繰り返す素朴な歌い方が、民謡からわらべうたへと受け継がれている。",
+"src": []
+}
+},
+"warabe_uta>minyo": {
+"r": {
+"t": "子供の遊びの中で歌い継がれてきた、動作に合わせて同じ拍を繰り返すリズムが、子守唄のような民謡にも取り入れられている。",
+"src": []
+},
+"h": {
+"t": "わらべうたに見られる二音・三音の素朴な旋律は、完全4度の核音を持つテトラコルドという型に至る前段階の姿であり、民謡の音階はそのテトラコルドを重ねて作られている。",
+"src": [
+[
+"https://koizumi.geidai.ac.jp/cms/wp-content/uploads/2023/06/lecture1_uemura.pdf",
+"koizumi.geidai.ac.jp"
+],
+[
+"https://ypir.lib.yamaguchi-u.ac.jp/ea/326/files/137781",
+"ypir.lib.yamaguchi-u.ac.jp"
+]
+]
+},
+"v": {
+"t": "子供が繰り返し歌い継ぐ中で磨かれた、抑揚の少ない素朴な節回しが、子守唄のような民謡の歌い方にも受け継がれている。",
+"src": []
+}
 }
 }
