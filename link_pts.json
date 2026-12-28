@@ -34495,5 +34495,501 @@
 ]
 ]
 }
+},
+"dnb>liquid_dnb": {
+"r": {
+"t": "ドラムンベースの高速なブレイクビートを受け継ぎながら、アーメンブレイクを激しく刻む編集から離れ、雰囲気とメロディを重視した、転がるように軽いビートへと変えた。",
+"src": [
+[
+"https://www.musicradar.com/news/everything-you-need-to-know-about-liquid-drum-and-bass",
+"musicradar.com"
+],
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://www.redbull.com/in-en/liquid-drum-and-bass-revival-best-new-artists",
+"redbull.com"
+]
+]
+},
+"h": {
+"t": "ジャズやソウルに由来するセブンスやナインスを含む滑らかなコード進行を取り入れ、よりメロディアスな和声を持つようになった。",
+"src": [
+[
+"https://www.musicradar.com/how-to/how-to-create-uplifting-liquid-dnb-chords",
+"musicradar.com"
+],
+[
+"https://www.redbull.com/in-en/liquid-drum-and-bass-revival-best-new-artists",
+"redbull.com"
+],
+[
+"https://djmag.com/features/how-ltj-bukems-logical-progression-expressed-his-unique-vision-drum-bass",
+"djmag.com"
+]
+]
+},
+"i": {
+"t": "ドラムンベースのベースを土台にしつつ、音色を重く鋭いものから温かく丸いものへ変え、Rhodes系のキーボードやジャズのサンプル、柔らかい鍵盤やパッドの音を加えた。",
+"src": [
+[
+"https://www.redbull.com/ca-en/an-expert-guide-to-drum-n-bass-sub-genres",
+"redbull.com"
+],
+[
+"https://www.musicradar.com/news/everything-you-need-to-know-about-liquid-drum-and-bass",
+"musicradar.com"
+],
+[
+"https://www.redbull.com/in-en/liquid-drum-and-bass-revival-best-new-artists",
+"redbull.com"
+]
+]
+},
+"c": {
+"t": "ドラムンベースのクラブであったSpeedが名前を変えてSwerveとなり、そこでリキッドファンクが推された。これは、当時のドラムンベースが持っていた窮屈で閉塞的な空気への反動として生まれた。",
+"src": [
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://www.redbull.com/in-en/liquid-drum-and-bass-revival-best-new-artists",
+"redbull.com"
+]
+]
+}
+},
+"dnb>neurofunk": {
+"r": {
+"t": "ドラムンベースの名目上のテンポ(約170BPM)を保ちながら、ビートの組み立てを単純化し、ブレイクビートだとは感じさせないほどの、体感では85BPM前後まで遅く感じられるキックとスネアの組み合わせに変えた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+},
+"i": {
+"t": "シンセベースを複雑に変調させ、金属的でうねるように変化する重いベース音色を強調するようになった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://www.musicradar.com/tuition/tech/how-to-create-a-neurofunk-bass-sound-in-xfer-records-serum-640465",
+"musicradar.com「How to create a neurofunk bass sound in 」"
+]
+]
+},
+"c": {
+"t": "ドラムンベースが持っていた社会への反抗という姿勢を受け継ぎ、遊びの要素を削ぎ落として先鋭化させた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://en.wikipedia.org/wiki/Neurofunk",
+"ウィキペディア（英語）「Neurofunk」"
+]
+]
+}
+},
+"dnb>drumstep": {
+"r": {
+"t": "ドラムンベースの速いテンポを保ちながら、ビートの組み立てをダブステップのように半分の速さに感じさせるハーフタイムの構造に変えた。",
+"src": [
+[
+"https://www.redbull.com/ca-en/an-expert-guide-to-drum-n-bass-sub-genres",
+"redbull.com"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの重いサブベースの使い方を引き継ぎつつ、ダブステップに由来するうねるワブルベースの音色を取り入れた。",
+"src": []
+}
+},
+"dnb>drumfunk": {
+"r": {
+"t": "ドラムンベースのブレイクビートを土台に、ファンクに由来する細かいシンコペーションを持つドラムパターンを取り入れて緻密に編集するようになった。",
+"src": [
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://www.ableton.com/en/blog/paradox-breakbeat-mastery/",
+"ableton.com「Paradox: Breakbeat Mastery」"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの音色を基盤にしつつ、古いファンクやソウルのブレイクをサンプリングしてその自然な鳴りを保ち、キックの音量をあえて不揃いにすることで機械的に聞こえないようにした。",
+"src": [
+[
+"https://www.ableton.com/en/blog/paradox-breakbeat-mastery/",
+"ableton.com「Paradox: Breakbeat Mastery」"
+]
+]
+}
+},
+"dnb>darkstep": {
+"r": {
+"t": "ドラムンベースの高速なブレイクビート構造をそのまま土台にした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"h": {
+"t": "ダークアンビエントやインダストリアルの影響で、不協和音を含む重く暗いマイナー調の和声を強めた。",
+"src": []
+},
+"i": {
+"t": "重く歪んだベースや金属的なノイズを多用し、インダストリアルに通じる冷たく暗い音色を強めた。",
+"src": []
+}
+},
+"dnb>asian_underground": {
+"r": {
+"t": "ドラムンベースの高速なブレイクビートが、タブラなど南アジアの打楽器のパターンと組み合わされるようになった。",
+"src": [
+[
+"https://mixmag.asia/feature/talvin-singh-interview-anokha-ok-southbank-south-asian-underground",
+"mixmag.asia「Talvin Singh: “I wanted to break rules. 」"
+],
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "英国のレイヴ・クラブ文化の中で、ドラムンベースのシーンはGoldieのMetalheadzなど他のクラブナイトと同じ場所を共有していた。そうした場から、南アジア系移民コミュニティの音楽と西洋のクラブサウンドを融合させる動きが生まれた。",
+"src": [
+[
+"https://www.npr.org/sections/codeswitch/2017/04/06/522732985/a-look-back-as-the-asian-underground-turns-20",
+"npr.org"
+],
+[
+"https://mixmag.asia/feature/talvin-singh-interview-anokha-ok-southbank-south-asian-underground",
+"mixmag.asia「Talvin Singh: “I wanted to break rules. 」"
+],
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+}
+},
+"breakcore>dnb": {
+"r": {
+"t": "ブレイクコアの極端に細かく切り刻みスタッターさせるブレイクビート編集の手法が、ドラムンベースのより過激なエディットスタイルに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ブレイクコアのノイジーで歪んだ音作りが、ドラムンベースの過激なサブジャンルの音色に取り入れられた。",
+"src": []
+}
+},
+"dnb>breakcore": {
+"r": {
+"t": "ドラムンベースの高速なブレイクビート、特にアーメンブレイクの複雑な刻みが、ブレイクコアのさらに切断的でスタッターの効いたドラム編集の素材として取り入れられた。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-breakcore/",
+"insomniac.com"
+],
+[
+"https://www.redbull.com/ca-en/an-expert-guide-to-drum-n-bass-sub-genres",
+"redbull.com"
+],
+[
+"https://www.masterclass.com/articles/breakcore-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの重いサブベースの音色が、ブレイクコアの過激なサウンドの中にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "欧州やオーストラリアのDJが、ジャングルやドラムンベースなど既存のダンス音楽を実験的に作り変える中から、ブレイクコアが生まれた。",
+"src": [
+[
+"https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-breakcore/",
+"insomniac.com"
+],
+[
+"https://www.redbull.com/ca-en/an-expert-guide-to-drum-n-bass-sub-genres",
+"redbull.com"
+]
+]
+}
+},
+"liquid_dnb>dnb": {
+"h": {
+"t": "リキッドDnBのジャズやソウルに由来する滑らかなコード進行が、ドラムンベース全体でよりメロディアスな和声を使う幅を広げた。",
+"src": []
+}
+},
+"neurofunk>dnb": {
+"i": {
+"t": "ニューロファンクの精密に設計され複雑に変調するシンセベースの音色が、ドラムンベース全体でのベースサウンドデザインの幅を広げた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+},
+"c": {
+"t": "ニューロファンクが持つSF的な空気は、ジャンプアップ寄りの制作者であったSwiftやAndy Cなど、ドラムンベースの他の領域にも広がった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+}
+},
+"asian_underground>dnb": {
+"h": {
+"t": "南アジア音楽に由来する旋法的な音階の感覚が、ドラムンベースの一部の楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シタールやタブラなど南アジアの民族楽器の演奏が、ジャングルやドラムンベースのビートに重ねられるようになった。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+],
+[
+"https://mixmag.asia/feature/talvin-singh-interview-anokha-ok-southbank-south-asian-underground",
+"mixmag.asia「Talvin Singh: “I wanted to break rules. 」"
+],
+[
+"https://en.wikipedia.org/wiki/Asian_Underground",
+"ウィキペディア（英語）「Asian Underground」"
+]
+]
+},
+"c": {
+"t": "南アジア系ディアスポラの文化的アイデンティティを示す姿勢が、ドラムンベースのシーンが持つ、さまざまな文化が交じり合う広がりに影響を与えた。",
+"src": []
+}
+},
+"darkcore_dnb>dnb": {
+"r": {
+"t": "ダークコアがブレイクビートをタイムストレッチやピッチシフト、逆再生で加工し、層を重ねて組み立てた入り組んだリズムを受け継ぎ、4つ打ちへの依存を弱めていった。",
+"src": [
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+},
+"i": {
+"t": "ダークコアのホラー映画などのサンプルや不穏なスタブ、低音域の響くベースライン、加工した硬質なブレイクが、ドラムンベース初期の暗い音づくりに受け継がれた。",
+"src": [
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+},
+"c": {
+"t": "ダークコアが根付いていたUKレイヴ・ハードコアシーンの、陰鬱で沈んだ雰囲気が、ドラムンベースのアンダーグラウンドなクラブ文化の空気を形作った。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://www.redbull.com/au-en/history-of-drum-and-bass-music",
+"redbull.com"
+]
+]
+}
+},
+"dnb>crossbreed": {
+"r": {
+"t": "ドラムンベースの高速なブレイクビートが、クロスブリードにおいてインダストリアルハードコアの歪んだキックパターンと融合した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの重いサブベースの音色が、クロスブリードのインダストリアルな歪んだ音色と組み合わされた。",
+"src": []
+}
+},
+"dnb>techstep": {
+"r": {
+"t": "ドラムンベースのビート構造を土台に、生のブレイクサンプルより正確なグリッドに合わせたドラムマシンのキットを多用するようになった。",
+"src": [
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの音色を土台に、インダストリアルの影響を受けた冷ややかで硬質なシンセとベースの音を強めた。",
+"src": [
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+}
+},
+"dnb>artcore": {
+"r": {
+"t": "ドラムンベースのビートを土台にしつつ、より複雑でバリエーションに富んだブレイクビートのパターンへと発展した。",
+"src": []
+},
+"i": {
+"t": "ドラムンベースの荒いドラムとベースの土台を保ちながら、アンビエントやチルアウト、ジャズ、ソウルの影響を受けた滑らかなシンセやパッドの音色を重ねるようになった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"breakbeat_hardcore>dnb": {
+"r": {
+"t": "ブレイクビートハードコアのヒップホップに由来するブレイクを4つ打ちに重ねる構造を土台に、テンポを上げながら4つ打ちを外していき、ドラムンベースのブレイクビートの形を作った。",
+"src": [
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"i": {
+"t": "ブレイクビートハードコアで強められたサブベースの音色を受け継ぎ、テクノのベースの音を外してサブベースに置き換えていった。",
+"src": [
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"c": {
+"t": "ブレイクビートハードコアが根付いていたUKレイヴのサウンドシステム文化が、ドラムンベースのアンダーグラウンドなクラブシーンの土台となった。",
+"src": [
+[
+"https://www.redbull.com/au-en/history-of-drum-and-bass-music",
+"redbull.com"
+],
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+}
+},
+"dnb>grime": {
+"r": {
+"t": "ドラムンベースの力強いドラムの質感を、初期のグライムの制作者がハーフタイム感のある型に取り入れ、質感のあるビートと入り組んだプログラミングとして聞き取れるようにした。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_7_grime_anda-little-dubstep_2005_",
+"thewire.co.uk"
+],
+[
+"https://www.britannica.com/topic/grime-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grime_music",
+"ウィキペディア（英語）「Grime music」"
+]
+]
+},
+"i": {
+"t": "ドラムンベースの重いサブベースの使い方が、グライムの攻撃的なシンセベースサウンドに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グライムのMC文化とパイレーツラジオによる発信は、UKガレージとジャングルを経て初期のハードコアにまでさかのぼる伝統を受け継いでいる。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_7_grime_anda-little-dubstep_2005_",
+"thewire.co.uk"
+]
+]
+}
 }
 }
