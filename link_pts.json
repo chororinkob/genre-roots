@@ -57290,5 +57290,502 @@
 "t": "ザ・ルースターズが示した、ロックの疾走感のあるビートにスカのオフビートを組み合わせる演奏法が受け継がれた。",
 "src": []
 }
+},
+"grindcore>cybergrind": {
+"r": {
+"t": "グラインドコアの高速で均一に刻むブラストビートの型を、サイバーグラインドも基本のリズムとしてそのまま受け継いだ。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/cybergrind-list",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+},
+"i": {
+"t": "グラインドコアの歪んだギターの轟音を土台に、サイバーグラインドでは打ち込みドラムやチップチューン風のシンセ、サンプリング音が加わった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/cybergrind-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+},
+"c": {
+"t": "グラインドコアの混沌としたエネルギーを土台に、サイバーグラインドではゲームの世界観やネット世代の遊び心、自宅録音によるDIY精神が加わった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/cybergrind-list",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+}
+},
+"groove_metal>nu_metal": {
+"r": {
+"t": "グルーヴメタルのミドルテンポでシンコペーションを効かせた重いグルーヴ感のリズムを、ニューメタルがリフのノリにそのまま受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Nu_metal",
+"ウィキペディア（英語）「Nu metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Groove_metal",
+"ウィキペディア（英語）「Groove metal」"
+]
+]
+},
+"i": {
+"t": "グルーヴメタルのダウンチューニングによる低く重いギターの音色を、ニューメタルがギターサウンドに引き継いだ。",
+"src": []
+}
+},
+"industrial_metal>nu_metal": {
+"r": {
+"t": "インダストリアルメタルの、Ministryによる激しい二人ドラマー体制のドラムと、Fear Factoryの『Demanufacture』にみられる機械的で重いリズムの型が、SlipknotやMushroomheadをはじめとするニューメタルのリズムに取り入れられた。",
+"src": [
+[
+"https://www.brooklynvegan.com/10-classic-albums-that-influenced-nu-metal/",
+"brooklynvegan.com"
+]
+]
+},
+"i": {
+"t": "インダストリアルメタルの、機械音のような歪んだノイズとシンセサイザーの音色が、一部のニューメタルバンドの硬質なサウンドメイキングに取り入れられた。",
+"src": [
+[
+"https://www.brooklynvegan.com/10-classic-albums-that-influenced-nu-metal/",
+"brooklynvegan.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metal",
+"ウィキペディア（英語）「Nu metal」"
+]
+]
+},
+"v": {
+"t": "インダストリアルメタルは、Ministryの「Test」でラップを取り入れたインダストリアル・ラップメタルを先駆的に示し、ラップとメタルを組み合わせる歌い方として多くのニューメタルの下地になった。",
+"src": [
+[
+"https://www.brooklynvegan.com/10-classic-albums-that-influenced-nu-metal/",
+"brooklynvegan.com"
+]
+]
+},
+"c": {
+"t": "インダストリアルメタルでは、Nine Inch Nailsの怒りを前面に出した態度やヘイトの表現が、ニューメタル勢の攻撃的な態度の原型になった。",
+"src": [
+[
+"https://www.brooklynvegan.com/10-classic-albums-that-influenced-nu-metal/",
+"brooklynvegan.com"
+]
+]
+}
+},
+"neoclassical_metal>symphonic_metal": {
+"i": {
+"t": "ネオクラシカルメタルの、クラシック音楽を手本にした速弾きのギター奏法が、シンフォニックメタルのバロック色のあるギターサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+}
+},
+"grindcore>war_metal": {
+"r": {
+"t": "グラインドコアの高速なブラストビートを、ウォーメタルが疾走するドラムサウンドとして引き継いだ。",
+"src": [
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-war-metal",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+],
+[
+"https://en.wikipedia.org/wiki/War_metal",
+"ウィキペディア（英語）「War metal」"
+]
+]
+}
+},
+"grindcore>brutal_death": {
+"r": {
+"t": "グラインドコアのブラストビートが、ブルータルデスメタルの高速パートのドラムに引き継がれた。",
+"src": []
+}
+},
+"symphonic_metal>symphonic_bm": {
+"i": {
+"t": "シンフォニックメタルのオーケストラ・アレンジによる荘厳な音色が、シンフォニックブラックメタルの冷ややかで荒々しいサウンドに組み込まれた。",
+"src": []
+}
+},
+"grindcore>powerviolence": {
+"r": {
+"t": "初期のグラインドコア(Napalm Deathなど)に着想を得て、パワーバイオレンスは高速なブラストビートと緩やかなスラッジ的パートを急に切り替えるドラムパターンを作り上げた。",
+"src": [
+[
+"https://www.heavyblogisheavy.com/2016/01/13/starter-kit-powerviolence/",
+"heavyblogisheavy.com"
+],
+[
+"http://lioncitydiy.blogspot.com/2012/02/interview-oral-history-of-powerviolence.html",
+"lioncitydiy.blogspot.com「LIONCITYDIY / Resistance For The Manic G」"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+}
+},
+"grindcore>goregrind": {
+"r": {
+"t": "グラインドコアのブラストビートを多用する激しい演奏スタイルが、ゴアグラインドの高速パートのリズムに引き継がれた。",
+"src": [
+[
+"https://newnoisemagazine.com/columns/an-homage-to-d-beats-in-goregrind-a-history-of-what-is-easily-the-sickest-and-musick-imaginable/",
+"newnoisemagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Goregrind",
+"ウィキペディア（英語）「Goregrind」"
+]
+]
+},
+"i": {
+"t": "グラインドコアの歪んだギターの音色が、ゴアグラインドのダウンチューニングされた重いギターサウンドに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グラインドコアの基本となる考え方を土台に、ゴアグラインドはゴアや医学的な惨事のイメージを加えた。その出発点となったのがCarcassの作品で、身体をめぐる主題を打ち出した。",
+"src": [
+[
+"https://newnoisemagazine.com/columns/an-homage-to-d-beats-in-goregrind-a-history-of-what-is-easily-the-sickest-and-musick-imaginable/",
+"newnoisemagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+}
+},
+"d_beat>grindcore": {
+"r": {
+"t": "ディービートの刻むキックとスネアのパターンを、Napalm Deathは何倍も速いテンポで演奏し、グラインドコア形成期の『Scum』や『From Enslavement to Obliteration』で、ブラストビートとディービートを組み合わせたドラムパターンに作り上げた。",
+"src": [
+[
+"https://newnoisemagazine.com/columns/an-homage-to-d-beats-in-goregrind-a-history-of-what-is-easily-the-sickest-and-musick-imaginable/",
+"newnoisemagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+]
+]
+},
+"v": {
+"t": "ディービートのスローガンを叫ぶような歌い方を、グラインドコアはさらに過激に押し進めた。初期のDischargeやDisorderを根にしたExtreme Noise Terrorが、その過激さを限界まで高めた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+},
+"c": {
+"t": "Napalm Deathは、ディービートを代表するDischargeや、Siege、Crass、D.R.I.といったピースパンクの影響を受けたバンドとして出発した。Dischargeを最も尊敬するバンドの一つとし、その前座も務めるなど、ディービートの気風を土台にグラインドコアを形成していった。",
+"src": [
+[
+"https://metalinvader.net/en/napalm-death-from-scum-to-obliteration-chaos-and-its-refinement/?amp=1",
+"metalinvader.net"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+}
+},
+"nu_metal>ccm": {
+"r": {
+"t": "ニューメタルのラップを交えたグルーヴ重視のリズムを、P.O.D.がパンク・メタル・レゲエ・ラップを混ぜたバンドとして取り入れた。Linkin Parkらの影響を受けたSkillet、Thousand Foot Krutch、Redも、ハードロックにニューメタルのリズムを組み合わせた。",
+"src": [
+[
+"https://www.allmusic.com/artist/pod-mn0000000441",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Christian_rock",
+"ウィキペディア（英語）「Christian rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metal",
+"ウィキペディア（英語）「Nu metal」"
+]
+]
+},
+"i": {
+"t": "ニューメタルの、ギターの音程を下げた重い音色を、Kutless、Red、Skillet、Thousand Foot Krutchらがハードロックと組み合わせる形でクリスチャン・ロックに取り入れた。",
+"src": [
+[
+"https://www.britannica.com/art/nu-metal",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Christian_rock",
+"ウィキペディア（英語）「Christian rock」"
+]
+]
+}
+},
+"christmas_music>symphonic_metal": {
+"h": {
+"t": "クリスマスキャロルの「Carol of the Bells」や「God Rest Ye Merry Gentlemen」の旋律を、トランス=シベリアン・オーケストラがメタルと管弦楽を組み合わせた楽曲の中にそのまま取り入れた。",
+"src": [
+[
+"https://www.britannica.com/topic/Trans-Siberian-Orchestra",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "クリスマス音楽の管弦楽の音色を、メタルのエレキギターやドラムと重ねる編曲が生まれた。曲は管弦楽によるキャロルの演奏から始まり、そこにメタルのサウンドが組み合わさる。",
+"src": [
+[
+"https://www.britannica.com/topic/Trans-Siberian-Orchestra",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "クリスマスの祝祭と物語性のある世界観が、シンフォニックメタルの大規模なホリデー・ロック・ショーという演出に引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Trans-Siberian-Orchestra",
+"ブリタニカ"
+]
+]
+}
+},
+"nu_metal>post_grunge": {
+"r": {
+"t": "ニューメタルの重く硬質なドラムのリズムが、2000年代のポスト・グランジのバンドに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ニューメタルを代表するKornのサウンドが、Seetherの音楽でTool、Nirvanaと同じ割合で混ざり合い、ポスト・グランジの音像の一部となった。",
+"src": [
+[
+"https://www.allmusic.com/album/disclaimer-mw0000660607",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/artist/three-days-grace-mn0000490860",
+"AllMusic"
+]
+]
+},
+"v": {
+"t": "ニューメタルで磨かれたラフな喉声のボーカルスタイルが、ポスト・グランジの歌い方に引き継がれた。",
+"src": []
+}
+},
+"deathrock>nagoya_kei": {
+"v": {
+"t": "デスロック由来の退廃に満ちた苦悶の歌い方が、黒夢ら初期名古屋系の病んだ歌唱スタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "AUTO-MODの、衣装や儀式を伴う芝居がかったステージ表現は、名古屋系が統合した要素の一つとなった。黒夢の視覚表現には、十字架や棺、ろうそく、包帯、血しぶき、首吊り縄などの図像が用いられ、美とゴシックを追求した世界観を形づくった。",
+"src": [
+[
+"https://cultic.co/locker/?p=138",
+"cultic.co"
+],
+[
+"https://en.wikipedia.org/wiki/Kuroyume",
+"ウィキペディア（英語）「Kuroyume」"
+]
+]
+}
+},
+"glam_rock>deathrock": {
+"c": {
+"t": "デヴィッド・ボウイやアリス・クーパーらグラムロックの、中性的で退廃した装いとステージ表現の世界観が、デスロックの美を追求したゴシックの美学に取り入れられた。",
+"src": [
+[
+"https://recordcollectormag.com/articles/goth-back-in-black-the-topn-50-rarities",
+"recordcollectormag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Deathrock",
+"ウィキペディア（英語）「Deathrock」"
+]
+]
+}
+},
+"hardcore_punk>melodic_hardcore": {
+"r": {
+"t": "ハードコアパンクの高速でまっすぐなビートが、メロディックハードコアの疾走感あるリズムに引き継がれた。",
+"src": [
+[
+"https://www.popmatters.com/melodic-hardcore-mid-2020s-resurgence",
+"popmatters.com"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクの歪んだパワーコードのギターの音色が、メロディックハードコアのサウンドにそのまま使われた。",
+"src": []
+},
+"c": {
+"t": "ハードコアパンクの、自主制作を重んじるDIY精神と権威に逆らう反骨の気風が、メロディックハードコアのシーンのあり方に引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/artist/bad-religion-mn0000062823",
+"AllMusic"
+]
+]
+}
+},
+"film_score>symphonic_metal": {
+"h": {
+"t": "映画音楽の、大きく転調しながら緊張感を高める和声進行が、シンフォニックメタルの楽曲構成に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "映画音楽のフルオーケストラによる金管や弦楽器の音色が、シンフォニックメタルのバンドサウンドに組み込まれた。",
+"src": []
+}
+},
+"nu_metal>metalcore": {
+"r": {
+"t": "ニューメタルのグルーヴ重視の重いリズムとヒップホップ寄りのドラム・ビートが、2000年代後半から2010年代のデスコアやニューメタルコア、WhitechapelやSuicide Silenceらのサウンドに取り入れられた。",
+"src": [
+[
+"https://loudwire.com/unucred-nu-metalcore-mask-of-sanity-warpath/",
+"loudwire.com"
+],
+[
+"https://loudwire.com/best-nu-core-bands-chosen-by-vexed/",
+"loudwire.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metalcore",
+"ウィキペディア（英語）「Nu metalcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"i": {
+"t": "ニューメタルのダウンチューニングされたパワーコードのグルーヴが、2020年代のニューメタルコアのギターサウンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metalcore",
+"ウィキペディア（英語）「Nu metalcore」"
+]
+]
+},
+"v": {
+"t": "ニューメタルのラップ調のボーカルが、DangerKidsなど一部のニューメタルコアのバンドの歌唱スタイルに取り入れられた。",
+"src": [
+[
+"https://loudwire.com/unucred-nu-metalcore-mask-of-sanity-warpath/",
+"loudwire.com"
+],
+[
+"https://web.archive.org/web/20170315001209/http://www.thrashhits.com/2013/09/nu-metalcore-is-definitely-happening-why/",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"c": {
+"t": "ニューメタルの都会的な美学を、2000年代後半のデスコア(Emmure、Winds of Plague、The Acacia Strainなど)が取り入れた。ニューメタルを聴いて育った世代のミュージシャンが、メタルコアの現場にニューメタルの要素を持ち込んでいった。",
+"src": [
+[
+"https://web.archive.org/web/20170315001209/http://www.thrashhits.com/2013/09/nu-metalcore-is-definitely-happening-why/",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metalcore",
+"ウィキペディア（英語）「Nu metalcore」"
+]
+]
+}
+},
+"nu_metal>trap_metal": {
+"i": {
+"t": "ニューメタルの力強いギターサウンドとKornの影響を感じさせる音色が、Ghostemaneの楽曲としてトラップメタルに取り入れられた。",
+"src": [
+[
+"https://www.kerrang.com/ghostemane-eric-whitney-interview-amfm-marriage-children-jupiter-industrial-hip-hop-nu-metal",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+},
+"v": {
+"t": "ニューメタルのラップ調のボーカルスタイルが、トラップメタルのラップと絶叫を使い分ける歌い方に取り入れられた。",
+"src": [
+[
+"https://www.xxlmag.com/scarlxrd-interview/",
+"xxlmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+},
+"c": {
+"t": "ニューメタル期にあった、ルールにとらわれない実験精神とラップとロックを混ぜ合わせる姿勢が、Ghostemaneを通じてトラップメタルの成り立ちに取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/features/how-trap-metal-anti-icon-ghostemane-became-the-new-king-of-the-misfits",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+}
+},
+"grindcore>japanese_hardcore": {
+"i": {
+"t": "グラインドコアの歪んだ低音のギターサウンドが、ジャパニーズ・ハードコアの楽曲の一部に取り入れられた。",
+"src": []
+}
 }
 }
