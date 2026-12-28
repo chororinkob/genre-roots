@@ -45615,5 +45615,333 @@
 "t": "ダンスホールの裏打ちを効かせたリディムのリズムが、デンボウなどを介してラテンR&Bのビート作りに取り入れられた。",
 "src": []
 }
+},
+"highlife>afrobeat": {
+"r": {
+"t": "アフロビートは、ハイライフなど、アフリカに伝わる伝統のリズムをジャズやファンクと混ぜ合わせずに併存させた音楽であり、ハイライフのリズムの要素がそのまま聞き取れる。アフロビートの中心を担ったドラマーのトニー・アレンは、ハイライフ・バンドでの演奏経験を経ており、その経験はアフロビートのリズムに受け継がれた。",
+"src": [
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+],
+[
+"https://www.afropop.org/articles/best-of-the-beat-on-afropop-who-put-the-beat-in-afrobeat-tony-allen-1984-interview",
+"afropop.org"
+]
+]
+},
+"h": {
+"t": "ハイライフで使われていた、ジャズの影響を受けたメジャーキーの穏やかなコード進行が、アフロビートの和声の土台の一部になった。",
+"src": []
+},
+"i": {
+"t": "ハイライフのギター伝統とジャズ系のホーンセクションの音色は、アフロビートに引き継がれた。ただしギターの役割はファンク流のリズムを刻むパートに変わり、ハイライフでギターが担っていた旋律の役目は、ホーンセクションが引き継いで主題を示すようになった。",
+"src": [
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+]
+]
+}
+},
+"afrobeat>afropop": {
+"r": {
+"t": "アフロビートの伝統は、ハイライフの伝統とともに、アフロポップのリズム面に影響を与えた。",
+"src": [
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+]
+]
+},
+"h": {
+"t": "アフロビートの伝統は、ハイライフの伝統とともに、アフロポップの和声面にも影響を与えた。",
+"src": [
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+]
+]
+},
+"i": {
+"t": "フェラの楽曲の音源は、アフロポップのアーティストによってサンプリングされ、新しい曲の音作りに取り入れられている。Wizkidの「Joro」は、フェラの「Zombie」の一節を元にした音づくりがなされている。",
+"src": [
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+},
+"v": {
+"t": "アフロポップの歌手には、フェラの抑揚や節回しを直接受け継いだ歌い方をする例がある。",
+"src": [
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+},
+"c": {
+"t": "アフロポップが持つ社会や政治への視点、かっこよさを重んじる価値観には、アフロビートを作ったフェラの思想がルーツとして受け継がれている。",
+"src": [
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+}
+},
+"afrobeat>afro_fusion": {
+"r": {
+"t": "アフロフュージョンは、アフロビートにポップ、レゲエ、ダンスホール、ジャズなどを混ぜ合わせた音楽であり、アフロビートのリズムがその基礎の一部として受け継がれている。",
+"src": [
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+]
+]
+},
+"h": {
+"t": "アフロフュージョンは、アフロビーツに近い音楽として扱われており、アフロビートの伝統が持つ和声面の影響を同様に受け継いでいる。",
+"src": [
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+]
+]
+},
+"i": {
+"t": "アフロフュージョンの楽曲制作では、フェラの楽曲音源をサンプリングして取り入れる例がある。",
+"src": [
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+},
+"v": {
+"t": "アフロフュージョンの歌手には、フェラの抑揚や節回しを直接受け継いだ歌い方をする例がある。",
+"src": [
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+},
+"c": {
+"t": "アフロフュージョンは、フェラが始めたアフロビートから育った音楽であり、社会や政治への視点などフェラの思想を受け継いでいる。",
+"src": [
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+],
+[
+"https://www.auxsons.com/en/focus/what-fela-kuti-has-to-do-with-west-africas-growing-pop-fame/",
+"auxsons.com"
+]
+]
+}
+},
+"tango>neotango": {
+"r": {
+"t": "タンゴを特徴づける、ハバネラ由来のシンコペーションを含む2拍子系のリズムが、ネオタンゴではエレクトロニカのビートに組み込まれる形で受け継がれた。",
+"src": [
+[
+"https://chicagosymphony.org/inside-the-music/article/25386/how-the-tango-evolved-from-its-golden-age-in",
+"chicagosymphony.org"
+],
+[
+"https://www.britannica.com/art/tango-dance",
+"ブリタニカ"
+],
+[
+"https://www.theguardian.com/music/2008/dec/15/pop-review-gotan-project-music",
+"ガーディアン"
+]
+]
+},
+"i": {
+"t": "タンゴの中心楽器であるバンドネオンの生々しい音色が、ネオタンゴでは電子音響処理やサンプリングと組み合わされて使われている。",
+"src": [
+[
+"https://globalist.yale.edu/in-the-magazine/theme/a-tale-of-two-tangos/",
+"globalist.yale.edu"
+],
+[
+"https://www.npr.org/2010/05/18/126908524/gotan-project-an-international-spin-on-argentinas-tango",
+"npr.org"
+],
+[
+"https://www.theguardian.com/music/2006/apr/28/popandrock.shopping",
+"ガーディアン"
+]
+]
+},
+"c": {
+"t": "ネオタンゴは、タンゴの基本となる身体の動かし方を保ったまま踊られており、ミロンガのような伝統の場でも使われている。",
+"src": [
+[
+"https://globalist.yale.edu/in-the-magazine/theme/a-tale-of-two-tangos/",
+"globalist.yale.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Neotango",
+"ウィキペディア（英語）「Neotango」"
+]
+]
+}
+},
+"afrobeat>afroswing": {
+"i": {
+"t": "アフロビートのパーカッションやホーンセクションの音色の要素が、アフロスウィングの音作りに取り入れられた。",
+"src": []
+}
+},
+"afrobeat>highlife": {
+"i": {
+"t": "アフロビートで多用される分厚いホーンセクションのアレンジとパーカッションの音色が、一部のハイライフの演奏に反映された。",
+"src": []
+}
+},
+"afrobeat>uk_funky": {
+"r": {
+"t": "アフロビートのポリリズムによるグルーヴが、UKファンキーのビートに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アフロビートのパーカッシブな音色の要素が、UKファンキーの音作りに反映された。",
+"src": []
+}
+},
+"afrobeat>afrobeats_modern": {
+"r": {
+"t": "アフロビーツのドラムのリズムには、アフロビートに通じる要素がある。アフロビーツはハイライフやダンスホールなど複数のジャンルの融合から生まれた音楽であり、アフロビートはその影響源の一つになっている。",
+"src": [
+[
+"https://www.britannica.com/art/Afrobeats",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Afrobeats",
+"ウィキペディア（英語）「Afrobeats」"
+]
+]
+},
+"h": {
+"t": "アフロビートに見られる、少ないコードを繰り返すシンプルな和声進行(ヴァンプの反復)が、アフロビーツに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アフロビートのホーンセクションとパーカッションによる音色の要素が、アフロビーツの音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "フェラの音楽、生き方、メッセージは、今日のアフロビーツの実践と重なる部分がある。特にBurna Boyは、社会への問いかけを込めた歌詞やフェラ作品のサンプリングを通して、フェラの系譜を直接引き継いでいる。ただし、アフロビーツ全体としては、アフロビートが持っていた政治性は薄まっている。",
+"src": [
+[
+"https://researchonline.lse.ac.uk/id/eprint/116729/1/africaatlse_2022_04_06_nigeria_to_the_world_afrobeats_having_a_global.pdf",
+"researchonline.lse.ac.uk"
+],
+[
+"https://www.theelephant.info/analysis/2020/11/14/how-afrobeats-was-hatched-from-kuti-to-burna/",
+"theelephant.info"
+],
+[
+"https://www.theguardian.com/music/musicblog/2016/aug/08/gateways-tony-allen-and-nigeria-from-afrobeat-to-afrobeats",
+"ガーディアン"
+]
+]
+}
+},
+"afrobeat>afro_house": {
+"r": {
+"t": "アフロビートのポリリズムによるグルーヴが、アフロハウスの四つ打ちビートと組み合わされる形で取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アフロビートのパーカッションの音色の要素が、アフロハウスの音作りに反映された。",
+"src": []
+}
+},
+"afrobeat>kuduro": {
+"r": {
+"t": "アフロビートのポリリズムによるグルーヴが、クドゥーロの高速なビートの土台の一部になった。",
+"src": []
+},
+"i": {
+"t": "アフロビートのパーカッションの音色の要素が、クドゥーロの音作りに反映された。",
+"src": []
+},
+"v": {
+"t": "アフロビートのコール・アンド・レスポンス(一人が歌いかけ、他が応答する歌い方)が、クドゥーロに取り入れられた。",
+"src": []
+}
+},
+"fuji_music>afrobeat": {
+"r": {
+"t": "フジ音楽で使われるヨルバのトーキングドラムを含む複合的なポリリズムが、アフロビートのリズムの土台の一部になった。",
+"src": []
+},
+"c": {
+"t": "フジ音楽が担っていたヨルバの伝統や都市部ナイジェリアの大衆文化が、アフロビートの文化背景の一部になった。",
+"src": []
+}
+},
+"afrobeat>fuji_music": {
+"r": {
+"t": "アフロビートのポリリズムによるグルーヴが、フジ音楽の太鼓主体のリズムに組み込まれた。",
+"src": []
+},
+"i": {
+"t": "フジの創始者バリスターは、1960年代末から70年代初めにかけて、アパラやジュジュとともにアフロビートの影響を取り入れ、楽器編成と演奏を現代化した。",
+"src": [
+[
+"https://www.afropop.org/articles/fuji-juju-chronicles",
+"afropop.org「Fuji-Juju Chronicles」"
+],
+[
+"https://en.wikipedia.org/wiki/Fuji_music",
+"ウィキペディア（英語）「Fuji music」"
+]
+]
+},
+"c": {
+"t": "アフロビートが体現した汎アフリカ主義や、社会を批判する姿勢が、フジ音楽の文化背景の一部になった。",
+"src": []
+}
+},
+"juju_music>afrobeat": {
+"r": {
+"t": "ジュジュのトーキングドラムによる複合的なポリリズムが、アフロビートのリズムの土台の一部になった。",
+"src": []
+},
+"c": {
+"t": "1950年代末のジュジュに現れた「トイ・モーション」と呼ばれる流れは、賛美歌を拒みマリファナを受け入れる気風を持ち、これはのちのフェラによるアフロビートのサブカルチャーの明確な先行例になった。",
+"src": [
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+]
+]
+}
+},
+"calypso>afrobeat": {
+"r": {
+"t": "カリプソのシンコペーションを含む軽快なリズムが、ファンクやジャズとともにアフロビートのリズムを形づくる要素の一つになった。",
+"src": [
+[
+"https://journals.ku.edu/amsj/article/download/4463/4304/8061",
+"journals.ku.edu"
+],
+[
+"https://www.britannica.com/art/African-popular-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Fela_Kuti",
+"ウィキペディア（英語）「Fela Kuti」"
+]
+]
+}
 }
 }
