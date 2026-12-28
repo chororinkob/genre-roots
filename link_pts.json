@@ -65204,5 +65204,598 @@
 ]
 ]
 }
+},
+"schlager>europop": {
+"h": {
+"t": "シュラーガーで培われた、長調を基調にした単純で覚えやすいコード進行とサビを軸にした曲の作りが、ユーロポップの基本的な曲の形に受け継がれた。",
+"src": []
+}
+},
+"serialism>contemporary_classical": {
+"r": {
+"t": "音列技法を音価にまで広げたトータル・セリアリズムは、規則的な拍子を持たない複雑な持続時間の組み合わせを生み、点描的で不規則なリズムの書き方を戦後の現代音楽にもたらした。",
+"src": [
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+},
+"h": {
+"t": "十二音技法による、特定の調性中心を持たない無調の和声語法が、戦後の現代音楽の和声に大きな影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+},
+"i": {
+"t": "個々の音を点のように散らす点描的な書法と、音色そのものを音列の構成要素として扱う発想が、戦後の現代音楽の音色づくりに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+},
+"c": {
+"t": "ナチス政権下で「退廃音楽」として抑圧されたセリー主義などのモダニズムの流れが、戦後に創設されたダルムシュタット夏期講習会という拠点を通じて、作曲家たちに広まった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Darmstädter_Ferienkurse",
+"ウィキペディア（英語）「Darmstädter Ferienkurse」"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+}
+},
+"serialism>film_score": {
+"h": {
+"t": "特定の調性中心を持たない無調の和声が、ホラー映画やサスペンス映画で不安や恐怖を音で表す手段として使われるようになった。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.93.0.1/mto.93.0.1.neumeyer.php",
+"mtosmt.org"
+]
+]
+},
+"i": {
+"t": "音列の並べ替えを全編で使うなど、不協和で緊張感のある音の作り方が、サスペンスやホラーの緊迫した場面を描く映画音楽の書法に取り入れられた。",
+"src": []
+}
+},
+"gagaku>contemporary_classical": {
+"h": {
+"t": "笙が複数の音を同時に鳴らして持続させる合竹(あいたけ)と呼ばれる音の重ね方が、機能和声によらないクラスター的な響きの作り方として現代音楽に取り入れられた。",
+"src": [
+[
+"https://www.chatorishimizu.com/composingforsho",
+"chatorishimizu.com"
+],
+[
+"https://stephenjones.blog/2021/01/06/takemitsu/",
+"stephenjones.blog"
+]
+]
+},
+"i": {
+"t": "篳篥の鼻にかかった鋭い音色、龍笛の澄んだ音、笙の密集した持続音といった雅楽固有の音色が、西洋楽器中心だったオーケストラの書法に新しい響きとして取り入れられた。",
+"src": [
+[
+"https://stephenjones.blog/2021/01/06/takemitsu/",
+"stephenjones.blog"
+],
+[
+"https://en.wikipedia.org/wiki/Shō_(instrument)",
+"ウィキペディア（英語）「Shō (instrument)」"
+]
+]
+},
+"c": {
+"t": "雅楽への関心の高まりがメシアンら西洋の作曲家にも広がり、現代音楽が非西洋楽器を探求するきっかけの一つになった。",
+"src": [
+[
+"https://stephenjones.blog/2021/01/06/takemitsu/",
+"stephenjones.blog"
+],
+[
+"https://en.wikipedia.org/wiki/Gagaku",
+"ウィキペディア（英語）「Gagaku」"
+]
+]
+}
+},
+"gagaku>film_score": {
+"r": {
+"t": "拍節にとらわれない雅楽の緩やかな間の取り方が、時代劇など日本の歴史的な場面を描く映像音楽の、ゆったりとした時間感覚に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "雅楽固有の楽器である笙の音色が、日本文化を題材にした映像作品の音楽に取り入れられている。ビョークは『Drawing Restraint 9』のサウンドトラックで、笙を主要な楽器として使った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Shō_(instrument)",
+"ウィキペディア（英語）「Shō (instrument)」"
+]
+]
+},
+"c": {
+"t": "雅楽が宮廷儀礼と結びついてきた歴史が、日本の古い時代や格式を音で示す記号として、映像作品の中で使われている。",
+"src": [
+[
+"https://drftr.co.jp/gagaku-film-tv-soundtrack/",
+"drftr.co.jp"
+]
+]
+}
+},
+"schlager>chalga": {
+"h": {
+"t": "シュラーガーで培われた、聴いてすぐ覚えられる親しみやすいコード進行が、チャルガのポップ寄りな曲の骨格に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "感情をまっすぐに表に出す、センチメンタルな歌い方が、チャルガの情感豊かな歌唱スタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "批評からは軽んじられても広く大衆に愛されるという、気軽な娯楽音楽としての位置づけが、チャルガにも受け継がれた。",
+"src": []
+}
+},
+"contemporary_classical>third_stream": {
+"r": {
+"t": "スウィングによらない、きっちりと拍子を数えて書かれるクラシック側の精緻なリズムの書法が、ジャズの揺れるビートと組み合わされてサードストリームの基礎になった。",
+"src": []
+},
+"h": {
+"t": "無調や拡張された和声など20世紀クラシック音楽の複雑な和声語法が、サードストリームの楽曲に取り入れられた。",
+"src": [
+[
+"https://www.jazztimes.com/archives/gunther-schuller-third-stream-from-the-source/",
+"jazztimes.com「Gunther Schuller: Third Stream from the 」"
+],
+[
+"https://en.wikipedia.org/wiki/Third_stream",
+"ウィキペディア（英語）「Third stream」"
+]
+]
+},
+"i": {
+"t": "クラシック音楽で使われてきた弦楽器や木管楽器が、ジャズの楽器と組み合わされ、双方の楽器を併せ持つサードストリーム特有の編成を作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Third_stream",
+"ウィキペディア（英語）「Third stream」"
+]
+]
+},
+"c": {
+"t": "楽譜に書き込んで演奏するクラシックの作曲文化が、即興を重んじるジャズの演奏文化と出会い、両者を融合させるという発想自体がサードストリームを生んだ。",
+"src": [
+[
+"https://www.jazztimes.com/archives/gunther-schuller-third-stream-from-the-source/",
+"jazztimes.com「Gunther Schuller: Third Stream from the 」"
+],
+[
+"https://www.britannica.com/art/third-stream",
+"ブリタニカ"
+]
+]
+}
+},
+"third_stream>contemporary_classical": {
+"r": {
+"t": "サードストリームで試みられたスウィングするジャズのビートが、後の現代音楽の作品にも取り入れられるようになった。",
+"src": []
+},
+"h": {
+"t": "ブルーノートや拡張された7th・9thコードなど、ジャズ由来の和声感覚が、サードストリーム以降の現代音楽の和声語法に加わった。",
+"src": []
+},
+"i": {
+"t": "サクソフォンやドラムセット、ジャズ式に弾くコントラバスといったジャズ編成の楽器の音色が、現代音楽のオーケストラ作品にも使われるようになった。",
+"src": []
+},
+"c": {
+"t": "楽譜通りに演奏するだけでなく即興を取り入れるジャズの演奏文化が、サードストリームを経て現代音楽の演奏のあり方にも影響した。",
+"src": []
+}
+},
+"vgm>doujin_music": {
+"r": {
+"t": "東方Projectなどのゲーム原曲が持つリズムパターンが、トランスやメタルなど様々なジャンルへの同人アレンジの土台として使われた。",
+"src": []
+},
+"h": {
+"t": "ゲーム原曲のコード進行がアレンジの軸として保たれたまま、ジャズ風の再和声づけなど同人サークルによる様々な解釈が重ねられた。",
+"src": []
+},
+"i": {
+"t": "ゲーム原曲のシンセサイザーやオーケストラ音源による音色が元ネタとして示され、それを生楽器や別のシンセサイザーの音色に置き換える試みが同人アレンジ文化の中で大量に生まれた。",
+"src": []
+},
+"c": {
+"t": "コミックマーケットを拠点とするサークル単位の頒布文化が、ゲームの原曲メロディを共有素材として取り込み、大量の二次創作音楽を生む同人音楽文化を作った。",
+"src": [
+[
+"https://news.denfaminicogamer.jp/interview/211007a",
+"news.denfaminicogamer.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/同人音楽",
+"ウィキペディア（日本語）「同人音楽」"
+]
+]
+}
+},
+"doujin_music>vgm": {
+"r": {
+"t": "同人の東方アレンジ作者であるビートまりおの楽曲『ナイト・オブ・ナイツ』が複数の商業音楽ゲームに収録され、音ゲーらしいビート感が商業のリズムゲーム音楽に持ち込まれた。",
+"src": [
+[
+"https://news.denfaminicogamer.jp/interview/211007a",
+"news.denfaminicogamer.jp"
+]
+]
+},
+"h": {
+"t": "同人アレンジで培われた、ハードコア・トランス系の劇的なマイナーコード進行やディミニッシュ和音を経過的に挟む使い方が、商業のゲーム楽曲にも持ち込まれた。",
+"src": []
+},
+"i": {
+"t": "同人サークルで作り込まれた硬質なシンセサイザーの音色が、同人出身の作り手を通して商業のゲームサウンドトラックにも持ち込まれた。",
+"src": []
+},
+"c": {
+"t": "個人・小規模サークル単位で曲を作って発表する同人音楽の制作文化から、東方アレンジの楽曲が商業ゲームに採用されたり、同人サークルの作り手が商業のアニメ・ゲーム音楽を手がけたりする例が生まれた。",
+"src": [
+[
+"https://news.denfaminicogamer.jp/interview/211007a",
+"news.denfaminicogamer.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/同人音楽",
+"ウィキペディア（日本語）「同人音楽」"
+]
+]
+}
+},
+"chamber_music>contemporary_classical": {
+"r": {
+"t": "少人数で各声部が明瞭に聞き取れる室内楽の編成が、声部ごとに独立した複雑なリズムの絡み合いを試す場になった。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Chamber_music",
+"ウィキペディア（英語）「Chamber music」"
+]
+]
+},
+"h": {
+"t": "シェーンベルクが『管楽五重奏曲』や弦楽四重奏曲で十二音技法を試したように、室内楽の編成が無調や十二音技法の和声実験の場になった。",
+"src": [
+[
+"https://www.schoenberg.at/en/schoenberg/kompositionen/quintet-for-flute-oboe-clarinet-bassoon-and-horn-op-26",
+"schoenberg.at"
+],
+[
+"https://www.britannica.com/art/chamber-music/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Chamber_music",
+"ウィキペディア（英語）「Chamber music」"
+]
+]
+},
+"i": {
+"t": "少人数だからこそ一つ一つの楽器の音色がはっきり聞き分けられる室内楽の特性が、楽器の音色の組み合わせ方そのものを作曲の素材として探求する姿勢につながった。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Chamber_music",
+"ウィキペディア（英語）「Chamber music」"
+]
+]
+},
+"c": {
+"t": "大編成のオーケストラより身軽で挑戦しやすい室内楽という場が、前衛的な作曲技法を試すための実験の場としての役割を現代音楽に提供した。",
+"src": [
+[
+"https://www.britannica.com/art/chamber-music/The-20th-century",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Chamber_music",
+"ウィキペディア（英語）「Chamber music」"
+]
+]
+}
+},
+"polka>schlager": {
+"r": {
+"t": "ポルカ特有の跳ねるような速い2拍子のリズムが、ドイツのポピュラー音楽であるシュラーガーに流れ込んだ。",
+"src": []
+},
+"h": {
+"t": "ポルカの単純で明るい長調の和声進行が、シュラーガーの親しみやすい曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アコーディオンや金管バンドによるポルカ特有の音色が、シュラーガーの編曲に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "祝祭やビアホールでの賑やかな共同体的な楽しみというポルカの文化が、大衆向けの陽気な娯楽音楽であるシュラーガーの雰囲気に受け継がれた。",
+"src": []
+}
+},
+"electronic_music>film_score": {
+"i": {
+"t": "『禁断の惑星』(1956年)で使われた、自作の真空管回路をテープ操作で加工した電子音と、ヴァンゲリスがヤマハCS-80などのアナログシンセサイザーで作り上げた音色が、映画音楽の定番の響きの一つになった。",
+"src": [
+[
+"https://www.latimes.com/archives/la-xpm-2008-apr-27-me-barron27-story.html",
+"latimes.com"
+],
+[
+"https://www.the-independent.com/news/obituaries/bebe-barron-cocomposer-of-the-first-electronic-film-score-for-forbidden-planet-822755.html",
+"the-independent.com"
+],
+[
+"https://en.wikipedia.org/wiki/Bebe_and_Louis_Barron",
+"ウィキペディア（英語）「Bebe and Louis Barron」"
+],
+[
+"https://en.wikipedia.org/wiki/Forbidden_Planet",
+"ウィキペディア（英語）「Forbidden Planet」"
+],
+[
+"https://en.wikipedia.org/wiki/Vangelis",
+"ウィキペディア（英語）「Vangelis」"
+],
+[
+"https://en.wikipedia.org/wiki/Tangerine_Dream",
+"ウィキペディア（英語）「Tangerine Dream」"
+]
+]
+},
+"c": {
+"t": "電子音が持つ未来的で異世界的な響きのイメージが、SF映画における未来や異世界を音で示す記号として定着した。",
+"src": [
+[
+"https://www.alphavillejournal.com/Issue",
+"alphavillejournal.com"
+],
+[
+"https://www.acmi.net.au/stories-and-ideas/electric-sound-sci-fi/",
+"acmi.net.au"
+],
+[
+"https://www.latimes.com/archives/la-xpm-2008-apr-27-me-barron27-story.html",
+"latimes.com"
+]
+]
+}
+},
+"film_score>christmas_music": {
+"i": {
+"t": "『Holiday Inn』(1942年)や『Meet Me in St. Louis』(1944年)で確立された、ストリングスを中心にしたハリウッド映画音楽の豊かなオーケストラ編曲が、クリスマスソングの定番の音の作り方になった。",
+"src": []
+},
+"c": {
+"t": "映画『Holiday Inn』のために書かれた「ホワイト・クリスマス」が、戦時下の聴き手の望郷の思いと結びついてヒットし、家庭の団らんと郷愁というクリスマス音楽の主題を確立した。",
+"src": [
+[
+"https://www.npr.org/2010/11/19/131412133/the-story-behind-have-yourself-a-merry-little-christmas",
+"npr.org"
+],
+[
+"https://www.psychologytoday.com/us/blog/your-musical-self/201112/a-brief-history-of-holiday-music-crooners-movies-and-novelty-songs",
+"psychologytoday.com"
+],
+[
+"https://sites.lsa.umich.edu/currentsinmusicresearch/2020/12/21/music-and-nostalgia-to-drive-the-dark-away/",
+"sites.lsa.umich.edu"
+],
+[
+"https://en.wikipedia.org/wiki/White_Christmas_(song)",
+"ウィキペディア（英語）「White Christmas (song)」"
+],
+[
+"https://en.wikipedia.org/wiki/Christmas_music",
+"ウィキペディア（英語）「Christmas music」"
+]
+]
+}
+},
+"christmas_music>film_score": {
+"r": {
+"t": "『ホーム・アローン』では、クリスマスキャロル「キャロル・オブ・ザ・ベルズ」の旋律に、ロック調のシンセドラムのビートを重ねる表現が映画音楽に取り入れられた。",
+"src": [
+[
+"https://www.vulture.com/article/john-williams-biography-home-alone-excerpt.html",
+"vulture.com"
+],
+[
+"https://chicagosymphony.org/inside-the-music/article/25934/how-john-williams-came-to-the-unlikely-rescue",
+"chicagosymphony.org"
+]
+]
+},
+"i": {
+"t": "誰もが知っているクリスマスキャロルの旋律やそりの鈴の音が、季節を示す音の記号として映画音楽の中で使われている。",
+"src": [
+[
+"https://www.vulture.com/article/john-williams-biography-home-alone-excerpt.html",
+"vulture.com"
+],
+[
+"https://chicagosymphony.org/inside-the-music/article/25934/how-john-williams-came-to-the-unlikely-rescue",
+"chicagosymphony.org"
+]
+]
+},
+"c": {
+"t": "クリスマス音楽が持つ、家族の団らんや祝祭の温かさというイメージが、映画の中で季節感のある場面を演出するために借りられている。",
+"src": [
+[
+"https://www.vulture.com/article/john-williams-biography-home-alone-excerpt.html",
+"vulture.com"
+],
+[
+"https://chicagosymphony.org/inside-the-music/article/25934/how-john-williams-came-to-the-unlikely-rescue",
+"chicagosymphony.org"
+]
+]
+}
+},
+"noh>contemporary_classical": {
+"r": {
+"t": "能の囃子方が刻む、拍節に縛られない「間」の取り方が、細川俊夫の舞台作品における時間の設計に取り入れられた。",
+"src": [
+[
+"https://sonograma.org/2011/01/interview-with-toshio-hosokawa/",
+"sonograma.org"
+],
+[
+"https://globalmusicalmodernisms.hcommons.org/2020/11/23/the-appeal-of-the-foreign-in-toshio-hosokawas-opera-matsukaze/",
+"globalmusicalmodernisms.hcommons.org"
+]
+]
+},
+"i": {
+"t": "能の打楽器的な響きが、細川俊夫のオペラ『松風』の打楽器編成に取り入れられ、風鈴も加えられた。",
+"src": [
+[
+"https://globalmusicalmodernisms.hcommons.org/2020/11/23/the-appeal-of-the-foreign-in-toshio-hosokawas-opera-matsukaze/",
+"globalmusicalmodernisms.hcommons.org"
+]
+]
+},
+"v": {
+"t": "能の謡を思わせるチャント風の歌い方が、細川俊夫のオペラ『松風』の声の書き方にある程度取り入れられ、冒頭の合唱は能の地謡に着想を得た8人編成で書かれた。",
+"src": [
+[
+"https://globalmusicalmodernisms.hcommons.org/2020/11/23/the-appeal-of-the-foreign-in-toshio-hosokawas-opera-matsukaze/",
+"globalmusicalmodernisms.hcommons.org"
+],
+[
+"https://www.nntt.jac.go.jp/opera/news/detail/6_011852.html",
+"nntt.jac.go.jp"
+]
+]
+},
+"c": {
+"t": "亡霊や無常観を描く能の精神的・宗教的な世界観が、細川俊夫が能『松風』を題材にオペラを書くなど、作品の主題や美学の支えになった。",
+"src": [
+[
+"https://www.nntt.jac.go.jp/opera/news/detail/6_011852.html",
+"nntt.jac.go.jp"
+],
+[
+"https://www.staatsoper.de/en/productions/matsukaze",
+"staatsoper.de"
+]
+]
+}
+},
+"contemporary_classical>gendai_hogaku": {
+"h": {
+"t": "機能和声によらない十二音技法といった西洋前衛の和声の発想が、間宮芳生の箏四重奏のような和楽器のための作品に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Japanese-music/Traditional-styles",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Eclipse_(Takemitsu)",
+"ウィキペディア（英語）「Eclipse (Takemitsu)」"
+],
+[
+"https://en.wikipedia.org/wiki/November_Steps",
+"ウィキペディア（英語）「November Steps」"
+]
+]
+},
+"i": {
+"t": "琵琶や尺八に新しい奏法を求める前衛的な書法が、従来の伝統的な奏法にはなかった音色を引き出し、二十絃箏のような新しい楽器の開発にもつながった。",
+"src": [
+[
+"https://www.japantimes.co.jp/culture/2001/04/15/music/music-of-the-gods-on-20-koto-strings-2/",
+"japantimes.co.jp"
+],
+[
+"https://en.wikipedia.org/wiki/Minoru_Miki",
+"ウィキペディア（英語）「Minoru Miki」"
+],
+[
+"https://en.wikipedia.org/wiki/Eclipse_(Takemitsu)",
+"ウィキペディア（英語）「Eclipse (Takemitsu)」"
+]
+]
+},
+"c": {
+"t": "新作を次々発表し続ける西洋現代音楽の実験精神と制作の仕組みが、伝統の保存を重んじてきた邦楽の世界に持ち込まれ、現代邦楽という新しい潮流を作った。",
+"src": [
+[
+"https://www.jafra.or.jp/library/letter/backnumber/2004/115/4/1.html",
+"jafra.or.jp「制作基礎知識シリーズVol.21 邦楽の基礎知識③ 現代邦楽の動向」"
+],
+[
+"https://ja.wikipedia.org/wiki/現代邦楽",
+"ウィキペディア（日本語）「現代邦楽」"
+]
+]
+}
+},
+"gendai_hogaku>contemporary_classical": {
+"h": {
+"t": "二十絃箏のように弦の数を増やした現代邦楽の楽器は、従来の十三絃箏より厚みのある和音を奏でられるようになり、その重層的な響きがオーケストラ作品にも生かされている。",
+"src": []
+}
+},
+"vgm>akishibu_kei": {
+"i": {
+"t": "ゲーム音楽やアニメソングに特有の、打ち込みシンセサイザーを多用した音色が、アキシブ系の音楽性の土台の一つになった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アキシブ系",
+"ウィキペディア（日本語）「アキシブ系」"
+]
+]
+},
+"c": {
+"t": "ゲームやアニメのファンであるオタク文化が、アキシブ系(秋葉原系)というジャンルの様式的な起源の一つになった。",
+"src": [
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+],
+[
+"https://ja.wikipedia.org/wiki/アキシブ系",
+"ウィキペディア（日本語）「アキシブ系」"
+]
+]
+}
 }
 }
