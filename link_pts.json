@@ -33842,5 +33842,482 @@
 "t": "ハンズアップの四つ打ちの高揚感あるビートが、パーティーシュラーガーに取り入れられた。",
 "src": []
 }
+},
+"jungle>dnb": {
+"r": {
+"t": "ジャングルで培われた、ブレイクビートを細かく刻んで繰り返す手法が、ドラムンベースの基礎リズムとして受け継がれた。テンポはジャングル期の160BPM前後からさらに上がって170〜180BPMとなり、やがて細かい刻みは単純な2ステップ型のパターンに置き換わっていった。",
+"src": [
+[
+"https://www.britannica.com/art/drum-and-bass",
+"ブリタニカ"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"i": {
+"t": "タイムストレッチでブレイクビートを加工する技術や、重く歪ませたサブベースの音色が、ドラムンベースにそのまま受け継がれた。",
+"src": [
+[
+"https://reverb.com/news/the-samplers-behind-90s-jungle-and-drum-and-bass",
+"reverb.com"
+],
+[
+"https://www.britannica.com/art/Which-major-music-styles-are-included-under-electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+]
+]
+},
+"v": {
+"t": "ジャングルで定着していた、レゲエ系のMCがその場で掛け声やチャントを乗せる歌い方が、ドラムンベースにも引き継がれた。ただし作風がテクノに近づくにつれて、MCを伴う場面は減っていった。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://en.wikipedia.org/wiki/Drum_and_bass",
+"ウィキペディア（英語）「Drum and bass」"
+]
+]
+},
+"c": {
+"t": "ラガ色の強かったジャングルのレイヴ文化から、よりダークで内省的な方向へ分かれていく中でも、UKのサウンドシステム・レイヴシーンという土台そのものはドラムンベースに受け継がれた。",
+"src": [
+[
+"https://reverb.com/news/the-samplers-behind-90s-jungle-and-drum-and-bass",
+"reverb.com"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+]
+]
+}
+},
+"jungle>breakcore": {
+"r": {
+"t": "ジャングルの高速なブレイクビートを細かく切り刻んで再構成する手法が、ブレイクコアでさらに過激に推し進められ、不規則で複雑なドラムパターンの土台になった。",
+"src": [
+[
+"https://www.musicradar.com/news/the-history-of-breaks",
+"musicradar.com"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/282/253",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+},
+"i": {
+"t": "ジャングルで多用されたアーメンブレイクなどのサンプル素材が、ブレイクコアにもそのまま取り込まれた。ブレイクコアでは、そのブレイクを切り貼りし、歪ませたループやディレイ・コーラスで音色を変える加工が加えられた。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/282/253",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Amen_break",
+"ウィキペディア（英語）「Amen break」"
+]
+]
+},
+"v": {
+"t": "ジャングルで使われていたラガ・ダンスホール系のボーカルの使い方が、ブレイクコアにも持ち込まれた。不規則に組み替えたブレイクにラガ系のボーカルを重ねる手法は、ジャングルの制作者によって早くから試みられていた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+}
+},
+"darkcore_dnb>jungle": {
+"r": {
+"t": "ダークコアの制作者は、シンコペーションしたブレイクビートを何層も重ね合わせ、密なポリリズムに組み上げる手法を用いた。この重ね方は、同時期に分岐していったダークサイド系のジャングルのリズム作りにも引き継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+},
+"i": {
+"t": "低い帯域を強調した重いベースラインと、不穏な響きのシンセサウンドが、ジャングルの音作りにも取り入れられた。",
+"src": [
+[
+"https://attachments.are.na/16865606/4385e3eb55fdb631b7171ce74c1bd11f.pdf?1655216528",
+"attachments.are.na"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+},
+"c": {
+"t": "ハードコアレイヴの中でも陰鬱で攻撃的な雰囲気を好むダークコアの気風が、ジャングルのより陰影の濃い側面に影響した。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://attachments.are.na/16865606/4385e3eb55fdb631b7171ce74c1bd11f.pdf?1655216528",
+"attachments.are.na"
+]
+]
+}
+},
+"jungle>big_beat": {
+"i": {
+"t": "ファンクのブレイクをサンプリングして重く響かせる手法が、ビッグビートの分厚い音の質感に引き継がれた。",
+"src": []
+},
+"c": {
+"t": "大規模なレイヴやクラブで踊るためのダンスミュージックという、文化としての位置づけが、ビッグビートにも受け継がれた。",
+"src": []
+}
+},
+"jungle>nerdcore_techno": {
+"r": {
+"t": "ジャングルで多用されたアーメンブレイクを高速で切り刻むリズムパターンが、大阪のサイケアウツらの活動を通じてナードコアに取り入れられた。",
+"src": [
+[
+"https://ghz.tokyo/cycheouts_1995_2000/",
+"ghz.tokyo"
+],
+[
+"https://avyss-magazine.com/2022/12/15/40296/",
+"avyss-magazine.com"
+],
+[
+"https://qetic.jp/art-culture/cycheouts-book/477078/",
+"qetic.jp"
+]
+]
+},
+"i": {
+"t": "ジャングルで培われた、アーメンブレイクなどを大胆にサンプリングする手法とその美学が、サイケアウツらの活動を通じてナードコアやJコアに受け継がれた。",
+"src": [
+[
+"https://ghz.tokyo/cycheouts_1995_2000/",
+"ghz.tokyo"
+],
+[
+"https://qetic.jp/art-culture/cycheouts-book/477078/",
+"qetic.jp"
+],
+[
+"https://daily.bandcamp.com/label-profile/stereo-records-profile",
+"daily.bandcamp.com"
+]
+]
+},
+"c": {
+"t": "大阪のサイケアウツは、UKのジャングルを取り込み、アニメや特撮などのサブカルチャーと組み合わせた独自のジャングルを作り上げた。この活動がナードコアやJコアの先駆けとなり、関西のUKジャングルに根差したDJ活動とともに、日本のシーンに広がっていった。",
+"src": [
+[
+"https://ghz.tokyo/cycheouts_1995_2000/",
+"ghz.tokyo"
+],
+[
+"https://qetic.jp/art-culture/cycheouts-book/477078/",
+"qetic.jp"
+],
+[
+"https://note.com/floorarchive/n/nc99856eaa5c1",
+"note.com"
+]
+]
+}
+},
+"dancehall>jungle": {
+"r": {
+"t": "ジャマイカ系のダブ・ダンスホール・レゲエのテンポ感が、ジャングルに取り入れられた。ジャングルの高速なブレイクビートの上に、ダンスホールの半分の速さに相当する重いベースラインを重ねる構成が生まれ、スカンキングに通じるノリを生み出した。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+]
+]
+},
+"i": {
+"t": "ダブやレゲエに由来する重低音のベースラインと、エコーを効かせたサウンドシステムの音響処理が、ジャングルの音作りに取り入れられた。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://www.britannica.com/art/drum-and-bass",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ラガMCが早口でリズミカルに喋るトースティングのスタイルや、断片的に挿入されるボーカルサンプルの使い方が、ジャングルに取り入れられた。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://attachments.are.na/16865606/4385e3eb55fdb631b7171ce74c1bd11f.pdf?1655216528",
+"attachments.are.na"
+]
+]
+},
+"c": {
+"t": "ジャマイカのサウンドシステム文化と、MCがレコードに合わせてその場で喋る習慣が、UKのジャングルのレイヴシーンに受け継がれた。",
+"src": [
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://reverb.com/news/the-samplers-behind-90s-jungle-and-drum-and-bass",
+"reverb.com"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+]
+]
+}
+},
+"breakbeat_hardcore>jungle": {
+"r": {
+"t": "ブレイクビート・ハードコアで徐々に高速化していったブレイクビートのパターンが、そのままジャングルの基礎リズムになった。",
+"src": [
+[
+"https://attachments.are.na/16865606/4385e3eb55fdb631b7171ce74c1bd11f.pdf?1655216528",
+"attachments.are.na"
+],
+[
+"https://www.musicradar.com/news/the-history-of-breaks",
+"musicradar.com"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+]
+]
+},
+"i": {
+"t": "ハードコアで強められたサブベースの低音と、ループしたブレイクビートをサンプリングする手法が、ジャングルの初期の音作りに引き継がれた。そこにはダブレゲエに由来する低音の質感も加わっていた。",
+"src": [
+[
+"https://attachments.are.na/16865606/4385e3eb55fdb631b7171ce74c1bd11f.pdf?1655216528",
+"attachments.are.na"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+},
+"v": {
+"t": "レイヴMCによる掛け声やシャウトを交えた喋り方が、ジャングルのボーカルの使い方に引き継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_1_hardcore-rave_1992_",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://daily.redbullmusicacademy.com/2018/08/voices-of-pirate-radio-grime/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"c": {
+"t": "ブレイクビート・ハードコアが築いたレイヴカルチャーの気風は、ジャングルにも受け継がれた。ただし場そのものは移らず、1994年の法律で違法レイヴが取り締まられたあと、ジャングルはクラブと海賊ラジオを拠点に広がっていった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_2_ambient-jungle_1994_",
+"thewire.co.uk"
+],
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/1153/1003/4507",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/Jungle_music",
+"ウィキペディア（英語）「Jungle music」"
+],
+[
+"https://en.wikipedia.org/wiki/History_of_drum_and_bass",
+"ウィキペディア（英語）「History of drum and bass」"
+]
+]
+}
+},
+"jungle>grime": {
+"r": {
+"t": "ジャングルで培われた、不規則でありながら踊れるビートの作り方が、2ステップを経てグライムまで続く一本の流れの要素として受け継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_introduction",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://en.wikipedia.org/wiki/Grime_music",
+"ウィキペディア（英語）「Grime music」"
+]
+]
+},
+"i": {
+"t": "ジャングルで強調されていた、重く暗いベースの音圧が、2ステップを経てグライムまで続く流れの中で共通の音色として受け継がれた。パルプ映画のサントラやオーケストラ付きポップに着想を得てサンプルを使う発想も、同じ流れの中に残っていった。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_introduction",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+},
+"v": {
+"t": "ジャングルのMCが早口でリズミカルに喋るトースティングのスタイルが、グライムMCの攻撃的で早口なラップのフロウに引き継がれた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2018/08/voices-of-pirate-radio-grime/",
+"daily.redbullmusicacademy.com"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://research.gold.ac.uk/id/eprint/30491/23/RJ_19_1_art_DeLaceyAAM.pdf",
+"research.gold.ac.uk"
+]
+]
+},
+"c": {
+"t": "海賊ラジオ局を通じて若者たちにシーンが広がっていく、UKの都市部ストリート文化のあり方がグライムにも受け継がれた。",
+"src": [
+[
+"https://research.gold.ac.uk/id/eprint/30491/23/RJ_19_1_art_DeLaceyAAM.pdf",
+"research.gold.ac.uk"
+],
+[
+"http://energyflashbysimonreynolds.blogspot.com/2009/02/hardcore-continuum-or-theory-and-its.html",
+"energyflashbysimonreynolds.blogspot.com「Energy Flash」"
+],
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_introduction",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+]
+]
+}
+},
+"jungle>drumfunk": {
+"r": {
+"t": "ジャングルのブレイクビートを細切れにして組み替える「チョッページ」の技法が、ドラムファンクの複雑でシンコペートしたドラムパターンの基礎になった。",
+"src": [
+[
+"https://www.ableton.com/en/blog/paradox-breakbeat-mastery/",
+"ableton.com「Paradox: Breakbeat Mastery」"
+],
+[
+"https://djmag.com/features/paradox-numbers-game",
+"djmag.com「Paradox: the numbers game」"
+],
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+]
+]
+},
+"i": {
+"t": "細かく刻まれ加工されたブレイクビートサンプルそのものの質感が、ドラムファンクの音作りに引き継がれた。",
+"src": [
+[
+"https://www.ableton.com/en/blog/paradox-breakbeat-mastery/",
+"ableton.com「Paradox: Breakbeat Mastery」"
+],
+[
+"https://raw.githubusercontent.com/papers-we-love/papers-we-love/refs/heads/main/audio_comp_sci/an-ethnographic-and-technological-study-of-breakbeats.pdf",
+"raw.githubusercontent.com"
+],
+[
+"https://djmag.com/features/paradox-numbers-game",
+"djmag.com「Paradox: the numbers game」"
+]
+]
+}
+},
+"jungle>asian_underground": {
+"r": {
+"t": "ジャングルの高速なブレイクビートのリズムパターンが、タルヴィン・シンらによってインド系の音楽要素と組み合わされる形でアジアンアンダーグラウンドに取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+],
+[
+"https://mixmag.asia/feature/talvin-singh-interview-anokha-ok-southbank-south-asian-underground",
+"mixmag.asia「Talvin Singh: “I wanted to break rules. 」"
+],
+[
+"https://www.theguardian.com/culture/2018/may/08/how-we-made-talvin-singh-ok-album-interview-mercury-bjork",
+"ガーディアン「How we made Talvin Singh's Mercury-winni」"
+]
+]
+},
+"c": {
+"t": "タルヴィン・シンは、様々な音楽が一つに混ざり合うジャングルの気風を、自分たちが目指す場のあり方として受け止めた。彼が開いたクラブ・ナイト「アノーカ」は、ジャングル系のナイト「メタルヘッズ」と同じ会場・同じ時期に開かれ、階下のジャングルのフロアと隣り合う形で、アジアンアンダーグラウンドの場が育っていった。",
+"src": [
+[
+"https://mixmag.asia/feature/talvin-singh-interview-anokha-ok-southbank-south-asian-underground",
+"mixmag.asia「Talvin Singh: “I wanted to break rules. 」"
+],
+[
+"https://www.npr.org/sections/codeswitch/2017/04/06/522732985/a-look-back-as-the-asian-underground-turns-20",
+"npr.org"
+],
+[
+"https://www.theguardian.com/music/2019/jan/11/asian-underground-music-eastern-electro-drumnbass",
+"ガーディアン"
+]
+]
+}
 }
 }
