@@ -46490,5 +46490,188 @@
 "t": "ンドンボロの、腰の動きを強調したダンスのための速いテンポのシンコペーションビートが、アフロポップのビートメイキングに取り込まれた。",
 "src": []
 }
+},
+"calypso>soca": {
+"r": {
+"t": "カリプソの弾むようなシンコペーションを土台にしながら、ソカはテンポを上げて、キックとベースを2拍目と4拍目の裏で二度打ちする型へと変えた。古いカリプソが1拍目と3拍目にベースを置くのとは異なる、より速く踊れるビートになった。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2011/03/14/134264326/soca-the-music-of-trinidads-carnival",
+"npr.org"
+],
+[
+"https://www.britannica.com/art/soca-music",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "スティールパンやブラスといった生楽器が中心だったカリプソの音色に、シンセサイザーやドラムマシンの電子的な音を加え、強い低音を伴う音色に変えた。",
+"src": [
+[
+"https://www.britannica.com/art/soca-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/calypso-music",
+"ブリタニカ"
+],
+[
+"https://daily.redbullmusicacademy.com/2017/03/soca-guide",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"c": {
+"t": "カリプソはもともとテント（屋内の劇場）で座って聴く観客のための音楽だったが、そこから分かれて、ソカはトリニダード・トバゴのカーニバルの路上で踊りながらともに歌うための音楽として育った。",
+"src": [
+[
+"https://www.britannica.com/art/soca-music",
+"ブリタニカ"
+]
+]
+}
+},
+"calypso>punta": {
+"r": {
+"t": "カリプソの弾むようなシンコペーションのリズム感が、プンタ・ロックの商業的な編曲に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "日常の出来事や世相を皮肉とユーモアを交えて語りかけるように歌うカリプソの歌い口が、プンタの歌唱にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ベリーズのロード・ラバーンやトバゴのカリプソ・ローズといったカリプソの歌い手が、プンタを題材にした曲を歌ったことが、ベリーズのクリオール系住民のあいだでプンタという音楽文化が受け入れられ、根づく後押しになった。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+}
+},
+"soca>punta": {
+"r": {
+"t": "ソカの影響で、プンタ・ロックのテンポは速くなり、少なくとも140BPMに達した。2000年前後にはドラムマシンの使用もあって155から165BPMまで上がり、ソカとプンタのリズムが混ざり合った。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"h": {
+"t": "ソカの曲でよく使われる、曲の主和音を繰り返す短い循環フレーズの型が、プンタ・ロックのシンセのホーンのフレーズにも取り入れられた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"i": {
+"t": "ソカで多用されるシンセサイザーやドラムマシンの電子的な音が、プンタ・ロックのアレンジにも取り入れられた。1985年以降は、ソカのヒット曲を思わせるシンセのホーンのフレーズが定着し、合成のスティールドラムやソカ風ホーンの音色が慣習になった。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"v": {
+"t": "ソカから輸入された、主音を使って歌う速いコール＆レスポンスの歌い方が、プンタ・ロックの歌唱に取り入れられた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"c": {
+"t": "ソカの影響を受けて、プンタ・ロックの歌詞は1985年以降、ダンスフロアで体を動かすことに向けた方向性を強めた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+}
+},
+"calypso>garifuna": {
+"v": {
+"t": "世相や日常の出来事を皮肉とユーモアを込めて歌うカリプソの歌い口が、ガリフナ音楽の歌唱にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ベリーズのロード・ラバーンやトバゴのカリプソ・ローズといったカリプソの歌い手が、プンタを題材にした曲を歌ったことが、ベリーズのクリオール系住民のあいだでガリフナ音楽が受け入れられ、根づく後押しになった。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+],
+[
+"https://en.wikipedia.org/wiki/Punta",
+"ウィキペディア（英語）「Punta」"
+]
+]
+}
+},
+"soca>garifuna": {
+"r": {
+"t": "ソカの速いテンポがガリフナ音楽にも取り入れられ、テンポは140BPM以上、のちには155から165BPMまで上がった。ソカとプンタのリズムは混ざり合い、商業的なダンスミュージックとして発展した。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"h": {
+"t": "ソカの曲でよく使われる、主和音を繰り返す型のシンセのホーンのフレーズが、ガリフナ音楽にも取り入れられた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"i": {
+"t": "1985年以降、ソカのヒット曲を思わせるシンセのホーンのフレーズがガリフナ音楽にも現れ、ソカ風のホーンの音色が定着した。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"v": {
+"t": "ソカに由来する、主音で歌う速いコール＆レスポンスの歌い方が、ガリフナ音楽の歌唱に取り入れられた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+},
+"c": {
+"t": "ソカの影響を受けて、ガリフナ音楽の歌詞はダンスフロアで体を動かすことに向けた方向性を強め、ダンス音楽としての性格を帯びた。",
+"src": [
+[
+"https://escholarship.org/content/qt6c0748fg/qt6c0748fg.pdf?v=lg",
+"escholarship.org"
+]
+]
+}
+},
+"calypso>zouglou": {
+"v": {
+"t": "世相や日常の出来事を皮肉とユーモアを込めて語るように歌うカリプソの歌い口が、ズーグルーの歌詞の語り口に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "社会批評とユーモアを歌に込めるという文化的な伝統が、ズーグルーの文化にも受け継がれた。",
+"src": []
+}
 }
 }
