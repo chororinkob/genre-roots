@@ -32425,5 +32425,104 @@
 ]
 ]
 }
+},
+"speedcore>breakcore": {
+"r": {
+"t": "スピードコアの極端に速いテンポが、ブレイクコアの中でもとりわけ速い曲調に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "スピードコアで多用される歪ませた硬質なキック音が、ブレイクコアの荒々しい音作りに取り入れられた。",
+"src": []
+}
+},
+"breakcore>speedcore": {
+"r": {
+"t": "ブレイクコアで培われたブレイクビートを細かく切り刻んで組み替える手法が、単調な四つ打ちを崩す手法として後の時期のスピードコアに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ブレイクコアで多用されたサンプルの激しい加工やグリッチ処理が、後の時期のスピードコアの音作りに受け継がれた。",
+"src": []
+}
+},
+"speedcore>flashcore": {
+"r": {
+"t": "スピードコアの速いテンポから生まれた、音を細かく区切るような質感が、フラッシュコアに受け継がれた。そこから、四つ打ちの定型を外れた複雑なリズムへと向かった。",
+"src": [
+[
+"https://web.archive.org/web/20080513065807/http://www.spannered.org/music/1181/",
+"web.archive.org"
+],
+[
+"https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+},
+"i": {
+"t": "スピードコアのキックに見られる細切れで途切れるような音の質感が、フラッシュコアでは全周波数帯に広がった。そこでは音程を上下させる加工や、ピッチを大きく下げて短くしたキック音が特徴となった。",
+"src": [
+[
+"https://web.archive.org/web/20080513065807/http://www.spannered.org/music/1181/",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Speedcore",
+"ウィキペディア（英語）「Speedcore」"
+]
+]
+}
+},
+"speedcore>splittercore": {
+"r": {
+"t": "スピードコアの極端に速いテンポが、スプリッターコアでは600BPMを超えて1,000BPM未満の速さへとさらに加速された。",
+"src": [
+[
+"https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://music.ishkur.com/?query=Speedcore",
+"music.ishkur.com"
+]
+]
+}
+},
+"speedcore>extratone": {
+"r": {
+"t": "スピードコアの極端に速いテンポが、エクストラトーンで個々のキックが聞き分けられず音の高さとして知覚される領域まで加速された。",
+"src": [
+[
+"https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://music.ishkur.com/?query=Speedcore",
+"music.ishkur.com"
+]
+]
+}
+},
+"nerdcore_techno>speedcore": {
+"c": {
+"t": "ナードコアが前面に押し出すアニメやゲーム由来のオタク文化が、m1dyなど両ジャンルを手がける作者を通じて日本のスピードコアのシーンにも持ち込まれ、アニメやゲームのサンプルやオタク的な見た目が使われるようになった。",
+"src": []
+}
+},
+"speedcore>hardvapour": {
+"r": {
+"t": "ハードヴェイパーの疾走するテンポとハードコアのキックには、ガバやハードテクノ、ノイズ、歪んだビートとともにスピードコアの要素も重なっている。初期の作品は、スピードコアに通じるふざけた持ち味を帯びていた。",
+"src": [
+[
+"https://www.vice.com/en/article/what-is-hardvapour-vaporwave-essay-hke-sandtimer/",
+"vice.com「Inside Hardvapour, an Aggressive, Wry Re」"
+],
+[
+"https://www.dazeddigital.com/music/article/30896/1/inside-harvapour-the-internet-s-latest-microgenre",
+"dazeddigital.com「Inside ‘hardvapour’, the internet’s late」"
+]
+]
+}
 }
 }
