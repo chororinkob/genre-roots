@@ -50843,5 +50843,383 @@
 "t": "グライムのMCが畳みかけるように言葉を詰め込むラップのフロウが、マフラガナートのラップ調で語りかける歌い方にも取り入れられた。",
 "src": []
 }
+},
+"acid_jazz>nu_jazz": {
+"r": {
+"t": "アシッドジャズが培ったファンクやヒップホップ由来のブレイクビートのグルーヴは、ニュージャズのリズムの土台になった。",
+"src": []
+},
+"h": {
+"t": "アシッドジャズで多用されたソウルジャズの7th・9thコードを中心とする和声進行は、ニュージャズにも引き継がれた。",
+"src": []
+},
+"i": {
+"t": "アシッドジャズで多用されたハモンドオルガンやエレクトリックピアノ、ワウペダルのかかったギターの音色は、ニュージャズの音作りの基盤になった。",
+"src": []
+}
+},
+"hard_bop>post_bop": {
+"r": {
+"t": "ハードバップで培われたスウィング感のあるリズムは、ポストバップにも引き継がれた。そのうえでポストバップは、拍子やテンポをより自由に扱い、リズム隊が対話するように動く奏法へと発展させた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_bop",
+"ウィキペディア（英語）「Hard bop」"
+]
+]
+},
+"h": {
+"t": "ハードバップのii-Vを軸とする機能和声は、ポストバップ作曲家の出発点として残った。ただしポストバップでは、その進行がぼかされたり形を変えたりすることが多い。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.20.26.3/mto.20.26.3.baker.html",
+"mtosmt.org"
+]
+]
+}
+},
+"modal_jazz>post_bop": {
+"h": {
+"t": "モーダルジャズの手法は、ポストバップの和声にも影響した。モード由来のゆっくりとした和声の動きは、ポストバップの和声の特徴の一つとして残った。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.20.26.3/mto.20.26.3.baker.html",
+"mtosmt.org"
+],
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+]
+]
+}
+},
+"jazz_funk>acid_jazz": {
+"r": {
+"t": "ジャズファンクの16ビートに基づくファンクのグルーヴとドラムブレイクは、アシッドジャズのリズムの核になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_jazz",
+"ウィキペディア（英語）「Acid jazz」"
+]
+]
+},
+"h": {
+"t": "ジャズファンクのテンションコードとモーダルな和声進行は、アシッドジャズの和声に引き継がれた。",
+"src": []
+},
+"c": {
+"t": "ジャズファンクが育んだクラブやダンスフロアの文化は、アシッドジャズのDJ主導のクラブシーンに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_jazz",
+"ウィキペディア（英語）「Acid jazz」"
+]
+]
+}
+},
+"jazz_funk>nu_jazz": {
+"r": {
+"t": "ジャズファンクのファンキーな16ビートとグルーヴ感は、ニュージャズのリズムの出発点になった。",
+"src": []
+},
+"h": {
+"t": "ジャズファンクのテンションコードとモーダルな響きは、ニュージャズの和声に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "1970年代にマイルス・デイヴィスやハービー・ハンコックらジャズファンクの担い手が取り入れた電子楽器は、ニュージャズの電子的な音作りの出発点になった。",
+"src": [
+[
+"https://www.jazztimes.com/",
+"jazztimes.com"
+],
+[
+"http://jazztimes.com/articles/14149-jazztronica-a-brief-history-of-the-future-of-jazz",
+"jazztimes.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_jazz",
+"ウィキペディア（英語）「Nu jazz」"
+]
+]
+},
+"c": {
+"t": "ジャズファンクのダンスフロア文化は、1980年代のハウスの音楽家たちを経て、ニュージャズのクラブ文化に流れ込んだ。",
+"src": [
+[
+"https://www.masterclass.com/articles/nu-jazz-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_jazz",
+"ウィキペディア（英語）「Nu jazz」"
+]
+]
+}
+},
+"choro>brazilian_jazz": {
+"r": {
+"t": "ショーロの速く陽気なリズムとシンコペーションは、ブラジリアンジャズのリズム感覚に受け継がれた。ブラジリアンジャズのギタリストであるヴィニシウス・スリアンは、ショーロを自身のリズムの根の一つに挙げている。",
+"src": [
+[
+"https://www.viniciussurian.com/post/brazilian-jazz-instrumental-music-choro-baiao-forro-improvisation?lang=en",
+"viniciussurian.com"
+],
+[
+"https://en.wikipedia.org/wiki/Choro",
+"ウィキペディア（英語）「Choro」"
+]
+]
+},
+"h": {
+"t": "ショーロで発達した転調の多い進行と、半音階を多く使う経過和音は、ブラジリアンジャズの和声語法に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ショーロの7弦ギターが生み出す、旋律と絡み合うように動くバスライン(バイシャリア)の音は、ブラジリアンジャズの編曲にも取り入れられた。",
+"src": [
+[
+"https://www.viniciussurian.com/post/brazilian-jazz-instrumental-music-choro-baiao-forro-improvisation?lang=en",
+"viniciussurian.com"
+],
+[
+"https://en.wikipedia.org/wiki/Samba-jazz",
+"ウィキペディア（英語）「Samba-jazz」"
+]
+]
+},
+"c": {
+"t": "ショーロが育んだリオデジャネイロの街角やサロンでの即興演奏の文化は、ブラジリアンジャズの演奏スタイルの土壌になった。",
+"src": []
+}
+},
+"third_stream>post_bop": {
+"r": {
+"t": "サードストリームで試みられたクラシック由来の変拍子や自由なテンポ感は、ポストバップの柔軟な拍子感覚に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "サードストリームで試みられた弦楽器やクラシックの管楽器を交えた編成は、ポストバップの拡大編成によるアレンジに影響した。",
+"src": []
+},
+"c": {
+"t": "サードストリームが切り開いた、ジャズをコンサートホールで演奏される芸術音楽として位置づける考え方は、ポストバップにも引き継がれた。",
+"src": []
+}
+},
+"maracatu>brazilian_jazz": {
+"r": {
+"t": "マラカトゥ・ナサォンの重くスウィングするビートは、打楽器奏者ナナ・ヴァスコンセロスの演奏を通じてブラジリアンジャズに取り入れられた。ナナはベリンバウ1本でそのビートを表し、スネアやシェイカー、アルファイアが噛み合うパターンを再現した。",
+"src": [
+[
+"https://dokumen.pub/nana-vasconceloss-saudades-9781501345715-9781501345708-9781501345746-9781501345739.html",
+"dokumen.pub"
+]
+]
+},
+"c": {
+"t": "マラカトゥが持つペルナンブコ州の祝祭・宗教儀礼に根ざした文化的背景は、ブラジリアンジャズの表現に奥行きを与えた。",
+"src": [
+[
+"https://dokumen.pub/nana-vasconceloss-saudades-9781501345715-9781501345708-9781501345746-9781501345739.html",
+"dokumen.pub"
+],
+[
+"https://en.wikipedia.org/wiki/Maracatu",
+"ウィキペディア（英語）「Maracatu」"
+]
+]
+}
+},
+"nu_jazz>electro_swing": {
+"h": {
+"t": "ニュージャズでジャズコードをサンプリングして組み替える手法は、エレクトロスウィングにおけるスウィングジャズの和声サンプリングの元になった。",
+"src": []
+},
+"i": {
+"t": "ニュージャズのジャズ楽器とシンセ・エレクトロニック処理を組み合わせる音作りは、エレクトロスウィングの音色の基盤になった。",
+"src": []
+},
+"c": {
+"t": "ニュージャズが築いたDJとジャズ奏者が協働するクラブ文化は、エレクトロスウィングのクラブシーンに受け継がれた。",
+"src": []
+}
+},
+"easy_listening>christmas_music": {
+"h": {
+"t": "イージーリスニングの柔らかい7th・9thコードを使うオーケストラアレンジは、20世紀半ば以降のクリスマスソングの和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "イージーリスニングの楽団が奏でる大編成のストリングスによる豊かなアレンジは、パーシー・フェイスやレイ・コニフのクリスマスアルバムを通じて、クリスマスソングの定番の音作りになった。",
+"src": [
+[
+"https://music.apple.com/us/album/christmas-with-conniff/186221072",
+"music.apple.com"
+],
+[
+"https://en.wikipedia.org/wiki/Percy_Faith",
+"ウィキペディア（英語）「Percy Faith」"
+]
+]
+},
+"c": {
+"t": "イージーリスニングが広めた、家庭でくつろいで聴くBGMとしての楽しみ方は、クリスマスシーズンに家族で聴く音楽という文化に結びついた。",
+"src": []
+}
+},
+"lounge_music>akishibu_kei": {
+"h": {
+"t": "ラウンジミュージックの洒落たジャズのコード進行は、アキシブ系のアレンジの和声の土台になった。",
+"src": []
+},
+"i": {
+"t": "ラウンジミュージックのヴァイブラフォンやソフトなブラス、ボサノバ風のギターの音色は、アキシブ系の穏やかで脱力したサウンドに取り入れられた。",
+"src": []
+}
+},
+"free_jazz>post_bop": {
+"r": {
+"t": "フリージャズが生んだ、拍を自由に揺らす手法は、マイルス・デイヴィス第2クインテットなどを通じてポストバップに取り入れられた。ただしポストバップでは拍そのものは手放さず、脈動を保ったまま自由さを加える「制御された自由」として受け継がれた。",
+"src": [
+[
+"https://stacks.stanford.edu/file/druid:vw492fh1838/kcoleman.dissertation.FINAL-augmented.pdf",
+"stacks.stanford.edu"
+],
+[
+"https://www.britannica.com/art/free-jazz",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "フリージャズの半音階を多用する響きや、四度を重ねた和音は、ハービー・ハンコックのヴォイシングなどを通じてポストバップに取り入れられた。ただしポストバップの和声は調性を保ったまま、その中心をあいまいにする程度にとどまった。",
+"src": [
+[
+"https://stacks.stanford.edu/file/druid:vw492fh1838/kcoleman.dissertation.FINAL-augmented.pdf",
+"stacks.stanford.edu"
+],
+[
+"https://www.masterclass.com/articles/post-bop-jazz-style-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "フリージャズが重視した音色や質感を変える奏法は、マイルス・デイヴィス第2クインテットのライヴ録音にみられるバズ音やベンド、グリッサンド、マルチフォニックスといった拡張奏法として、ポストバップに取り入れられた。",
+"src": [
+[
+"https://stacks.stanford.edu/file/druid:vw492fh1838/kcoleman.dissertation.FINAL-augmented.pdf",
+"stacks.stanford.edu"
+]
+]
+},
+"c": {
+"t": "フリージャズやアヴァンギャルドの台頭は、ビバップやハードバップの奏者たちに主流派としての応答を促した。多くの奏者は、フリーの傾向を自分の流儀に組み合わせ、実験的な要素を取り入れながらも完全にはフリーへ傾かない立場を取り、それがポストバップという文化を形づくった。",
+"src": [
+[
+"https://www.masterclass.com/articles/post-bop-jazz-style-guide",
+"masterclass.com"
+],
+[
+"https://stacks.stanford.edu/file/druid:vw492fh1838/kcoleman.dissertation.FINAL-augmented.pdf",
+"stacks.stanford.edu"
+]
+]
+}
+},
+"free_jazz>nu_jazz": {
+"h": {
+"t": "フリージャズの、固定のコード進行から離れた自由な和声感覚は、ニュージャズの即興部分の和声表現に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "電子音楽ユニットのスプリング・ヒール・ジャックは、マシュー・シップやエヴァン・パーカーらフリージャズ系奏者の即興演奏を録音素材として切り貼りし、新しいジャズの音に仕立てた。フリージャズの即興は、このサンプリングによる音作りを通じてニュージャズに取り入れられた。",
+"src": [
+[
+"https://www.jazztimes.com/features/profiles/jazztronica-a-brief-history-of-the-future-of-jazz/",
+"jazztimes.com"
+]
+]
+}
+},
+"samba_genre>brazilian_jazz": {
+"r": {
+"t": "サンバ由来のシンコペートした2/4拍子のリズムは、サンバとクールジャズが結びついたボサノヴァを通じて、ブラジリアンジャズの土台になった。そのリズムはドラムセットに置き換えられ、サンバジャズと呼ばれる演奏法になった。",
+"src": [
+[
+"https://www.britannica.com/art/bossa-nova",
+"ブリタニカ"
+],
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-the-drum-kit/drum-kit-beyond-the-anglosphere/3B20EF178AD943A17CBF8CA0E6F45F53",
+"cambridge.org"
+]
+]
+},
+"c": {
+"t": "リオデジャネイロのガフィエイラ(サンバの舞踏場)やナイトクラブは、ブラジルの奏者たちがジャズの演奏に親しむ場になった。この場でサンバのやり方とアメリカのジャズが結びつき、サンバジャズという文化が生まれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Samba-jazz",
+"ウィキペディア（英語）「Samba-jazz」"
+]
+]
+}
+},
+"easy_listening>adult_contemporary": {
+"v": {
+"t": "イージーリスニングの滑らかで角のないクルーナーの歌唱法は、アダルトコンテンポラリーの聴きやすい歌い方の基礎になった。",
+"src": []
+},
+"c": {
+"t": "アダルトコンテンポラリーは、激しい音楽との対比によって自らの位置を作ったジャンルであり、その出発点は1960年代のイージーリスニングにある。イージーリスニングが築いた、くつろいで聴かれる音楽という立ち位置は、のちにアダルトコンテンポラリーという形で受け継がれた。",
+"src": [
+[
+"https://daily.jstor.org/music-only-for-a-woman-the-birth-of-easy-listening/",
+"daily.jstor.org"
+],
+[
+"https://www.masterclass.com/articles/adult-contemporary-music",
+"masterclass.com"
+]
+]
+}
+},
+"lounge_music>shibuya_kei": {
+"h": {
+"t": "ラウンジミュージックのジャジーで洒落たコード進行やボサノバ風の和声は、渋谷系の洗練されたアレンジに取り入れられた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/11/pizzicato-five-feature/",
+"daily.redbullmusicacademy.com"
+]
+]
+},
+"c": {
+"t": "ラウンジミュージックが持つ都会的で洗練された、レコードやイージーリスニングに通じる美意識の文化は、渋谷系のおしゃれなポップカルチャーの土台になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/11/pizzicato-five-feature/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.drownedinsound.org/archive-a-beginner-s-guide-shibuya-kei-4152186/",
+"drownedinsound.org"
+]
+]
+}
 }
 }
