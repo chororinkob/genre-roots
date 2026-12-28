@@ -58261,5 +58261,544 @@
 ]
 ]
 }
+},
+"delta_blues>chicago_blues": {
+"h": {
+"t": "デルタブルースで使われていた、歌が入る前にコード進行を繰り返すヴァンプが、シカゴブルースにも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-rural-Delta-blues-differ-from-Chicago-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "デルタブルースのスライドギター(ボトルネック奏法)を、シカゴでは大音量のバンド編成に合わせてエレキギターに持ち替え、ハーモニカやベース、ドラムを加えて増幅したサウンドに仕立て直した。",
+"src": [
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-rural-Delta-blues-differ-from-Chicago-blues",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "デルタブルースの張り上げるような荒々しい歌唱が、バンドの音量に負けない力強い発声としてシカゴブルースにも受け継がれた。",
+"src": []
+},
+"c": {
+"t": "大移動(グレートマイグレーション)でミシシッピデルタから北部の都市へ移り住んだ黒人労働者たちが、南部の田舎の音楽だったデルタブルースを、シカゴの酒場やクラブという都会の労働者階級の場に持ち込んだ。",
+"src": [
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/blues-music/History-notable-musicians-and-blues-centers",
+"ブリタニカ"
+]
+]
+}
+},
+"piano_blues>boogie_woogie": {
+"i": {
+"t": "ピアノブルースの打鍵表現が、ブギウギでは低音域を強く叩き続ける打楽器的なタッチへと先鋭化した。",
+"src": [
+[
+"https://www.britannica.com/art/boogie-woogie",
+"ブリタニカ"
+]
+]
+}
+},
+"post_rock>post_metal": {
+"i": {
+"t": "ポストロックが持っていた、空間的な広がりを感じさせるアンビエンスの音響処理と、サイケデリックな質感の音作りが、ポストメタルに取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/a-brief-history-of-post-metal",
+"daily.bandcamp.com"
+]
+]
+}
+},
+"progressive_metal>djent": {
+"r": {
+"t": "プログレッシブメタルの変拍子や複雑な拍割りが、ジェントの刻むようなシンコペーションを多用したポリリズミックなリフのリズムに取り入れられた。",
+"src": [
+[
+"https://www.cambridge.org/core/books/cambridge-companion-to-metal-music/djent-and-the-aesthetics-of-postdigital-metal/A0B194B3F1724F5B10E4BF2259A4A7D5",
+"cambridge.org"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_metal",
+"ウィキペディア（英語）「Progressive metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Djent",
+"ウィキペディア（英語）「Djent」"
+]
+]
+},
+"i": {
+"t": "プログレッシブメタルで使われた多弦ギターやハイゲインの歪みが、ジェント特有の低音弦を強調した金属的な音色の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Progressive_metal",
+"ウィキペディア（英語）「Progressive metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Djent",
+"ウィキペディア（英語）「Djent」"
+]
+]
+}
+},
+"blackgaze>post_metal": {
+"i": {
+"t": "ブラックゲイズのトレモロピッキングによるざらついたディストーションと、シューゲイザー由来の音の壁のような重なりが、2010年代以降の一部のポストメタルの音響に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ブラックメタル由来の陰鬱で孤独な世界観が、ポストメタルの内省的で荘厳な表現と結びつき、両者の境界があいまいな陰鬱な潮流を生んだ。",
+"src": []
+}
+},
+"ska>rocksteady": {
+"r": {
+"t": "スカの裏拍を強調するアップストロークのギターカッティング(スカンキング)を土台にしつつ、テンポを落として引き継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/reggae/From-rock-steady-to-reggaes-first-superstars",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Rocksteady",
+"ウィキペディア（英語）「Rocksteady」"
+]
+]
+},
+"i": {
+"t": "スカの管楽器中心の音作りから、ロックステディではベースラインを主役に据える音作りへと変わった。",
+"src": [
+[
+"https://www.britannica.com/art/ska",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Rocksteady",
+"ウィキペディア（英語）「Rocksteady」"
+]
+]
+}
+},
+"swing_jazz>jump_blues": {
+"i": {
+"t": "スウィングのホーンセクションが得意とした、短いリフを繰り返す奏法が、ジャンプブルースの少人数のホーンアンサンブルにも使われた。",
+"src": [
+[
+"https://www.britannica.com/biography/Louis-Jordan",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jump_blues",
+"ウィキペディア（英語）「Jump blues」"
+]
+]
+},
+"c": {
+"t": "スウィングのビッグバンドは、ダンスホールやエージェントに安く雇える小編成のジャンプ・グループへと姿を変え、ジャンプブルースとして広まった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Jump_blues",
+"ウィキペディア（英語）「Jump blues」"
+]
+]
+}
+},
+"texas_blues>contemporary_blues": {
+"i": {
+"t": "T-ボーン・ウォーカーに始まる、歌うようにフレーズを紡ぐテキサスブルースのギターソロ中心のスタイルが、コンテンポラリーブルースのギタリスト主導の演奏に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/theblues/roadtrip/loui-texsongs.html",
+"pbs.org"
+]
+]
+}
+},
+"chicago_blues>british_blues": {
+"i": {
+"t": "シカゴブルースのアンプにつないだハーモニカの歪んだ音色や、マディ・ウォーターズやハウリン・ウルフらの電気ブルースの音作りが、アレクシス・コーナーやシリル・デイヴィスを通じて若いブリティッシュブルースの奏者たちに伝えられた。",
+"src": [
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "マディ・ウォーターズらシカゴブルースの演奏家が1950年代後半にイギリスを訪れたことをきっかけに、若いイギリス人ミュージシャンの間でブルースへの熱心な傾倒が広がった。",
+"src": [
+[
+"https://www.guitarworld.com/artists/guitarists/history-of-the-60s-british-blues-boom",
+"guitarworld.com"
+],
+[
+"https://www.udiscovermusic.com/stories/muddy-waters-first-uk-tour/",
+"udiscovermusic.com「Did Muddy Waters’ First UK Tour Launch T」"
+]
+]
+}
+},
+"delta_blues>british_blues": {
+"h": {
+"t": "デルタブルースで使われたオープン・コード・チューニングが、ブリティッシュブルースのキース・リチャーズらのギタープレイに取り入れられた。",
+"src": [
+[
+"https://www.pbs.org/theblues/roadtrip/britainsongs.html",
+"pbs.org"
+]
+]
+},
+"i": {
+"t": "デルタブルースのスライドギター(ボトルネック奏法)が、ブリティッシュブルースのギタリストたちに取り入れられた。",
+"src": [
+[
+"https://www.pbs.org/theblues/roadtrip/britainsongs.html",
+"pbs.org"
+]
+]
+},
+"v": {
+"t": "デルタブルースの張り上げるように歌う荒々しい歌唱が、ブリティッシュブルースの歌い手にも模倣された。",
+"src": []
+},
+"c": {
+"t": "ロバート・ジョンソンらのデルタブルースの録音を集めた編集盤が1960年代半ばにイギリスに届き、それを聴いた世代のミュージシャンたちがブルースに傾倒するきっかけになった。",
+"src": [
+[
+"https://www.guitarworld.com/artists/guitarists/history-of-the-60s-british-blues-boom",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/King_of_the_Delta_Blues_Singers",
+"ウィキペディア（英語）「King of the Delta Blues Singers」"
+]
+]
+}
+},
+"boogie_woogie>rhythm_kayo": {
+"r": {
+"t": "ブギウギの均等な8分音符を刻む反復的なシャッフルの低音パターンが、マンボやチャチャなどと並ぶ輸入リズムの一つとして、リズム歌謡の楽曲に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/boogie-woogie",
+"ブリタニカ"
+],
+[
+"https://www.nippon.com/ja/articles/-/6809",
+"nippon.com"
+],
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"c": {
+"t": "占領期にアメリカ文化が流入する中、「東京ブギウギ」に代表されるブギウギの明るく解放的な雰囲気が戦後日本の世相に合い、リズム歌謡という洋風で軽快な大衆音楽のジャンルを形作る一因になった。",
+"src": [
+[
+"https://www.nippon.com/ja/articles/-/6809",
+"nippon.com"
+],
+[
+"https://www.showakan.go.jp/information/floor/1f/document/第90回資料公開コーナーブギのリズムに乗って/",
+"showakan.go.jp"
+]
+]
+}
+},
+"jump_blues>rnb": {
+"r": {
+"t": "ジャンプブルースのアップテンポでシャッフルの利いたダンスビートが、R&Bのビートの土台の一つになった。",
+"src": [
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+],
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ジャンプブルースの刻むようなホーンリフの奏法が、R&Bのサウンドに受け継がれた。ギターがリズムを刻む役に回り、ソロをピアノやサックスが担うという編成上の役割分担も引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+]
+]
+},
+"v": {
+"t": "ジャンプブルースでルイ・ジョーダンとバンドの間で交わされたコール・アンド・レスポンスの歌い方が、R&Bの歌唱に受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+]
+]
+},
+"c": {
+"t": "ジャンプブルースが育んだクラブでのダンス音楽としての娯楽性が、R&Bの都会的な黒人大衆音楽としての性格に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+]
+]
+}
+},
+"post_hardcore>post_metal": {
+"i": {
+"t": "ポストハードコアの硬質なディストーションギターと、静かな部分と激しい部分を行き来するダイナミクスの組み立て方が、ポストメタルの楽曲構成に取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/album/oceanic-mw0000224030",
+"AllMusic"
+],
+[
+"https://daily.bandcamp.com/2016/08/04/a-brief-history-of-post-metal/",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+},
+"v": {
+"t": "ポストハードコアの叫ぶような歌い方が、ポストメタルでは楽器の一部のように扱われる叫び声やうなり声中心のボーカルとして受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/album/oceanic-mw0000224030",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンク由来のDIYでアンダーグラウンドな姿勢が、ポストメタルのシーンのあり方にも受け継がれた。",
+"src": [
+[
+"https://thequietus.com/culture/books/dont-be-afraid-to-destroy-what-youve-made-how-hydra-head-records-remade-metal/",
+"thequietus.com"
+],
+[
+"https://www.invisibleoranges.com/isis-oceanic-turns-15/",
+"invisibleoranges.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+}
+},
+"post_metal>blackgaze": {
+"i": {
+"t": "ポストメタルの、長い時間をかけて音量と密度を積み上げていく構成と、クリーントーンから分厚い歪みへ展開していく音作りが、ブラックゲイズの楽曲構成に取り入れられた。",
+"src": []
+}
+},
+"chicago_blues>hard_rock": {
+"r": {
+"t": "エルモア・ジェームス、マディ・ウォーターズ、ハウリン・ウルフらシカゴブルースの演奏に聴かれる強いビートと推進力のあるリズムが、初期ハードロックの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+},
+"i": {
+"t": "シカゴブルースのエレキギターを歪ませた音色とブルーノート主体のソロフレーズが、初期ハードロックのギタープレイに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-blues-music-influence-heavy-metal-bands-such-as-Led-Zeppelin-and-ACDC",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+},
+"v": {
+"t": "マディ・ウォーターズやハウリン・ウルフらシカゴブルースの歌手の表現を、ロバート・プラントが誇張して受け継ぎ、ハードロックを特徴づける高音域で歪んだ感情的な歌唱を確立した。",
+"src": [
+[
+"https://www.britannica.com/art/How-did-blues-music-influence-heavy-metal-bands-such-as-Led-Zeppelin-and-ACDC",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+},
+"c": {
+"t": "マディ・ウォーターズらシカゴブルースのレコードが大西洋を越えてエリック・クラプトンやローリング・ストーンズ、レッド・ツェッペリンらに届き、ブルースへの傾倒を土台にしたロックのシーンが形成された。",
+"src": [
+[
+"https://www.britannica.com/art/Chicago-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/How-did-Chicago-blues-influence-the-Rolling-Stones-early-sound",
+"ブリタニカ"
+]
+]
+}
+},
+"boogie_woogie>jump_blues": {
+"r": {
+"t": "ブギウギのシャッフルのリズムと反復するウォーキングベースが、ジャンプブルースの演奏に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jump_blues",
+"ウィキペディア（英語）「Jump blues」"
+]
+]
+},
+"i": {
+"t": "ブギウギの低音を強く打ち鳴らす打楽器的なピアノの音色が、ジャンプブルースのピアノやギターの刻みに取り入れられた。",
+"src": []
+}
+},
+"boogie_woogie>rnb": {
+"r": {
+"t": "ブギウギの8分音符で均等に刻む反復的なシャッフルのリズムが、R&Bのビートの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/rhythm-and-blues",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/boogie-woogie",
+"ブリタニカ"
+],
+[
+"https://web.archive.org/web/20201025032411/https://folklife.si.edu/magazine/freedom-sounds-tell-it-like-it-is-a-history-of-rhythm-and-blues",
+"web.archive.org"
+]
+]
+},
+"i": {
+"t": "ブギウギの打楽器的に打ち鳴らすピアノの音色が、R&Bのピアノやバンドサウンドに取り入れられた。",
+"src": []
+}
+},
+"rocksteady>roots_reggae": {
+"r": {
+"t": "ロックステディのゆったりとしたテンポを、バレット兄弟がさらに減速させて深いグルーヴに仕立て直した。この流れの中で、小節の3拍目にスネア(クロススティック)とバスドラムを同時に打ち、1拍目を空ける「ワンドロップ」という独特のビートがルーツレゲエで確立された。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-lists/100-greatest-drummers-of-all-time-77933/stewart-copeland-33775/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/One_drop_rhythm",
+"ウィキペディア（英語）「One drop rhythm」"
+]
+]
+},
+"i": {
+"t": "ロックステディのベースを前面に出す音作りが、ルーツレゲエのベースとドラムを中心に据えたサウンドに受け継がれた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-lists/100-greatest-drummers-of-all-time-77933/stewart-copeland-33775/",
+"rollingstone.com"
+],
+[
+"https://www.britannica.com/art/reggae",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Rocksteady",
+"ウィキペディア（英語）「Rocksteady」"
+]
+]
+},
+"c": {
+"t": "ロックステディを支えたジャマイカの都市部の若者文化(ラッドボーイ文化)が、ルーツレゲエではラスタファリ運動と結びついた社会的・宗教的なメッセージ性を帯びた文化へと変化していった。",
+"src": [
+[
+"https://www.britannica.com/art/reggae",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Rocksteady",
+"ウィキペディア（英語）「Rocksteady」"
+]
+]
+}
 }
 }
