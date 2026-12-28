@@ -56414,5 +56414,352 @@
 ]
 ]
 }
+},
+"indie_pop>dream_pop": {
+"h": {
+"t": "インディーポップの、単純で明るいメジャーコードを中心にした親しみやすいメロディー運びが、ドリームポップの曲作りの土台になった。",
+"src": []
+},
+"i": {
+"t": "インディーポップの軽く乾いたジャングリーなギターの音に、深いエコーやリバーブを重ねる処理が加わり、ドリームポップの浮遊感のあるギターサウンドが生まれた。",
+"src": []
+},
+"v": {
+"t": "インディーポップの、力を抜いて囁くように歌う柔らかな歌唱スタイルが、ドリームポップの、歌声を背景に溶け込ませるように歌う歌唱法の土台になった。",
+"src": []
+}
+},
+"jangle_pop>indie_pop": {
+"i": {
+"t": "ジャングルポップのリッケンバッカーなどの12弦ギターが生み出す、きらびやかで澄んだチャイミーな音色が、インディーポップの中心的なギターサウンドとして受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"madchester>britpop": {
+"r": {
+"t": "マッドチェスターがアシッドハウスのダンスビートをロックに取り込んだ、四つ打ち寄りで踊れるルーズなグルーヴ感が、初期ブリットポップのロックとダンスを掛け合わせたリズム感覚に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "マッドチェスターのストーン・ローゼズが示した、60年代ポップを現代的なポップソングに仕立て直すスタイルとフックの効いたコーラスが、ブリットポップの口ずさみやすいサビ作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/madchester-ma0000005017",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "マッドチェスターが示した、シューゲイザーやグランジの陰鬱さに対抗する「楽しさとキャッチーな曲」という気風が、ブリットポップの出発点になった。ブリットポップを率いたオアシスのノエル・ギャラガーも、マッドチェスターのバンド、インスパイラル・カーペッツでローディーを務めていた。",
+"src": [
+[
+"https://www.allmusic.com/style/madchester-ma0000005017",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+}
+},
+"indie_pop>shibuya_kei": {
+"h": {
+"t": "インディーポップのシンプルなメジャーコードを軸にした親しみやすいメロディーが、渋谷系が様々な音楽を折衷する際のポップな骨格の一つになった。",
+"src": []
+},
+"i": {
+"t": "インディーポップの、ゆるく弾くアコースティックギターにストリングスやシンセを重ねる音作りが、フリッパーズ・ギターを通じて渋谷系に取り入れられ、のちのギター志向の渋谷系のサウンドに受け継がれた。",
+"src": [
+[
+"https://www.tokyoweekender.com/entertainment/music/complete-guide-shibuya-kei/",
+"tokyoweekender.com"
+]
+]
+},
+"c": {
+"t": "インディーポップは、渋谷系が生まれる上での主要な影響元の一つとなった。フリッパーズ・ギターは、英国のインディーポップにつながるネオアコやアノラック・ポップの感性を日本の音楽シーンへ持ち込み、渋谷系の土台を作った。",
+"src": [
+[
+"https://www.tokyoweekender.com/entertainment/music/complete-guide-shibuya-kei/",
+"tokyoweekender.com"
+],
+[
+"https://en.wikipedia.org/wiki/Shibuya-kei",
+"ウィキペディア（英語）「Shibuya-kei」"
+]
+]
+}
+},
+"dream_pop>slowcore": {
+"r": {
+"t": "ドリームポップのテンポが次第に遅くなっていった流れの果てに、ギャラクシー500が生み出した終わりのないほど緩やかな反復テンポが、スロウコアの極端に遅いリズムの青写真になった。",
+"src": [
+[
+"https://www.drownedinsound.org/archive-the-beginner-s-guide-to-slowcore-4152207/",
+"drownedinsound.org"
+]
+]
+},
+"c": {
+"t": "ドリームポップのギャラクシー500が体現した、妥協のない芸術性への姿勢と、反復や夢見るような距離感を重んじる精神が、スロウコアに重くのしかかり、その音楽性に取り込まれた。",
+"src": [
+[
+"https://www.drownedinsound.org/archive-the-beginner-s-guide-to-slowcore-4152207/",
+"drownedinsound.org"
+]
+]
+}
+},
+"indie_pop>twee_pop": {
+"h": {
+"t": "インディーポップの軽快でシンプルなメジャーキーのメロディー運びが、トゥイーポップの素直で親しみやすい曲作りの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/twee-pop-ma0000012201",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/indie-pop-ma0000004494",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+]
+]
+},
+"i": {
+"t": "インディーポップの飾り気のない軽いギターの音色が、トゥイーポップのよりシンプルで可憐なギターサウンドの基礎になった。",
+"src": [
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+],
+[
+"https://www.allmusic.com/style/twee-pop-ma0000012201",
+"AllMusic"
+]
+]
+},
+"v": {
+"t": "インディーポップの力の抜けた柔らかい歌い方が、トゥイーポップの無邪気で可憐な、男女のユニゾンやコーラスを交えた歌唱スタイルに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/twee-pop-ma0000012201",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+]
+]
+},
+"c": {
+"t": "インディーポップの中でも「素朴な単純さ」を重んじる側の気風が、トゥイーポップに受け継がれた。パンクの流れをくむDIY精神も引き継がれ、英国のサラ・レーベルや米国のKレコーズといった拠点を中心に広がった。",
+"src": [
+[
+"https://www.allmusic.com/style/indie-pop-ma0000004494",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/twee-pop-ma0000012201",
+"AllMusic"
+]
+]
+}
+},
+"indie_pop>bedroom_pop": {
+"h": {
+"t": "インディーポップの飾らないシンプルなコード進行と基本的な曲構成が、ベッドルームポップの一人で宅録しても組み立てやすい楽曲の土台になった。",
+"src": []
+},
+"c": {
+"t": "インディーポップの、レーベルに頼らず自分たちで録音し発表するDIY精神が、ベッドルームポップの一人で自宅録音して発表する文化の下地になった。",
+"src": []
+}
+},
+"dream_pop>dreamcore": {
+"h": {
+"t": "ドリームポップの漂うようなコード進行と、サスペンドコードなど装飾的な和音をゆっくり移り変わらせる和声感覚が、ドリームコアの浮遊するような和音づかいに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ドリームポップの深いリバーブをかけたギターと分厚いシンセパッドの音色が、ドリームコアの輪郭のぼやけた音像にそのまま受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ドリームポップの、歌声を遠くに引っ込めリバーブやディレイで幽霊のように加工するボーカル処理が、ドリームコアの実体感の薄い歌声や声の断片の扱いに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ドリームポップの、内へ沈み込むような郷愁を帯びた夢の世界観が、ドリームコアの、現実離れした夢の論理とノスタルジーを重んじるインターネット文化の美学に受け継がれた。",
+"src": []
+}
+},
+"merseybeat>britpop": {
+"h": {
+"t": "マージービートの、アメリカのロックンロールやR&Bを下敷きにしたシンプルなコード進行とキャッチーなコーラスを重ねる曲作りが、ブリットポップの覚えやすいサビの作り方に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Beat_music",
+"ウィキペディア（英語）「Beat music」"
+],
+[
+"https://en.wikipedia.org/wiki/Merseybeat",
+"ウィキペディア（英語）「Merseybeat」"
+]
+]
+},
+"i": {
+"t": "マージービートが築いた、リードギター・リズムギター・ベース・ドラムによるギター中心の編成が、ブリットポップの音作りの着想源になった。ビートルズが確立したメロディアスなギター主体の英国ポップという伝統も、ブリットポップに引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Beat_music",
+"ウィキペディア（英語）「Beat music」"
+]
+]
+},
+"c": {
+"t": "マージービートが英国ポップで初めて打ち立てた、音楽の響きを特定の地域と結びつけるという前例が、ブリットポップが60年代の英国ポップという伝統に強く立ち返る姿勢の下地になった。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+],
+[
+"https://en.wikipedia.org/wiki/Merseybeat",
+"ウィキペディア（英語）「Merseybeat」"
+]
+]
+}
+},
+"neo_acoustic>indie_pop": {
+"h": {
+"t": "ネオアコのオレンジ・ジュースなどに見られる、ソウルやファンクの香りを残しながら軽快にかき鳴らすコード進行が、インディーポップのコード感の雛形になった。",
+"src": []
+},
+"i": {
+"t": "ネオアコのアコースティックギターのストロークとクリーンなエレキギターを組み合わせる音作りが、インディーポップの基本的なギターサウンドになった。",
+"src": [
+[
+"https://faroutmagazine.co.uk/postcard-records-forgotten-label-changed-indie-forever/",
+"faroutmagazine.co.uk「How Postcard Records changed the indie l」"
+],
+[
+"https://www.theguardian.com/music/2008/nov/10/postcard-label-love",
+"ガーディアン「Label of love: Postcard Records」"
+]
+]
+},
+"c": {
+"t": "ネオアコのポストカード・レコードなどに代表される、メジャーに頼らず自主的にレーベルを運営する文化が、インディーポップの自主製作を旨とするレーベル文化に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2008/nov/10/postcard-label-love",
+"ガーディアン「Label of love: Postcard Records」"
+],
+[
+"https://faroutmagazine.co.uk/postcard-records-forgotten-label-changed-indie-forever/",
+"faroutmagazine.co.uk「How Postcard Records changed the indie l」"
+]
+]
+}
+},
+"neo_acoustic>dream_pop": {
+"h": {
+"t": "ネオアコのブルー・ナイルやフェルトに見られる、ゆったりと移ろう物憂げなコード進行が、ドリームポップの夢見るような和声感覚に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ネオアコのエコーのかかったギターと浮遊感のあるシンセの音色が、ドリームポップの幻想的なサウンドメイキングに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ネオアコの抑制の効いた物憂げでささやくような歌い方が、ドリームポップの柔らかく儚い歌唱スタイルに受け継がれた。",
+"src": []
+}
+},
+"glam_rock>britpop": {
+"c": {
+"t": "グラムロックの華美な衣装とデヴィッド・ボウイらに代表されるスター性を強調する舞台づくりが、ブリットポップの演劇的で遊び心のあるファッションやスター然とした振る舞いに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+],
+[
+"https://en.wikipedia.org/wiki/Suede_(band)",
+"ウィキペディア（英語）「Suede (band)」"
+]
+]
+}
+},
+"indie_pop>britpop": {
+"h": {
+"t": "ザ・スミスに代表される1980年代インディーポップの、メロディー重視でフックの効いたコード進行や曲構成が、ブリットポップの口ずさみやすいサビ作りに直接受け継がれた。",
+"src": []
+},
+"c": {
+"t": "1980年代のインディーポップの、メジャーに頼らない独立独歩の気風が、ブリットポップがインディーの現場から育っていったという出自の文化に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+}
+},
+"dream_pop>chillwave": {
+"i": {
+"t": "ドリームポップのリバーブを深くかけた靄のかかったようなギターやシンセの音色が、チルウェイヴの渚にけぶるような温かいシンセサウンドの基礎になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Chillwave",
+"ウィキペディア（英語）「Chillwave」"
+],
+[
+"https://en.wikipedia.org/wiki/Dream_pop",
+"ウィキペディア（英語）「Dream pop」"
+]
+]
+},
+"v": {
+"t": "ドリームポップの歌声を奥に埋もれさせ輪郭をぼかす歌唱処理が、チルウェイヴの歌声を遠い記憶のように加工するボーカルスタイルに受け継がれた。",
+"src": []
+}
 }
 }
