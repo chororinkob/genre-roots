@@ -59551,5 +59551,385 @@
 "t": "南アフリカの都市部の若者のストリート文化が、クウェラからクワイトに引き継がれた。",
 "src": []
 }
+},
+"cumbia>banda": {
+"r": {
+"t": "クンビアのゆったりと体を揺らす2拍子のリズムが、バンダの金管楽器編成が演奏する定番の曲種の一つとして取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/banda-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Banda_music",
+"ウィキペディア（英語）「Banda music」"
+],
+[
+"https://en.wikipedia.org/wiki/Cumbia",
+"ウィキペディア（英語）「Cumbia」"
+]
+]
+}
+},
+"banda>cumbia": {
+"i": {
+"t": "バンダの大編成の金管楽器(トランペット・トロンボーンや、チューバの役割を果たすタンボラ)の音が、アコーディオンに代わる主役としてクンビアの演奏に取り入れられ、金管主体のクンビアが生まれた。",
+"src": []
+}
+},
+"merengue>bachata": {
+"r": {
+"t": "1980年代半ば以降、バチャータはメレンゲの速くはねる2拍子のダンスリズムを取り込み、恋愛の嘆き歌として生まれた頃より踊りやすい速いテンポの曲が増えた。",
+"src": [
+[
+"https://musiccultures2015.files.wordpress.com/2015/10/bachata-thesis.pdf",
+"musiccultures2015.files.wordpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Bachata_(music)",
+"ウィキペディア（英語）「Bachata (music)」"
+],
+[
+"https://en.wikipedia.org/wiki/Merengue_music",
+"ウィキペディア（英語）「Merengue music」"
+]
+]
+},
+"i": {
+"t": "バチャータの中にはメレンゲ調(バチャータ・メレンゲ)と呼ばれる曲調があり、その曲を演奏するときには、それまでのボンゴに代えてメレンゲの象徴であるタンボーラ(両面太鼓)が使われ、メレンゲ譲りの太い打音がバチャータの音に加わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bachata_(music)",
+"ウィキペディア（英語）「Bachata (music)」"
+]
+]
+},
+"c": {
+"t": "当時のドミニカ共和国でダンスホールの主役だったメレンゲの陽気な踊りの文化にバチャータが近づき、バーで静かに聴く嘆き歌から、人前で踊れる曲へと位置づけが広がった。",
+"src": []
+}
+},
+"cumbia>vallenato": {
+"r": {
+"t": "クンビアの2拍子で重心を落として揺れるリズムが、「クンビア・バジェナータ」という融合曲種を通じて、アコーディオン主体のバジェナートの演奏にも取り入れられた。",
+"src": [
+[
+"https://worldmusic.net/blogs/guide-to-world-music/colombia-el-sonido-dorado",
+"worldmusic.net"
+],
+[
+"https://en.wikipedia.org/wiki/Cumbia",
+"ウィキペディア（英語）「Cumbia」"
+],
+[
+"https://en.wikipedia.org/wiki/Vallenato",
+"ウィキペディア（英語）「Vallenato」"
+]
+]
+},
+"c": {
+"t": "クンビアが担っていたコロンビア・カリブ海沿岸地方の民衆文化のイメージが、バレドゥパール地方を拠点とするバジェナートの伝統音楽の裾野を広げ、同じ沿岸地域の音楽としての結びつきを強めた。",
+"src": []
+}
+},
+"cumbia>chicha": {
+"r": {
+"t": "ペルーの都市部に流れ込んだクンビアの2拍子の踊りのリズムが土台となり、そこにアンデスの旋律やキューバ系打楽器、サーフギターの音を重ねてチチャ独自のリズムの形が作られた。",
+"src": [
+[
+"https://www.npr.org/sections/the-picture-show/2025/10/10/nx-s1-5549181/cumbia-in-peru",
+"npr.org"
+],
+[
+"https://daily.bandcamp.com/lists/chicha-cumbia-peru-guide",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Peruvian_cumbia",
+"ウィキペディア（英語）「Peruvian cumbia」"
+]
+]
+}
+},
+"merengue>kompa": {
+"r": {
+"t": "1955年当時ドミニカで流行していたメレンゲの速い2拍子のダンスリズムが着想源となったが、ヌムール・ジャン=バプティストが間の取り方を変えたことで、メレンゲとは別物の「コンパ・ディレクト」という新しいノリが生まれた。",
+"src": [
+[
+"https://www.konpa.info/en/history",
+"konpa.info"
+],
+[
+"https://en.wikipedia.org/wiki/Merengue_music",
+"ウィキペディア（英語）「Merengue music」"
+]
+]
+},
+"i": {
+"t": "初期のコンパの編成やタンブー(太鼓)の叩き方には、ドミニカのメレンゲで使われるタンボーラの構造に通じる響きが残っていた。",
+"src": [
+[
+"https://www.konpa.info/en/history",
+"konpa.info"
+]
+]
+},
+"c": {
+"t": "当時のドミニカでメレンゲが担っていた国民的なダンス音楽という役割に刺激を受け、ヌムール・ジャン=バプティストはハイチ独自の国民的な都市ダンス音楽を打ち立てようとした。",
+"src": []
+}
+},
+"hindustani>ghazal": {
+"r": {
+"t": "ヒンドゥスターニー古典音楽の拍節の枠組みであるタラは、ガザルにも受け継がれている。20世紀にガザルが現代的な形に作り変えられていく中でも、このタラの枠組みは保たれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Ghazal",
+"ウィキペディア（英語）「Ghazal」"
+]
+]
+},
+"h": {
+"t": "ガザルの旋律は、ヒンドゥスターニー古典音楽で用いられるラーガ(定められた音階と旋律の型)に基づいて選ばれ、曲ごとの気分や音階の枠組みを決めている。",
+"src": [
+[
+"https://www.swarganga.org/articles/icmconcepts/icm39",
+"swarganga.org"
+],
+[
+"https://en.wikipedia.org/wiki/Ghazal",
+"ウィキペディア（英語）「Ghazal」"
+]
+]
+},
+"v": {
+"t": "ヒンドゥスターニー古典声楽で使われる音を滑らかにつなぐ装飾(ミーンド)や素早い旋律の揺らし(ムルキー)といった歌唱技巧が、より軽く親しみやすいガザルの歌い方に取り入れられている。",
+"src": [
+[
+"https://www.swarganga.org/articles/icmconcepts/icm39",
+"swarganga.org"
+]
+]
+}
+},
+"cumbia>latin_pop": {
+"r": {
+"t": "クンビアに特徴的な2拍子の体を揺らすダンスビートが、1960年代以降中南米各地のラテンポップの楽曲に広く取り入れられる定番のリズムパターンになった。",
+"src": []
+},
+"i": {
+"t": "クンビアのギロ(ギラチャラカ)が刻む擦過音やアコーディオンの音色が、ラテンポップの編曲に南国風の響きを添える要素として使われるようになった。",
+"src": []
+}
+},
+"tejano>cumbia": {
+"r": {
+"t": "テハーノ(コンフント)音楽に根付いていたポルカ由来の軽快な2拍子のリズムが、テキサスで独自に発展したクンビア・テハーナのリズムの土台に組み込まれた。",
+"src": []
+}
+},
+"cumbia>punta": {
+"r": {
+"t": "ホンジュラスのスペイン語話者にも親しみやすいクンビアの平易な2拍子の踊りのリズムが、「プンタ・クンビア」という融合スタイルを通じて、ガリフナの複雑な多重太鼓リズムの上に重ねられた。",
+"src": []
+},
+"i": {
+"t": "クンビアのアコーディオンやギロの音色が、プンタの伝統的な太鼓(プリメロ・セグンダ)やシシラ(貝殻のシェイカー)に加わる形でプンタ・クンビアの編成に取り入れられた。",
+"src": []
+}
+},
+"punta>cumbia": {
+"r": {
+"t": "ガリフナのプンタに特徴的な、プリメロとセグンダの太鼓が複雑に絡み合う多重のリズムが、「プンタ・クンビア」という融合スタイルを通じてクンビアの単純な2拍子に重ねられた。",
+"src": []
+},
+"i": {
+"t": "プンタの伝統楽器であるプリメロ・セグンダ太鼓とシシラ(貝殻のシェイカー)の音が、プンタ・クンビアの編成の中でクンビア側の演奏にも取り入れられた。",
+"src": []
+}
+},
+"cumbia>garifuna": {
+"r": {
+"t": "1970年代後半以降、伝統的なプンタをエレキギターとベースで現代化した「プンタ・ロック」を中米の広い踊り手に親しみやすくする中で、クンビアの平易な2拍子のリズムが外部から取り込まれる要素の一つになった。",
+"src": []
+},
+"i": {
+"t": "プンタ・ロックの電化されたサウンドには、伝統的なプリメロ・セグンダ太鼓に加えて、クンビア風のアコーディオンやギロの音色、ベースとギターによるダンスポップ風の編曲手法が取り入れられた。",
+"src": []
+}
+},
+"sevillanas>flamenco": {
+"r": {
+"t": "セビジャーナスをはじめとするアンダルシアの民俗舞踊に元々あったサパテアード(足踏み)やカスタネットによる拍の刻み方が、19世紀にフラメンコが民俗舞踊を取り込んで自らの演目を広げていく過程で、フラメンコ風の踊りのリズムの一部として受け継がれた。",
+"src": []
+},
+"c": {
+"t": "セビジャーナスが担っていたセビリャの春祭り(フェリア・デ・アブリル)の民衆的な踊りの文化が、フラメンコの演目にも取り込まれ、専門の踊り手でなくても踊れる親しみやすい演目としてフラメンコの裾野を広げた。",
+"src": []
+}
+},
+"flamenco>sevillanas": {
+"r": {
+"t": "フラメンコのギター奏者が持ち込んだラスゲアード奏法特有の強弱の付け方や裏拍を強調するアクセントが、セビジャーナスの素朴な3拍子の踊りのリズムに、フラメンコらしい揺れのあるノリを加えた。",
+"src": []
+},
+"h": {
+"t": "フラメンコギターで使われる開放弦を生かした和音の押さえ方と、低音弦を装飾的に鳴らすボルドンという奏法が、セビジャーナスの伴奏の和音づけに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フラメンコギターのラスゲアード(かき鳴らし)やゴルペ(表板を叩く奏法)による打楽器のような音が、セビジャーナスの伴奏に加わり、素朴な弾き語りの音より鋭く刻まれた音色になった。",
+"src": []
+},
+"v": {
+"t": "19世紀、フラメンコの芸人がより深みのある歌い方をセビジャーナスに持ち込み、フラメンコのカンテに由来する声の表現が強まった「フラメンコ風セビジャーナス」が生まれた。",
+"src": [
+[
+"https://cardamomo.com/en/origin-of-sevillanas/",
+"cardamomo.com"
+],
+[
+"https://www.salatemple.es/que-son-las-sevillanas/",
+"salatemple.es"
+],
+[
+"https://en.wikipedia.org/wiki/Sevillanas",
+"ウィキペディア（英語）「Sevillanas」"
+]
+]
+},
+"c": {
+"t": "19世紀末にかけてセビジャーナスのフラメンコ化が進み、フェリアではフラメンコ衣装(トラヘ・デ・フラメンカ)を着て踊られるようになった。セビジャーナスは、フラメンコの踊りを習う人が最初に習う演目として定着した。",
+"src": [
+[
+"https://www.salatemple.es/que-son-las-sevillanas/",
+"salatemple.es"
+],
+[
+"https://tablaoflamencolassetas.com/en/flamenco-and-sevillanas/",
+"tablaoflamencolassetas.com"
+],
+[
+"https://en.wikipedia.org/wiki/Sevillanas",
+"ウィキペディア（英語）「Sevillanas」"
+]
+]
+}
+},
+"polka>banda": {
+"r": {
+"t": "ポルカの踊りのリズムは、バンダが取り入れた複数の伝統的な踊りのリズムの一つであり、クンビアやソン、ワルツなどとともにバンダの演奏の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/banda-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Banda_music",
+"ウィキペディア（英語）「Banda music」"
+]
+]
+},
+"c": {
+"t": "ポルカを持ち込んだドイツ系の人々がシナロアなどに多く住み、北部メキシコの音楽に大きな影響を与えた。バンダの吹奏楽の文化も、こうした土地で19世紀半ばに、地域の共同体が軍楽隊をまねて始めたものだった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Banda_music",
+"ウィキペディア（英語）「Banda music」"
+]
+]
+}
+},
+"cumbia>tejano": {
+"r": {
+"t": "クンビアの体を揺らす2拍子の踊りのリズムが、テハーノのバンドがポルカやランチェーラと並んで定番として演奏する踊りのリズムの一つになった。",
+"src": [
+[
+"https://rrpress.utsa.edu/items/ebe07ac5-accd-48e5-b2f0-dc495d02d0ba/full",
+"rrpress.utsa.edu"
+],
+[
+"https://www.sacurrent.com/music/cumbia-how-colombia-made-selena-a-star-2246606/",
+"sacurrent.com「Cumbia: How Colombia made Selena a star」"
+]
+]
+},
+"v": {
+"t": "メキシコのクンビア歌手リゴ・トバルの感傷的な歌い方の様式が、後の世代のクンビア・テハーナの歌い手に受け継がれた。",
+"src": [
+[
+"https://www.sacurrent.com/music/cumbia-how-colombia-made-selena-a-star-2246606/",
+"sacurrent.com「Cumbia: How Colombia made Selena a star」"
+]
+]
+},
+"c": {
+"t": "中南米全域に広がる踊り音楽というクンビアの位置づけが、ドイツ・チェコ系移民のポルカ音楽を土台に発展してきたテハーノに、より広いラテンアメリカ文化とのつながりを与えた。",
+"src": [
+[
+"https://rrpress.utsa.edu/items/ebe07ac5-accd-48e5-b2f0-dc495d02d0ba/full",
+"rrpress.utsa.edu"
+],
+[
+"https://www.britannica.com/art/Tejano-music",
+"ブリタニカ"
+]
+]
+}
+},
+"cumbia>coladeira": {
+"r": {
+"t": "1950年代以降、クンビアをはじめとするラテンアメリカの踊りのリズムが西アフリカで流行し、カーボベルデのコラデイラの作曲にも大きな影響を与えた。ゆったりしたモルナに比べて速く明るいコラデイラのリズムの性格は、この影響を通じて強まった。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/koladera/",
+"eng.caboverdeamusica.online「Koladera」"
+],
+[
+"https://afrocaribbeanroots.org/en/coladeira/",
+"afrocaribbeanroots.org"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+},
+"c": {
+"t": "1970年代、カーボベルデで植民地主義に反対する運動が高まり社会主義国との関係が生まれたことを背景に、クンビアを含むラテンアメリカの音楽の流行がコラデイラへ流れ込み、陽気な踊り歌として発展していく文化的な土壌の一部になった。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/koladera/",
+"eng.caboverdeamusica.online「Koladera」"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+}
+},
+"kompa>merengue": {
+"r": {
+"t": "1960年代から70年代にかけて、コンパのノリがドミニカ共和国のメレンゲの演奏にも取り入れられるようになった。ハイチのコンパの曲を作り直したメレンゲのヒット曲も生まれた。",
+"src": [
+[
+"https://www.afropop.org/articles/39112",
+"afropop.org"
+],
+[
+"https://www.konpa.info/en/history",
+"konpa.info"
+],
+[
+"https://en.wikipedia.org/wiki/Compas",
+"ウィキペディア（英語）「Compas」"
+]
+]
+},
+"c": {
+"t": "コンパがカリブ海全域で人気を集めるダンス音楽になったことで、ハイチとドミニカ共和国という国境を挟んだ両国の踊り音楽の文化交流が活発になり、メレンゲ側もコンパの流行を取り込むようになった。",
+"src": []
+}
 }
 }
