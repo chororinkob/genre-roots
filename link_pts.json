@@ -59172,5 +59172,384 @@
 ]
 ]
 }
+},
+"breakbeat_hardcore>darkcore_dnb": {
+"r": {
+"t": "ブレイクビートハードコアのシンコペートしたブレイクビートが、ダークコアに受け継がれた。ダークコアでは、そのブレイクをタイムストレッチやピッチシフト、逆再生で加工し、幾重にも重ねた多重リズムに作り変えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+},
+"i": {
+"t": "ブレイクビートハードコアで多用された陽気なピアノの音色に代わって、ダークコアではホラー映画から取ったサンプル音と不吉なシンセスタブが前面に出された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"c": {
+"t": "レイヴの高揚感を軸にした明るい雰囲気から、より暗く不穏な世界観へと転換した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+}
+},
+"darkcore_dnb>techstep": {
+"r": {
+"t": "ダークコアの硬くタイトに刻まれるブレイクビートのリズムが、テックステップの機械的なドラムパターンに引き継がれた。",
+"src": []
+},
+"h": {
+"t": "ダークコアの不穏なマイナー調のシンセスタブによる和声感が、テックステップの冷たい和音づかいに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ダークコアの金属的な質感のシンセサウンドやベース音が、テックステップの硬質なサウンドの基盤になった。",
+"src": []
+},
+"c": {
+"t": "ダークコアはテックステップの音楽的起源の一つで、その陰鬱な雰囲気がテックステップの暗く近未来的な雰囲気に引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+]
+]
+}
+},
+"crossbreed>skullstep": {
+"r": {
+"t": "インダストリアルハードコアの速いキックとドラムンベースのブレイクビートを組み合わせたクロスブリードのリズムが、スカルステップに引き継がれた。",
+"src": []
+},
+"i": {
+"t": "クロスブリードの歪んだインダストリアル調のキックやベースの音色が、スカルステップの攻撃的なサウンドの土台になった。",
+"src": []
+},
+"c": {
+"t": "ハードコアとドラムンベースを融合させたクロスブリードのエクストリームなアンダーグラウンド文化が、スカルステップに受け継がれた。",
+"src": []
+}
+},
+"marabi>kwaito": {
+"r": {
+"t": "マラビは、クウェラやムバカンガ、バブルガムなどとともに、クワイトを形づくった複数のリズムの源の一つである。",
+"src": [
+[
+"https://sahistory.org.za/article/history-kwaito-music",
+"sahistory.org.za"
+],
+[
+"https://mixdownmag.com.au/features/columns/musicology-the-history-of-kwaito-identity-and-revolution/",
+"mixdownmag.com.au"
+]
+]
+},
+"h": {
+"t": "マラビの循環する短いコード進行が、クワイトの和声の基盤になった。",
+"src": []
+},
+"i": {
+"t": "マラビのピアノの音色が、クワイトの鍵盤サウンドに引き継がれた。",
+"src": []
+}
+},
+"kwaito>gqom": {
+"r": {
+"t": "クワイトの中でもテンポを速めたダーバン・クワイトと呼ばれる型が、ゴムの起源の一つになった。",
+"src": [
+[
+"https://www.researchgate.net/publication/357382498_Historicising_gqom_as_a_post-kwaito_phenomenon",
+"researchgate.net"
+],
+[
+"https://en.wikipedia.org/wiki/Kwaito",
+"ウィキペディア（英語）「Kwaito」"
+],
+[
+"https://en.wikipedia.org/wiki/Gqom",
+"ウィキペディア（英語）「Gqom」"
+]
+]
+},
+"i": {
+"t": "クワイトで強調されていた重い低音のベースサウンドが、ゴムのさらに強調された重低音ベースに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ゴムは、クワイトに続くポスト・クワイトの動きとして生まれ、パーティ空間との結びつきなどクワイトの文化的な遺産を引き継ぎながら、それに挑むように発展した。洗練されたダンスフロア中心のクラブ文化とは異なり、低予算のDIYによるストリート色の強い文化を築いた。",
+"src": [
+[
+"https://www.researchgate.net/publication/357382498_Historicising_gqom_as_a_post-kwaito_phenomenon",
+"researchgate.net"
+],
+[
+"https://www.factmag.com/2016/01/05/gqom-feature/",
+"factmag.com「Gqom: A deeper look at South Africa's ne」"
+]
+]
+}
+},
+"hyperpop>digicore": {
+"c": {
+"t": "インターネット発で実験的なDIYの制作文化が、ディジコアに受け継がれた。",
+"src": [
+[
+"https://www.npr.org/2025/04/24/nx-s1-5361403/hyperpop-digicore-jane-remover-2hollis-microgenre",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+}
+},
+"fado>marrabenta": {
+"i": {
+"t": "ファドを演奏していたポルトガル人音楽家たちが、ギターやマンドリン、ドラムセットなど西洋の楽器をモザンビークに持ち込み、マラベンタの楽器編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/fado",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Marrabenta",
+"ウィキペディア（英語）「Marrabenta」"
+]
+]
+},
+"c": {
+"t": "ポルトガル植民地支配を通じて持ち込まれたポルトガルの音楽文化が、モザンビークのマラベンタの土台の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Marrabenta",
+"ウィキペディア（英語）「Marrabenta」"
+]
+]
+}
+},
+"fado>morna": {
+"r": {
+"t": "ファドのゆったりとした、間を活かした感傷的なリズムの取り方が、モルナに引き継がれた。",
+"src": []
+},
+"h": {
+"t": "ファドのマイナー調を基調とした哀愁的な和声進行が、モルナの和声感に引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ファドで用いられるポルトガルギターの音色が、モルナのギター使用に反映された。",
+"src": []
+},
+"v": {
+"t": "ファドのサウダージを込めた感傷的な歌唱法が、モルナの歌い方に引き継がれた。",
+"src": []
+}
+},
+"deconstructed_club>hyperpop": {
+"r": {
+"t": "四つ打ちの定型から外れた、断片的で不規則なビート構造が、ハイパーポップに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "無調的で金属的な、プラスチッキーな質感のシンセサウンドが、SOPHIEを介してハイパーポップのバブルガム・ベース的な音響に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "SOPHIEのピッチシフトや声の加工は、ハイパーポップの先駆けとされる。高く加工された声であっても明瞭で人間味を残した点が、ハイパーポップのボーカル処理に引き継がれた。",
+"src": [
+[
+"https://www.cusas.socanth.cam.ac.uk/just-like-we-never-said-goodbye-queer-affect-temporality-and-materiality-in-sophies-music/",
+"cusas.socanth.cam.ac.uk"
+],
+[
+"https://pitchfork.com/features/article/how-sophies-music-inspired-a-generation-of-underground-artists/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Deconstructed_club",
+"ウィキペディア（英語）「Deconstructed club」"
+]
+]
+},
+"c": {
+"t": "クラブミュージックの前衛的な実験精神が、PC Music周辺のインターネット発のDIY文化を介してハイパーポップに取り入れられた。",
+"src": []
+}
+},
+"denpa_song>hyperpop": {
+"r": {
+"t": "速いBPMで突き進む電波ソングの曲調が、ハイパーポップの性急なテンポ感に通じている。",
+"src": []
+},
+"i": {
+"t": "チープで安価なシンセサウンドによるキッチュな質感が、電波ソングからハイパーポップの誇張されたデジタル的な音色に通じている。",
+"src": []
+},
+"v": {
+"t": "わざと音程を外した甲高く舌足らずな電波ソングの歌い方が、ハイパーポップのピッチ加工された過剰なボーカルに通じている。",
+"src": []
+},
+"c": {
+"t": "オタク文化・インターネット発の過剰なポップ性が、ハイパーポップのインターネットミーム文化に通じている。",
+"src": []
+}
+},
+"noise>power_noise": {
+"i": {
+"t": "ノイズ音楽が持つ歪んだ音響という性質は、パワーノイズにも受け継がれ、歪ませたドラムマシンのキック音という中心的な音色に表れている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_noise",
+"ウィキペディア（英語）「Power noise」"
+]
+]
+},
+"c": {
+"t": "反体制的で実験的なノイズ音楽のアンダーグラウンド文化が、インダストリアル・EBM系のクラブシーンと結びつきながらパワーノイズに引き継がれた。",
+"src": []
+}
+},
+"noise>hyperpop": {
+"i": {
+"t": "過剰なディストーションによる音響的飽和というノイズ音楽の美学が、ハイパーポップのシンセ処理に取り入れられている。",
+"src": []
+},
+"v": {
+"t": "ボーカルを過剰に歪ませ飽和させるノイズ音楽的な音響処理が、ハイパーポップの歪んだボーカル処理に取り入れられている。",
+"src": []
+}
+},
+"breakbeat_hardcore>big_beat": {
+"r": {
+"t": "ブレイクビートハードコアの高速なブレイクビートのドラムパターンが、テンポを落としながらビッグビートのグルーヴに引き継がれた。",
+"src": [
+[
+"https://www.npr.org/2011/08/19/139754112/the-big-beat-revolution-11-essential-songs",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Big_beat",
+"ウィキペディア（英語）「Big beat」"
+]
+]
+},
+"i": {
+"t": "ブレイクビートハードコアのサンプリングされたドラムブレイクやシンセの音色が、ビッグビートのサンプリング主体のサウンドに引き継がれた。",
+"src": []
+},
+"c": {
+"t": "レイヴシーンの高揚感に満ちたエネルギーが、より大衆的でロック色の強いビッグビートの文化に引き継がれた。",
+"src": [
+[
+"https://www.npr.org/2011/08/19/139754112/the-big-beat-revolution-11-essential-songs",
+"npr.org"
+],
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+]
+]
+}
+},
+"japanoise>power_noise": {
+"r": {
+"t": "メルツバウらジャパノイズの音楽家が用いる、反復する目立ったリズムパルスが、パワーノイズの明確なビート構造に引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_noise",
+"ウィキペディア（英語）「Power noise」"
+]
+]
+},
+"i": {
+"t": "ジャパノイズの過剰に歪んだハーシュな電子音響が、パワーノイズの攻撃的な音色の土台の一つになった。",
+"src": []
+},
+"c": {
+"t": "ジャパノイズの過激でアンダーグラウンドな実験音楽の文化が、パワーノイズに引き継がれた。",
+"src": []
+}
+},
+"nightcore>hyperpop": {
+"r": {
+"t": "ナイトコアで曲のテンポを大きく上げる手法が、ハイパーポップの性急で駆け抜けるようなビート感に引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"v": {
+"t": "ピッチを上げてキーキーとした甲高い声に加工するナイトコアのボーカル処理が、ハイパーポップのボーカルピッチ加工に直接取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"c": {
+"t": "ナイトコアは、2003年ごろからLimeWireで、2006年ごろからYouTubeで広まったインターネット発のリミックス文化である。そのネットの地下文化は、SoundCloudのナイトコア・シーンを通じてハイパーポップに引き継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://pitchfork.com/features/article/the-lost-promises-of-hyperpoptimism/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Nightcore",
+"ウィキペディア（英語）「Nightcore」"
+]
+]
+}
+},
+"kwela>kwaito": {
+"r": {
+"t": "クウェラは、1950年代の南アフリカで生まれたリズムで、マラビやムバカンガ、バブルガムなどとともに、クワイトを形づくった複数のリズムの源の一つである。",
+"src": [
+[
+"https://sahistory.org.za/article/history-kwaito-music",
+"sahistory.org.za"
+],
+[
+"https://mixdownmag.com.au/features/columns/musicology-the-history-of-kwaito-identity-and-revolution/",
+"mixdownmag.com.au"
+]
+]
+},
+"c": {
+"t": "南アフリカの都市部の若者のストリート文化が、クウェラからクワイトに引き継がれた。",
+"src": []
+}
 }
 }
