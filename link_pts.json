@@ -39606,5 +39606,417 @@
 ]
 ]
 }
+},
+"thrash_metal>death_metal": {
+"r": {
+"t": "スラッシュメタルの高速なダブルベースドラムと細かく刻むリフを土台に、デスメタルはさらに不規則で高速なブラストビートを定着させ、荒々しい疾走感を強めた。",
+"src": [
+[
+"https://knowledge.uchicago.edu/records/x19jb-rc120/files/Walch_uchicago_0330D_17118.pdf?download=1",
+"knowledge.uchicago.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"h": {
+"t": "スラッシュメタルの曲作りを土台に、デスメタルでは曲の構成がより複雑になり、リフもより重く暗い響きへと変化した。",
+"src": [
+[
+"https://www.allmusic.com/style/death-metal-ma0000002547",
+"AllMusic"
+],
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだダウンチューニングのギターサウンドを土台に、デスメタルはチューニングをさらに下げて重く濁った音色を作り、陰惨な響きを強めた。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"v": {
+"t": "スラッシュメタルの鋭く叫ぶようなシャウト唱法から、デスメタルでは喉を低く唸らせるグロウル唱法へと発展し、禍々しい声の表現が確立した。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"c": {
+"t": "スラッシュメタルの荒んだ歌詞や死への執着を土台に、デスメタルではそれをさらに極端にして、死・痛み・苦しみだけを扱う世界観へと変化した。",
+"src": [
+[
+"https://www.allmusic.com/style/death-metal-ma0000002547",
+"AllMusic"
+]
+]
+}
+},
+"thrash_metal>black_metal": {
+"r": {
+"t": "スラッシュメタルの高速な8分・16分刻みのダウンピッキングを土台に、ブラックメタルはそれをより単調に反復させた性急なビートへと発展させた。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだギターサウンドを土台に、ブラックメタルはトレモロピッキングを多用した冷ややかで薄い音の壁を作り出した。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"v": {
+"t": "スラッシュメタルの叫ぶようなシャウト唱法から、ブラックメタルではかすれた高音のシュリークへと発展し、陰鬱で邪悪な声の表現が確立した。",
+"src": []
+}
+},
+"speed_metal>thrash_metal": {
+"r": {
+"t": "スピードメタルの高速なテンポが、スラッシュメタルの疾走感あるビートの土台になった。",
+"src": [
+[
+"https://academic.oup.com/book/62310/chapter/552774328",
+"academic.oup.com"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_metal",
+"ウィキペディア（英語）「Speed metal」"
+]
+]
+}
+},
+"death_metal>thrash_metal": {
+"i": {
+"t": "デスメタルの低くチューニングされた重厚なギターサウンドが、デスラッシュと呼ばれる融合サウンドの中でスラッシュメタルのリフに取り入れられ、より低音で重い音色が生まれた。",
+"src": []
+},
+"v": {
+"t": "デスメタルの低く唸るグロウル唱法が、デスラッシュと呼ばれる融合サウンドの中でスラッシュメタルの歌唱に取り入れられ、攻撃的で陰惨な声の表現が加わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+}
+},
+"black_metal>thrash_metal": {
+"r": {
+"t": "ブラックメタルの先駆けであるVenomの速いテンポと荒々しい演奏が、パンクの速さと単純さをメタルに持ち込み、スラッシュメタルの疾走感あるビートの土台になった。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Welcome_to_Hell",
+"ウィキペディア（英語）「Welcome to Hell」"
+]
+]
+},
+"i": {
+"t": "第1波ブラックメタルを代表するVenomの歪んだ荒々しいギターサウンドと生々しい録音が、スラッシュメタルの攻撃的な音作りの基礎になった。",
+"src": [
+[
+"https://thequietus.com/interviews/forging-black-metal-cronos-of-venom-talks-about-the-genesis-of-a-genre/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Welcome_to_Hell",
+"ウィキペディア（英語）「Welcome to Hell」"
+],
+[
+"https://en.wikipedia.org/wiki/Venom_(band)",
+"ウィキペディア（英語）「Venom (band)」"
+]
+]
+},
+"c": {
+"t": "ブラックメタルの先駆けであるVenomが打ち出した悪魔的なイメージが、スラッシュメタルのバンドの世界観や見た目に取り入れられた。",
+"src": [
+[
+"https://thequietus.com/interviews/forging-black-metal-cronos-of-venom-talks-about-the-genesis-of-a-genre/",
+"thequietus.com"
+],
+[
+"https://en.wikipedia.org/wiki/Venom_(band)",
+"ウィキペディア（英語）「Venom (band)」"
+]
+]
+}
+},
+"thrash_metal>groove_metal": {
+"r": {
+"t": "スラッシュメタルの細かく刻むダウンピッキングのリフワークが、グルーヴメタルではテンポを落として拍の間を強調する揺れるようなグルーヴ感のリズムへと作り変えられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Groove_metal",
+"ウィキペディア（英語）「Groove metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Pantera",
+"ウィキペディア（英語）「Pantera」"
+],
+[
+"https://en.wikipedia.org/wiki/Exhorder",
+"ウィキペディア（英語）「Exhorder」"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだパワーコード主体のギターサウンドが、グルーヴメタルではさらにチューニングを下げた重厚な音色へと発展した。",
+"src": [
+[
+"https://www.guitarworld.com/lessons/guitar-strength-10-commandments-playing-guitar-style-dimebag-darrell-part-2",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/Groove_metal",
+"ウィキペディア（英語）「Groove metal」"
+]
+]
+}
+},
+"thrash_metal>crossover_thrash": {
+"r": {
+"t": "スラッシュメタルの高速なダウンピッキングと疾走感のあるビートが、クロスオーバースラッシュではハードコアパンク由来の性急なビートと組み合わされた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Crossover_thrash",
+"ウィキペディア（英語）「Crossover thrash」"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだ攻撃的なギターリフの音作りが、クロスオーバースラッシュのパンクと融合したサウンドに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Crossover_thrash",
+"ウィキペディア（英語）「Crossover thrash」"
+]
+]
+}
+},
+"thrash_metal>war_metal": {
+"r": {
+"t": "スラッシュメタルの高速な疾走感のあるビートが、ウォーメタルの演奏の随所に取り入れられた。",
+"src": [
+[
+"https://knowledge.uchicago.edu/records/x19jb-rc120/files/Walch_uchicago_0330D_17118.pdf?download=1",
+"knowledge.uchicago.edu"
+],
+[
+"https://hearingaidmagazine.com/genrewise-an-exhibition-of-obscure-music-war-metal",
+"hearingaidmagazine.com「Genre-Wise: An Exhibition of Obscure Mus」"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだ攻撃的なギターサウンドが、ウォーメタルの粗く破壊的な音作りに取り入れられた。",
+"src": []
+}
+},
+"hardcore_punk>thrash_metal": {
+"r": {
+"t": "ハードコアパンクの性急で高速な演奏スタイルが、スラッシュメタルの速いテンポに取り入れられた。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"i": {
+"t": "ハードコアパンクのシンプルで荒々しいパワーコード主体のギターサウンドが、スラッシュメタルのリフの音作りに取り入れられた。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの反骨的な姿勢が、メタリカやスレイヤーをはじめとするスラッシュメタルのバンドに取り入れられ、その気風を形作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+}
+},
+"thrash_metal>japanese_metal": {
+"r": {
+"t": "スラッシュメタルの高速なダウンピッキングと疾走感のあるビートが、UNITEDやOUTRAGEなど日本のバンドの演奏に取り入れられた。",
+"src": [
+[
+"https://outrage-jp.com/biography/",
+"outrage-jp.com"
+],
+[
+"https://www.metalsucks.net/2021/12/14/15-of-the-best-old-school-80s-thrash-bands-from-japan/",
+"metalsucks.net"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_heavy_metal",
+"ウィキペディア（英語）「Japanese heavy metal」"
+]
+]
+},
+"c": {
+"t": "スラッシュメタルの世界的な広がりを受けて、日本でも1980年代前半にUnited・Outrage・Aionといったバンドが登場し、スラッシュのムーブメントを形作った。",
+"src": [
+[
+"https://www.metalsucks.net/2021/12/14/15-of-the-best-old-school-80s-thrash-bands-from-japan/",
+"metalsucks.net"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_heavy_metal",
+"ウィキペディア（英語）「Japanese heavy metal」"
+]
+]
+}
+},
+"thrash_metal>power_metal": {
+"r": {
+"t": "スラッシュメタルの高速なテンポと疾走感のあるビートが、パワーメタルの速くエネルギッシュなリズムの基盤の一つになった。",
+"src": [
+[
+"https://www.loudersound.com/features/helloween-keeper-of-seven-keys",
+"loudersound.com"
+],
+[
+"https://www.deathmetal.org/article/introduction-to-power-metal-part-i-origins-and-influences/",
+"deathmetal.org"
+]
+]
+}
+},
+"thrash_metal>grindcore": {
+"r": {
+"t": "スラッシュメタルの高速なビートを土台に、グラインドコアはそれをさらに加速させてブラストビートを生み出した。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://www.allmusic.com/style/grindcore-ma0000004452",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "スラッシュメタルの歪んだ攻撃的なギターサウンドが、グラインドコアの激しい音作りに取り入れられた。",
+"src": []
+}
+},
+"d_beat>thrash_metal": {
+"r": {
+"t": "ディスチャージが特徴とした速さが、スラッシュメタルの高速で疾走感あるビートに取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/features/10-bands-that-wouldnt-exist-without-discharge",
+"loudersound.com"
+],
+[
+"https://www.yahoo.com/entertainment/music/articles/getting-off-bus-could-attacked-123848358.html",
+"yahoo.com"
+],
+[
+"https://en.wikipedia.org/wiki/Discharge_(band)",
+"ウィキペディア（英語）「Discharge (band)」"
+]
+]
+},
+"i": {
+"t": "ディスチャージのざらついた音が、スラッシュメタルバンドのニュークリア・アソールトのベースの音作りに大きな影響を与えた。",
+"src": [
+[
+"https://rettman.substack.com/p/from-the-nyhc-book-archives-dan-lilker",
+"rettman.substack.com"
+]
+]
+}
+},
+"thrash_metal>japanese_hardcore": {
+"i": {
+"t": "スラッシュメタルの整った音作りが、Lip Creamのアルバム『Kill Ugly Pop』のプロダクションに取り入れられ、荒いハードコアよりもスラッシュメタル作品に近い仕上がりになった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/lip-cream-guide",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"v": {
+"t": "スラッシュメタルの激しい唱法が、Lip Creamの楽曲『9 Shocks Terror』のボーカルに全面的に取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/lip-cream-guide",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+}
 }
 }
