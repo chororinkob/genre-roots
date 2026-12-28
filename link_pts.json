@@ -47607,5 +47607,463 @@
 ]
 ]
 }
+},
+"bebop>cool_jazz": {
+"h": {
+"t": "ビバップで高度化した和声の技法を踏まえながらも、クールジャズはそれを切り詰め、音数の少ないまばらな和声へと変えた。",
+"src": [
+[
+"https://www.ebsco.com/research-starters/music/davis-develops-1950s-cool-jazz/",
+"ebsco.com"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://timeline.carnegiehall.org/genres/cool-jazz",
+"timeline.carnegiehall.org"
+]
+]
+},
+"c": {
+"t": "クールジャズは、ビバップの複雑さを乗り越えようとする意識から生まれた。担い手の多くはビバップの現場を経て移ってきた演奏家で、モダン・ジャズ・カルテットのジョン・ルイスとミルト・ジャクソンはパーカーのコンボやガレスピーのビッグバンドの出身であり、マイルス・デイビスもパーカーの五重奏団に加わっていた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/cool-jazz",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.ebsco.com/research-starters/music/davis-develops-1950s-cool-jazz/",
+"ebsco.com"
+],
+[
+"https://www.britannica.com/biography/Charlie-Parker",
+"ブリタニカ"
+]
+]
+}
+},
+"bebop>post_bop": {
+"r": {
+"t": "ビバップで確立されたライドシンバルを軸にした速いスウィング感を土台に、ポストバップは拍の感じ方そのものを自在に伸び縮みさせる演奏へと発展させた。",
+"src": [
+[
+"https://www.britannica.com/biography/Kenny-Clarke",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+]
+]
+},
+"h": {
+"t": "ビバップの速いコード進行に基づく即興の語法を受け継ぎながら、ポストバップはモードや複雑なテンションコードを重ね、より自由な和声へと広げた。",
+"src": [
+[
+"https://mtosmt.org/issues/mto.20.26.3/mto.20.26.3.baker.html",
+"mtosmt.org"
+],
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+]
+]
+}
+},
+"cool_jazz>post_bop": {
+"r": {
+"t": "クールジャズで培われた、力を抜いて抑えた拍の感覚が、ポストバップの強いアクセントを避けた繊細なブラッシュワークや間を生かした演奏に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "クールジャズで好まれたフレンチホルンやフリューゲルホルンなど柔らかい音色の楽器づかいが、ポストバップの編成にも取り入れられた。",
+"src": []
+}
+},
+"bebop>free_jazz": {
+"r": {
+"t": "ビバップの演奏に一部触発されながらも、フリージャズは決まりきった拍子やテンポの型そのものから離れた。ただし脈動やスウィング感は保たれ、加速と減速によって波のように動くリズムを作り出した。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Free_jazz",
+"ウィキペディア（英語）「Free jazz」"
+]
+]
+},
+"h": {
+"t": "ビバップで極限まで複雑化したコード進行に基づく即興の語法を踏まえたうえで、フリージャズはコード進行そのものを手放し、調性にとらわれない自由な即興を展開するようになった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Charlie-Parker",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Free_jazz",
+"ウィキペディア（英語）「Free jazz」"
+]
+]
+},
+"c": {
+"t": "フリージャズは、パーカーが切り開いた革命に一部触発された、それまでの流れからの急な断絶として生まれた。コールマン、コルトレーン、アイラーといったフリージャズの主要な担い手は、いずれもパーカーの系譜を継ぐ演奏家だった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Charlie-Parker",
+"ブリタニカ"
+]
+]
+}
+},
+"dance_pop>j_pop_idol": {
+"r": {
+"t": "ダンスポップの四つ打ちを基調にした踊るためのビートが、アイドルの楽曲にも取り入れられ、振り付けを伴うパフォーマンス向けの曲調に生かされた。",
+"src": []
+}
+},
+"swing_jazz>bebop": {
+"r": {
+"t": "スウィング期に確立されたウォーキングベースや裏拍を感じさせる刻み方を受け継ぎながら、ビバップはそれを踏み台にしてより速いテンポでの演奏へと発展させた。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Kenny-Clarke",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bebop",
+"ウィキペディア（英語）「Bebop」"
+]
+]
+},
+"h": {
+"t": "ウディ・ハーマンやチャーリー・バーネットの楽団による、スウィング後期の和声の実験が、次に来るビバップを先取りするものとなった。ビバップはこうした流れを受けて、従来のジャズの和声に代理コードを重ねていった。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/bebop",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "スウィング期のビッグバンドで腕を磨いたディジー・ガレスピーやチャーリー・パーカーらが、そのまま新しい即興音楽の担い手となり、ミントンズ・プレイハウスなど小さなクラブを拠点にビバップの文化を築いていった。",
+"src": [
+[
+"https://www.britannica.com/biography/Dizzy-Gillespie",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Charlie-Parker",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Minton's_Playhouse",
+"ウィキペディア（英語）「Minton's Playhouse」"
+]
+]
+}
+},
+"bebop>hard_bop": {
+"r": {
+"t": "ハードバップはビバップの枠組みを引き継ぎながら、そこにブルース由来の要素やアフロ・ラテンのリズム、反復するベースのリフを加えて演奏した。拍の運びは複雑さを抑え、より中庸なテンポを好むようになった。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/hard-bop",
+"timeline.carnegiehall.org「History of Hard Bop」"
+],
+[
+"https://www.britannica.com/art/hard-bop",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ビバップで磨かれたII-V-Iを軸にした速いコード進行の語法を基盤としながら、ハードバップはそこにブルースやゴスペルに通じる響きを重ねていった。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/hard-bop",
+"timeline.carnegiehall.org「History of Hard Bop」"
+],
+[
+"https://www.britannica.com/art/hard-bop",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "ハードバップ期の歌手は、ビバップの革新者たちが生み出した楽器ソロに歌詞をつけて歌うヴォーカリーズという歌い方を広めた。この手法を考え出したのはエディ・ジェファーソンとされる。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/hard-bop",
+"timeline.carnegiehall.org「History of Hard Bop」"
+]
+]
+},
+"c": {
+"t": "ハードバップは、ビバップの要素に立ち返りながらクールジャズに見られたヨーロッパの影響に反発する形で生まれた。ビバップの奏者たちがゴスペルやブルース、R&Bの語法に向かっていった動きであり、公民権運動期という時代背景を持っていた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/hard-bop",
+"timeline.carnegiehall.org「History of Hard Bop」"
+],
+[
+"https://www.ebsco.com/research-starters/music/davis-develops-1950s-cool-jazz/",
+"ebsco.com"
+]
+]
+}
+},
+"bebop>modal_jazz": {
+"h": {
+"t": "ビバップで鍛えられた複雑な和声感覚と卓越した即興技術を土台にしながら、モーダルジャズはジョージ・ラッセルの理論に基づき、コード進行から離れて少数の旋法だけで長い即興を展開する手法へと転じた。",
+"src": [
+[
+"https://www.britannica.com/biography/Miles-Davis",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Modal_jazz",
+"ウィキペディア（英語）「Modal jazz」"
+],
+[
+"https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization",
+"ウィキペディア（英語）「Lydian Chromatic Concept of Tonal Organi」"
+]
+]
+},
+"i": {
+"t": "ビバップの小編成コンボによるサックスとトランペットを中心とした音色の編成を受け継ぎ、モーダルジャズも同じ楽器構成のまま長いモードに基づくソロを展開した。",
+"src": []
+}
+},
+"cool_jazz>modal_jazz": {
+"r": {
+"t": "クールジャズで培われたゆったりと力を抜いたリズムの感覚が、モーダルジャズの余白を生かした落ち着いたグルーヴにも引き継がれた。",
+"src": []
+},
+"i": {
+"t": "クールジャズで磨かれたマイルス・デイビスのミュートを使った柔らかいトランペットの音色が、モーダルジャズでもそのまま生かされた。",
+"src": []
+}
+},
+"bebop>third_stream": {
+"r": {
+"t": "ビバップで磨かれたスウィングする即興のフレージングが、サードストリームではクラシックの形式と組み合わされながらも演奏の基盤として保たれた。",
+"src": []
+},
+"h": {
+"t": "ビバップで確立されたコード進行に基づく即興の語法が、サードストリームではクラシックの対位法や楽曲形式と組み合わされる形で用いられた。",
+"src": []
+},
+"i": {
+"t": "ビバップのコンボ編成で培われたサックスやトランペットの音色が、サードストリームでは管弦楽器と組み合わされる形で生かされた。",
+"src": []
+},
+"c": {
+"t": "ビバップは、踊るための音楽から聴くための音楽へとジャズを引き上げ、ジャズを少数の鑑賞者に向けた芸術とした。1948年にガレスピー楽団に加わっていたジョン・ルイスはビバップの出身で、クラシック音楽を学んだのちシュラーとともにサードストリームを主導した。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Jazz-at-the-crossroads",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Modern-Jazz-Quartet",
+"ブリタニカ"
+]
+]
+}
+},
+"cool_jazz>third_stream": {
+"r": {
+"t": "クールジャズで抑えられたゆったりとしたテンポ感が、サードストリームにおける室内楽のように落ち着いた演奏のリズムへと受け継がれた。",
+"src": []
+},
+"h": {
+"t": "クールジャズでギル・エヴァンスらの編曲を通じて磨かれた厚みのある和声感覚が、サードストリームにおけるクラシックの和声とジャズの和声を組み合わせる試みの土台になった。",
+"src": []
+},
+"i": {
+"t": "クールジャズの「クールの誕生」ノネットで取り入れられたフレンチホルンやチューバといったクラシックの楽器の音色が、サードストリームの編成にそのまま受け継がれた。",
+"src": []
+},
+"c": {
+"t": "クールジャズを代表するモダン・ジャズ・カルテットのジョン・ルイスは、バッハなどクラシック音楽を学んでフーガを書き、『クールの誕生』の編曲者の一人でもあった。1950年代にはこうしたジャズ奏者がバルトークまで含むクラシックを学ぶ流れがあり、ルイスはシュラーとともに、ジャズとクラシックを組み合わせるサードストリームを主導した。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Modern-Jazz-Quartet",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/cool-jazz",
+"ブリタニカ「Cool jazz」"
+],
+[
+"https://www.britannica.com/biography/Miles-Davis",
+"ブリタニカ"
+]
+]
+}
+},
+"post_disco>dance_pop": {
+"r": {
+"t": "ポストディスコは、四つ打ちに頼らず2拍目と4拍目を強調する中庸なテンポのビートを、音数を絞ったミニマルな作りでまとめ上げた。ダンスポップは、この削ぎ落とされたビートづくりを土台として現れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Boogie_(genre)",
+"ウィキペディア（英語）「Boogie (genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+},
+"i": {
+"t": "ポストディスコは、シンセサイザーやシーケンサー、ドラムマシン、ミニムーグによるベース音を中心に据えた。ダンスポップは、ポストディスコを含む系統から生まれ、シーケンサーとシンセサイザーを多用する音楽として受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+]
+]
+},
+"c": {
+"t": "ポストディスコは、プロデューサーとDJが主導する音楽だった。ダンスポップは、このポストディスコ由来のクラブ向けでプロデューサー主導という性格を受け継いで現れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Dance-pop",
+"ウィキペディア（英語）「Dance-pop」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-disco",
+"ウィキペディア（英語）「Post-disco」"
+]
+]
+}
+},
+"art_pop>glam_rock": {
+"c": {
+"t": "アートポップが取り入れた美術学校仕込みの感性やアンディ・ウォーホルらのポップアートに通じる視覚表現が、グラムロックの作り込まれた舞台衣装や性別の枠を超えたキャラクター表現に引き継がれた。",
+"src": [
+[
+"https://www.tate.org.uk/tate-etc/issue-27-spring-2013/youre-so-sheer-youre-so-chic-teenage-rebel-week",
+"tate.org.uk"
+],
+[
+"https://www.pbs.org/wnet/americanmasters/archive/interview/david-bowie/",
+"pbs.org"
+]
+]
+}
+},
+"dance_pop>new_jack_swing": {
+"r": {
+"t": "ダンスポップで確立された打ち込みによる規則正しいダンスビートの作り方が、ニュージャックスウィングにも引き継がれ、そこにヒップホップ由来のスウィングする符割りが重ねられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+]
+]
+},
+"i": {
+"t": "ニュージャックスウィングは、デジタルシンセサイザーやドラムマシンによる音作りを、ダンスポップとヒップホップ双方の制作技法を組み合わせる形で受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/topic/New-jack-swing-1688519",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/New_jack_swing",
+"ウィキペディア（英語）「New jack swing」"
+]
+]
+}
+},
+"bebop>latin_jazz": {
+"r": {
+"t": "ガレスピーとポソによる「マンテカ」などの演奏は、ビバップとアフロ・キューバンのリズムを結びつけ、「キューボップ」と呼ばれる流れを作った。ラテン調のAセクションに続けてソロ部分をスウィングさせる形が定番になり、ガレスピーの楽団はポソが刻む均等な8分音符の上で、ビバップ風にスウィングする8分音符を重ね続けた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Afro-Cuban_jazz",
+"ウィキペディア（英語）「Afro-Cuban jazz」"
+]
+]
+},
+"h": {
+"t": "ビバップで培われた複雑なコード進行や和声に基づく即興の語法が、1947年のディジー・ガレスピーとチャノ・ポソの共演によるキューボップに持ち込まれた。「マンテカ」では、ガレスピーが書いたブリッジの部分が、ジャズらしい和声の構造を与えた。",
+"src": [
+[
+"https://nmaahc.si.edu/explore/stories/harmonious-mixes",
+"nmaahc.si.edu"
+],
+[
+"https://www.britannica.com/art/jazz/Cool-jazz-enters-the-scene",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Afro-Cuban_jazz",
+"ウィキペディア（英語）「Afro-Cuban jazz」"
+]
+]
+}
+},
+"cool_jazz>vocal_jazz": {
+"v": {
+"t": "クールジャズの、力の抜けた抑えた演奏スタイルにならい、1950年代の歌手たちはビブラートを抑えた柔らかく落ち着いた歌い方を取り入れるようになった。",
+"src": [
+[
+"https://www.britannica.com/biography/Chet-Baker",
+"ブリタニカ"
+],
+[
+"https://www.nypl.org/blog/2020/08/20/june-christy-cool-school",
+"nypl.org"
+],
+[
+"https://en.wikipedia.org/wiki/Vocal_jazz",
+"ウィキペディア（英語）「Vocal jazz」"
+]
+]
+}
 }
 }
