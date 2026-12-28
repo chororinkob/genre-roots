@@ -36378,5 +36378,424 @@
 ]
 ]
 }
+},
+"alt_rock>grunge": {
+"h": {
+"t": "静かな場面と激しい場面を急に切り替える曲の作り方を受け継いだ。ピクシーズが広めたこの構成は、ニルヴァーナをはじめとするグランジのバンドに大きな影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/topic/Pixies",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"i": {
+"t": "ソニック・ユースが追求した自由なノイズや、歪みを幾重にも重ねて作る「組織されたノイズ」の音作りを受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/alternative-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"v": {
+"t": "内省的で暗い歌詞を、叫ぶように吐き出すしゃがれた声で歌う歌い方を受け継いだ。",
+"src": []
+},
+"c": {
+"t": "ハードコアパンクのDIY倫理を受け継ぎ、独立レーベルのサブ・ポップで育った。ソニック・ユースがシアトルのバンドを後押しし、独立性を重んじる気風を強めた。",
+"src": [
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+}
+},
+"alt_rock>indie_rock": {
+"h": {
+"t": "技巧を誇示せず、シンプルなギターコードの繰り返しでメロディを前面に出す作曲の姿勢を受け継いだ。",
+"src": []
+},
+"i": {
+"t": "高価な機材や過剰な加工を避けた、安いアンプで録ったようなローファイなギターの音色を受け継いだ。",
+"src": []
+}
+},
+"alt_rock>shoegaze": {
+"i": {
+"t": "ジーザス・アンド・メリー・チェインが重ねた歪みとフィードバックの録音を受け継ぎ、リバーブやディレイ、コーラス、トレモロ、ディストーションを幾重にも重ねて分厚い「音の壁」を作る音作りへと発展させた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Jesus-and-Mary-Chain",
+"ブリタニカ"
+],
+[
+"https://www.soundonsound.com/techniques/classic-tracks-my-bloody-valentine-only-shallow",
+"soundonsound.com"
+],
+[
+"https://www.theguardian.com/music/2021/may/27/my-bloody-valentine-kevin-shields-band-killing-songs",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+},
+"v": {
+"t": "コクトー・ツインズのエリザベス・フレイザーや、マイ・ブラッディ・ヴァレンタインに通じる、歌詞を明瞭に聞かせず楽器の音に溶け込ませる、ささやくような浮遊感のある歌い方を受け継いだ。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/may/27/my-bloody-valentine-kevin-shields-band-killing-songs",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+}
+},
+"alt_rock>britpop": {
+"i": {
+"t": "コーラス・エフェクトできらびやかに鳴らすジャングリーなギターの音色を受け継いだ。",
+"src": []
+},
+"c": {
+"t": "アメリカのグランジの暗い世界観への反動として、英国らしさや労働者階級の誇りを前面に押し出す文化を形づくった。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+}
+},
+"alt_rock>indie_pop": {
+"h": {
+"t": "技巧より素朴さを優先した、シンプルで甘いポップなコード進行を受け継いだ。",
+"src": []
+}
+},
+"indie_rock>alt_rock": {
+"h": {
+"t": "ハスカー・ドゥがパンクにポップなメロディを融合させ、ピクシーズがパンクの攻撃性とポップなメロディを組み合わせたように、技巧の誇示よりもメロディを前面に出すソングライティングの作法を受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/topic/Husker-Du",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Pixies",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "R.E.M.やハスカー・ドゥ、ソニック・ユースが、独自の路線やアンダーグラウンドらしさを保ったままメジャーへ進んだように、独立レーベルのDIY精神を保ったまま主流の人気を得ていく姿勢を受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/alternative-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Husker-Du",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+]
+]
+}
+},
+"alt_rock>post_rock": {
+"i": {
+"t": "ギターをリフや旋律のためではなく、質感と雰囲気を作る道具として使う発想を受け継いだ。ディレイやディストーション、Eボウ、ループ、変則チューニングといった加工は、シューゲイザーや轟音系インディーから直接受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+],
+[
+"https://www.thewire.co.uk/in-writing/book-extracts/p=9949",
+"thewire.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Post-rock",
+"ウィキペディア（英語）「Post-rock」"
+]
+]
+},
+"v": {
+"t": "声を歌詞を伝える手段ではなく、器楽的なパターンの一つとして扱う歌い方を受け継いだ。歌詞は聞き取りにくくなるか消えることもあり、ボーカルは「追加の楽器」として扱われる。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/book-extracts/p=9949",
+"thewire.co.uk"
+],
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "歌ものを中心にしたインディーや、ウルフハウンズのような轟音ギターのシーンから出てきたバンドが多く、より独立的で商業性の低い気風を受け継いだ。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/book-extracts/p=9949",
+"thewire.co.uk"
+],
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"arena_rock>alt_rock": {
+"c": {
+"t": "1970年代のロックスターの行き過ぎや商業化への反動として、独立レーベルやアンダーグラウンドの媒体を拠点に、気取らない服装や態度で主流文化の商業主義を拒む文化を形づくった。",
+"src": [
+[
+"https://www.britannica.com/art/rock-music/Challenges-to-mainstream-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/alternative-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Alternative_rock",
+"ウィキペディア（英語）「Alternative rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+}
+},
+"alt_rock>pop_rock": {
+"h": {
+"t": "サビで印象づけるキャッチーなコード進行とコーラス重視の作曲を受け継いだ。",
+"src": []
+}
+},
+"pop_rock>alt_rock": {
+"h": {
+"t": "覚えやすいコーラスを核に据えたキャッチーなコード進行を取り入れた。",
+"src": []
+},
+"i": {
+"t": "過度な歪みを抑えた、洗練されたクリーンなプロダクションのギターの音色を取り入れた。",
+"src": []
+}
+},
+"alt_rock>ccm": {
+"i": {
+"t": "フォークやアコースティックギターにR&Bの要素を混ぜ合わせた音作りを取り入れた。",
+"src": [
+[
+"https://www.allmusic.com/artist/jars-of-clay-mn0000215058",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Jars_of_Clay",
+"ウィキペディア（英語）「Jars of Clay」"
+]
+]
+},
+"c": {
+"t": "キリスト教のメッセージを、世俗のオルタナティブロックに通じるスタイルに乗せて若い世代に届ける文化を形づくった。",
+"src": [
+[
+"https://www.allmusic.com/artist/jars-of-clay-mn0000215058",
+"AllMusic"
+],
+[
+"https://www.treblezine.com/cross-over-the-rise-of-contemporary-christian-music-in-the-90s/",
+"treblezine.com"
+]
+]
+}
+},
+"alt_rock>post_grunge": {
+"h": {
+"t": "グランジ由来の重いコード進行を、よりキャッチーで覚えやすい形に整えて受け継いだ。",
+"src": [
+[
+"https://web.archive.org/web/20110514035717/http://rock.about.com/od/rockmusic101/a/PostGrunge.htm",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Post-grunge",
+"ウィキペディア（英語）「Post-grunge」"
+]
+]
+},
+"i": {
+"t": "ダウンチューニングされた重いギターの音を、ラジオ向けにクリーンで聴きやすくプロダクションし直して受け継いだ。",
+"src": [
+[
+"https://www.allmusic.com/style/post-grunge-ma0000005020",
+"AllMusic"
+],
+[
+"https://web.archive.org/web/20110514035717/http://rock.about.com/od/rockmusic101/a/PostGrunge.htm",
+"web.archive.org"
+]
+]
+},
+"v": {
+"t": "パール・ジャムのエディ・ヴェダーに見られる、全力で誠実さを込めて歌うバリトンの声を真似る歌い方を受け継いだ。クリードのスコット・スタップはこの歌い方を手本にした。",
+"src": [
+[
+"https://web.archive.org/web/20110514035717/http://rock.about.com/od/rockmusic101/a/PostGrunge.htm",
+"web.archive.org"
+]
+]
+},
+"c": {
+"t": "メジャーレーベルが主導して売れ筋のバンドを発掘・育成する形で商業化され、インディー精神が薄れた文化を形づくった。",
+"src": [
+[
+"https://web.archive.org/web/20110514035717/http://rock.about.com/od/rockmusic101/a/PostGrunge.htm",
+"web.archive.org"
+],
+[
+"https://www.allmusic.com/style/post-grunge-ma0000005020",
+"AllMusic"
+]
+]
+}
+},
+"alt_rock>indie_folk": {
+"i": {
+"t": "フォークのアコースティックな土台に、インディーロックの現代的な楽器編成や音作りの特徴を掛け合わせた音作りを取り入れた。",
+"src": [
+[
+"https://www.allmusic.com/style/indie-folk-ma0000012149",
+"AllMusic"
+],
+[
+"https://www.avclub.com/iron-wine-the-creek-drank-the-cradle-1798197864",
+"avclub.com"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_folk",
+"ウィキペディア（英語）「Indie folk」"
+]
+]
+},
+"c": {
+"t": "フォークの伝統を保ちながらも、独立レーベルやDIYの制作にこだわり主流の商業主義と距離を置く姿勢を取り入れた。",
+"src": [
+[
+"https://www.allmusic.com/style/indie-folk-ma0000012149",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_folk",
+"ウィキペディア（英語）「Indie folk」"
+]
+]
+}
+},
+"alt_rock>post_punk_revival": {
+"i": {
+"t": "インディーロックやガレージロックに通じる、飾りをそぎ落とした原点回帰のギターロックと、無駄を削ったシンプルな録音のプロダクションを受け継いだ。薄く高音域の効いたギターの音色も見られる。",
+"src": [
+[
+"https://www.britannica.com/biography/the-Strokes",
+"ブリタニカ"
+],
+[
+"https://pitchfork.com/reviews/albums/7537-is-this-it/",
+"Pitchfork"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+]
+]
+},
+"c": {
+"t": "ニューメタルなど商業色の強い音楽への反動として、飾らないロックの本物らしさを掲げる姿勢を受け継いだ。デビュー作をラフ・トレードなどの独立レーベルから出すバンドもあった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+],
+[
+"https://en.wikipedia.org/wiki/Is_This_It",
+"ウィキペディア（英語）「Is This It」"
+]
+]
+}
+},
+"alt_rock>alt_country": {
+"r": {
+"t": "アンクル・トゥペロに見られるような、パンクやインディーロックに通じる、曲を急に止めて再び始める攻撃的なストップ・アンド・スタートのリズムを取り入れた。",
+"src": [
+[
+"https://nodepression.org/toil-and-trouble-uncle-tupelos-no-depression-turns-30/",
+"nodepression.org「Toil and Trouble: Uncle Tupelo’s ‘No Dep」"
+]
+]
+},
+"i": {
+"t": "歪ませたギターの音圧とロック的な演奏の荒々しさを、カントリーのサウンドに取り入れた。",
+"src": [
+[
+"https://nodepression.org/toil-and-trouble-uncle-tupelos-no-depression-turns-30/",
+"nodepression.org「Toil and Trouble: Uncle Tupelo’s ‘No Dep」"
+],
+[
+"https://www.treblezine.com/tracing-the-complicated-roots-of-alt-country/",
+"treblezine.com"
+]
+]
+},
+"c": {
+"t": "ナッシュビルの主流カントリーの商業主義に対し、パンクに通じる反骨精神と独立レーベルのDIYの姿勢を取り入れた。",
+"src": [
+[
+"https://nodepression.org/alt-country-where-did-it-come-from-and-where-is-it-going/",
+"nodepression.org"
+],
+[
+"https://en.wikipedia.org/wiki/Alternative_country",
+"ウィキペディア（英語）「Alternative country」"
+]
+]
+}
 }
 }
