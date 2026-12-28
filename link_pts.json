@@ -52933,5 +52933,290 @@
 ]
 ]
 }
+},
+"big_band>swing_jazz": {
+"r": {
+"t": "ビッグバンドの大編成のホーンセクションとリズムセクションが生み出す軽快な4ビートの躍動感、ブラスのリフとシンコペーションを組み合わせたアンサンブルの呼吸が、スウィングの基本のノリになった。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/The-precursors-of-modern-jazz",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "サックス・トランペット・トロンボーンを束ねたセクションサウンドと、ギター・ベース・ドラムが支えるリズムセクションの音色構成が、スウィング期の分厚いブラスの響きの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/big-band-jazz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ビッグバンドが12人から16人の大編成に演奏者をまとめ、演奏を楽譜で定める部分を増やした様式が、スウィングをアメリカのボールルームに持ち込み、ダンスバンドの文化と結びつける土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/swing-music",
+"ブリタニカ"
+]
+]
+}
+},
+"ragtime>choro": {
+"r": {
+"t": "ラグタイムの持つ正確なタイミングの感覚が、1922年のパリ遠征後にピシンギーニャが残した録音に取り込まれ、ショーロ本来の自由な間を抑えた、行進曲のような一定の低音リズムを生んだ。",
+"src": [
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+],
+[
+"https://www.scielo.br/j/pm/a/kGF8BVgY7Ym9Y4vLzK4MfDm/abstract/?format=html&lang=en",
+"scielo.br"
+]
+]
+},
+"h": {
+"t": "ラグタイムが好んだ、属七和音を連ねながら進む循環するコード進行が、ショーロの和声づけに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ラグタイムの演奏でよく使われたバンジョーの音色が、ピシンギーニャの《Segura ele!》の録音を通じてショーロに持ち込まれ、当時のショーロには珍しい音を加えた。",
+"src": [
+[
+"https://scholarworks.iu.edu/dspace/bitstreams/500a466f-bc9a-4ac4-bb6d-cfe0f22a2b5e/download",
+"scholarworks.iu.edu"
+]
+]
+}
+},
+"big_band>third_stream": {
+"r": {
+"t": "ケントン楽団の編曲者ルゴロが書いた5/4や3/4の変拍子、拍をほとんど感じさせない部分を持つ編曲が、スウィングの規則正しい拍子から離れたビッグバンドの演奏を生み、サードストリームの複雑な拍子感覚の先駆けになった。",
+"src": [
+[
+"https://docdrop.org/download_annotation_doc/Joyner---2000-----Analyzing-third-stream-3hj4j.pdf",
+"docdrop.org"
+],
+[
+"https://scholarcommons.sc.edu/etd/3432/",
+"scholarcommons.sc.edu"
+]
+]
+},
+"h": {
+"t": "無調に近い半音階を多用した和声や、クラシックの対位法による声部書法が、ビッグバンドの編曲を通じて試みられ、ジャズの枠を超えた和声感覚としてサードストリームに受け継がれた。",
+"src": [
+[
+"https://docdrop.org/download_annotation_doc/Joyner---2000-----Analyzing-third-stream-3hj4j.pdf",
+"docdrop.org"
+],
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+],
+[
+"https://en.wikipedia.org/wiki/City_of_Glass_(Stan_Kenton_album)（ウィキペディアは",
+"ウィキペディア（英語）「City of Glass (Stan Kenton album)（ウィキペディ」"
+]
+]
+},
+"i": {
+"t": "ケントン楽団が組んだ約40人編成、10人のブラスセクションにホルンやメロフォンを加えた音の層が、ジャズ奏者と弦楽四重奏を組み合わせるなど多様な編成を試みたサードストリームの音色の土台の一つになった。",
+"src": [
+[
+"https://docdrop.org/download_annotation_doc/Joyner---2000-----Analyzing-third-stream-3hj4j.pdf",
+"docdrop.org"
+],
+[
+"https://joelharrison.substack.com/p/gunter-schuller-and-third-stream",
+"joelharrison.substack.com「Gunther Schuller and \"Third Stream\"」"
+]
+]
+},
+"c": {
+"t": "ビッグバンドが衰えていく時期に、ケントン楽団が踊るための音楽からコンサート用のジャズ・オーケストラへ方向転換した考え方が、ジャズとクラシックを融合させるサードストリームの発想につながった。",
+"src": [
+[
+"https://docdrop.org/download_annotation_doc/Joyner---2000-----Analyzing-third-stream-3hj4j.pdf",
+"docdrop.org"
+]
+]
+}
+},
+"ragtime>musical_theatre": {
+"r": {
+"t": "ラグタイムの裏拍を強調するシンコペーションのリズムが、ティン・パン・アレイの作曲家を通じて舞台音楽のナンバーに取り入れられた。",
+"src": [
+[
+"https://syncopatedtimes.com/1920-the-year-broadway-learned-to-syncopate/",
+"syncopatedtimes.com"
+],
+[
+"https://www.britannica.com/biography/Irving-Berlin",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ラグタイムの属七和音を連ねる循環する進行が、劇場音楽の作曲技法に組み込まれた。",
+"src": []
+},
+"c": {
+"t": "粗野な大衆音楽と見なされていたラグタイムに連なる黒人の音楽文化は、《Clorindy, or The Origin of the Cakewalk》(1898年)がニューヨークの正統な舞台に上がったことで、劇場音楽に加わる道を開いた。",
+"src": [
+[
+"https://www.barbershop.org/files/documents/education/hob_written.pdf",
+"barbershop.org"
+],
+[
+"https://syncopatedtimes.com/1920-the-year-broadway-learned-to-syncopate/",
+"syncopatedtimes.com"
+]
+]
+}
+},
+"big_band>electro_swing": {
+"r": {
+"t": "ビッグバンドの跳ねる4ビートのスウィング感が録音からそのままサンプリングされ、打ち込みのビートと重ねられてエレクトロスウィング独特のリズムの核になった。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+],
+[
+"https://www.routledge.com/Electro-Swing-Resurrection-Recontextualisation-and-Remix/Inglis/p/book/9781032184302",
+"routledge.com"
+]
+]
+},
+"h": {
+"t": "スウィング期のジャズが用いたii-V-Iを中心とする進行が、サンプリングされたフレーズを通じてそのままエレクトロスウィングに持ち込まれた。",
+"src": []
+},
+"i": {
+"t": "戦間期から1940年代にかけての録音が持つブラスやクラリネット・サックスの質感が、サンプリング素材としてハウスやドラムンベースなどの電子音と組み合わされ、生演奏の管楽器を重ねる編成とともにエレクトロスウィングの音色を形づくった。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_swing",
+"ウィキペディア（英語）「Electro swing」"
+]
+]
+},
+"v": {
+"t": "ペギー・リーなどスウィング期の歌手の録音された歌声がサンプリングされ、ライブ演奏ではエラ・フィッツジェラルドの声に合わせたスキャット唱法も用いられるなど、スウィング期の歌い方がエレクトロスウィングに取り込まれた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+]
+]
+},
+"c": {
+"t": "戦間期のダンスホールの華やかさやスウィング時代のレトロな洒落たイメージが、エレクトロスウィングのクラブカルチャーやファッションに受け継がれた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+]
+]
+}
+},
+"big_band>christmas_music": {
+"r": {
+"t": "ビッグバンドの跳ねる4ビートのスウィングのノリが、クリスマスソングのジャズ風アレンジに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ビッグバンドが用いた拡張和音を重ねる循環する進行が、クリスマスソングの編曲に使われるようになった。",
+"src": []
+},
+"i": {
+"t": "ブラス・サックスセクションの華やかな音の重なりが、クリスマスソングのオーケストレーションに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ビッグバンド期のラジオやレコードを家族で囲んで聴く娯楽の習慣が、クリスマスシーズンに音楽を楽しむ文化の土台になった。",
+"src": []
+}
+},
+"big_band>latin_jazz": {
+"h": {
+"t": "キャブ・キャロウェイ楽団の編曲者だったジョン・バーティーが、マチート楽団の初期編曲で和声づけを担当し、後にバリトンサックスを加えてより広く開いたヴォイシングを可能にした。",
+"src": [
+[
+"https://cupola.gettysburg.edu/cgi/viewcontent.cgi?article=1106&context=books",
+"cupola.gettysburg.edu"
+]
+]
+},
+"i": {
+"t": "ビッグバンドの大編成のブラス・サックスセクションの音色が、アフロキューバンの打楽器群と組み合わされ、ラテンジャズの厚みのあるオーケストラの音色の基盤になった。",
+"src": [
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+],
+[
+"https://cupola.gettysburg.edu/cgi/viewcontent.cgi?article=1106&context=books",
+"cupola.gettysburg.edu"
+]
+]
+},
+"c": {
+"t": "ウェッブやキャロウェイのビッグバンドで働いた経験を持つバウサが、ハーレムのスウィングバンドに並ぶ洗練と品格を目標にラテン楽団をつくり、その考え方がラテンジャズに受け継がれた。",
+"src": [
+[
+"https://cupola.gettysburg.edu/cgi/viewcontent.cgi?article=1106&context=books",
+"cupola.gettysburg.edu"
+],
+[
+"https://www.britannica.com/art/Latin-jazz",
+"ブリタニカ"
+]
+]
+}
+},
+"ragtime>marabi": {
+"h": {
+"t": "ラグタイムの短い循環コード進行が、マラビを特徴づける数個のコードを繰り返すループ進行の土台になった。",
+"src": []
+},
+"i": {
+"t": "ラグタイムピアノの歯切れの良い打鍵の音色が、マラビで使われるパンピアノやリードオルガンの響きの基盤になった。",
+"src": []
+}
+},
+"ragtime>boogie_woogie": {
+"r": {
+"t": "ブギウギの基本のリズムは、ラグタイムと農村ブルースから発展した型である。ただし、左手が繰り返すウォーキングベースの型そのものは、ラグタイムの裏拍のシンコペーションではなく、ギター伴奏の連続する進行に由来すると考えられている。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/boogie-woogie",
+"timeline.carnegiehall.org「History of Boogie-Woogie」"
+],
+[
+"https://www.britannica.com/art/boogie-woogie",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ラグタイムピアノの明るく歯切れの良い打鍵の音色が、ブギウギのバレルハウス・ピアノの響きの基盤になった。",
+"src": []
+}
 }
 }
