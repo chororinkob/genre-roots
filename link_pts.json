@@ -41399,5 +41399,988 @@
 ]
 ]
 }
+},
+"heavy_metal>thrash_metal": {
+"r": {
+"t": "ヘヴィメタルのツーバスを多用するドラムパターンが、スラッシュメタルの疾走感のあるリズムの土台の一つになった。",
+"src": [
+[
+"https://www.allmusic.com/style/speed-thrash-metal-ma0000002874",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの歪んだギターリフの音色を土台に、より歪みを強めてタイトにミュートした刻みの強いギターサウンドへと発展した。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Thrash_metal",
+"ウィキペディア（英語）「Thrash metal」"
+]
+]
+}
+},
+"heavy_metal>doom_metal": {
+"r": {
+"t": "ヘヴィメタルの重いリフのテンポを極端に落とし、引きずるように遅いビートを反復させる重苦しいリズムが作られた。",
+"src": [
+[
+"https://www.allmusic.com/style/doom-metal-ma0000004496",
+"AllMusic"
+],
+[
+"https://www.invisibleoranges.com/candlemass-epicus-doomicus-metallicus-35/",
+"invisibleoranges.com"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの歪んだ低音リフの音色を土台に、さらに低くチューニングして音を長く伸ばす重厚なギターサウンドへと発展した。",
+"src": [
+[
+"https://daily.bandcamp.com/2017/02/02/doom-metal-a-brief-timeline/",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"c": {
+"t": "ブラック・サバスの陰鬱で偏執的な暗さに強く影響を受け、技巧よりも雰囲気を重んじる姿勢が生まれ、迫り来る破滅を思わせる重苦しい世界観を描くようになった。",
+"src": [
+[
+"https://www.allmusic.com/style/doom-metal-ma0000004496",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+}
+},
+"heavy_metal>power_metal": {
+"r": {
+"t": "NWOBHMの引き締まったグルーヴ感が、パワーメタルのリズムの土台の一つになった。",
+"src": [
+[
+"https://www.allmusic.com/style/power-metal-ma0000011913",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "ジューダス・プリーストやアイアン・メイデンに代表されるヘヴィメタルの激しいリフと短調のメロディが、パワーメタルの曲作りに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/artist/helloween-mn0000957340",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの歪んだギターリフの音色を土台に、ツインギターのハーモニーを多用するメロディックなサウンドへと発展した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+},
+"v": {
+"t": "ヘヴィメタルの歌手が培った高音域のクリーンな歌唱法を受け継ぎ、より伸びやかで劇的な歌い方へと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/power-metal-ma0000011913",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+},
+"c": {
+"t": "ロニー・ジェイムズ・ディオが書いた幻想的な歌詞の世界観や、アイアン・メイデンがもたらした壮大で叙事的な表現が、パワーメタルの歌詞世界に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_metal",
+"ウィキペディア（英語）「Power metal」"
+]
+]
+}
+},
+"heavy_metal>funk_metal": {
+"r": {
+"t": "ヘヴィメタル由来の歯切れのよいストップ・アンド・スタートのリフのリズムが、ファンクメタルではスラップベースのグルーヴと噛み合う形で使われた。",
+"src": []
+},
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色がそのまま持ち込まれた。",
+"src": [
+[
+"https://www.allmusic.com/style/funk-metal-ma0000012114",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "ヘヴィメタルで培われた、演奏技術の高さを見せつける場という姿勢が、ファンクメタルにも受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/funk-metal-ma0000012114",
+"AllMusic"
+]
+]
+}
+},
+"heavy_metal>crust_punk": {
+"r": {
+"t": "Motörhead、Celtic Frost、Troubleといったヘヴィメタル系バンドの重いリフとリズム感が、クラストパンクに取り入れられた。停止と再開を強調するリフと、その下で鳴らされるツーバスのパターンも受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタル由来の歪んだ重いギターリフの音色が、クラストパンクの荒々しいプロダクションの中に取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+],
+[
+"https://www.allmusic.com/artist/amebix-mn0000019288",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"c": {
+"t": "初期のクラストパンクは、初期の過激系ヘヴィメタルのシーンと密接に結びつき、テープ交換のネットワークを通じて影響を受けた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+}
+},
+"heavy_metal>gothic_metal": {
+"h": {
+"t": "デス・ドゥームメタルを経て、ヘヴィメタルの重厚なリフの進行に、ゴシックロック由来の陰鬱で幽玄な和声が加わった。",
+"src": []
+},
+"i": {
+"t": "デス・ドゥームメタルを経たヘヴィメタルの重厚なディストーションギターを土台に、ゴシックロック由来の冷たい雰囲気のシンセやテクスチャーが加えられた。",
+"src": [
+[
+"https://www.allmusic.com/style/goth-metal-ma0000011855",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_metal",
+"ウィキペディア（英語）「Gothic metal」"
+]
+]
+}
+},
+"heavy_metal>speed_metal": {
+"r": {
+"t": "ヘヴィメタルのリフのテンポを大幅に上げ、高速のダウンピッキングで疾走するビートが作られた。",
+"src": [
+[
+"https://www.allmusic.com/style/speed-thrash-metal-ma0000002874",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_metal",
+"ウィキペディア（英語）「Speed metal」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルのディストーションギターのリフの音色がそのまま土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Speed_metal",
+"ウィキペディア（英語）「Speed metal」"
+]
+]
+},
+"v": {
+"t": "NWOBHMのメロディアスで伸びやかな歌唱法が、スピードメタルの表現力豊かなボーカルスタイルに受け継がれ、スラッシュメタルに比べて粗さの少ない歌い方になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Speed_metal",
+"ウィキペディア（英語）「Speed metal」"
+]
+]
+}
+},
+"heavy_metal>symphonic_metal": {
+"h": {
+"t": "ヘヴィメタルの重厚な進行を土台に、オーケストラや擬似オーケストレーションによる壮大な和声展開が加わった。",
+"src": []
+},
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターを土台に、オーケストラや合唱の音色が組み合わされた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-story-of-nightwish-within-temptation-symphonic-metal",
+"loudersound.com「How symphonic metal started: Within Temp」"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+},
+"v": {
+"t": "ヘヴィメタルの力強い歌唱法を土台に、女性ソプラノやオペラ歌手のような朗々とした歌い方が取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-story-of-nightwish-within-temptation-symphonic-metal",
+"loudersound.com「How symphonic metal started: Within Temp」"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+}
+},
+"heavy_metal>nu_metal": {
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色を土台に、ターンテーブルのスクラッチ音が組み合わされた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://www.grammy.com/news/korn-debut-album-anniversary-nu-metal-impact/",
+"grammy.com"
+],
+[
+"https://www.allmusic.com/artist/korn-mn0000112789",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Nu_metal",
+"ウィキペディア（英語）「Nu metal」"
+]
+]
+},
+"v": {
+"t": "ヘヴィメタル由来の攻撃的なシャウトやがなり声の歌唱法が、ラップと交互に使うニューメタルのボーカルスタイルに受け継がれた。",
+"src": []
+}
+},
+"heavy_metal>post_metal": {
+"v": {
+"t": "ヘヴィメタル由来の、判然としないほど唸るようなグロウル・ボーカルが、ポストメタルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+},
+"c": {
+"t": "死や暗さへの傾倒、地味な服装や長髪、大げさな歌詞や曲名といった姿勢が、ブラック・サバスやジューダス・プリーストに連なるヘヴィメタルの世界観として、ポストメタルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+}
+},
+"hard_rock>heavy_metal": {
+"h": {
+"t": "レッド・ツェッペリンやディープ・パープル、ブラック・サバスが固めた重いリフと歪んだパワーコードの型が、ヘヴィメタルの和音づくりの基礎になった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"i": {
+"t": "ハードロックの大音量で歪んだギターサウンドを土台に、ブラック・サバスのアイオミが指の怪我をきっかけに採用した低いチューニングとパワーコード中心のリフが加わり、ヘヴィメタル独自の音が生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"v": {
+"t": "ロバート・プラントの劇的な高音域の歌い方が、初期のヘヴィメタルの歌唱法を決定づける中心的な要素になった。オジー・オズボーンの泣くような声も、その幅の中にあった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"c": {
+"t": "ハードロックの既存のロック文化を土台に、暗く不穏なテーマやオカルトを思わせるイメージを前面に出す世界観が分化し、ヘヴィメタル独自のものになった。",
+"src": [
+[
+"https://www.britannica.com/topic/Black-Sabbath",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>progressive_metal": {
+"r": {
+"t": "ウォッチタワーに見られるスラッシュメタル由来の速さと激しさが、拍子やリズムが目まぐるしく変わる複雑な構成と結びつき、プログレッシブメタルのリズムが形作られた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/dream-theater-voivod-watchtower-prog-metal",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色が、プログレッシブメタルの複雑な楽曲構成の中に取り入れられた。",
+"src": [
+[
+"https://www.allmusic.com/style/progressive-metal-ma0000002797",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_metal",
+"ウィキペディア（英語）「Progressive metal」"
+]
+]
+},
+"c": {
+"t": "クイーンズライクやフェイツ・ウォーニング、ウォッチタワーなど、1980年代前半から中盤の米国のヘヴィメタルの場にいたバンドたちが、プログレッシブメタルという様式を進めた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/dream-theater-voivod-watchtower-prog-metal",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Progressive_metal",
+"ウィキペディア（英語）「Progressive metal」"
+]
+]
+}
+},
+"heavy_metal>groove_metal": {
+"r": {
+"t": "スラッシュメタルを経たヘヴィメタル由来のリフが、ハードコア・パンクの影響も受けながらテンポを落とし、弾むようなグルーヴ感のあるリズムに変化した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Groove_metal",
+"ウィキペディア（英語）「Groove metal」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色がそのまま土台になった。",
+"src": []
+}
+},
+"heavy_metal>metalcore": {
+"r": {
+"t": "ハードコア・パンク由来のブレイクダウン（テンポを落として拍を強調する部分）に、ヘヴィメタルのリフの刻み方が組み合わされた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://mtosmt.org/issues/mto.19.25.1/mto.19.25.1.pearson.pdf",
+"mtosmt.org"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色が、メタルコアに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+}
+},
+"heavy_metal>folk_metal": {
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色が、フォークメタルの民族楽器による旋律と組み合わされた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Folk_metal",
+"ウィキペディア（英語）「Folk metal」"
+]
+]
+}
+},
+"heavy_metal>industrial_metal": {
+"i": {
+"t": "ヘヴィメタルの重厚なディストーションギターのリフの音色が、インダストリアルメタルのサンプリングやシンセ・シーケンサーのフレーズと組み合わされた。",
+"src": [
+[
+"https://www.revolvermag.com/music/godflesh-birth-death-and-rebirth-industrial-metal-giants/",
+"revolvermag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Industrial_metal",
+"ウィキペディア（英語）「Industrial metal」"
+]
+]
+}
+},
+"heavy_metal>melodic_death_metal": {
+"h": {
+"t": "NWOBHM由来の、二本のギターがハモる（ハーモナイズする）メロディックなリフとリードギターの旋律が、メロディックデスメタルの旋律的な展開に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_death_metal",
+"ウィキペディア（英語）「Melodic death metal」"
+]
+]
+}
+},
+"heavy_metal>neoclassical_metal": {
+"r": {
+"t": "スピードメタルの速いテンポと技巧的な速弾きのリズムが、ネオクラシカルメタルに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+]
+]
+},
+"i": {
+"t": "スピードメタルの歪んだ高速ギターの音色に、クラシック音楽のアルペジオやスケールの語法を組み合わせたサウンドが形成された。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://www.guitarworld.com/lessons/artist-lessons/learn-to-shred-like-yngwie-malmsteen-video-tab-masterclass",
+"guitarworld.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+]
+]
+}
+},
+"heavy_metal>trap_metal": {
+"i": {
+"t": "メタル由来の歪んだギターリフの音色が、サンプルや合成も含めトラップメタルのビートに加えられた。",
+"src": [
+[
+"https://www.loudersound.com/features/scarlxrd-the-new-sound-of-the-underground",
+"loudersound.com"
+],
+[
+"https://www.kerrang.com/how-ghostemane-is-changing-the-fabric-of-heavy-music",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Trap_metal",
+"ウィキペディア（英語）「Trap metal」"
+]
+]
+},
+"c": {
+"t": "スリップノットに代表されるニューメタルの影響を受け、ライブではモッシュピットが起き、ヘヴィメタル由来のメロイック・サイン（角のポーズ）が掲げられる場になった。",
+"src": [
+[
+"https://www.loudersound.com/features/scarlxrd-the-new-sound-of-the-underground",
+"loudersound.com"
+],
+[
+"https://www.kerrang.com/infinity-and-beyond-the-story-of-scarlxrd",
+"kerrang.com"
+]
+]
+}
+},
+"heavy_metal>instrumental_rock": {
+"r": {
+"t": "イングヴェイ・マルムスティーンらに見られる高速ピッキングによる畳みかけるようなリズムパターンが、一部のギター名手を通じてインストゥルメンタル・ロックにも共有された。",
+"src": []
+},
+"i": {
+"t": "ディストーションを深くかけたパワーコードの重い音色が、インストゥルメンタル・ロックのギター作品にも共有された。",
+"src": []
+},
+"c": {
+"t": "サトリアーニやヴァイら、ヘヴィメタル系の速弾きギタリストたちが、シュラプネル・レコードを拠点にインスト作品を発表する場を築き、インストゥルメンタル・ロックの土壌の一つになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Neoclassical_metal",
+"ウィキペディア（英語）「Neoclassical metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Instrumental_rock",
+"ウィキペディア（英語）「Instrumental rock」"
+]
+]
+}
+},
+"instrumental_rock>heavy_metal": {
+"r": {
+"t": "速いピッキングによる畳みかけるような連打のリズムパターンが、一部のギター名手を通じて両ジャンルに共有された。",
+"src": []
+},
+"h": {
+"t": "リンク・レイが広めたパワーコードが、ロックのあり方を変え、ヘヴィメタルの和音づくりの下地になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Link-Wray",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "リンク・レイの『Rumble』に見られる歪んだギターとパワーコードの音色が、ヘヴィメタルのギターサウンドの下地になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Link-Wray",
+"ブリタニカ"
+],
+[
+"https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Rumble_Flowers.pdf",
+"loc.gov"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>burning_spirits": {
+"h": {
+"t": "NWOBHM由来の、起伏の大きいメロディックなコード進行が、バーニング・スピリッツの曲展開に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "NWOBHMの影響を受けたヘヴィメタル的なギター・ハーモニーとソロが、バーニング・スピリッツの音作りの特徴として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Burning_spirits_(genre)",
+"ウィキペディア（英語）「Burning spirits (genre)」"
+]
+]
+}
+},
+"heavy_metal>japanese_metal": {
+"r": {
+"t": "欧米のヘヴィメタルのミドルテンポからアップテンポのビートパターンが、日本のバンドの演奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "欧米のヘヴィメタルのパワーコード中心で劇的に展開するコード進行が、日本のヘヴィメタルの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "欧米のヘヴィメタルの重厚なディストーションギターのリフの音色が、日本のバンドの演奏に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "欧米のヘヴィメタルの高音域を駆使するクリーンな歌唱法が、日本のバンドのボーカルスタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "欧米のヘヴィメタルのライブ文化やファッション、シーンのあり方が、日本独自のシーン作りの土台になった。",
+"src": [
+[
+"https://www.popmatters.com/173238-nippon-riffin-a-two-part-survey-of-japanese-metal-2495743031.html",
+"popmatters.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ジャパニーズ・メタル",
+"ウィキペディア（日本語）「ジャパニーズ・メタル」"
+]
+]
+}
+},
+"heavy_metal>kawaii_metal": {
+"r": {
+"t": "パワーメタルやスピードメタルの疾走するビートが、かわいいメタルの楽曲のテンポ感に取り入れられた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Kawaii_metal",
+"ウィキペディア（英語）「Kawaii metal」"
+]
+]
+},
+"h": {
+"t": "パワーメタルの明るい長調中心のコード進行が、かわいいメタルの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "スピードメタルやパワーメタル由来の超高速ギターソロと重いリフが、かわいいメタルの伴奏に取り入れられた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Kawaii_metal",
+"ウィキペディア（英語）「Kawaii metal」"
+]
+]
+},
+"v": {
+"t": "ヘヴィメタル由来のグロウル（唸るような発声）が取り入れられ、かわいらしい声と掛け合う歌唱法が生まれた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://en.wikipedia.org/wiki/Kawaii_metal",
+"ウィキペディア（英語）「Kawaii metal」"
+]
+]
+},
+"c": {
+"t": "ヘヴィメタルの定番動作であるヘッドバンギングが、横に振るかわいらしい動きに変えられ、攻撃性とかわいさを組み合わせたかわいいメタル独自の見た目が生まれた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+]
+]
+}
+},
+"garage_rock>heavy_metal": {
+"h": {
+"t": "The Stoogesの「I Wanna Be Your Dog」に見られる歪んだ重いパワーコードのリフが、ヘヴィメタルの和音づくりを形作る土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"i": {
+"t": "MC5の生々しく歪んだギターサウンドと、The Stoogesの重く歪んだパワーコードのリフの音色が、ヘヴィメタルの音づくりに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>death_metal": {
+"r": {
+"t": "Venom・Celtic Frost・Slayer・Kreatorらが示した猛烈な速さとビートの暴力性が、デスメタルのダブルキックとブラストビートによるさらに過激な高速ビートに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"i": {
+"t": "Venomの暗く激しいギターサウンドが過激系メタルの大きな刺激になり、デスメタルは強く歪ませた低いチューニングのギターの音色を特徴とするようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"v": {
+"t": "Venomの荒々しい歌唱法が、デスメタルをはじめとする過激系メタルバンドの歌い方に大きな刺激を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"c": {
+"t": "Venomの不気味で悪魔主義を公然と掲げた図像が、デスメタルをはじめとする過激系メタルバンドの世界観に大きな刺激を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+}
+},
+"heavy_metal>black_metal": {
+"r": {
+"t": "Motörheadの粗く攻撃的な性急なリズムが、初期のブラックメタルのバンドの多くに大きな影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"i": {
+"t": "Motörhead由来の歪んだ荒々しいギターサウンドが、ブラックメタルの音色の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"c": {
+"t": "NWOBHMのバンド、Venomが、冒涜的な歌詞とイメージ、ステージネーム、衣装、フェイスペイントといった様式を持ち込み、ブラックメタルの世界観の基礎になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>glam_metal": {
+"i": {
+"t": "伝統的なヘヴィメタルの歪んだギターサウンドに、ハードロックとパンクの音の要素が組み合わさり、グラムメタルのギターサウンドの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/hair-metal-ma0000011902",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_metal",
+"ウィキペディア（英語）「Glam metal」"
+]
+]
+},
+"c": {
+"t": "1970年代の伝統的ヘヴィメタルに影響を受けたLAサンセット・ストリップのバンドたちが、アリス・クーパーやキッスの演劇性とメイクを取り入れ、グラムメタルの見た目の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>stoner_rock": {
+"r": {
+"t": "ブラック・サバスの『Master of Reality』に見られる、タイトでうねるようなビートが、ストーナーロックのリズムの雛形になった。",
+"src": [
+[
+"https://www.loudersound.com/music/albums/beginners-guide-to-stoner-metal",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "ブラック・サバスらの長く幻惑するジャムと超重いリフの音色が、ストーナーロックに引き継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/stoner-metal-ma0000011961",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/album/master-of-reality-mw0000189231",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "ブラック・サバスの『Master of Reality』に象徴される、大麻文化とともに育まれた陶酔感のある世界観が、ストーナーロックの土台になった。",
+"src": [
+[
+"https://www.allmusic.com/album/master-of-reality-mw0000189231",
+"AllMusic"
+],
+[
+"https://www.loudersound.com/music/albums/beginners-guide-to-stoner-metal",
+"loudersound.com"
+]
+]
+}
+},
+"heavy_metal>sludge_metal": {
+"r": {
+"t": "カリフォルニアのハードコア・パンクがテンポを落とし、そこにブラック・サバスの重く遅いリズムの影響が取り入れられ、スラッジメタルの遅いテンポが形作られた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルやブラック・サバス由来の、低くチューニングして強く歪ませたギターサウンドが、スラッジメタルの濁った音色の土台になった。",
+"src": [
+[
+"https://www.allmusic.com/album/master-of-reality-mw0000189231",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+},
+"c": {
+"t": "Eyehategodは、周囲の速いバンドへの反発として、ブラック・サバスの重く遅い世界観を取り入れ、スラッジメタルの姿勢を形作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+}
+},
+"heavy_metal>hardcore_punk": {
+"r": {
+"t": "NWOBHM、特にMotörheadの絶え間なく重いドラムビートが、英国のハードコア・パンクの音に加わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"h": {
+"t": "メタル出身者がニューヨーク・ハードコアに加わり、Crumbsuckersに見られるようなスピードメタル由来のギターリフとソロがハードコアの歌とノリに組み合わされ、より引き締まった輪郭のはっきりした編曲になった。",
+"src": [
+[
+"https://www.noecho.net/features/the-heavy-metal-roots-of-new-york-hardcore-by-freddy-alva",
+"noecho.net"
+]
+]
+},
+"i": {
+"t": "Motörheadの重く金属的な音を取り入れた英国パンクの、より重く攻撃的なギターサウンドが、ハードコア・パンクと結びつき、C.O.C.やCro-Mags、D.R.I.らに代表されるクロスオーバー・スラッシュのより重いギターサウンドを生んだ。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_punk",
+"ウィキペディア（英語）「Hardcore punk」"
+]
+]
+},
+"c": {
+"t": "メタル人気の高まりとともに、ニューヨーク・ハードコアの一部はスキンヘッドの見た目から髪を伸ばしたメタル風の外見に変わり、メタル出身のバンドマンもシーンに加わるようになった。",
+"src": [
+[
+"https://www.noecho.net/features/the-heavy-metal-roots-of-new-york-hardcore-by-freddy-alva",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Crossover_thrash",
+"ウィキペディア（英語）「Crossover thrash」"
+]
+]
+}
+},
+"blues_rock>heavy_metal": {
+"r": {
+"t": "クリームなど英国のブルースロック系バンドが作り出した、より重いドラムとベースが、ヘヴィメタルのリズムを特徴づける要素になった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Blues_rock",
+"ウィキペディア（英語）「Blues rock」"
+]
+]
+},
+"i": {
+"t": "クリームやヤードバーズ、ジェフ・ベック・グループ、ジミ・ヘンドリックスらが生み出した、大音量で重く歪んだブルースロックのギターサウンドが、サイケデリックロックやアシッドロックと組み合わさり、ヘヴィメタルの歪んだ重いギターサウンドの土台の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"heavy_metal>psychobilly": {
+"i": {
+"t": "ヘヴィメタルの重厚に歪んだギターサウンドが、サイコビリーの演奏に取り入れられた。",
+"src": []
+}
 }
 }
