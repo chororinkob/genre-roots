@@ -39230,5 +39230,381 @@
 ]
 ]
 }
+},
+"folk>indie_rock": {
+"i": {
+"t": "アコースティックギターを中心とした生楽器の編成と、歪みを抑えた素朴な音づくりが受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ボブ・ディランやニール・ヤングに連なる、語りかけるように抑えた飾らない発声が取り入れられた。",
+"src": []
+}
+},
+"indie_rock>indie_folk": {
+"i": {
+"t": "エレキギターによるロック的な編成と、ローファイな質感の音づくりが、フォーク由来の伝統的な楽器編成に組み合わされた。",
+"src": [
+[
+"https://www.allmusic.com/style/indie-folk-ma0000012149",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_folk",
+"ウィキペディア（英語）「Indie folk」"
+]
+]
+},
+"c": {
+"t": "インディーロックの担い手がフォークに目を向けたことで生まれ、インディーレーベルに支えられて、通常のロック会場で演奏された。",
+"src": [
+[
+"https://www.allmusic.com/style/indie-folk-ma0000012149",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/indie-rock-ma0000004453",
+"AllMusic"
+]
+]
+}
+},
+"indie_pop>indie_rock": {
+"h": {
+"t": "メジャーキー中心のシンプルで覚えやすいポップなコード進行が取り入れられた。",
+"src": []
+},
+"i": {
+"t": "12弦ギターのような澄んだ響きを持つ、きらびやかなジャングリーなギターの音色が受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "手作りで分散的、地域に根ざした気風が、インディーロック全体に溶け込んだ。これにより、ポップとロックの境界はなだらかになった。",
+"src": [
+[
+"https://pitchfork.com/features/article/6176-twee-as-fuck/",
+"Pitchfork「Twee as Fuck」"
+]
+]
+}
+},
+"indie_rock>garage_rock_revival": {
+"i": {
+"t": "過剰な装飾を削ぎ落とした、ロウでシンプルなギターロックの音づくりが受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Strokes",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-punk_revival",
+"ウィキペディア（英語）「Post-punk revival」"
+]
+]
+}
+},
+"emo>indie_rock": {
+"v": {
+"t": "ささやくように静かに歌い出し、感情が高ぶると一気に叫びへ転じる、落差の大きい歌い方が取り入れられた。",
+"src": []
+}
+},
+"indie_rock>emo": {
+"i": {
+"t": "ハードコアパンクの硬質な歪みから離れ、クリーントーンを交えたメロディックなギターの音色に変わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+],
+[
+"https://en.wikipedia.org/wiki/Indie_rock",
+"ウィキペディア（英語）「Indie rock」"
+]
+]
+},
+"c": {
+"t": "大手レーベルを介さずに制作・流通させる、インディー由来のDIYの気風が取り入れられた。",
+"src": []
+}
+},
+"indie_rock>math_rock": {
+"i": {
+"t": "歪みを抑えたクリーンなギタートーンで、タッピングや変則的なフレーズを際立たせる音づくりが受け継がれた。",
+"src": []
+},
+"c": {
+"t": "自主レーベルで作って流通させるDIYの制作姿勢が、より技巧的な方向へ引き継がれた。",
+"src": []
+}
+},
+"indie_rock>madchester": {
+"c": {
+"t": "Factory Recordsなどマンチェスターのインディーレーベルによる自主制作の気風が、同じ街のクラブ・レイヴカルチャーと結びついた。",
+"src": [
+[
+"https://www.britannica.com/topic/Factory-Records",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Madchester",
+"ウィキペディア（英語）「Madchester」"
+]
+]
+}
+},
+"indie_rock>chillwave": {
+"i": {
+"t": "リバーブやディレイで輪郭を滲ませた、ローファイで夢うつつなギター・シンセの音づくりが受け継がれた。",
+"src": []
+},
+"c": {
+"t": "自宅で少人数で完結させる制作スタイルという、インディー由来のDIYの姿勢が取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/article/2010s-chillwave-best-coast-washed-out-neon-indian/",
+"Pitchfork「How Chillwave’s Brief Moment in the Sun 」"
+]
+]
+}
+},
+"indie_rock>noise_pop": {
+"i": {
+"t": "甘いポップなメロディに歪んだギターノイズを重ねる音づくりが受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/noise-pop-ma0000012156",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/the-Jesus-and-Mary-Chain",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "自主レーベルで制作・流通させるDIYの気風が、そのまま引き継がれた。",
+"src": []
+}
+},
+"indie_rock>slowcore": {
+"v": {
+"t": "ささやくように抑えた、起伏の少ない静かな歌い方が取り入れられた。",
+"src": []
+},
+"c": {
+"t": "大手レーベルを介さない、インディーレーベル志向の制作姿勢が引き継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2023/aug/02/glacial-pleasures-of-slowcore-codeine-duster",
+"ガーディアン"
+],
+[
+"https://daily.bandcamp.com/lists/slowcore-a-brief-timeline",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+}
+},
+"indie_rock>post_punk_revival": {
+"i": {
+"t": "エッジの立ったシャープなギタートーンと、タイトに刻むリズムギターの音づくりが受け継がれた。",
+"src": []
+},
+"c": {
+"t": "自主レーベルで制作・流通させるDIYの気風が引き継がれた。",
+"src": []
+}
+},
+"indie_rock>riot_grrrl": {
+"c": {
+"t": "大手レーベルを介さず自分たちで作って広める、インディー由来のDIY精神が引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/riot-grrrl-movement",
+"ブリタニカ"
+],
+[
+"https://www.kexp.org/read/2022/6/9/almost-complete-history-kill-rock-stars/",
+"kexp.org"
+]
+]
+}
+},
+"indie_rock>lofi_rock": {
+"i": {
+"t": "ヒスノイズやテープの劣化音をそのまま残す、宅録特有の低音質な録音の音づくりが受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/lo-fi-ma0000002701",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "大手レーベルの設備を介さない自宅録音・自主流通の姿勢が引き継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/lo-fi-ma0000002701",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/lo-fi-music",
+"ブリタニカ"
+]
+]
+}
+},
+"jangle_pop>indie_rock": {
+"i": {
+"t": "12弦ギターなどが生む、きらびやかで澄んだジャングリーなギターサウンドが受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/jangle-pop-ma0000012349",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/article/6088-the-lost-generation/",
+"Pitchfork"
+]
+]
+}
+},
+"indie_rock>shoegaze": {
+"i": {
+"t": "複数のエフェクターを重ねた轟音のウォール・オブ・サウンド的なギターの音色が受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/noise-pop-ma0000012156",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+},
+"c": {
+"t": "Creationや4ADなど独立系レーベルを中心としたシーンが引き継がれた。",
+"src": [
+[
+"https://www.sweetwater.com/insync/the-history-of-shoegaze/",
+"sweetwater.com"
+],
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+}
+},
+"indie_rock>britpop": {
+"i": {
+"t": "ビートルズ以来の英国ギターポップに連なる、明るくメロディックなギターの音色の系譜が、ブリットポップへ引き継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+},
+"c": {
+"t": "1990年代前半の英国インディーシーン出身のバンドが、そのままブリットポップの担い手として台頭した。",
+"src": [
+[
+"https://www.britannica.com/art/Britpop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Britpop",
+"ウィキペディア（英語）「Britpop」"
+]
+]
+}
+},
+"indie_rock>post_rock": {
+"c": {
+"t": "自主レーベルで制作するDIYの姿勢が、より実験的な方向へ引き継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6088-the-lost-generation/",
+"Pitchfork"
+],
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"post_rock>indie_rock": {
+"i": {
+"t": "ディレイやループを多用し、ギターを音響的に積み重ねる使い方が逆輸入された。",
+"src": []
+},
+"c": {
+"t": "長尺の構成や静と動の落差を許容する、実験的で前衛的な制作姿勢が取り入れられた。",
+"src": []
+}
+},
+"noise_pop>indie_rock": {
+"i": {
+"t": "歪んだギターのノイズと甘いメロディを同居させる音づくりが受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/noise-pop-ma0000012156",
+"AllMusic"
+]
+]
+}
+},
+"indie_rock>alternative_rnb": {
+"i": {
+"t": "インディーロックの楽曲をサンプリングして変形させ、霞んだ、ムード重視の音づくりに仕立てる手法が取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/15264-house-of-balloons/",
+"Pitchfork"
+],
+[
+"https://xpn.org/15-years-of-frank-ocean-and-the-rb-mixtape/",
+"xpn.org"
+]
+]
+},
+"c": {
+"t": "インディーロックのアート志向の美意識が持ち込まれ、インディー系の音楽家と聴衆がR&Bへ流れ込んだ。",
+"src": [
+[
+"https://stereogum.com/1678647/indie-rocks-rb-movement-reaches-its-saturation-point/columns/sounding-board",
+"stereogum.com"
+],
+[
+"https://pitchfork.com/reviews/albums/15264-house-of-balloons/",
+"Pitchfork"
+],
+[
+"https://www.theguardian.com/music/2012/nov/08/the-weeknd-sense-and-sensibility",
+"ガーディアン"
+],
+[
+"https://www.billboard.com/music/music-news/the-weeknd-frank-ocean-lead-new-rb-internet-darlings-472128/",
+"billboard.com"
+]
+]
+}
 }
 }
