@@ -59931,5 +59931,488 @@
 "t": "コンパがカリブ海全域で人気を集めるダンス音楽になったことで、ハイチとドミニカ共和国という国境を挟んだ両国の踊り音楽の文化交流が活発になり、メレンゲ側もコンパの流行を取り込むようになった。",
 "src": []
 }
+},
+"bolero_latin>bachata": {
+"r": {
+"t": "バチャータの基本的なリズムは、ボレロのリズムを土台にして作られた。初期のバチャータは、ボレロの一種として演奏されていた。",
+"src": [
+[
+"https://www.iasorecords.com/music/history-of-bachata-the-guitar-music-of-the-dominican-republic?page=3",
+"iasorecords.com"
+]
+]
+},
+"i": {
+"t": "バチャータは、ギター・トリオ編成のボレロから派生した。アルペジオを中心にしたリードギターの奏法は、ボレロとバチャータに共通する特徴である。",
+"src": [
+[
+"https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57",
+"cambridge.org"
+],
+[
+"https://revista.drclas.harvard.edu/dominican-bachata/",
+"revista.drclas.harvard.edu「Dominican Bachata」"
+],
+[
+"https://en.wikipedia.org/wiki/Bachata_(music)",
+"ウィキペディア（英語）「Bachata (music)」"
+]
+]
+},
+"c": {
+"t": "ボレロが育てた、失恋や片思いを歌う恋愛詩の伝統は、バチャータの歌詞世界の中心的なテーマとして受け継がれた。",
+"src": [
+[
+"https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57",
+"cambridge.org"
+],
+[
+"https://www.iasorecords.com/music/history-of-bachata-the-guitar-music-of-the-dominican-republic?page=3",
+"iasorecords.com"
+],
+[
+"https://revista.drclas.harvard.edu/dominican-bachata/",
+"revista.drclas.harvard.edu「Dominican Bachata」"
+]
+]
+}
+},
+"math_rock>midwest_emo": {
+"r": {
+"t": "マスロックで培われた変拍子を多用する演奏は、アメリカン・フットボールなどのミッドウェストエモのギター演奏に取り入れられた。",
+"src": [
+[
+"https://crackmagazine.net/article/long-reads/decoding-midwest-emo/",
+"crackmagazine.net"
+]
+]
+},
+"i": {
+"t": "マスロックの要素を取り入れたアルペジオ主体のギター奏法は、ミッドウェストエモのきらびやかなギターサウンドの基礎になった。",
+"src": [
+[
+"https://crackmagazine.net/article/long-reads/decoding-midwest-emo/",
+"crackmagazine.net"
+],
+[
+"https://en.wikipedia.org/wiki/Midwest_emo",
+"ウィキペディア（英語）「Midwest emo」"
+]
+]
+}
+},
+"hard_rock>glam_metal": {
+"h": {
+"t": "ハードロックの力強いパワーコードを軸にしたリフ進行は、グラムメタルの楽曲の和声的な骨格になった。",
+"src": []
+},
+"i": {
+"t": "ハードロックの歪んだギターサウンドと、ギターソロを中心に据えた演奏スタイルは、グラムメタルの演奏の基本形になった。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/12/van-halen-invent-hair-metal",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_metal",
+"ウィキペディア（英語）「Glam metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+},
+"c": {
+"t": "ハードロックのロックスターらしい享楽的な振る舞いは、グラムメタルのパーティー志向のライフスタイルに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2011/jun/12/van-halen-invent-hair-metal",
+"ガーディアン"
+],
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_metal",
+"ウィキペディア（英語）「Glam metal」"
+]
+]
+}
+},
+"british_blues>hard_rock": {
+"i": {
+"t": "ブリティッシュブルースが生み出した、エリック・クラプトンによるレスポールとマーシャルアンプを使った歪んだギターの音や、大音量で歪んだリフは、ハードロックのギターサウンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/British-blues",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/British_blues",
+"ウィキペディア（英語）「British blues」"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+]
+]
+}
+},
+"bolero_latin>latin_pop": {
+"h": {
+"t": "ボレロで多用された甘美な転調や、ii-V-Iを中心とする和声進行は、ラテンポップのバラード曲の和音づかいに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ボレロの抑揚豊かでロマンティックな歌唱表現は、ラテンポップのバラード歌手の歌い方の規範になった。",
+"src": []
+},
+"c": {
+"t": "ボレロで歌われた恋愛・失恋・切なさを主題にした世界観は、ラテンポップのロマンティックなバラードに引き継がれた。",
+"src": [
+[
+"https://www.researchgate.net/publication/45449702_Bolero_and_balada_as_the_guilty_pleasures_of_Latin_American_pop",
+"researchgate.net"
+],
+[
+"https://www.carnegiehall.org/Explore/Articles/2024/10/09/Latin-Music-Genres",
+"carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Latin_ballad",
+"ウィキペディア（英語）「Latin ballad」"
+]
+]
+}
+},
+"instrumental_rock>post_rock": {
+"i": {
+"t": "インストゥルメンタル・ロックが重視したギターの音色の質感づくりや、音量と緊張感の起伏によるダイナミクスの作り方は、ポストロックの演奏の骨格に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "歌詞やボーカルを曲の中心に置かないインストゥルメンタル・ロックの姿勢は、ポストロックにも引き継がれた。ポストロックでは、声が入る場合でも歌詞を伝えるためではなく、話し声や呟きなど質感を加えるもう一つの楽器として扱われる。",
+"src": [
+[
+"https://www.britannica.com/art/post-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Post-rock",
+"ウィキペディア（英語）「Post-rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Instrumental_rock",
+"ウィキペディア（英語）「Instrumental rock」"
+]
+]
+}
+},
+"instrumental_rock>math_rock": {
+"i": {
+"t": "インストゥルメンタル・ロックのタッピング奏法やループペダルを使った技巧的なギタープレイは、マスロックの演奏スタイルに受け継がれた。",
+"src": []
+}
+},
+"hard_rock>ccm": {
+"r": {
+"t": "ハードロックの重いビートとドライブ感のあるリズムは、CCMのロック的なバンドサウンドに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "レッド・ツェッペリンやブラック・サバスの重いリフは、レザレクション・バンドを通じてCCMの演奏に取り入れられた。ペトラも1980年代後半には、デフ・レパードやエアロスミスに近いハードロック色の強いサウンドへ進んだ。",
+"src": [
+[
+"https://chicagoreader.com/music/resurrection-band-opened-the-gates-for-christian-hard-rock/",
+"chicagoreader.com"
+],
+[
+"https://www.christianitytoday.com/2012/06/petra-meant-rock/",
+"christianitytoday.com"
+],
+[
+"https://en.wikipedia.org/wiki/Petra_(band)",
+"ウィキペディア（英語）「Petra (band)」"
+],
+[
+"https://en.wikipedia.org/wiki/Resurrection_Band",
+"ウィキペディア（英語）「Resurrection Band」"
+]
+]
+},
+"c": {
+"t": "ハードロック的な音づくりで教会から警戒されたレザレクション・バンドは、ロック的な演奏で若者に伝道する新しいCCMのスタイルをつくり、社会問題も歌詞に取り入れた。",
+"src": [
+[
+"https://www.christianitytoday.com/2012/06/petra-meant-rock/",
+"christianitytoday.com"
+],
+[
+"https://chicagoreader.com/music/resurrection-band-opened-the-gates-for-christian-hard-rock/",
+"chicagoreader.com"
+],
+[
+"https://en.wikipedia.org/wiki/Christian_rock",
+"ウィキペディア（英語）「Christian rock」"
+]
+]
+}
+},
+"hard_rock>post_grunge": {
+"r": {
+"t": "ハードロックの力強く直進的なビート感は、ポスト・グランジのラジオ向けの聴きやすいリズムの土台になった。",
+"src": []
+},
+"h": {
+"t": "ハードロックのパワーコードを軸にしたシンプルで分かりやすいコード進行は、ポスト・グランジの作曲に取り入れられた。",
+"src": [
+[
+"https://www.liveabout.com/post-grunge-defined-2898292",
+"liveabout.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-grunge",
+"ウィキペディア（英語）「Post-grunge」"
+]
+]
+},
+"i": {
+"t": "ハードロックから受け継がれたのは、ポスト・グランジのよりラジオ向けで商業的なギターの音づくりである。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-grunge",
+"ウィキペディア（英語）「Post-grunge」"
+]
+]
+}
+},
+"hard_rock>japanese_metal": {
+"r": {
+"t": "ハードロックの重く速いビート感は、Loudnessなど日本のヘヴィメタルバンドの疾走するリズムの基礎になった。",
+"src": []
+},
+"h": {
+"t": "ハードロックのパワーコードを軸にした和音づかいは、Bow WowやLoudnessなど日本のハードロック・メタルバンドの楽曲に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードロックの歪んだツインギターのサウンドは、Bow Wowの2本のギターを使う編成を経て、Loudnessの重厚なギターの音づくりの基礎になった。",
+"src": []
+}
+},
+"hard_rock>power_pop": {
+"h": {
+"t": "ハードロックのパワーコードを使ったシンプルで力強いコード進行は、パワーポップの作曲の骨格として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ザ・フーに代表されるハードロックの歪んだギターサウンドは、パワーポップの力強いギターリフの音づくりの一部になった。",
+"src": [
+[
+"https://www.allmusic.com/style/power-pop-ma0000002793",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+}
+},
+"hard_rock>southern_rock": {
+"r": {
+"t": "ハードロックの重心の強いビートとドライブ感のあるリズムは、オールマン・ブラザーズ・バンドなどサザンロックの演奏の土台になった。",
+"src": []
+},
+"i": {
+"t": "ハードロックの歪んだツインギターのサウンドは、サザンロックのギターの音づくりに取り入れられた。",
+"src": []
+}
+},
+"math_rock>post_rock": {
+"r": {
+"t": "マスロックの変拍子やポリリズムを多用する複雑な拍取りは、ポストロックの演奏に緊張感を生む要素として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "マスロックの絡み合うギターの音づくりは、ポストロックのテクスチャー重視のギターサウンドの土台の一つになった。",
+"src": []
+}
+},
+"noise_rock>math_rock": {
+"i": {
+"t": "ノイズロックの不協和音を含む歪んだ攻撃的なギターの音づくりは、マスロックの硬質で緊張感のあるギターサウンドの一部に取り入れられた。",
+"src": [
+[
+"https://www.masterclass.com/articles/math-rock-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Math_rock",
+"ウィキペディア（英語）「Math rock」"
+]
+]
+},
+"c": {
+"t": "ノイズロックのビッグ・ブラックやシェラックを創設したスティーブ・アルビニが運営するエレクトリカル・オーディオ・スタジオは、シカゴのマスロックの場と結びついていた。",
+"src": [
+[
+"https://www.masterclass.com/articles/math-rock-guide",
+"masterclass.com"
+]
+]
+}
+},
+"post_hardcore>math_rock": {
+"r": {
+"t": "ポストハードコアの変拍子やテンポの変化、ダイナミクスの緊張感を生む演奏は、マスロックの緊張感のある演奏に取り入れられた。",
+"src": [
+[
+"https://www.flavorwire.com/201953/mixtape-primer-an-introduction-to-math-rock",
+"flavorwire.com「Mixtape Primer: An Introduction to “Math」"
+],
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"i": {
+"t": "ポストハードコアの硬質で角ばったギターリフの音づくりは、マスロックのギターサウンドの基礎の一つになった。",
+"src": [
+[
+"https://theconcordian.com/2015/10/a-short-guide-to-math-rock-for-dummies/",
+"theconcordian.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+},
+"v": {
+"t": "ポストハードコアのスリントやビッチ・マグネット、バストロが用いた、囁くような声や叫ぶような声の歌い方は、マスロックに詩的な要素をもたらした。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/brutalist-riffs-a-guide-to-math-rock",
+"daily.bandcamp.com"
+]
+]
+},
+"c": {
+"t": "ポストハードコアのDIY精神は、マスロックのシーンの気風として受け継がれた。ルイヴィルやシカゴのシーンから、マスロックのバンドが生まれた。",
+"src": [
+[
+"https://www.allmusic.com/style/post-hardcore-ma0000012125",
+"AllMusic"
+],
+[
+"https://www.masterclass.com/articles/math-rock-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+]
+]
+}
+},
+"garage_rock>hard_rock": {
+"h": {
+"t": "キンクスの「ユー・リアリー・ガット・ミー」は、パワーコードを初めて主役にしたヒット曲であり、ハードロックとヘヴィメタルの定番曲として受け止められてきた。この曲が切り開いたパワーコード主体のリフは、後のハードロックの和音づかいに大きな影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Kinks",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/You_Really_Got_Me",
+"ウィキペディア（英語）「You Really Got Me」"
+]
+]
+},
+"i": {
+"t": "キンクスの歪んだパワーコードのリフは、1970年代初頭のハードロックに大きな影響を与えた。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/hard-rock-ma0000002636",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/the-Kinks",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"hard_rock>arena_rock": {
+"h": {
+"t": "ハードロックのシンプルで力強いコード進行は、アリーナロックの壮大なコーラスを支える和声的な骨格になった。",
+"src": []
+},
+"i": {
+"t": "ハードロックの音圧の高いギターサウンドは、アリーナロックの大会場でも映える厚みのある音づくりに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/arena-rock-ma0000012329",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Arena_rock",
+"ウィキペディア（英語）「Arena rock」"
+]
+]
+},
+"c": {
+"t": "ハードロックの人気の高まりとともに、ロックがより大きな会場で演奏されるようになった。増幅技術の進歩も後押しし、この流れがアリーナロックの大会場を前提にしたコンサート文化の土台になった。",
+"src": [
+[
+"https://www.allmusic.com/style/arena-rock-ma0000012329",
+"AllMusic"
+],
+[
+"https://www.theguardian.com/music/2011/jun/12/birth-arena-rock",
+"ガーディアン「The birth of arena rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Arena_rock",
+"ウィキペディア（英語）「Arena rock」"
+]
+]
+}
 }
 }
