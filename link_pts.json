@@ -56761,5 +56761,534 @@
 "t": "ドリームポップの歌声を奥に埋もれさせ輪郭をぼかす歌唱処理が、チルウェイヴの歌声を遠い記憶のように加工するボーカルスタイルに受け継がれた。",
 "src": []
 }
+},
+"j_rock>visual_kei": {
+"h": {
+"t": "日本語の歌詞に乗せやすい、分かりやすいコード進行を土台にした曲作りが、ビジュアル系に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ギター・ベース・ドラムによるバンド編成のロックサウンドが、ビジュアル系の演奏の基本形になった。",
+"src": []
+},
+"c": {
+"t": "バンドを組んでライブハウスを拠点に活動し、日本語でロックを歌うという土台が、ビジュアル系に受け継がれた。",
+"src": []
+}
+},
+"glam_rock>visual_kei": {
+"c": {
+"t": "性別の境界をあいまいにする派手なメイクとグリッターを使った衣装で舞台に立つグラムロックの美学が、ビジュアル系の化粧と衣装の文化の源流になった。",
+"src": [
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://www.researchgate.net/publication/270600000_Visual_Kei_Hybridity_and_Gender_in_Japanese_Popular_Culture",
+"researchgate.net"
+]
+]
+}
+},
+"power_pop>pop_punk": {
+"h": {
+"t": "覚えやすいコード進行とコーラスのハーモニーを重視するパワーポップの曲作りが、ポップパンクに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/pop-punk-ma0000004449",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+}
+},
+"rockabilly>psychobilly": {
+"r": {
+"t": "ロカビリーのビートを土台にしながら、パンクに通じる速いテンポまで加速させた演奏が生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/jul/30/big-quiffs-zombies-and-dead-crows-the-wild-world-of-psychobilly",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+},
+"h": {
+"t": "ロカビリーで使われるフィンガーピッキングやセブンスコードの奏法が、パンクのパワーコードと行き来する形でサイコビリーに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/rockabilly",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+},
+"i": {
+"t": "アップライトベースの弦を叩きつけるように鳴らすスラップ奏法と、それが生むウォーキングベースラインの音が受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/rockabilly",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+},
+"c": {
+"t": "サイコビリーの担い手は、1950年代のロカビリーに通じる髪型や服装を取り入れ、独自の見た目を作り上げた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/jul/30/big-quiffs-zombies-and-dead-crows-the-wild-world-of-psychobilly",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+}
+},
+"group_sounds>j_rock": {
+"i": {
+"t": "エレキギターとエレキベースを中心にしたバンド編成で演奏するグループサウンズのサウンドが、ジェイロックのバンドサウンドの基礎になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_rock",
+"ウィキペディア（英語）「Japanese rock」"
+]
+]
+}
+},
+"japanese_folk>j_rock": {
+"v": {
+"t": "日本語の言葉のアクセントやリズムを崩さずに乗せて歌う、はっぴいえんどが切り開いた歌い方が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "英語ではなく日本語の言葉で自分の考えを歌うという日本のフォークの姿勢が、日本語ロックという運動に受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/日本語ロック論争",
+"ウィキペディア（日本語）「日本語ロック論争」"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_rock",
+"ウィキペディア（英語）「Japanese rock」"
+]
+]
+}
+},
+"okinawan_music>j_rock": {
+"h": {
+"t": "沖縄の音階をロックに取り入れて混ぜ合わせる試みが、1971年ごろの本土復帰前からバンド紫によって行われた。",
+"src": [
+[
+"https://www.billboard-japan.com/special/detail/1911",
+"billboard-japan.com"
+],
+[
+"https://rollingstonejapan.com/articles/detail/39793/4/1/1",
+"rollingstonejapan.com"
+]
+]
+}
+},
+"beat_rock>visual_kei": {
+"v": {
+"t": "低い声で抑えて歌い、サビで一気に声を開放するBOØWYの歌い方が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "髪を逆立てたヘアスタイルと濃いアイメイク、細身の衣装というBOØWYの見せ方が、ビジュアル系の見た目の基準になった。",
+"src": [
+[
+"https://jbpress.ismedia.jp/articles/-/74551",
+"jbpress.ismedia.jp"
+],
+[
+"https://ddnavi.com/article/d1055468/a/",
+"ddnavi.com"
+]
+]
+}
+},
+"beat_rock>j_rock": {
+"r": {
+"t": "無駄をそぎ落として歯切れよくビートを刻む、ロックのリズムの取り方が受け継がれた。",
+"src": [
+[
+"https://jbpress.ismedia.jp/articles/-/74551",
+"jbpress.ismedia.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+],
+[
+"https://ja.wikipedia.org/wiki/BOØWY",
+"ウィキペディア（日本語）「BOØWY」"
+]
+]
+},
+"h": {
+"t": "コードを一音ずつ細かく刻んで弾くカッティング奏法によるシンプルな進行が受け継がれた。",
+"src": []
+},
+"i": {
+"t": "硬質なスネアの音とカッティングで弾くギターの音が受け継がれた。",
+"src": [
+[
+"https://jbpress.ismedia.jp/articles/-/74551",
+"jbpress.ismedia.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+]
+]
+},
+"v": {
+"t": "キャッチーなメロディーラインを歌うBOØWY流のボーカルスタイルが受け継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+]
+]
+},
+"c": {
+"t": "BOØWYのスタイルを踏襲するバンドが数多く現れた、80年代後半から90年代前半のバンドブームという現象が受け継がれた。",
+"src": [
+[
+"https://jbpress.ismedia.jp/articles/-/74551",
+"jbpress.ismedia.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ビートロック",
+"ウィキペディア（日本語）「ビートロック」"
+],
+[
+"https://ja.wikipedia.org/wiki/バンドブーム",
+"ウィキペディア（日本語）「バンドブーム」"
+]
+]
+}
+},
+"j_rock>japanese_metal": {
+"h": {
+"t": "聴きやすいメロディーを乗せるコード進行を重視する、ポップ・ロックバンドとして培われた作曲の姿勢が、ヘヴィメタルの曲作りにも受け継がれた。",
+"src": []
+},
+"i": {
+"t": "Lazyのギタリスト高崎晃が磨いたエレキギターの速弾きの技術が、のちのヘヴィメタルの硬質なギターサウンドの土台になった。",
+"src": [
+[
+"https://friday.kodansha.co.jp/article/230682?page=1",
+"friday.kodansha.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ジャパニーズ・メタル",
+"ウィキペディア（日本語）「ジャパニーズ・メタル」"
+],
+[
+"https://ja.wikipedia.org/wiki/LOUDNESS",
+"ウィキペディア（日本語）「LOUDNESS」"
+]
+]
+},
+"c": {
+"t": "芸能事務所がアイドル的なポップ・ロックとして売り出した枠組みの中から、ミュージシャン自身の志向でハードロックやヘヴィメタルへ向かうという流れが生まれた。",
+"src": [
+[
+"https://friday.kodansha.co.jp/article/230682?page=1",
+"friday.kodansha.co.jp"
+],
+[
+"https://www.universal-music.co.jp/loudness/biography/",
+"universal-music.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/LOUDNESS",
+"ウィキペディア（日本語）「LOUDNESS」"
+]
+]
+}
+},
+"japanese_metal>j_rock": {
+"r": {
+"t": "メタルの重く硬いビートが、ビジュアル系を経てジェイロック全体のリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "劇的な転調やクラシックのような響きを交えたメタルの曲構成が、ビジュアル系を通じてジェイロックに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "歪んだ重いギターサウンドが、ビジュアル系を経てジェイロック全体のサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "化粧や衣装で視覚性を高めるという日本のメタルの様式美が、ビジュアル系を経てジェイロック全体に広がった。",
+"src": []
+}
+},
+"japanese_metal>visual_kei": {
+"h": {
+"t": "スラッシュ・メタルの重さにクラシックのような抒情を混ぜた、転調を含む長尺の曲構成が受け継がれた。",
+"src": [
+[
+"https://rollingstonejapan.com/articles/detail/26841",
+"rollingstonejapan.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ジャパニーズ・メタル",
+"ウィキペディア（日本語）「ジャパニーズ・メタル」"
+]
+]
+},
+"i": {
+"t": "歪んだ重いギターの音にピアノやストリングスのクラシカルな響きを重ねる音作りが受け継がれた。",
+"src": [
+[
+"https://rollingstonejapan.com/articles/detail/26841",
+"rollingstonejapan.com"
+],
+[
+"https://lp.p.pia.jp/article/news/83575/index.html",
+"lp.p.pia.jp"
+]
+]
+},
+"v": {
+"t": "スラッシュ・メタルの激しさと抒情的なメロディーを併せ持つ、伸びのある高音域の歌唱法が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グラムロックやゴシックロックのような見た目とスラッシュメタルのサウンドを組み合わせた日本のバンド群の美学が、ビジュアル系の成立に大きな影響を与えた。",
+"src": [
+[
+"https://mikiki.tokyo.jp/articles/-/42622",
+"mikiki.tokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/ジャパニーズ・メタル",
+"ウィキペディア（日本語）「ジャパニーズ・メタル」"
+]
+]
+}
+},
+"visual_kei>nagoya_kei": {
+"i": {
+"t": "ビジュアル系の舞台を意識した激しい演奏スタイルが受け継がれた。",
+"src": []
+}
+},
+"j_rock>gacha_pop": {
+"r": {
+"t": "ギター・ベース・ドラムのバンド編成で刻む、ロックのビートの取り方が受け継がれた。",
+"src": []
+},
+"i": {
+"t": "バンド編成によるロックサウンドが、ガチャポップに括られる楽曲の音作りに取り入れられた。",
+"src": []
+}
+},
+"folk_rock>j_rock": {
+"i": {
+"t": "バッファロー・スプリングフィールドをはじめとする米西海岸ロックのサウンドの影響を受けて、ハードエッジなギターサウンドに日本語の歌詞を乗せる音作りが生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2024/mar/26/translation-changes-the-original-meaning-how-70s-psych-rockers-happy-end-ended-the-japanese-rock-controversy",
+"ガーディアン"
+],
+[
+"https://otonano-shumatsu.com/articles/402376",
+"otonano-shumatsu.com「“日本語ロック論争”とは何だったのか 終止符を打った「はっぴいえんど」の傑作『風」"
+],
+[
+"https://ja.wikipedia.org/wiki/はっぴいえんど",
+"ウィキペディア（日本語）「はっぴいえんど」"
+]
+]
+},
+"v": {
+"t": "フォーク由来の、気負わず語りかけるように歌う歌い方が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "英語ではなく日本語の言葉で自分の考えを歌うという姿勢が、日本語ロックの確立に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2024/mar/26/translation-changes-the-original-meaning-how-70s-psych-rockers-happy-end-ended-the-japanese-rock-controversy",
+"ガーディアン"
+],
+[
+"https://www.billboard-japan.com/d_news/detail/136301/2",
+"billboard-japan.com「「翻訳は本来の意味を変えてしまう」：70年代のサイケ・ロッカー、はっぴいえんどが」"
+],
+[
+"https://otonano-shumatsu.com/articles/402376",
+"otonano-shumatsu.com「“日本語ロック論争”とは何だったのか 終止符を打った「はっぴいえんど」の傑作『風」"
+]
+]
+}
+},
+"eleki>j_rock": {
+"i": {
+"t": "トレモロやリバーブを効かせたエレキギターによるインストゥルメンタルサウンドが受け継がれた。",
+"src": []
+},
+"c": {
+"t": "テレビのバンド合戦番組を通じて若者が楽器を手にしてバンドを組むという文化が受け継がれた。",
+"src": [
+[
+"https://rollingstonejapan.com/articles/preview/36415/5/2/1/1",
+"rollingstonejapan.com"
+],
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+],
+[
+"https://ja.wikipedia.org/wiki/日本のロック",
+"ウィキペディア（日本語）「日本のロック」"
+]
+]
+}
+},
+"hardcore_punk>pop_punk": {
+"r": {
+"t": "ハードコアパンクの速いテンポで畳みかけるビートが受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://www.noecho.net/features/pop-punk-hardcore-connection",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"i": {
+"t": "歪んだギターによるシンプルで荒々しい演奏が受け継がれた。",
+"src": []
+},
+"c": {
+"t": "自主制作・自主リリースで音楽を作り上げるハードコアパンクのDIY精神が、同じ地下シーンを共有したポップパンクに受け継がれた。",
+"src": [
+[
+"https://www.noecho.net/features/pop-punk-hardcore-connection",
+"noecho.net"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+]
+]
+}
+},
+"garage_rock>psychobilly": {
+"i": {
+"t": "1970年代半ばから後半にかけてのガレージロックのバンドの演奏が、サイコビリーの音作りの様式的な起源の一つになった。",
+"src": [
+[
+"https://www.punktuationmag.com/going-psycho-psychobilly-and-the-dark-side-of-punk/",
+"punktuationmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Psychobilly",
+"ウィキペディア（英語）「Psychobilly」"
+]
+]
+},
+"c": {
+"t": "技巧よりも勢いを重視するガレージロックの姿勢が受け継がれた。",
+"src": []
+}
+},
+"melodic_hardcore>pop_punk": {
+"r": {
+"t": "メロディック・ハードコアの速いテンポで駆け抜けるビートが受け継がれた。",
+"src": [
+[
+"https://www.noecho.net/features/pop-punk-hardcore-connection",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"h": {
+"t": "ギターのハーモニーやオクターヴコードを使ったリフ、和音を一音ずつ弾くブロークンコードといった、メロディック・ハードコアのコード進行の技法が受け継がれた。",
+"src": [
+[
+"https://www.noecho.net/features/pop-punk-hardcore-connection",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Melodic_hardcore",
+"ウィキペディア（英語）「Melodic hardcore」"
+]
+]
+},
+"i": {
+"t": "歪んだギターによる疾走感のあるサウンドが受け継がれた。",
+"src": []
+},
+"v": {
+"t": "シャウトに寄らず、メロディーを朗々と歌い上げる歌唱法が受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_hardcore",
+"ウィキペディア（英語）「Melodic hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+},
+"c": {
+"t": "自虐的な歌詞の傾向とおどけた感性、前向きだが皮肉な姿勢を併せ持つディセンデンツの作風が、後のポップパンクに大きな影響を与えた。",
+"src": [
+[
+"https://www.noecho.net/features/pop-punk-hardcore-connection",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Pop-punk",
+"ウィキペディア（英語）「Pop-punk」"
+]
+]
+}
+},
+"j_rock>japanese_ska": {
+"r": {
+"t": "ザ・ルースターズが示した、ロックの疾走感のあるビートにスカのオフビートを組み合わせる演奏法が受け継がれた。",
+"src": []
+}
 }
 }
