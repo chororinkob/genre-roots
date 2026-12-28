@@ -61357,5 +61357,488 @@
 "t": "Boredomsに代表される、何が起こるか予測できない混沌とした過激なステージパフォーマンスのあり方が、来日公演や共演を通じてアメリカのノイズロックのシーンにも持ち込まれ、その過激さの基準を押し上げた。",
 "src": []
 }
+},
+"metalcore>deathcore": {
+"r": {
+"t": "メタルコアで定着した、曲の途中でテンポを落として同じ刻みを踏みならすブレイクダウンの構成を、デスコアも曲の骨格として受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deathcore",
+"ウィキペディア（英語）「Deathcore」"
+]
+]
+},
+"i": {
+"t": "メタルコアのダウンチューニングしたギターで刻む重いパワーコードの音作りを、デスコアも受け継いでいる。",
+"src": []
+},
+"v": {
+"t": "メタルコアで使われる高音のスクリームの歌い方を、デスコアはデスメタル由来の低いグロウルと組み合わせて取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deathcore",
+"ウィキペディア（英語）「Deathcore」"
+]
+]
+}
+},
+"melodic_death_metal>metalcore": {
+"r": {
+"t": "メロディックデスメタルの、ドラムを高速で連打するブラストビートが、メタルコアの速い場面のリズムに取り入れられた。",
+"src": []
+},
+"h": {
+"t": "メロディックデスメタルの、旋律的でキャッチーなリフと、コーラスを中心にした曲の構成が、キルスウィッチ・エンゲージらを通じてメタルコアに取り入れられた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-story-of-in-flames",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+},
+"i": {
+"t": "2本のギターを重ねて旋律をハモらせるメロディックデスメタルの音作りが、メタルコアの歪んだギターサウンドに取り入れられた。",
+"src": []
+}
+},
+"gangsta_rap>g_funk": {
+"c": {
+"t": "ギャングスタラップが描いたストリートの抗争や暴力の世界観を土台に、Gファンクはそこへ西海岸らしいゆったりとした空気を重ねた。",
+"src": [
+[
+"https://www.britannica.com/art/gangsta-rap",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/g-funk-ma0000011824",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+]
+]
+}
+},
+"blue_eyed_soul>aor": {
+"r": {
+"t": "ブルーアイドソウルが取り入れたソウル特有の、後ろに溜めて跳ねるグルーヴ感が、ボズ・スキャッグスやボビー・コールドウェルらAORのリズムの作り方にも表れている。",
+"src": []
+},
+"v": {
+"t": "白人歌手がソウルの歌い方を取り入れたブルーアイドソウルの、うめくような節回しと母音を崩す歌い方が、AORの歌声にも引き継がれている。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/boz-scaggs-silk-degrees/",
+"Pitchfork"
+],
+[
+"https://www.allmusic.com/style/blue-eyed-soul-ma0000012036",
+"AllMusic"
+]
+]
+}
+},
+"p_funk>g_funk": {
+"r": {
+"t": "Gファンクは、Pファンクなどのファンクをサンプリングや演奏し直す形で取り入れ、テンポを意図的に落として、90〜100BPM前後の眠るようなグルーヴを作った。",
+"src": [
+[
+"https://www.britannica.com/art/G-funk",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/g-funk-ma0000011824",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+]
+]
+},
+"i": {
+"t": "Pファンクのシンセサイザーを中心にした音作りを、Gファンクは、重なり合うシンセの音、高音のなめらかなシンセリード、深みのあるベース音として受け継いだ。",
+"src": [
+[
+"https://www.allmusic.com/style/g-funk-ma0000011824",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/G-funk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/G-funk",
+"ウィキペディア（英語）「G-funk」"
+]
+]
+},
+"c": {
+"t": "ジョージ・クリントンが築いたファンクという独自の美学を誇るPファンクの姿勢が、Gファンクの西海岸らしい世界観の土台になった。",
+"src": []
+}
+},
+"post_hardcore>metalcore": {
+"i": {
+"t": "ポストハードコアで培われた、不協和音を交えた歪んだギターと、緩急のあるダイナミクスの音作りが、メタルコアのサウンドに取り込まれた。",
+"src": []
+},
+"v": {
+"t": "ポストハードコアで培われた、観客と一緒に歌うような伸びやかなクリーンボーカルの合唱部分を、後期のメタルコアはブリッジやサビに取り入れ、激しい叫び声と交互に使うようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Metalcore",
+"ウィキペディア（英語）「Metalcore」"
+]
+]
+}
+},
+"industrial_metal>ndh": {
+"i": {
+"t": "インダストリアルメタルの、電子音と歪んだギターを重ねる音作りが、ラムシュタインを通じてノイエ・ドイチェ・ヘルテのサウンドにも表れるようになった。",
+"src": [
+[
+"https://www.allmusic.com/artist/rammstein-mn0000333648",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/industrial-metal-ma0000012276",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Neue_Deutsche_Härte",
+"ウィキペディア（英語）「Neue Deutsche Härte」"
+]
+]
+},
+"v": {
+"t": "インダストリアルメタルの、低く唸るように歌いエフェクトで声を加工する歌唱法が、ノイエ・ドイチェ・ヘルテに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "インダストリアルメタルが持つ、工場の機械音を思わせる重苦しい世界観が、ノイエ・ドイチェ・ヘルテに取り入れられた。",
+"src": []
+}
+},
+"bakersfield_sound>outlaw_country": {
+"i": {
+"t": "ベイカーズフィールドサウンドのテレキャスターを使った硬く乾いたギターの音と、ストリングスを使わない簡素な編成が、アウトローカントリーのサウンドに取り入れられた。",
+"src": [
+[
+"https://www.altaonline.com/culture/music-podcasts/a69512114/bakersfield-sound-merle-haggard-buck-owens/",
+"altaonline.com"
+],
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bakersfield_sound",
+"ウィキペディア（英語）「Bakersfield sound」"
+]
+]
+},
+"c": {
+"t": "主流のナッシュビルの洗練された音作りに逆らったベイカーズフィールドサウンドの反骨精神が、アウトローカントリーの姿勢に取り入れられた。",
+"src": [
+[
+"https://www.altaonline.com/culture/music-podcasts/a69512114/bakersfield-sound-merle-haggard-buck-owens/",
+"altaonline.com"
+],
+[
+"https://en.wikipedia.org/wiki/Bakersfield_sound",
+"ウィキペディア（英語）「Bakersfield sound」"
+]
+]
+}
+},
+"cowpunk>alt_country": {
+"i": {
+"t": "パンクの荒っぽいギターのかき鳴らしと、カントリーのペダルスティールなどの楽器を組み合わせたカウパンクの音作りが、オルタナカントリーのサウンドの先駆けになった。",
+"src": [
+[
+"https://www.allmusic.com/style/cowpunk-ma0000012106",
+"AllMusic"
+],
+[
+"https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/alternative-country-music",
+"encyclopedia.com"
+]
+]
+},
+"c": {
+"t": "パンクのエネルギーと姿勢を伝統的なカントリーの雰囲気に持ち込んだカウパンクのありようが、オルタナカントリーの先駆けになった。",
+"src": [
+[
+"https://www.allmusic.com/style/cowpunk-ma0000012106",
+"AllMusic"
+],
+[
+"https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/alternative-country-music",
+"encyclopedia.com"
+]
+]
+}
+},
+"roots_rock>alt_country": {
+"i": {
+"t": "ルーツロックのアコースティックとエレキを組み合わせた素朴な演奏が、スティーヴ・アールやアンクル・テュペロらを通じてオルタナカントリーのサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ルーツロックが大事にした、アメリカの土地に根ざした世界観が、オルタナカントリーの姿勢に取り入れられた。",
+"src": []
+}
+},
+"jazz_funk>jazz_rap": {
+"h": {
+"t": "グラント・グリーンらジャズファンクの演奏に含まれるセブンスコードを多用した進行が、サンプリングを通じてジャズラップの和声感を形作った。",
+"src": []
+},
+"i": {
+"t": "グラント・グリーンらジャズファンクの演奏の録音が、ア・トライブ・コールド・クエストらのサンプリング素材としてジャズラップに取り入れられた。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/best-blue-note-samples-hip-hop/",
+"udiscovermusic.com"
+],
+[
+"https://ethnomusicologyreview.ucla.edu/content/we-got-jazz-next-generation-jazz-hip-hop-and-digital-scene",
+"ethnomusicologyreview.ucla.edu「We Got the Jazz: Next Generation Jazz, H」"
+],
+[
+"https://www.allmusic.com/subgenre/jazz-rap-ma0000012180",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "ジャズファンクが持つ、洗練された都会の雰囲気が、ジャズラップの世界観に引き継がれた。",
+"src": []
+}
+},
+"khoomei>folk_metal": {
+"h": {
+"t": "ホーミーの、低い持続音の上に倍音の旋律を乗せる構造が、The HUを通じてフォークメタルの楽曲の作りに組み込まれた。",
+"src": []
+},
+"i": {
+"t": "馬頭琴など、ホーミーとともに使われる伝統楽器の音色が、ディストーションギターと重ねられてフォークメタルに取り入れられた。",
+"src": [
+[
+"https://www.npr.org/sections/goatsandsoda/2019/01/05/680528912/how-a-mongolian-heavy-metal-band-got-millions-of-youtube-views",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/The_Hu",
+"ウィキペディア（英語）「The Hu」"
+]
+]
+},
+"v": {
+"t": "倍音を響かせて歌うホーミーの発声そのものが、フォークメタルの歌唱に楽器のように用いられた。",
+"src": [
+[
+"https://www.npr.org/sections/goatsandsoda/2019/01/05/680528912/how-a-mongolian-heavy-metal-band-got-millions-of-youtube-views",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+"ウィキペディア（英語）「Tuvan throat singing」"
+]
+]
+},
+"c": {
+"t": "モンゴルの遊牧の暮らしに根ざしたホーミーの世界観が、フォークメタルの演出に取り入れられた。",
+"src": [
+[
+"https://www.npr.org/sections/goatsandsoda/2019/01/05/680528912/how-a-mongolian-heavy-metal-band-got-millions-of-youtube-views",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/The_Hu",
+"ウィキペディア（英語）「The Hu」"
+]
+]
+}
+},
+"merseybeat>power_pop": {
+"r": {
+"t": "マージービートをはじめとする1960年代半ばのブリティッシュ・インヴェイジョン期のグループが持つリズムの型が、パワーポップのリズムづくりに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+},
+"h": {
+"t": "マージービートが築いた、曲の形やコード進行、心地よいメロディの型が、ビッグスターやザ・ナック、XTCらパワーポップの作曲に重要な影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+},
+"i": {
+"t": "マージービートのギター中心でシンプルな編成が、パワーポップの音作りに引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Merseybeat",
+"ウィキペディア（英語）「Merseybeat」"
+],
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+},
+"v": {
+"t": "マージービートの複数の声を重ねるコーラスワークが、パワーポップの歌唱に引き継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Merseybeat",
+"ウィキペディア（英語）「Merseybeat」"
+],
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+},
+"c": {
+"t": "英国のブリティッシュ・インヴェイジョンに憧れた米国の若者たちの思いから生まれたパワーポップは、マージービートが持つ10代らしい無邪気な空気を世界観として受け継いだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Power_pop",
+"ウィキペディア（英語）「Power pop」"
+]
+]
+}
+},
+"aor>shonan_sound": {
+"h": {
+"t": "AORのセブンスコードやテンションコードを多用した滑らかな進行が、湘南サウンドの作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "AORのフュージョン寄りの洗練されたアレンジと、生音主体のクリーンなサウンドプロダクションが、湘南サウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "AORが持つ、都会の大人向けの洗練された雰囲気が、湘南サウンドの海やリゾートを思わせる世界観に取り入れられた。",
+"src": []
+}
+},
+"crossover_thrash>japanese_hardcore": {
+"r": {
+"t": "クロスオーバースラッシュの、高速なダウンピッキングで刻む疾走感のあるリズムが、ジャパニーズハードコアに取り込まれた。",
+"src": []
+},
+"h": {
+"t": "スラッシュメタル由来の、パワーコードを素早く切り替える金属的なリフの重ね方が、ジャパニーズハードコアに取り込まれた。",
+"src": []
+},
+"i": {
+"t": "クロスオーバースラッシュのような、整えられたスラッシュメタル的な録音の作り方が、リップ・クリームの『Kill Ugly Pop』などを通じてジャパニーズハードコアに取り込まれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/lip-cream-guide",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+}
+},
+"metalcore>kawaii_metal": {
+"r": {
+"t": "メタルコアの、曲の途中でテンポを落として重く刻むブレイクダウンの構成が、PassCodeやHANABIE.らカワイイメタルに取り入れられた。",
+"src": [
+[
+"https://deadrhetoric.com/reviews/passcode-insignia-moood-records/",
+"deadrhetoric.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hanabie",
+"ウィキペディア（英語）「Hanabie」"
+]
+]
+},
+"i": {
+"t": "メタルコアのパワーコード主体の歪んだギターリフが、カワイイメタルのサウンドに取り入れられた。",
+"src": [
+[
+"https://deadrhetoric.com/reviews/passcode-insignia-moood-records/",
+"deadrhetoric.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hanabie",
+"ウィキペディア（英語）「Hanabie」"
+]
+]
+},
+"v": {
+"t": "メタルコアのクリーンボイスと叫びを交互に配置する歌唱の構成が、カワイイメタルに取り入れられた。",
+"src": [
+[
+"https://deadrhetoric.com/reviews/passcode-insignia-moood-records/",
+"deadrhetoric.com"
+],
+[
+"https://www.japantimes.co.jp/culture/2026/01/23/music/hanabie-metalcore/",
+"japantimes.co.jp"
+],
+[
+"https://en.wikipedia.org/wiki/Hanabie",
+"ウィキペディア（英語）「Hanabie」"
+]
+]
+}
+},
+"power_pop>neo_acoustic": {
+"h": {
+"t": "パワーポップの、明快な長調のコード進行とキャッチーなメロディラインが、ネオアコの作曲に取り入れられた。",
+"src": []
+}
+},
+"proto_punk>hardcore_punk": {
+"r": {
+"t": "プロトパンクのシンプルな8ビートで突き進む性急なリズムが、ハードコアパンクの疾走感に引き継がれた。",
+"src": []
+},
+"i": {
+"t": "プロトパンクの、歪んだ一発録りに近いローファイなギターサウンドが、ハードコアパンクの音作りに引き継がれた。",
+"src": []
+},
+"v": {
+"t": "イギー・ポップらプロトパンクの、怒鳴るように攻撃的な歌唱法が、ハードコアパンクの歌い方に引き継がれた。",
+"src": []
+},
+"c": {
+"t": "既存の体制やメインストリームに逆らうプロトパンクの反抗の姿勢が、ハードコアパンクの世界観に引き継がれた。",
+"src": [
+[
+"https://faroutmagazine.co.uk/iggy-pop-the-stooges-helped-henry-rollins-black-flag/",
+"faroutmagazine.co.uk"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Iggy-and-the-Stooges",
+"ブリタニカ"
+]
+]
+}
 }
 }
