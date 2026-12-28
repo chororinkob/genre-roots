@@ -47097,5 +47097,515 @@
 ]
 ]
 }
+},
+"fusion>smooth_jazz": {
+"r": {
+"t": "ジャズフュージョンの持つ、即興よりもリズムやグルーヴを重視する演奏のあり方を受け継ぎ、ライトファンクに近いテンポを落としたリズムに整えた。テンポは90〜105BPM程度のダウンテンポになった。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/fusion-ma0000002607",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Smooth_jazz",
+"ウィキペディア（英語）「Smooth jazz」"
+]
+]
+},
+"h": {
+"t": "セブンスやテンションを重ねるジャズフュージョンの洗練されたコード進行を受け継ぎ、耳当たりのよい単純な響きに整理した。",
+"src": []
+},
+"i": {
+"t": "ジャズフュージョンで広がったシンセサイザーを重ねる音作りを受け継ぎ、ライトファンクに近いベースの質感や、よく伸びる響きのギター、サックスやトランペットの音色を組み合わせた。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Smooth_jazz",
+"ウィキペディア（英語）「Smooth jazz」"
+]
+]
+},
+"c": {
+"t": "ジャズフュージョンの洗練された面を受け継ぎ、ラジオで流れやすい商業性の高い音に変えた。イージーリスニングのポップスや軽いR&Bとの組み合わせも増えた。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/fusion-ma0000002607",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+]
+]
+}
+},
+"fusion>nu_jazz": {
+"r": {
+"t": "ジャズフュージョンで培われた変拍子やシンコペーションを駆使する演奏技術を土台に、打ち込みのブレイクビートやハウスの四つ打ちのリズムと組み合わせた。",
+"src": []
+},
+"i": {
+"t": "フェンダーローズなどのエレクトリックピアノやシンセサイザーの音色を受け継ぎ、サンプラーやDJ機材による電子的な加工と組み合わせた。",
+"src": []
+}
+},
+"fusion>city_pop": {
+"h": {
+"t": "メジャーセブンスやディミニッシュを多用するジャズの和声感覚を受け継いだ。ただし直接ではなく、スティーリー・ダンらアメリカンソフトロックの和声感覚を経由して取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en_us/article/mbzabv/city-pop-guide-history-interview",
+"vice.com"
+],
+[
+"https://www.rollingstone.com/music/music-features/japanese-city-pop-returns-light-in-the-attic-compilation-pacific-breeze-822663/",
+"rollingstone.com"
+]
+]
+},
+"i": {
+"t": "フェンダーローズなどのエレクトリックピアノやシンセサイザーといった電化楽器の音色を受け継いだ。",
+"src": []
+}
+},
+"fusion>brazilian_jazz": {
+"h": {
+"t": "テンションコードやモードを使った進行といったジャズフュージョンの複雑な和声感覚を取り入れた。",
+"src": []
+},
+"i": {
+"t": "エレクトリックピアノやシンセサイザー、エレキベースといった電化楽器の音色を取り入れた。",
+"src": []
+}
+},
+"brazilian_jazz>fusion": {
+"r": {
+"t": "サンバのリズムを取り入れた。チック・コリアのリターン・トゥ・フォーエヴァーの演奏にこの影響が表れており、アルバム『Light as a Feather』はブラジルとスペインの風味を帯びた。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/chick-corea-return-to-forever-light-as-a-feather-review/",
+"udiscovermusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Return_to_Forever",
+"ウィキペディア（英語）「Return to Forever」"
+]
+]
+},
+"v": {
+"t": "ブラジル人歌手フローラ・プリムをリターン・トゥ・フォーエヴァーに迎え、彼女の浮遊感のある個性的な歌い方を取り入れた。",
+"src": [
+[
+"https://www.udiscovermusic.com/stories/chick-corea-return-to-forever-light-as-a-feather-review/",
+"udiscovermusic.com"
+]
+]
+}
+},
+"city_pop>fusion": {
+"h": {
+"t": "シティポップで好まれた、親しみやすいメロディーに乗せるポップスのコード進行を取り入れた。カシオペアやT-SQUAREなど日本のフュージョンバンドの作曲にこの傾向が表れている。",
+"src": []
+}
+},
+"fusion>aor": {
+"h": {
+"t": "セブンスやテンションコードを重ねるジャズフュージョンの洗練された進行を受け継いだ。",
+"src": []
+},
+"i": {
+"t": "フェンダーローズなどのエレクトリックピアノの音色を受け継ぎ、AORのサウンドを形づくる土台のひとつになった。",
+"src": []
+}
+},
+"carnatic>fusion": {
+"r": {
+"t": "ターラと呼ばれる周期的で複雑な拍の割り方、変拍子のリズムサイクルを取り入れた。マハヴィシュヌ・オーケストラやシャクティなどのバンドの演奏にこの影響が表れている。",
+"src": [
+[
+"https://sessionville.com/articles/the-influence-of-indian-music-on-jazz",
+"sessionville.com"
+]
+]
+},
+"h": {
+"t": "ラーガに基づく旋法による音階の扱い方を取り入れ、西洋のコード理論にはない即興の幅を加えた。",
+"src": [
+[
+"https://sessionville.com/articles/the-influence-of-indian-music-on-jazz",
+"sessionville.com"
+],
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ガタムやムリダンガムといった南インドの打楽器、南インド式のヴァイオリンの音色を演奏に取り入れた。",
+"src": [
+[
+"https://sessionville.com/articles/the-influence-of-indian-music-on-jazz",
+"sessionville.com"
+],
+[
+"https://www.innerviews.org/inner/john-mclaughlin",
+"innerviews.org"
+]
+]
+}
+},
+"fusion>instrumental_rock": {
+"r": {
+"t": "マハヴィシュヌ・オーケストラ出身のメンバーが持ち込んだ、変拍子を含む複雑なリズムパターンを取り入れた。ジェフ・ベックの『Wired』にこの影響が表れている。",
+"src": [
+[
+"https://www.allmusic.com/album/wired-mw0000649877",
+"AllMusic"
+],
+[
+"https://www.loudersound.com/features/the-story-of-the-mahavishnu-orchestra",
+"loudersound.com"
+]
+]
+},
+"h": {
+"t": "テンションコードや複雑な進行といったジャズフュージョンの和声感覚を取り入れ、ギター主体の演奏に厚みを加えた。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーやエレクトリックピアノの音色を取り入れ、ギターだけでない多彩なサウンドをアレンジに加えた。",
+"src": [
+[
+"https://www.loudersound.com/features/the-story-of-the-mahavishnu-orchestra",
+"loudersound.com"
+],
+[
+"https://www.allmusic.com/album/wired-mw0000649877",
+"AllMusic"
+]
+]
+}
+},
+"instrumental_rock>fusion": {
+"r": {
+"t": "ロックのストレートなバックビートを強く打ち出すドラミングを取り入れ、よりダイナミックなリズム感を加えた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/fusion-ma0000002607",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "ロックの反復する和声パターンを取り入れた。その結果、ジャズの即興は主役ではなく、曲を彩る要素に近いものへと変わった。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "ロックの大きな音量やエフェクターの使い方を取り入れた。チック・コリアがフェンダーローズの音をワウペダルに通すなど、電気楽器にロックの加工を加える例が生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://www.udiscovermusic.com/stories/chick-corea-return-to-forever-light-as-a-feather-review/",
+"udiscovermusic.com"
+]
+]
+},
+"c": {
+"t": "ロックが創造性を増し演奏技術も高まったことで、ハードバップに飽きていたジャズ側との間に、互いの発想を交換し合う関係が生まれた。",
+"src": [
+[
+"https://www.allmusic.com/style/fusion-ma0000002607",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"fusion>jazz_funk": {
+"r": {
+"t": "ファンクのリズムをジャズの演奏に取り込むという手法を受け継ぎ、強いバックビートと踊れる陽気なグルーヴを特徴とするスタイルを作った。",
+"src": [
+[
+"https://www.allmusic.com/genre/jazz-funk-ma0000011905",
+"AllMusic"
+],
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+]
+]
+},
+"i": {
+"t": "フェンダーローズなどの電化楽器の音色を共有した。ハービー・ハンコックの『ヘッド・ハンターズ』のように両ジャンルにまたがる作品がこれを示している。",
+"src": [
+[
+"https://www.britannica.com/biography/Herbie-Hancock",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/album/head-hunters-mw0000649551",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+},
+"c": {
+"t": "ジャズとロック、ファンクの境界を越えて融合させる姿勢を共有した。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.allmusic.com/genre/jazz-funk-ma0000011905",
+"AllMusic"
+]
+]
+}
+},
+"jazz_funk>fusion": {
+"r": {
+"t": "ファンクのシンコペートする反復ベースラインを取り入れ、四つ打ちのドラムパターンとかみ合わせたグルーヴを作った。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.herbiehancock.com/music/discography/album/head-hunters/",
+"herbiehancock.com"
+]
+]
+},
+"h": {
+"t": "同じコードを反復させるファンクのヴァンプ進行を取り入れた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz-funk",
+"ウィキペディア（英語）「Jazz-funk」"
+]
+]
+},
+"i": {
+"t": "エレキベースのスラップ奏法などファンク由来の音色を取り入れた。",
+"src": []
+},
+"c": {
+"t": "踊らせることを重視するダンスミュージックとして、実用を重んじる姿勢を共有した。ハービー・ハンコックの『ヘッド・ハンターズ』のように両ジャンルにまたがる作品がこれを示している。",
+"src": [
+[
+"https://www.britannica.com/art/jazz-rock",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/genre/jazz-funk-ma0000011905",
+"AllMusic"
+]
+]
+}
+},
+"jazz_funk>smooth_jazz": {
+"r": {
+"t": "ファンクのグルーヴを土台に、テンポを落として洗練させたライトファンクのリズムに変えた。テンポも90〜105BPM程度のダウンテンポへと落ち着いた。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/genre/jazz-funk-ma0000011905",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Smooth_jazz",
+"ウィキペディア（英語）「Smooth jazz」"
+]
+]
+},
+"h": {
+"t": "ファンクのヴァンプ進行を土台に、単純で聴きやすい進行に整理した。",
+"src": []
+},
+"i": {
+"t": "ジャズ・ファンクでベースやソロに使われたシンセサイザーの音色を受け継ぎ、音を重ねる作り方やライトファンクのベースの質感に生かした。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+]
+]
+},
+"v": {
+"t": "ジョージ・ベンソンらに見られる、スキャットを交えた滑らかでソウルフルな歌い方を受け継いだ。",
+"src": []
+},
+"c": {
+"t": "ラジオで流れやすく、聴きやすく洗練されたジャズの商業的なクロスオーバーという位置づけを受け継いだ。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-jazz-ma0000002860",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/genre/jazz-funk-ma0000011905",
+"AllMusic"
+],
+[
+"https://timeline.carnegiehall.org/genres/smooth-jazz",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+]
+]
+}
+},
+"third_stream>fusion": {
+"h": {
+"t": "クラシック音楽の対位法や複雑な和声の書法を取り入れ、ジャズの和声により緻密な構成を加えた。",
+"src": []
+}
+},
+"fusion>mathcore": {
+"r": {
+"t": "奇数拍子やポリリズムといった複雑なリズムをパンクの文脈に移した。ディリンジャー・エスケープ・プランは、複雑な拍子やビートのアクセントをマハヴィシュヌ・オーケストラなどから得たと述べている。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/mathcore-guide",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/The_Dillinger_Escape_Plan",
+"ウィキペディア（英語）「The Dillinger Escape Plan」"
+]
+]
+},
+"h": {
+"t": "不協和なテンションコードや変則的な和声進行といったジャズフュージョンの和声感覚を取り入れ、ディリンジャー・エスケープ・プランらの不協和なリフ構成に生かされた。",
+"src": []
+}
+},
+"fusion>acid_jazz": {
+"h": {
+"t": "セブンスコードやモーダルな進行といったジャズのコードの使い方を取り入れた。",
+"src": []
+}
+},
+"fusion>neo_soul": {
+"h": {
+"t": "セブンスやテンションを重ねるジャズフュージョンのコード進行を取り入れ、洗練されたハーモニーに生かした。",
+"src": []
+}
+},
+"fusion>zeuhl": {
+"r": {
+"t": "変拍子やポリリズムを含む複雑なリズム構成を取り入れた。",
+"src": []
+},
+"h": {
+"t": "半音階の動きを含む不協和なテンションコードを取り入れ、緊張感のある和声を加えた。",
+"src": []
+},
+"i": {
+"t": "電気ピアノの音色を取り入れた。ZAOでは電気ピアノとサックスが、ジャズフュージョン側の色を強めている。",
+"src": [
+[
+"https://www.progarchives.com/subgenre.asp?style=11",
+"progarchives.com"
+],
+[
+"https://daily.bandcamp.com/lists/zeuhl-list",
+"daily.bandcamp.com「Client Challenge」"
+]
+]
+}
+},
+"post_bop>fusion": {
+"r": {
+"t": "ポストバップで培われたリズムの自由さとドラマーの独立性、リズム隊が対話するような伴奏のあり方を受け継いだ。これはマイルス・デイヴィス・クインテットの人脈を通じて、ハービー・ハンコックやトニー・ウィリアムズらに伝わったとされる。",
+"src": [
+[
+"https://www.britannica.com/biography/Herbie-Hancock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+]
+]
+},
+"h": {
+"t": "モーダルでテンションを多用する複雑な和声感覚を受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/biography/Herbie-Hancock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/jazz/Free-jazz-and-fusion-The-explorations-of-Ornette-Coleman-Weather-Report-and-the-global-jazz-scene",
+"ブリタニカ"
+],
+[
+"https://timeline.carnegiehall.org/genres/jazz-fusion",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Post-bop",
+"ウィキペディア（英語）「Post-bop」"
+]
+]
+}
 }
 }
