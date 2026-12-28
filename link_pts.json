@@ -55914,5 +55914,505 @@
 ]
 ]
 }
+},
+"emo>emo_rap": {
+"h": {
+"t": "エモはマイナーキーを基調にした物悲しく情緒的なコード進行を得意とし、この感覚はエモラップにおいて、トラップのビートに乗るピアノやギターのメロディックなループへと受け継がれた。",
+"src": []
+},
+"i": {
+"t": "エモのギターを前面に出した音づくりは、エモラップにおいてアンダーオースやポスタル・サービスといったエモ系楽曲のサンプリングという形で受け継がれた。これにより、トラップドラムに荒いギターの音色を重ねるスタイルが生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2017/apr/21/lil-peep-youtube-rapper-taking-back-emo",
+"ガーディアン"
+],
+[
+"https://pitchfork.com/features/rising/10001-tears-of-a-dirtbag-rapper-lil-peep-is-the-future-of-emo/",
+"Pitchfork「Tears of a Dirtbag: Rapper Lil Peep Is t」"
+],
+[
+"https://en.wikipedia.org/wiki/Emo_rap",
+"ウィキペディア（英語）「Emo rap」"
+]
+]
+},
+"v": {
+"t": "エモの、内省的で弱さをさらけ出すように歌う歌唱スタイルが、エモラップにおけるラップと歌を行き来するメロディックな歌い回しに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "エモの、個人の内面や痛みに向き合う歌詞の世界観と美意識が、ヒップホップの制作手法と結びつく形でエモラップに受け継がれた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/emo-rap-uzi-vert-lil-peep-1364026/",
+"rollingstone.com"
+],
+[
+"https://pitchfork.com/features/rising/10001-tears-of-a-dirtbag-rapper-lil-peep-is-the-future-of-emo/",
+"Pitchfork「Tears of a Dirtbag: Rapper Lil Peep Is t」"
+]
+]
+}
+},
+"pop_punk>emo": {
+"r": {
+"t": "ポップパンクの速いテンポで畳みかけるように刻まれるパンクロックのビートが、エモ・ポップ寄りのバンドの疾走感のあるドラムパターンに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ポップパンクとの融合によって生まれたエモポップでは、初期エモの型にはまらない曲構成から離れ、簡潔な曲づくりとフックの効いたサビを前面に出す構成へと変わった。",
+"src": [
+[
+"https://www.allmusic.com/subgenre/emo-pop-ma0000012243",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Emo_pop",
+"ウィキペディア（英語）「Emo pop」"
+]
+]
+},
+"c": {
+"t": "ポップパンクに近いラジオ向けのバンドがエモの範囲に加わり、商業的な色合いの強いエモポップのシーンが新たに形づくられた。",
+"src": [
+[
+"https://www.britannica.com/art/emo",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/subgenre/emo-pop-ma0000012243",
+"AllMusic"
+]
+]
+}
+},
+"emo>pop_punk": {
+"v": {
+"t": "エモの、怒りや反抗だけでなく弱さや痛みを素直にさらけ出す歌い方が、ポップパンクの歌声にも取り入れられ、柔らかく感情的な歌唱表現が加わった。",
+"src": []
+},
+"c": {
+"t": "90年代エモの影響を受けて、2010年代前半のポップパンクの世代はより暗く成熟した作風へと向かった。2000年代半ば以降はエモとポップパンクの境界がほとんど無くなるほど両者が入り混じった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Pop_punk",
+"ウィキペディア（英語）「Pop punk」"
+]
+]
+}
+},
+"cloud_rap>emo_rap": {
+"i": {
+"t": "クラウドラップは、サンプルを細かく刻みピッチを変える加工や、深いリバーブで霞ませるシンセの音づくりを得意とした。この音づくりが、エモの要素を取り込んだクラウドラップ出身の作り手を通じて、エモラップのサウンド処理に受け継がれた。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+]
+]
+},
+"c": {
+"t": "クラウドラップ側のBONESやXavier Wulfといった集団がエモの要素を取り込んだことが、ネット上のシーンのつながりを通じてエモラップが生まれる流れに影響した。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+]
+]
+}
+},
+"cloud_rap>soundcloud_rap": {
+"i": {
+"t": "クラウドラップの、霞んだように広がる大気的な音響処理が、サウンドクラウドラップ発のplugg・phonk・wave・rageといった系統のサブジャンルの音づくりに受け継がれた。",
+"src": [
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+],
+[
+"https://haenfler.sites.grinnell.edu/soundcloud-rap/",
+"haenfler.sites.grinnell.edu"
+],
+[
+"https://pitchfork.com/thepitch/how-denzel-curry-helped-pioneer-soundcloud-rap/",
+"Pitchfork"
+]
+]
+},
+"c": {
+"t": "クラウドラップが体現していたDIY的な制作・発表の姿勢が、サウンドクラウドラップにおけるネット発のアンダーグラウンドなシーンへと受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/thepitch/how-denzel-curry-helped-pioneer-soundcloud-rap/",
+"Pitchfork"
+],
+[
+"https://splice.com/blog/what-is-cloud-rap/",
+"splice.com"
+]
+]
+}
+},
+"emo_rap>soundcloud_rap": {
+"v": {
+"t": "エモラップの、失恋や鬱、薬物依存などを隠さずに歌う告白的で感情をさらけ出す歌い方が、サウンドクラウドラップ全体に広がる歌唱表現として受け継がれた。",
+"src": []
+}
+},
+"post_hardcore>emo": {
+"r": {
+"t": "ポストハードコアのフガジに見られるスタッカートのリズムと、流れるように絡み合うベースラインが、ブレイドなど後のエモのバンドの演奏に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+]
+]
+},
+"h": {
+"t": "ポストハードコアのフガジが持つ、ギター同士が絡み合うパートづくりとオクターブ・コードが、ブレイドなど後のエモのバンドに受け継がれた。サニー・デイ・リアル・エステイトらの手で、より和らいだ響きへと変化した。",
+"src": [
+[
+"https://www.allmusic.com/style/emo-ma0000004447",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+]
+]
+},
+"i": {
+"t": "ポストハードコアのフガジに由来する、ギター同士が複雑に絡み合う音の網目が、エモの演奏の音色として受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/emo-ma0000004447",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+]
+]
+},
+"c": {
+"t": "エモは、ワシントンD.C.のポストハードコアの文化圏（Dischordやライツ・オブ・スプリング、フガジら）から生まれた。本物であろうとする姿勢と商業主義を避ける考え方も、そこから受け継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/emo",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/emo-ma0000004447",
+"AllMusic"
+]
+]
+}
+},
+"emo>screamo": {
+"v": {
+"t": "エモの感情を込めた内省的な歌い方が、スクリーモでは曲の感情的な頂点で用いられる叫びと組み合わさる歌唱表現として受け継がれた。",
+"src": [
+[
+"https://newnoisemagazine.com/columns/genre-benders-we-all-scream-for-screamo/",
+"newnoisemagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Screamo",
+"ウィキペディア（英語）「Screamo」"
+]
+]
+},
+"c": {
+"t": "スクリーモは、1990年前後にサンディエゴで初期エモをより過激で混沌とした方向へ押し進めたバンドから生まれた。内省的な歌詞のあり方も、柔らかいエモから受け継がれている。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Screamo",
+"ウィキペディア（英語）「Screamo」"
+]
+]
+}
+},
+"emo>midwest_emo": {
+"i": {
+"t": "D.C.のエモが持つ角ばった激しいギターの音が、ミッドウェストエモではしなやかでメロディックなものへと作り変えられ、循環するギターのパートという特徴を生んだ。",
+"src": [
+[
+"https://chicagoreader.com/music/midwestern-emo-catches-its-second-wind/",
+"chicagoreader.com"
+],
+[
+"https://en.wikipedia.org/wiki/Midwest_emo",
+"ウィキペディア（英語）「Midwest emo」"
+]
+]
+},
+"v": {
+"t": "エモの内省的で型にはまらない歌い方が、ミッドウェストエモでは、訓練を受けていない人が心を込めて歌うような飾らない型破りな歌唱として受け継がれた。",
+"src": [
+[
+"https://chicagoreader.com/music/midwestern-emo-catches-its-second-wind/",
+"chicagoreader.com"
+],
+[
+"https://en.wikipedia.org/wiki/Midwest_emo",
+"ウィキペディア（英語）「Midwest emo」"
+]
+]
+},
+"c": {
+"t": "D.C.で生まれたエモが90年代半ばに中西部へ広がり、そこで新たな第2波のシーンを形づくった。",
+"src": [
+[
+"https://chicagoreader.com/music/midwestern-emo-catches-its-second-wind/",
+"chicagoreader.com"
+],
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+]
+]
+}
+},
+"cloud_rap>digicore": {
+"i": {
+"t": "クラウドラップ（Drain Gang）のリバーブでにじませた霞のような質感が、ディジコアの音づくりに受け継がれた。",
+"src": [
+[
+"https://nobells.blog/cult-of-drain-gang/",
+"nobells.blog"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"v": {
+"t": "クラウドラップ系のBladeeに代表される、Auto-Tuneを多用して気怠くうめくように歌う歌唱法が、ディジコアの歌い手に受け継がれた。",
+"src": [
+[
+"https://nobells.blog/cult-of-drain-gang/",
+"nobells.blog"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"c": {
+"t": "クラウドラップ系のDrain Gangが持っていた精神や美意識が、ディジコアのシーンの土台に根づいた。ビジュアル面の美学としても広がった。",
+"src": [
+[
+"https://nobells.blog/cult-of-drain-gang/",
+"nobells.blog"
+]
+]
+}
+},
+"hardcore_punk>emo": {
+"c": {
+"t": "エモは1980年代半ばのワシントンD.C.のハードコアパンクのシーンから生まれた。DIYの姿勢を引き継ぎながら、個人的な痛みや喪失を歌う方向へ踏み出した。",
+"src": [
+[
+"https://www.britannica.com/art/emo",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Emo",
+"ウィキペディア（英語）「Emo」"
+]
+]
+}
+},
+"southern_hiphop>cloud_rap": {
+"r": {
+"t": "サザンヒップホップのトラップに見られる、細かく刻まれるハイハットと808のバスドラムによるリズムパターンが、クラウドラップのビートに受け継がれた。",
+"src": [
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+],
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+]
+]
+},
+"i": {
+"t": "サザンヒップホップで培われた808サウンドへのこだわりが、クラウドラップの音づくりにおける低く沈んだベースの音色として受け継がれた。",
+"src": [
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cloud_rap",
+"ウィキペディア（英語）「Cloud rap」"
+]
+]
+},
+"v": {
+"t": "南部のトラップに見られる、気怠くまどろむようなドロール調の歌い方が、クラウドラップの歌唱表現に受け継がれた。",
+"src": [
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+],
+[
+"https://pitchfork.com/features/hall-of-game/9069-dj-screw/",
+"Pitchfork"
+]
+]
+},
+"c": {
+"t": "コデイン入りシロップ（パープルドランク）を背景にしたサザンヒップホップの気だるく朦朧とした世界観が、クラウドラップのドラッグに浮遊するような美学として受け継がれた。",
+"src": [
+[
+"https://www.redbull.com/us-en/whatever-happened-to-hip-hop-sub-genre-cloud-rap",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Southern_hip_hop",
+"ウィキペディア（英語）「Southern hip hop」"
+]
+]
+}
+},
+"emo_rap>digicore": {
+"v": {
+"t": "エモラップの、失恋や鬱を歌にして吐き出すメロディックな歌い方が、ディジコアでは過剰にピッチ加工された歌声の表現として受け継がれた。",
+"src": [
+[
+"https://www.npr.org/2025/04/24/nx-s1-5361403/hyperpop-digicore-jane-remover-2hollis-microgenre",
+"npr.org"
+],
+[
+"https://nobells.blog/cult-of-drain-gang/",
+"nobells.blog"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+},
+"c": {
+"t": "ディジコアは、2010年代のSoundCloudを拠点にした時代を土台にして生まれた。エモラップはその先行者として、シーンがエモラップからハイパーポップへと移り変わる転換を担った。",
+"src": [
+[
+"https://www.npr.org/2025/04/24/nx-s1-5361403/hyperpop-digicore-jane-remover-2hollis-microgenre",
+"npr.org"
+],
+[
+"https://en.wikipedia.org/wiki/Digicore",
+"ウィキペディア（英語）「Digicore」"
+]
+]
+}
+},
+"emo_rap>hyperpop": {
+"i": {
+"t": "エモラップの実験的な作り手たちが好んだ、歪んで割れた808の音色が、ハイパーポップの音づくりに受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://en.wikipedia.org/wiki/Hyperpop",
+"ウィキペディア（英語）「Hyperpop」"
+]
+]
+},
+"v": {
+"t": "エモラップの、傷つきやすさをさらけ出すメロディックな歌い方が、ハイパーポップでは過剰なピッチ加工と組み合わされた歌唱表現として受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/this-is-hyperpop-a-genre-tag-for-genre-less-music/",
+"vice.com「This is Hyperpop: A Genre Tag for Genre-」"
+],
+[
+"https://nobells.blog/cult-of-drain-gang/",
+"nobells.blog"
+]
+]
+}
+},
+"pop_punk>emo_rap": {
+"h": {
+"t": "ポップパンクが持つ、歪んだギターに乗る耳に残るメロディとラジオ向きのフックが、エモラップの曲づくりに受け継がれた。",
+"src": [
+[
+"https://genius.com/a/misery-business-how-gen-z-rappers-are-reinventing-the-emo-pop-punk-influences-of-their-childhood",
+"genius.com「Misery Business: How Gen-Z Rappers Are R」"
+],
+[
+"https://www.kerrang.com/from-lil-peep-to-paramore-emo-and-rap-have-been-related-for-years",
+"kerrang.com"
+]
+]
+},
+"i": {
+"t": "エモラップはポップパンクの楽曲をサンプリングしたり再現したりし、ざらついたギターの音色が808ドラムと組み合わさる音づくりへと受け継がれた。",
+"src": [
+[
+"https://genius.com/a/misery-business-how-gen-z-rappers-are-reinventing-the-emo-pop-punk-influences-of-their-childhood",
+"genius.com「Misery Business: How Gen-Z Rappers Are R」"
+],
+[
+"https://pitchfork.com/features/rising/10001-tears-of-a-dirtbag-rapper-lil-peep-is-the-future-of-emo/",
+"Pitchfork「Tears of a Dirtbag: Rapper Lil Peep Is t」"
+]
+]
+},
+"v": {
+"t": "ポップパンクの素直な感情を込めたメロディックな歌声が、エモラップのラップと歌を行き来する歌唱表現に受け継がれた。",
+"src": [
+[
+"https://genius.com/a/misery-business-how-gen-z-rappers-are-reinventing-the-emo-pop-punk-influences-of-their-childhood",
+"genius.com「Misery Business: How Gen-Z Rappers Are R」"
+],
+[
+"https://pitchfork.com/features/rising/10001-tears-of-a-dirtbag-rapper-lil-peep-is-the-future-of-emo/",
+"Pitchfork「Tears of a Dirtbag: Rapper Lil Peep Is t」"
+],
+[
+"https://www.kerrang.com/from-lil-peep-to-paramore-emo-and-rap-have-been-related-for-years",
+"kerrang.com"
+]
+]
+},
+"c": {
+"t": "ポップパンクが主流だった時代に10代を過ごした若いラッパーたちには、幻滅した10代の体験という主題と見た目の美意識が自然に入り込んだ。これがエモラップの文化的な土台となった。",
+"src": [
+[
+"https://www.kerrang.com/from-lil-peep-to-paramore-emo-and-rap-have-been-related-for-years",
+"kerrang.com"
+],
+[
+"https://genius.com/a/misery-business-how-gen-z-rappers-are-reinventing-the-emo-pop-punk-influences-of-their-childhood",
+"genius.com「Misery Business: How Gen-Z Rappers Are R」"
+]
+]
+}
 }
 }
