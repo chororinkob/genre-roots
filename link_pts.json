@@ -51714,5 +51714,587 @@
 ]
 ]
 }
+},
+"crust_punk>grindcore": {
+"r": {
+"t": "クラストパンクで多用された疾走するDビートや高速スラッシュビートが、グラインドコアのブラストビートの土台の一つになった。",
+"src": [
+[
+"https://ondarock.com/reviews/milestones/napalm-death-scum/",
+"ondarock.com"
+],
+[
+"https://www.decibelmagazine.com/2008/05/01/napalm-death-scum/",
+"decibelmagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+]
+]
+},
+"i": {
+"t": "クラストパンクの汚れた低音の歪みギターと、ローファイな録音の音作りが、グラインドコアの音色に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "クラストパンクのがなり立てるシャウトが、グラインドコアのダミ声のボーカルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "クラストパンクのアナキズム的で左派的な政治意識が、グラインドコアの歌詞に受け継がれた。自主制作を貫くDIYの姿勢とテープ交換による流通網も、グラインドコアに受け継がれた。",
+"src": [
+[
+"https://www.decibelmagazine.com/2008/05/01/napalm-death-scum/",
+"decibelmagazine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+}
+},
+"grindcore>crust_punk": {
+"r": {
+"t": "グラインドコアで確立された、両手を独立させて刻む超高速のブラストビートが、Disruptなど一部のクラストパンクのバンドの演奏に取り入れられた。",
+"src": [
+[
+"https://www.punknews.org/review/6382/disrupt-unrest-reissue",
+"punknews.org"
+],
+[
+"https://www.metalmusicarchives.com/artist/disrupt",
+"metalmusicarchives.com"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+]
+]
+}
+},
+"sludge_metal>post_metal": {
+"i": {
+"t": "スラッジメタルの重くダウンチューニングされた歪みギターの、汚れた質感のリフが、ポストメタルの音作りに取り入れられた。",
+"src": [
+[
+"https://www.invisibleoranges.com/isis-oceanic-turns-15/",
+"invisibleoranges.com"
+],
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Post-metal",
+"ウィキペディア（英語）「Post-metal」"
+]
+]
+}
+},
+"uk_funky>afroswing": {
+"r": {
+"t": "UKファンキーで強調されたアフリカ系・カリブ系のパーカッションによるシンコペーションのビートが、アフロスウィングのリズムの土台になった。",
+"src": []
+},
+"c": {
+"t": "UKファンキーがアフリカ系の音楽をイギリスの主流に押し上げた流れから、UKアフロビーツが生まれ、アフロスウィングはUKファンキーとUKアフロビーツの双方を源流として生まれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2018/jun/01/grime-afro-bashment-drill-how-black-british-music-became-more-fertile-than-ever",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Afroswing",
+"ウィキペディア（英語）「Afroswing」"
+]
+]
+}
+},
+"d_beat>crust_punk": {
+"r": {
+"t": "ディスチャージが確立したDビートは、クラストパンクの重要な要素の一つになった。ただし常に使われる基本のビートではなく、同じクラストパンクの中でもディスチャージに近いクラストコア(Doom、ENT、Disruptなど)で特に多く使われた。",
+"src": [
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+],
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+]
+]
+},
+"i": {
+"t": "モーターヘッドの影響を受けた、歪んだ低音の塊のようなギターサウンドが、クラストパンクの音色に受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"c": {
+"t": "クラスの無政府主義的な思想と、ディスチャージの核戦争・終末論的なテーマが、クラストパンクの歌詞世界に受け継がれた。",
+"src": [
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+}
+},
+"polka>operetta": {
+"r": {
+"t": "ヨハン・シュトラウス2世らは、ポルカの軽快な2拍子の舞踏リズムを、ワルツなど人気の社交ダンスとともに舞台作品に取り入れ、オペレッタの楽曲を作った。",
+"src": [
+[
+"https://www.britannica.com/art/polka",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/theatre-music/Romantic-expansion",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Die_Fledermaus",
+"ウィキペディア（英語）「Die Fledermaus」"
+]
+]
+},
+"c": {
+"t": "パリの舞踏場などで大流行したポルカの熱狂が、『こうもり』第2幕のオルロフスキー公爵邸の夜会のような、オペレッタの中の華やかな舞踏会の場面に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/polka",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/theatre-music/Romantic-expansion",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Die_Fledermaus",
+"ウィキペディア（英語）「Die Fledermaus」"
+]
+]
+}
+},
+"operetta>musical_theatre": {
+"h": {
+"t": "オペレッタの、親しみやすく歌いやすい旋律を軸にした作曲のあり方が、ミュージカルの楽曲作りの模範になった。",
+"src": [
+[
+"https://www.pbs.org/wnet/broadway/essays/operetta/",
+"pbs.org"
+],
+[
+"https://en.wikipedia.org/wiki/Musical_theatre",
+"ウィキペディア（英語）「Musical theatre」"
+],
+[
+"https://en.wikipedia.org/wiki/Operetta",
+"ウィキペディア（英語）「Operetta」"
+]
+]
+},
+"i": {
+"t": "オペレッタの弦楽器を中心にした軽めのオーケストラ編成の響きが、ミュージカルの伴奏の音作りに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "オペラほど重くなく、台詞に近い発声で旋律を歌うオペレッタの歌唱法が、ミュージカルの歌い方の基盤になった。",
+"src": []
+},
+"c": {
+"t": "台詞と歌とダンスを組み合わせ、風刺や恋愛劇を娯楽として描くオペレッタの上演形式が、ミュージカル・シアターという形式の先駆けになった。",
+"src": [
+[
+"https://www.britannica.com/art/operetta",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/wnet/broadway/essays/operetta/",
+"pbs.org"
+],
+[
+"https://en.wikipedia.org/wiki/Operetta",
+"ウィキペディア（英語）「Operetta」"
+]
+]
+}
+},
+"crust_punk>japanese_hardcore": {
+"r": {
+"t": "クラストパンクの疾走するDビートが、グロームやディスクローズなど日本のハードコアバンドの基本ビートに取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"i": {
+"t": "ディスチャージ由来の歪んだ低音ギターサウンドと、ノイズに近い荒れたプロダクションが、日本のハードコアの音色に取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/d-beat-album-guide",
+"daily.bandcamp.com"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+]
+]
+},
+"v": {
+"t": "ディスチャージの歌のフレージングが、ディスクローズのカワカミによるボーカルのフレージングに取り入れられた。",
+"src": [
+[
+"https://yourlastrites.com/2018/02/19/kawakami-forever-japanese-raw-punk-101-part/",
+"yourlastrites.com「Kawakami Forever! Japanese Raw Punk 101,」"
+]
+]
+},
+"c": {
+"t": "終末論的・反体制的な世界観が、日本のハードコアシーンの歌詞や表現に取り入れられた。",
+"src": []
+}
+},
+"japanese_hardcore>crust_punk": {
+"r": {
+"t": "バーニング・スピリッツ系に代表される疾走するダブルタイムのビートが、トラジェディらによるネオクラストのリズムに取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://diyconspiracy.net/rise-of-crust/",
+"diyconspiracy.net「Rise of Crust: Felix Havoc Explains What」"
+]
+]
+},
+"h": {
+"t": "劇的なコード展開を特徴とする疾走するパンクという手本が、ネオクラストの楽曲作りに取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+]
+]
+},
+"i": {
+"t": "リズムギターの上に重なる、メタル由来の高く伸びやかなリードギターやソロが、ネオクラストのギター音色に取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+]
+]
+},
+"v": {
+"t": "絶叫するような激しいシャウトの歌唱法が、ネオクラストのボーカルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "バーニング・スピリッツの屈しない反骨精神と高揚感を帯びた世界観が、トラジェディらによるネオクラストの、壮大で勝利的な美学に取り入れられた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+]
+]
+}
+},
+"burning_spirits>crust_punk": {
+"r": {
+"t": "バーニング・スピリッツの突進するような力強いリズムは、Tragedy、From Ashes Rise などのバンドによってクラストやDビートと組み合わされ、ネオクラストと呼ばれる流れの一つになった。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+]
+]
+},
+"h": {
+"t": "劇的なコード展開が、ネオクラストの楽曲作りに取り込まれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+]
+]
+},
+"i": {
+"t": "ソロを含む、メロディックで感情的なギター語法が、ネオクラストのギターサウンドに取り込まれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"c": {
+"t": "バーニング・スピリッツの、屈しない反骨精神と高揚感を帯びた美学が、ネオクラストシーンの壮大で勝利的な世界観に取り込まれた。",
+"src": [
+[
+"https://diyconspiracy.net/terms/burning-spirits/",
+"diyconspiracy.net「What is Burning Spirits? (Japanese Hardc」"
+],
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+]
+]
+}
+},
+"southern_hiphop>latin_trap": {
+"r": {
+"t": "サザン・ヒップホップで確立した、808のキックと細かく刻まれるハイハット、三連符のロールを使うトラップのビートが、ラテン・トラップのリズムの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+],
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+],
+[
+"http://www.thefader.com/2017/07/05/traps-latin-american-takeover-spotify-playlist-trap-land",
+"thefader.com"
+]
+]
+},
+"i": {
+"t": "トラップの重いベースラインと808、短いキーボードのループといった音作りが、ラテン・トラップの音色に取り入れられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+],
+[
+"http://www.thefader.com/2017/07/05/traps-latin-american-takeover-spotify-playlist-trap-land",
+"thefader.com"
+]
+]
+},
+"v": {
+"t": "サザン・ヒップホップのオートチューンを使ったメロディックなラップのフロウが、ラテン・トラップの歌い方に取り入れられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/inside-latin-trap-the-viral-sound-too-hot-for-american-radio-255923/",
+"rollingstone.com「Inside Latin Trap, the Viral Sound Too H」"
+],
+[
+"https://www.britannica.com/art/trap-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "トラップの気だるい雰囲気や、ドラッグ・暴力・性を扱う過激な歌詞に加え、収監された歌手を支援する運動までもが、ラテン・トラップに持ち込まれた。この新しいジャンルは、アメリカのトラップを手本にすることから始まった。",
+"src": [
+[
+"http://www.thefader.com/2017/07/05/traps-latin-american-takeover-spotify-playlist-trap-land",
+"thefader.com"
+],
+[
+"https://web.archive.org/web/20180702021718/https://www.billboard.com/articles/columns/latin/7933904/latin-trap-brief-history-ozuna-bad-bunny-de-la-ghetto",
+"web.archive.org"
+]
+]
+}
+},
+"grime>afroswing": {
+"i": {
+"t": "グライム特有のとがった音作りが、アフロビーツの軽やかさと組み合わさって、アフロスウィングの音色に取り入れられた。グライムやUKガラージの要素を帯びた音作りの曲もある。",
+"src": [
+[
+"https://www.thefader.com/2017/04/25/j-hus-fader-cover-story-interview-afrobeats",
+"thefader.com"
+],
+[
+"https://www.thefader.com/2018/10/18/kojo-funds-golden-boy-afroswing-interview",
+"thefader.com"
+]
+]
+},
+"v": {
+"t": "グライムの言葉遣いや古典的なバースの型を受け継ぎながら、アフロスウィングでは、スタッカートなラップから歌うようなメロディへ移り変わるフロウで歌われた。",
+"src": [
+[
+"https://www.theransomnote.com/music/interviews/i-am-the-movement-j-hus-talks/",
+"theransomnote.com"
+],
+[
+"https://www.thefader.com/2017/04/25/j-hus-fader-cover-story-interview-afrobeats",
+"thefader.com"
+]
+]
+},
+"c": {
+"t": "グライムが音楽シーンに本格的に浸透したことで、アフロスウィングなど他のブラック・ブリティッシュ音楽への道が開かれた。グライムが培ったストリートの感覚は、アフロスウィングを生んだアフリカ系・カリブ系移民のアイデンティティの一部として取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/2018/jun/01/grime-afro-bashment-drill-how-black-british-music-became-more-fertile-than-ever",
+"ガーディアン"
+],
+[
+"https://www.thefader.com/2018/10/18/kojo-funds-golden-boy-afroswing-interview",
+"thefader.com"
+]
+]
+}
+},
+"rnb>afroswing": {
+"r": {
+"t": "アフロスウィングの「スウィング」の部分は、R&Bとダンスホールのドラムを混ぜ合わせたリズムである。",
+"src": [
+[
+"https://www.dazeddigital.com/music/article/40165/1/afroswing-african-and-caribbean-s-dominating-british-music",
+"dazeddigital.com「Why African and Caribbean sounds are dom」"
+]
+]
+},
+"v": {
+"t": "R&Bのメリスマやビブラートを多用したソウルフルな歌唱法が、アフロスウィングの歌うパートに取り入れられた。",
+"src": []
+}
+},
+"hard_rock>neo_prog": {
+"i": {
+"t": "ハードロックの歪んだエレキギターによる厚いリフの音色が、ネオプログのギターサウンドに取り入れられた。",
+"src": []
+}
+},
+"waltz>operetta": {
+"r": {
+"t": "ワルツの優雅な3拍子の舞踏リズムが、オペレッタの楽曲(『こうもり』第2幕のワルツのフィナーレなど)に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/waltz",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Die-Fledermaus",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ワルツが踊られたウィーンの舞踏会文化・社交界の華やかな雰囲気が、オペレッタの舞台世界に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Die-Fledermaus",
+"ブリタニカ"
+],
+[
+"https://www.wien.info/en/art-culture/music-stage-shows/dance/viennese-waltz-364278",
+"wien.info"
+]
+]
+}
+},
+"hardcore_punk>sludge_metal": {
+"r": {
+"t": "ブラック・フラッグやファング、フリッパーなどのハードコアパンクのバンドがテンポを落とし、ブラック・サバスの影響を取り入れたことが、スラッジメタルの始まりになった。スラッジメタルではスローテンポが基調だが、ハードコア的な速いパートへ切り替えるバンドもある。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+},
+"v": {
+"t": "ハードコアパンクの激しいスクリームによる歌唱法が、スラッジメタルのボーカルに取り入れられ、ドゥームメタル系の他のスタイルと分ける特徴になった。",
+"src": [
+[
+"https://thesleepingshaman.com/articles/roots-of-sludge/",
+"thesleepingshaman.com"
+],
+[
+"https://en.wikipedia.org/wiki/Sludge_metal",
+"ウィキペディア（英語）「Sludge metal」"
+]
+]
+},
+"c": {
+"t": "ハードコアパンクの政治的な怒りや、人間嫌い・自己嫌悪・抑うつといった主題が、スラッジメタルの主題になった。アイヘイトゴッドのボーカル、マイク・IX・ウィリアムズは、ブラック・フラッグやバッド・ブレインズなどのハードコアパンクが自分の土台だと語っている。",
+"src": [
+[
+"https://thesleepingshaman.com/articles/roots-of-sludge/",
+"thesleepingshaman.com"
+],
+[
+"https://www.revolvermag.com/music/eyehategods-mike-ix-williams-8-albums-made-me/",
+"revolvermag.com"
+],
+[
+"https://www.allmusic.com/artist/eyehategod-mn0000127103",
+"AllMusic"
+]
+]
+}
+},
+"operetta>schlager": {
+"v": {
+"t": "オペレッタの明快で感傷的な、台詞に近い歌い方が、シュラーガーの歌唱スタイルの基盤になった。",
+"src": []
+},
+"c": {
+"t": "オペレッタの大衆娯楽性とロマンチックな世界観が、シュラーガーの世界観の起源になった。",
+"src": []
+}
 }
 }
