@@ -60903,5 +60903,459 @@
 ]
 ]
 }
+},
+"garage_rock>proto_punk": {
+"i": {
+"t": "ファズを効かせた歪んだギターと、簡素な演奏によるざらついたローファイな録音の質感が、プロトパンクの荒々しいギターサウンドに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Proto-punk",
+"ウィキペディア（英語）「Proto-punk」"
+]
+]
+},
+"c": {
+"t": "技巧よりも勢いを重視するアマチュアバンドのDIY精神と、気取らない不良っぽい雰囲気が、プロトパンクの反抗する姿勢の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Proto-punk",
+"ウィキペディア（英語）「Proto-punk」"
+]
+]
+}
+},
+"noise_rock>noise_pop": {
+"h": {
+"t": "不協和な音の重なりや変則チューニングによる濁ったギターコードが、ノイズポップでもポップなメロディーを支える和音として残っている。",
+"src": []
+},
+"i": {
+"t": "フィードバックと強い歪みをかけたギターの音色が、ノイズポップのポップな曲調と重ね合わされる形で受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Jesus-and-Mary-Chain",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_pop",
+"ウィキペディア（英語）「Noise pop」"
+]
+]
+}
+},
+"glam_rock>new_romantic": {
+"c": {
+"t": "ボウイやロキシー・ミュージックに見られた中性的なメイクと際立った服装が、ニューロマンティックの性別の境界をあいまいにした華美なファッションに受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/new-romantic-ma0000002748",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/New_Romantic",
+"ウィキペディア（英語）「New Romantic」"
+]
+]
+}
+},
+"glam_rock>glam_metal": {
+"c": {
+"t": "T.レックスやボウイ、ニューヨーク・ドールズの厚いメイクと逆立てた髪、中性的で派手な衣装が、グラムメタルのステージビジュアルに受け継がれた。これにより、それまでメタルで定着していた革ジャンの装いに代わって、スパンデックスなど華美な衣装が広まった。",
+"src": [
+[
+"https://www.allmusic.com/style/glam-rock-ma0000002619",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/hair-metal-ma0000011902",
+"AllMusic"
+],
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_metal",
+"ウィキペディア（英語）「Glam metal」"
+]
+]
+}
+},
+"art_rock>pop_rock": {
+"h": {
+"t": "単純な三和音の繰り返しにとどまらない転調や複雑なコード進行が、1970年代以降の一部のポップロック作品に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーやオーケストラ風のアレンジを駆使したスタジオワークの音色が、ポップロックの洗練されたサウンドづくりに持ち込まれた。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ポピュラー音楽を娯楽にとどめず芸術表現として捉える志向が、一部のポップロック作品の制作姿勢に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"roots_rock>southern_rock": {
+"i": {
+"t": "ブルース・カントリー・ロックを折衷した演奏が、サザンロックの土台になった。オールマン・ブラザーズ・バンドの長い即興演奏とツインリードギター、レーナード・スキナードの荒いブルース調、マーシャル・タッカー・バンドのウエスタン・スウィング、ウェット・ウィリーのソウルの要素など、バンドによって異なる形で受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/Southern-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Southern_rock",
+"ウィキペディア（英語）「Southern rock」"
+]
+]
+},
+"c": {
+"t": "アメリカの伝統音楽に根差した飾らない姿勢が、サザンロックの南部への誇りを前面に出した世界観に受け継がれた。",
+"src": []
+}
+},
+"swamp_rock>southern_rock": {
+"r": {
+"t": "けだるく粘るようなスワンプ特有のグルーヴと跳ねるビートが、サザンロックの演奏リズムに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "トレモロやリバーブを効かせた湿った響きのギターとハーモニカの音色が、サザンロックのサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ルイジアナ周辺の湿地帯を思わせる南部の風土を映した世界観が、サザンロックの南部意識を強調する姿勢に受け継がれた。",
+"src": []
+}
+},
+"no_wave>noise_rock": {
+"r": {
+"t": "グレン・ブランカやリス・チャタムによる、ギターを催眠的に反復させる奏法とドローンが、ノイズロックの反復を軸にした演奏に受け継がれた。",
+"src": [
+[
+"https://www.thestranger.com/music/2018/05/15/26178452/influential-avant-garde-composerguitar-army-conductor-glenn-branca-has-died",
+"thestranger.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"h": {
+"t": "従来の機能和声を拒んだ無調で不協和な音の重なりが、ノイズロックの調性にとらわれないギターサウンドに受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"i": {
+"t": "変則チューニングを使った原始的な奏法によるギターノイズが、ノイズロックの耳障りな音づくりに受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://www.thestranger.com/music/2018/05/15/26178452/influential-avant-garde-composerguitar-army-conductor-glenn-branca-has-died",
+"thestranger.com"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"v": {
+"t": "叫ぶように吐き捨てる攻撃的な歌い方が、ノイズロックのボーカルスタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ニューヨークのダウンタウンのアートシーンに根差し、商業性を拒んで聴き手にこびない反体制の姿勢が、ノイズロックの聴きやすさよりも表現を優先する姿勢に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://www.allmusic.com/style/noise-rock-ma0000004455",
+"AllMusic"
+],
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"art_rock>no_wave": {
+"h": {
+"t": "従来の調性に縛られない実験精神に満ちた和声感覚が、ノー・ウェイブの無調な演奏に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "従来のロックの枠を超えた、型にはまらない音響処理と楽器の使い方が、ノー・ウェイブの耳障りな音づくりに受け継がれた。",
+"src": []
+}
+},
+"noise>noise_rock": {
+"r": {
+"t": "グレン・ブランカやリス・チャタムによる、ギターの持続音を反復させる演奏手法が、ノイズロックの反復的な演奏スタイルに受け継がれた。",
+"src": [
+[
+"https://www.thestranger.com/music/2018/05/15/26178452/influential-avant-garde-composerguitar-army-conductor-glenn-branca-has-died",
+"thestranger.com"
+],
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"h": {
+"t": "協和音や機能和声から逸脱した極端な無調性が、ロックと融合したノイズロックの和音感覚に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"i": {
+"t": "フィードバック音や変則チューニングによる非楽音のノイズを多用する音色が、ノイズロックのギターサウンドの核になった。",
+"src": [
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/noise-rock-ma0000004455",
+"AllMusic"
+],
+[
+"https://www.thestranger.com/music/2018/05/15/26178452/influential-avant-garde-composerguitar-army-conductor-glenn-branca-has-died",
+"thestranger.com"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+},
+"c": {
+"t": "従来の音楽性を逸脱した音を追い求める前衛の精神が、ノイズロックの聴きやすさよりも実験を優先する姿勢に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Sonic-Youth",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/noise-rock-ma0000004455",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+}
+},
+"merseybeat>garage_rock": {
+"r": {
+"t": "強いバックビートを効かせた軽快な4拍子のビートが、ガレージロックの性急な演奏リズムに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ビートルズをはじめとするブリティッシュ・インヴェイジョンのバンドに憧れた若者たちが自ら演奏を始めた熱狂が、アメリカ各地でアマチュアバンドを量産するガレージロックの文化を生んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Beat_music",
+"ウィキペディア（英語）「Beat music」"
+]
+]
+}
+},
+"noise_rock>japanoise": {
+"i": {
+"t": "ギターのフィードバックを音源として扱う手法が、楽器の枠から切り離されて純粋なノイズそのものを素材にするジャパノイズの音づくりへと転換した。",
+"src": [
+[
+"https://mixmag.asia/feature/japanoise-genre-history-japan-noise-metal-rock-electronica",
+"mixmag.asia"
+],
+[
+"https://en.wikipedia.org/wiki/Japanoise",
+"ウィキペディア（英語）「Japanoise」"
+]
+]
+},
+"c": {
+"t": "聴きやすさを拒み過激な実験を追い求める姿勢が、ジャパノイズの徹底して過激なノイズ表現を求める文化に受け継がれた。",
+"src": []
+}
+},
+"art_rock>glam_rock": {
+"c": {
+"t": "ロックを単なる娯楽でなく概念を込めた表現として捉えるアートロックの姿勢が、グラムロックの舞台を使った芝居がかった演出や世界観の下地の一つになった。",
+"src": [
+[
+"https://www.britannica.com/biography/David-Bowie",
+"ブリタニカ"
+],
+[
+"https://auslander.lmc.gatech.edu/performing-glam-rock-gender-and-theatricality-in-popular-music-2006/",
+"auslander.lmc.gatech.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_rock",
+"ウィキペディア（英語）「Glam rock」"
+]
+]
+}
+},
+"garage_rock>noise_rock": {
+"i": {
+"t": "フィードバックと歪みを取り入れた粗いギターサウンドが、さらに過激に歪ませるノイズロックのギターサウンドの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+}
+},
+"noise_rock>post_hardcore": {
+"i": {
+"t": "ビッグ・ブラックに代表される尖ってきしむ耳障りなギターの音色が、ポストハードコアのギターサウンドの下地になった。",
+"src": [
+[
+"https://www.treblezine.com/the-90-minute-guide-post-hardcore/",
+"treblezine.com"
+],
+[
+"https://en.wikipedia.org/wiki/Post-hardcore",
+"ウィキペディア（英語）「Post-hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+}
+},
+"classic_rock>post_grunge": {
+"r": {
+"t": "アリーナロックを思わせるどっしりとした一定のビートが、ポスト・グランジの重厚なロックのリズムに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ブルース由来のパワーコード進行とシンプルなヴァース・コーラス構成が、ポスト・グランジの楽曲構造に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ラジオ向けに磨き上げられたクリアで迫力のあるエレキギターの音色が、グランジの粗さを薄めたポスト・グランジのサウンドづくりに受け継がれた。",
+"src": []
+}
+},
+"glam_rock>proto_punk": {
+"i": {
+"t": "単純明快なリフを前面に出した派手でラウドなギターサウンドが、ニューヨーク・ドールズに代表されるプロトパンクの荒々しい演奏に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "性別の境界をあいまいにした人目を引く外見と過激な自己演出が、ニューヨーク・ドールズなどプロトパンクの強烈なイメージに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-New-York-Dolls",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/glam-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Glam_rock",
+"ウィキペディア（英語）「Glam rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Proto-punk",
+"ウィキペディア（英語）「Proto-punk」"
+]
+]
+}
+},
+"garage_rock>heartland_rock": {
+"i": {
+"t": "技巧に走らない素朴でストレートなギターサウンドが、ハートランド・ロックの飾り気のない演奏の土台になった。",
+"src": []
+}
+},
+"rockabilly>garage_rock": {
+"r": {
+"t": "スラップベースを効かせた跳ねるようなシャッフルビートの推進力が、ガレージロックの性急な演奏リズムに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "スラップバック・エコーをかけて響かせたツイン・ギターの音色が、ガレージロックのギターサウンドの元になった。",
+"src": []
+}
+},
+"japanoise>noise_rock": {
+"c": {
+"t": "Boredomsに代表される、何が起こるか予測できない混沌とした過激なステージパフォーマンスのあり方が、来日公演や共演を通じてアメリカのノイズロックのシーンにも持ち込まれ、その過激さの基準を押し上げた。",
+"src": []
+}
 }
 }
