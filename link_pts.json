@@ -43754,5 +43754,213 @@
 ]
 ]
 }
+},
+"dancehall>reggaeton": {
+"r": {
+"t": "ダンスホールのデジタルなリディム、特にデンボウ系のシンコペーションするビートパターンが、レゲトンの基本的なビートの土台になった。",
+"src": [
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2013/07/dembow-a-loop-history/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.washingtonpost.com/entertainment/interactive/2024/reggaeton-dembow-evolution-timeline/",
+"washingtonpost.com"
+]
+]
+},
+"i": {
+"t": "ダンスホールのリディムをプエルトリコのDJが切り貼りしてループに加工し、ラッパーや歌手が乗る伴奏トラックに仕立てる手法が、レゲトンの音作りに取り入れられた。",
+"src": [
+[
+"https://www.washingtonpost.com/entertainment/interactive/2024/reggaeton-dembow-evolution-timeline/",
+"washingtonpost.com"
+],
+[
+"https://www.grammy.com/news/the-evolution-of-reggateon-in-10-songs-videos-bad-bunny-daddy-yankee-ivy-queen/",
+"grammy.com"
+]
+]
+},
+"v": {
+"t": "ダンスホールのDJがリズムに乗せて語りかけるように歌うトースティングの発声法が、レゲトンのラップに近い歌い方に受け継がれた。",
+"src": [
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+]
+]
+},
+"c": {
+"t": "ジャマイカのサウンドシステムを囲んで踊るストリートパーティーの文化が、レゲトンのクラブやストリートでのダンス文化の土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/reggaeton",
+"ブリタニカ"
+],
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+],
+[
+"https://remezcla.com/features/music/tu-pum-pum-perreo-history/",
+"remezcla.com"
+]
+]
+}
+},
+"reggaeton>latin_rnb": {
+"r": {
+"t": "レゲトンの基本ビートであるデンボウの跳ねるようなリズムパターンが、ラテンR&Bの一部の楽曲に取り入れられた。",
+"src": [
+[
+"https://tidal.com/magazine/article/the-rise-of-spanish-language-rb/1-56504",
+"tidal.com"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/guide-to-urbano-music/",
+"Pitchfork"
+],
+[
+"https://www.rollingstone.com/music/music-latin/latin-trap-music-r-and-b-alex-rose-paloma-mami-774772/",
+"rollingstone.com「Latin Artists Changed Trap Music Forever」"
+]
+]
+}
+},
+"reggaeton>latin_trap": {
+"v": {
+"t": "2007年のレゲトンの楽曲に入っていたR&B風のファルセットが、のちにラテントラップで主流になる感情表現の強いバラード調の歌い方の先駆けになった。",
+"src": [
+[
+"https://pitchfork.com/features/lists-and-guides/guide-to-urbano-music/",
+"Pitchfork"
+]
+]
+},
+"c": {
+"t": "最初期のラテントラップの楽曲は、レゲトンで活動してきたベテランのアーティストたちによって作られ、レゲトンのシーンの人脈がそのまま新しいジャンルへ引き継がれた。",
+"src": [
+[
+"https://tidal.com/magazine/article/reggaeton-trap/1-82430",
+"tidal.com"
+],
+[
+"https://pitchfork.com/features/lists-and-guides/guide-to-urbano-music/",
+"Pitchfork"
+]
+]
+}
+},
+"latin_trap>reggaeton": {
+"i": {
+"t": "ラテントラップで多用される重く歪んだ808ベースの低音と、細かく刻まれるハイハットのロールが、レゲトンの新しい世代の楽曲の音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "オートチューンをかけた平坦でラップ調の歌い方が、レゲトンのボーカルスタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "トラップとレゲトンの境界が曖昧になり、ラテントラップのアーティストがレゲトンのシーンへ越境して活動する動きが広がった。",
+"src": [
+[
+"https://tidal.com/magazine/article/reggaeton-trap/1-82430",
+"tidal.com"
+]
+]
+}
+},
+"reggaeton>dancehall": {
+"r": {
+"t": "レゲトンで定着したデンボウのループが、ジャマイカのダンスホールの楽曲にも取り込まれ、両ジャンルが同じビートを共有して共演する形が生まれた。",
+"src": [
+[
+"https://www.billboard.com/music/latin/jamaican-music-reggaeton-revival-trend-8546702/",
+"billboard.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dancehall_pop",
+"ウィキペディア（英語）「Dancehall pop」"
+]
+]
+}
+},
+"cumbia>reggaeton": {
+"r": {
+"t": "クンビア特有の軽快な2拍子系のリズムが、一部のレゲトンの楽曲に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ラテンアメリカの大衆的なダンスパーティーの文化が、レゲトンの融合的なラテン音楽観に影響した。",
+"src": []
+}
+},
+"reggaeton>cumbia": {
+"i": {
+"t": "レゲトンやトラップで使われる電子パーカッションの音が、次世代のクンビア・ビジェーラの音作りに取り入れられた。",
+"src": [
+[
+"https://www.hypebot.com/how-cumbias-contagious-beats-are-taking-over-latin-america-the-world/",
+"hypebot.com"
+]
+]
+},
+"v": {
+"t": "レゲトンやトラップで広まったオートチューンによる歌い方が、クンビア・ビジェーラの新しい世代の楽曲に取り入れられた。",
+"src": [
+[
+"https://www.hypebot.com/how-cumbias-contagious-beats-are-taking-over-latin-america-the-world/",
+"hypebot.com"
+]
+]
+}
+},
+"dembow>reggaeton": {
+"r": {
+"t": "ジャマイカのダンスホールで広まったデンボウのリディムのシンコペーションするパターンが、レゲトンの基本ビートの核になった。",
+"src": [
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+],
+[
+"https://daily.redbullmusicacademy.com/2013/07/dembow-a-loop-history/",
+"daily.redbullmusicacademy.com"
+],
+[
+"https://www.berklee.edu/news/dembow-explained-19-songs-featuring-iconic-rhythm",
+"berklee.edu"
+]
+]
+},
+"i": {
+"t": "デンボウのリディムが切り刻まれてループに加工され、レゲトンの楽曲をつなぐ音の土台として使われた。元のスネアの連打は、レゲトンのプロデューサーにティンバレスのフレーズのように受け取られ、音作りに取り込まれた。",
+"src": [
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+]
+]
+},
+"v": {
+"t": "ジャマイカの曲「Dem Bow」の歌詞やかけ声をスペイン語に訳して歌う手法が、パナマのアーティストを通じてレゲトンの歌い方に取り入れられた。プエルトリコのMCも、ダンスホールDJの語りかけるような節回しを使った。",
+"src": [
+[
+"https://wayneandwax.com/pdfs/dembow-paper-proofs.pdf",
+"wayneandwax.com"
+]
+]
+}
+},
+"reggaeton>mahraganat": {
+"r": {
+"t": "レゲトンのデンボウに由来するシンコペーションの効いたビートパターンが、エジプトのマフラガナートの打ち込みのリズムに取り入れられた。",
+"src": []
+}
 }
 }
