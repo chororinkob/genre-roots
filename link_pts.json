@@ -37373,5 +37373,235 @@
 ]
 ]
 }
+},
+"noise_rock>grunge": {
+"h": {
+"t": "ノイズロックで鳴らされた、ポップスの定型的なコード進行から外れた不協和な反復リフが、グランジの型にはまらない重苦しいコード進行に受け継がれた。バットホール・サーファーズらの演奏が、その源流の一つになった。",
+"src": []
+},
+"i": {
+"t": "ノイズロックのざらついた歪みとフィードバックノイズを生かした、整えすぎない粗い録音の質感が、グランジに受け継がれた。パンク・メタル・ノイズロックを混ぜたバットホール・サーファーズの音は、サウンドガーデンの初期作品のギターサウンドに大きな影響を与えた。",
+"src": [
+[
+"https://www.guitarworld.com/features/kim-thayil-soundgarden-11-guitar-players-who-shaped-his-sound",
+"guitarworld.com"
+],
+[
+"https://www.popmatters.com/soundgarden-ultramega-at-35",
+"popmatters.com"
+],
+[
+"https://www.vice.com/en/article/butthole-surfers-feature-2016/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_rock",
+"ウィキペディア（英語）「Noise rock」"
+]
+]
+}
+},
+"grunge>post_grunge": {
+"r": {
+"t": "グランジのミッドテンポで重心の低いロックビートが、ポスト・グランジに受け継がれた。ラジオで聴きやすいように、走り過ぎないタイトなリズムに整えられた。",
+"src": []
+},
+"h": {
+"t": "厚く歪んだパワーコードによるリフが、グランジからポスト・グランジへ受け継がれた。",
+"src": [
+[
+"https://consequence.net/aux-out/in-defense-of-post-grunge-music/",
+"consequence.net"
+],
+[
+"https://web.archive.org/web/20170214150232/http://www.allmusic.com/style/post-grunge-ma0000005020/artists",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Post-grunge",
+"ウィキペディア（英語）「Post-grunge」"
+]
+]
+},
+"i": {
+"t": "歪んだギターの音色そのものは引き継ぎながら、グランジの生々しく粗い録音を、ラジオ向けに磨き上げた聴きやすいプロダクションに置き換えた。",
+"src": [
+[
+"https://web.archive.org/web/20170214150232/http://www.allmusic.com/style/post-grunge-ma0000005020/artists",
+"web.archive.org"
+],
+[
+"https://consequence.net/aux-out/in-defense-of-post-grunge-music/",
+"consequence.net"
+]
+]
+},
+"v": {
+"t": "グランジの、感情を叩きつけるようなシャウト混じりの歌い方を土台にしながら、より滑らかで聴き取りやすい歌唱に整えた。",
+"src": [
+[
+"https://consequence.net/aux-out/in-defense-of-post-grunge-music/",
+"consequence.net"
+]
+]
+},
+"c": {
+"t": "グランジが抱えていた苦悩や内省をにじませる世界観を受け継ぎながら、メジャーレーベルを通じてラジオで流れる主流文化向けの形に変わった。歌詞も「I」という言葉を使った直截で個人的な表現に変えた。",
+"src": [
+[
+"https://web.archive.org/web/20170214150232/http://www.allmusic.com/style/post-grunge-ma0000005020/artists",
+"web.archive.org"
+],
+[
+"https://consequence.net/aux-out/in-defense-of-post-grunge-music/",
+"consequence.net"
+]
+]
+}
+},
+"indie_rock>grunge": {
+"h": {
+"t": "ピクシーズの、静かで柔らかい部分から大きく激しい部分へと転じる曲作りの手法が、ニルヴァーナの曲作りに取り入れられた。コバーン自身も、ピクシーズのその緩急の感覚を取り入れたと語っている。",
+"src": [
+[
+"https://faroutmagazine.co.uk/kurt-cobain-favourite-pixies-song/",
+"faroutmagazine.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"i": {
+"t": "ソニック・ユースが標準的ではないチューニングで生み出したノイズまじりの響きが、インディーロックからグランジへの最も重要な音色の影響になった。コバーン自身も、ソニック・ユースからの影響を認めている。",
+"src": [
+[
+"https://www.guitarplayer.com/players/thurston-moore-flow-critical-lucidity",
+"guitarplayer.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+},
+"c": {
+"t": "メジャーレーベルに頼らず自分たちで録音・流通させるインディーロックのDIYの姿勢とアンダーグラウンドな立場が、シアトルのグランジシーンにも受け継がれた。",
+"src": [
+[
+"https://www.songfacts.com/blog/writing/sub-pop-founder-bruce-pavitt-on-how-to-create-a-music-scene",
+"songfacts.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+}
+},
+"heavy_metal>grunge": {
+"h": {
+"t": "サウンドガーデンは、ブラック・サバス由来のドロップDチューニングをバズ・オズボーン(メルヴィンズ)から教わり、指1本で速く動かせるパワーコードを可能にした。グリーン・リバーも、UFOやアイアン・メイデン風のメタルのリフを解体して、自分たちのギターリフに作り変えた。",
+"src": [
+[
+"https://www.guitarworld.com/news/soundgarden-kim-thayil-drop-d-trolls",
+"guitarworld.com"
+],
+[
+"https://www.rollingstone.com/music/music-features/green-river-seattle-grunge-oral-history-pearl-jam-mudhoney-783878/",
+"rollingstone.com"
+]
+]
+},
+"i": {
+"t": "ヘビーメタルの重く歪んだディストーションギターの音が、パンクロックの荒さと組み合わさり、グランジのギターサウンドに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+],
+[
+"https://www.rollingstone.com/music/music-features/green-river-seattle-grunge-oral-history-pearl-jam-mudhoney-783878/",
+"rollingstone.com"
+],
+[
+"https://www.guitarworld.com/news/soundgarden-kim-thayil-drop-d-trolls",
+"guitarworld.com"
+]
+]
+},
+"v": {
+"t": "サウンドガーデンのクリス・コーネルの力強いシャウトを中心にした歌唱は、レッド・ツェッペリンなど1970年代のヘビーメタルバンドの歌い方を色濃く受け継いだ。",
+"src": [
+[
+"https://variety.com/2017/music/news/soundgarden-pioneers-seattle-nirvana-pearl-jam-1202434337/",
+"variety.com"
+],
+[
+"https://www.britannica.com/art/grunge-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ヘビーメタルの中でもスラッシュメタルの持つ、聴き手とバンドを対等なものとして捉え、誰でも始められるという考え方を、グランジのバンドも取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Grunge",
+"ウィキペディア（英語）「Grunge」"
+]
+]
+}
+},
+"garage_rock>grunge": {
+"i": {
+"t": "1960年代ガレージロックの、安物のアンプを歪ませたような粗いファズギターの音が、グランジの飾り気のない重いギターサウンドの源流の一つになった。",
+"src": [
+[
+"https://magnetmagazine.com/2006/05/02/mudhoney-fuzz-lightyears/",
+"magnetmagazine.com"
+],
+[
+"https://www.historylink.org/file/8844",
+"historylink.org"
+],
+[
+"https://faroutmagazine.co.uk/kurt-cobain-favourite-drum-sound/",
+"faroutmagazine.co.uk"
+]
+]
+},
+"c": {
+"t": "特別な技術がなくても演奏できるというガレージロックのDIYの姿勢と、商業主義に距離を置く態度が、グランジのインディー精神に受け継がれた。",
+"src": []
+}
+},
+"grunge>nu_metal": {
+"h": {
+"t": "グランジで使われたダウンチューニングによる重く垂れ下がるようなパワーコード進行が、ニューメタルの低音を強調したリフに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ダウンチューニングで鳴らす重く歪んだグランジのギターサウンドが、ニューメタルの分厚く低音の効いたギターの音に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "穏やかに歌う部分と感情を叩きつけるシャウトを行き来するグランジの歌い方が、ニューメタルの静かなヴァースと激しいスクリームを交互に繰り返すボーカルスタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グランジとパンクが抱えていた、個人的な痛みと社会からの疎外感を強く打ち出す姿勢が、ニューメタルの土台になった。",
+"src": [
+[
+"https://www.tandfonline.com/doi/full/10.1080/19401159.2023.2234118",
+"tandfonline.com"
+],
+[
+"https://mro.massey.ac.nz/server/api/core/bitstreams/901e161e-69ce-4e74-baa7-d20c03caef9e/content",
+"mro.massey.ac.nz"
+]
+]
+}
 }
 }

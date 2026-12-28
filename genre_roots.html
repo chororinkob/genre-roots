@@ -1719,7 +1719,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v338.3</span>
+  <span id="version-info">v338.4</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -84842,9 +84842,8 @@ const LINKS = [
   {s:"alt_rock",t:"indie_folk",score:{"r":0,"h":0,"i":1,"v":0,"c":1},desc:"1990年代のフォークのアーティスト（アニ・ディフランコやダン・バーンなど）がオルタナティヴロックの影響を自分の音楽に示したことが、インディーフォークの最初期の起源となった"},
   {s:"alt_rock",t:"post_punk_revival",score:{"r":0,"h":0,"i":1,"v":0,"c":1},desc:"ポストパンクリバイバルは、オルタナティヴロックをその音楽的起源の一つとしている"},
   {s:"alt_rock",t:"alt_country",score:{"r":1,"h":0,"i":1,"v":0,"c":1},desc:"オルタナティヴ・カントリーという呼び名は、オルタナティヴロックに並ぶ形で付けられ、オルタナティヴロックなどのジャンルからの影響を取り入れている"},
-  {s:"indie_rock",t:"grunge",score:{"r":0,"h":0,"i":1,"v":0,"c":1},desc:"グランジは、ソニック・ユースやピクシーズ、ダイナソーJr.などのインディーロックのバンドからの影響を取り入れている"},
-  {s:"heavy_metal",t:"grunge",score:{"r":0,"h":0,"i":1,"v":0,"c":0},desc:"グランジは、パンクロックとヘヴィメタルの要素を融合させ、両ジャンルに共通する歪んだエレキギターの音を特徴としている"},
-  {s:"grunge",t:"post_punk_revival",score:{"r":0,"h":0,"i":1,"v":0,"c":0},desc:"ポストパンクリバイバルは、伝統的なブルースからニューウェイヴ、グランジにいたる幅広い影響を受けている"},
+  {s:"indie_rock",t:"grunge",score:{"r":0,"h":1,"i":1,"v":0,"c":1},desc:"グランジは、ソニック・ユースやピクシーズ、ダイナソーJr.などのインディーロックのバンドからの影響を取り入れている"},
+  {s:"heavy_metal",t:"grunge",score:{"r":0,"h":1,"i":1,"v":1,"c":1},desc:"グランジは、パンクロックとヘヴィメタルの要素を融合させ、両ジャンルに共通する歪んだエレキギターの音を特徴としている"},
   {s:"post_punk",t:"indie_rock",score:{"r":1,"h":0,"i":1,"v":0,"c":1},desc:"インディーロックは、パンク、サイケデリア、ポストパンクからの影響を受けて形づくられた"},
   {s:"jangle_pop",t:"indie_rock",score:{"r":0,"h":0,"i":1,"v":0,"c":1},desc:"1980年代初頭のカレッジロックのラジオ局が、スミスやR.E.M.などのジャングルポップのバンドを頻繁に流したことが、インディーロックの形成につながった"},
   {s:"indie_rock",t:"shoegaze",score:{"r":0,"h":0,"i":1,"v":0,"c":1},desc:"1980年代後半、インディーロックのサブジャンルとしてシューゲイザーが生まれた"},
@@ -85170,7 +85169,7 @@ const LINKS = [
   {s:"hardcore_punk",t:"melodic_hardcore",score:{"r":1,"h":0,"i":1,"v":0,"c":1},desc:"ハードコアパンクの演奏に、ギターの旋律を強く重視する要素が加わり、メロディック・ハードコアになった"},
   {s:"melodic_hardcore",t:"pop_punk",score:{"r":1,"h":1,"i":1,"v":1,"c":0},desc:"メロディック・ハードコアのバンドたちが、Fall Out Boy や Saves the Day など後のポップパンクのバンドに大きな影響を与えた"},
   {s:"film_score",t:"symphonic_metal",score:{"r":0,"h":1,"i":1,"v":0,"c":0},desc:"映画音楽の要素が、クラシック音楽の要素とともにシンフォニック・メタルのバンドに取り入れられている"},
-  {s:"grunge",t:"nu_metal",score:{"r":0,"h":1,"i":1,"v":1,"c":0},desc:"グランジの音楽が、ニューメタルの成立に取り入れられた"},
+  {s:"grunge",t:"nu_metal",score:{"r":0,"h":1,"i":1,"v":1,"c":1},desc:"グランジの音楽が、ニューメタルの成立に取り入れられた"},
   {s:"nu_metal",t:"metalcore",score:{"r":1,"h":0,"i":1,"v":1,"c":0},desc:"2010年代、多くのメタルコアやデスコアのバンドが、ニューメタルの要素を取り入れて人気を広げた"},
   {s:"nu_metal",t:"trap_metal",score:{"r":1,"h":0,"i":1,"v":1,"c":1},desc:"ニューメタルの音楽が、トラップメタルなど派生形の成立に取り入れられた"},
   {s:"post_punk",t:"grindcore",score:{"r":0,"h":0,"i":1,"v":0,"c":0},desc:"ポストパンク(キリング・ジョークやアメビックスなど)の音楽が、Napalm Death らによるグラインドコア初期の音作りに取り入れられた"},
