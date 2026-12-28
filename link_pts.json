@@ -67402,5 +67402,513 @@
 ]
 ]
 }
+},
+"kagura>imayo": {
+"c": {
+"t": "宮廷の神事で古くから歌われてきた神楽歌という定型の歌謡に対して、「今風」という新しさを打ち出す歌として今様が生まれた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/imayou/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://kotobank.jp/word/今様-32253",
+"コトバンク「今様」"
+]
+]
+}
+},
+"kagura>noh": {
+"r": {
+"t": "巫女神楽を模して舞う能の舞事「神楽」では、笛・小鼓・大鼓・太鼓による囃子が用いられ、神楽の祭祀の拍子が能の囃子として様式を変えながら取り入れられた。",
+"src": [
+[
+"https://www.the-noh.com/jp/sekai/dance.html",
+"the-noh.com"
+],
+[
+"https://kotobank.jp/word/神楽-47283",
+"コトバンク「神楽」"
+]
+]
+},
+"c": {
+"t": "神や精霊を迎えて鎮める神事としての神楽の性格が、能において神体や天女が舞う神聖な場面を演出する要素として受け継がれた。",
+"src": [
+[
+"https://www.the-noh.com/jp/sekai/dance.html",
+"the-noh.com"
+],
+[
+"https://kotobank.jp/word/神楽-47283",
+"コトバンク「神楽」"
+]
+]
+}
+},
+"noh>kagura": {
+"r": {
+"t": "能の囃子で使われる大鼓・小鼓・笛による拍子の型が、近世に能の影響を受けて成立した佐陀神能など神能系の神楽の囃子に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "能楽に倣った風格を持つ佐陀神能の「神能」には、締太鼓・大鼓・小鼓・笛・手拍子という能の囃子の編成が取り入れられた。",
+"src": [
+[
+"https://www.izm.ed.jp/tenpu/izumi/izumi_kagura02.html",
+"izm.ed.jp"
+]
+]
+},
+"v": {
+"t": "能楽に倣った佐陀神能の「神能」には、能と同じく地謡を入れる様式が取り入れられた。",
+"src": [
+[
+"https://www.izm.ed.jp/tenpu/izumi/izumi_kagura02.html",
+"izm.ed.jp"
+]
+]
+},
+"c": {
+"t": "能の仮面を用いた物語性のある演劇様式が佐陀神能のような近世成立の神能系神楽に取り入れられ、単純な神事の舞から筋立てを持つ芸能へと発展した。",
+"src": [
+[
+"https://www.izm.ed.jp/tenpu/izumi/izumi_kagura02.html",
+"izm.ed.jp"
+],
+[
+"https://www.artagenda.jp/feature/news/20240513",
+"artagenda.jp"
+],
+[
+"https://kotobank.jp/word/神楽-47283",
+"コトバンク「神楽」"
+]
+]
+}
+},
+"imayo>heikyoku": {
+"h": {
+"t": "今様に見られる、短く覚えやすい旋律型を繰り返して歌う様式が、平曲の基本となる節回しの素地の一つになった。",
+"src": []
+},
+"v": {
+"t": "今様で用いられた、七五調の詞に節をつけて歌う歌い方が、平曲の語りに節をつける基礎の一つになった。",
+"src": []
+},
+"c": {
+"t": "今様が貴族から庶民まで広く愛好された流行歌謡であったことで、物語を音楽で語り聞かせるという芸能文化の土壌が育ち、のちの平曲が受け入れられる下地になった。",
+"src": []
+}
+},
+"heikyoku>noh": {
+"h": {
+"t": "平曲は口説・三重・中音・下音という旋律型を組み合わせて作曲され、この平曲の詞章と旋律型の組合せが、のちの能の謡に影響を与えた。",
+"src": [
+[
+"https://kotobank.jp/word/平曲-128831",
+"コトバンク「平曲」"
+]
+]
+},
+"v": {
+"t": "平曲特有のアタリ・ユリ・ツキ・マワシという細かな節付けの技法が、能の謡の発声や節回しに取り入れられた。",
+"src": [
+[
+"https://kotobank.jp/word/平曲-128831",
+"コトバンク「平曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/平曲",
+"ウィキペディア（日本語）「平曲」"
+]
+]
+},
+"c": {
+"t": "武将たちの物語を描く平家物語という題材が、その登場人物の霊が最期の場面や死後の苦しみを見せる能の修羅物という演目群に、数多く取り入れられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc9/play/program/gobandate/niban01.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/平曲",
+"ウィキペディア（日本語）「平曲」"
+]
+]
+}
+},
+"shomyo>noh": {
+"h": {
+"t": "声明と同じく音域を「上・中・下」で表す記譜法など、声明と共通する特徴が謡曲には多く見られる。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"v": {
+"t": "声明で使われる抑揚を強調する唱え方や、博士・ゴマ点という記譜法に表れる音の上げ下げの示し方が、能の謡の発声や節回しに受け継がれた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"c": {
+"t": "仏教の教えを荘厳に唱え伝えるという声明の宗教的性格が、能の謡に厳粛で儀式のような響きを与える要素として受け継がれた。",
+"src": []
+}
+},
+"noh>nagauta": {
+"r": {
+"t": "能の囃子事で使う大鼓・小鼓・太鼓・笛による拍子の型が、謡曲を題材にした「勧進帳」など長唄の松羽目物の囃子に取り入れられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/unesco/kabuki/jp/production/scene3.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"i": {
+"t": "能管や能の鼓類が持つ独特の音色と奏法が、能の演目を題材にした長唄の松羽目物の囃子編成にそのまま取り入れられた。",
+"src": []
+},
+"v": {
+"t": "松羽目物の長唄には、一節を謡曲風に唄う「謡がかり」という様式があり、能の謡の歌い方が取り入れられている。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/unesco/kabuki/jp/production/scene3.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic/entry.php?entryid=1031",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"c": {
+"t": "能が描く武将や山伏といった題材と物語世界が、歌舞伎舞踊「勧進帳」など松羽目物の演目の題材として取り入れられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/unesco/kabuki/jp/production/scene3.html",
+"www2.ntj.jac.go.jp"
+]
+]
+}
+},
+"noh>joruri": {
+"h": {
+"t": "謡曲に見られる旋律の型が、三味線が入る前の古浄瑠璃の語りの旋律を作る手本になった。",
+"src": []
+},
+"v": {
+"t": "謡曲の抑揚をつけた語り口調が、古浄瑠璃期の宇治加賀掾や、のちの竹本義太夫によって、浄瑠璃の語り方に取り入れられた。",
+"src": [
+[
+"https://www.kokugakuin.ed.jp/contents/wp-content/uploads/2023/09/217d9155999669f51b66c92c51d5a001.pdf",
+"kokugakuin.ed.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/rekishi/rekishi2.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/shamisen/joururi/index.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"c": {
+"t": "宇治加賀掾は謡曲の詞章を浄瑠璃の曲中に取り込み、謡の文脈で語り直すことで、浄瑠璃に芸道としての位置づけを与えようとした。",
+"src": [
+[
+"https://www.kokugakuin.ed.jp/contents/wp-content/uploads/2023/09/217d9155999669f51b66c92c51d5a001.pdf",
+"kokugakuin.ed.jp"
+]
+]
+}
+},
+"gigaku>noh": {
+"c": {
+"t": "伎楽で用いられた伎楽面（呉女など）の様式が、能面の造形に影響を与えた。また、伎楽の滑稽な演技は、能の前身である猿楽の芸風にも影響した。",
+"src": [
+[
+"https://www.artagenda.jp/feature/news/20240513",
+"artagenda.jp"
+],
+[
+"https://www.nohgaku.or.jp/guide/能の歴史",
+"nohgaku.or.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/能面",
+"ウィキペディア（日本語）「能面」"
+],
+[
+"https://ja.wikipedia.org/wiki/伎楽",
+"ウィキペディア（日本語）「伎楽」"
+]
+]
+}
+},
+"shomyo>saimon_ondo": {
+"v": {
+"t": "経文に節をつけて唱える声明の唱法が、山伏が語る祭文の節回しに取り入れられた。",
+"src": [
+[
+"https://kotobank.jp/word/祭文-68210",
+"コトバンク「祭文」"
+]
+]
+}
+},
+"sokyoku>meiji_shinkyoku": {
+"h": {
+"t": "明治新曲は、地歌の手事物の楽曲形式を踏襲して作られ、その上で陽音階を含む新しい調弦が取り入れられた。",
+"src": [
+[
+"https://kotobank.jp/word/明治新曲-141082",
+"コトバンク「明治新曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/箏曲",
+"ウィキペディア（日本語）「箏曲」"
+]
+]
+},
+"i": {
+"t": "明治新曲では、箏のみで演奏される曲が多く作られ、箏を2部以上に分けて合奏する編成が主流になった。",
+"src": [
+[
+"https://kotobank.jp/word/明治新曲-141082",
+"コトバンク「明治新曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/箏曲",
+"ウィキペディア（日本語）「箏曲」"
+]
+]
+},
+"v": {
+"t": "地歌において歌と箏の旋律が一体となって進む歌い方の様式が、明治新曲の歌にも受け継がれた。",
+"src": []
+}
+},
+"meiji_shinkyoku>new_music": {
+"c": {
+"t": "伝統邦楽の枠に洋楽の要素を取り入れて新しい音楽を作るという明治新曲の発想が、ニューミュージックにも引き継がれた。",
+"src": []
+}
+},
+"sokyoku>shinkyoku": {
+"h": {
+"t": "箏曲における本手と替手という、2つの箏パートが対旋律になって絡み合う合奏の仕組みが、新日本音楽にも受け継がれた。",
+"src": [
+[
+"https://s.jtcf.jp/item.php?id=VZCG-8042",
+"s.jtcf.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/千鳥の曲",
+"ウィキペディア（日本語）「千鳥の曲」"
+]
+]
+},
+"i": {
+"t": "新日本音楽は、箏などの和楽器を中心にしながら洋楽器も併用して演奏され、宮城道雄が十七絃・八十絃・大胡弓などの新しい楽器を開発して編成を広げた。",
+"src": [
+[
+"https://kotobank.jp/word/新日本音楽-82387",
+"コトバンク「新日本音楽」"
+],
+[
+"https://kotobank.jp/word/宮城道雄-139497",
+"コトバンク「宮城道雄」"
+]
+]
+},
+"c": {
+"t": "新日本音楽は、箏曲の伝統に根ざしながら洋楽を取り入れて新しい日本の音楽を目指すという発想のもとに生まれ、箏曲に限らず邦楽全体を新しく創り直すことを目標とした。",
+"src": [
+[
+"https://kotobank.jp/word/宮城道雄-139497",
+"コトバンク「宮城道雄」"
+],
+[
+"https://kotobank.jp/word/新日本音楽-82387",
+"コトバンク「新日本音楽」"
+]
+]
+}
+},
+"honkyoku>gendai_hogaku": {
+"i": {
+"t": "本曲で培われたムラ息やコロコロなど尺八独特の息遣いによる音色表現が、武満徹「ノヴェンバー・ステップス」など現代邦楽の作品における尺八の音響表現に取り入れられた。",
+"src": [
+[
+"https://ethnomusicologyreview.ucla.edu/journal/volume/17/piece/572",
+"ethnomusicologyreview.ucla.edu"
+],
+[
+"https://en.wikipedia.org/wiki/November_Steps",
+"ウィキペディア（英語）「November Steps」"
+]
+]
+}
+},
+"shomyo>heikyoku": {
+"h": {
+"t": "平家琵琶は、声明の博士（譜）という記譜法から、音域を示す「中」「下」「二重」「三重」などの旋律の型を取り入れた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"v": {
+"t": "講式は日本語の高低アクセントに基づいて語り進め、句点で言葉を引き伸ばして装飾を加えて終わるという特徴を持ち、この語り口が平家琵琶の語りにも聞かれる。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://kotobank.jp/word/平曲-128831",
+"コトバンク「平曲」"
+],
+[
+"https://performingarts.jpf.go.jp/article/6918/",
+"performingarts.jpf.go.jp"
+]
+]
+},
+"c": {
+"t": "物語や教えを荘重に語り聞かせるという声明の宗教的性格が、平家物語を語り聞かせる芸能として平曲が成立する土台になった。",
+"src": [
+[
+"https://kotobank.jp/word/平曲-128831",
+"コトバンク「平曲」"
+],
+[
+"https://performingarts.jpf.go.jp/article/6918/",
+"performingarts.jpf.go.jp"
+],
+[
+"https://online.bunka.go.jp/heritages/detail/215389",
+"online.bunka.go.jp"
+]
+]
+}
+},
+"heikyoku>joruri": {
+"i": {
+"t": "浄瑠璃は初め、平曲と同じ琵琶を用いて演奏された。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/浄瑠璃",
+"ウィキペディア（日本語）「浄瑠璃」"
+]
+]
+},
+"v": {
+"t": "平曲が持つアタリ・ユリ・ツキ・マワシという細かな節付けの技法が、扇拍子を伴奏とする古浄瑠璃の語り口を作る手本になった。",
+"src": [
+[
+"https://online.bunka.go.jp/heritages/detail/215389",
+"online.bunka.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/平曲",
+"ウィキペディア（日本語）「平曲」"
+],
+[
+"https://ja.wikipedia.org/wiki/浄瑠璃",
+"ウィキペディア（日本語）「浄瑠璃」"
+]
+]
+},
+"c": {
+"t": "浄瑠璃をはじめとする語り物は平曲を源流とし、三味線が伝わると多くの平曲の担い手が浄瑠璃へと移った。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/rekishi/rekishi1.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://kotobank.jp/word/平曲-128831",
+"コトバンク「平曲」"
+]
+]
+}
+},
+"shomyo>joruri": {
+"v": {
+"t": "声明の影響は、説経や平曲を経由して間接的に浄瑠璃に及び、義太夫節の床本には声明の講式の語りに見られる「上・中・下」という音域の示し方が使われた。",
+"src": [
+[
+"https://online.bunka.go.jp/db/heritages/detail/170995",
+"online.bunka.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/jjomep/8/1/8_102/_pdf",
+"jstage.jst.go.jp"
+]
+]
+},
+"c": {
+"t": "義太夫節の詞章には、「南無阿弥陀仏」「南無金毘羅大権現」「南無三」など、声明が担ってきた仏教の言葉が数多く取り入れられている。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/katarimono.html",
+"www2.ntj.jac.go.jp"
+]
+]
+}
+},
+"shomyo>nagauta": {
+"v": {
+"t": "声明の曲節の影響は、説経や平曲を経由して間接的に長唄に及び、長唄には語りの要素を取り込む傾向が見られる。",
+"src": [
+[
+"https://online.bunka.go.jp/db/heritages/detail/170995",
+"online.bunka.go.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/jjomep/8/1/8_102/_pdf",
+"jstage.jst.go.jp"
+]
+]
+}
+},
+"gigaku>kagura": {
+"c": {
+"t": "仮面をつけて霊獣や鬼などを演じる伎楽の様式が、各地に伝わる里神楽の獅子舞などの民間芸能に取り入れられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc27/genre/toraigei-butaigei/gigaku/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc27/genre/shishi/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc27/genre/kagura/shishikagura/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/神楽",
+"ウィキペディア（日本語）「神楽」"
+]
+]
+}
 }
 }
