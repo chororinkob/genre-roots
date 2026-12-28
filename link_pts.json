@@ -46144,5 +46144,351 @@
 ]
 ]
 }
+},
+"mbube>afropop": {
+"h": {
+"t": "ムブーベはソプラノ・アルト・テナー・ベースの四声で和声を組み、低音のベースを厚く響かせる重厚な和音を特徴とする合唱様式である。この四声の重ね方が、アフロポップのコーラスにおける声の重ね方に受け継がれた。",
+"src": []
+},
+"v": {
+"t": "リードボーカルが短いフレーズを歌い、残りの声部が和声で応えるコール・アンド・レスポンスのアカペラ唱法が、アフロポップのコーラスの歌い回しに受け継がれた。",
+"src": []
+}
+},
+"afroswing>afropop": {
+"h": {
+"t": "アフロスウィングは、歌とラップの中間で音程を揺らしながらつなげるメロディックなフロウを特徴とする。この節回しが、アフロポップの歌メロディ作りに取り入れられた。",
+"src": []
+}
+},
+"afropop>afroswing": {
+"r": {
+"t": "アフロビーツ系のアフロポップで強調される、シンコペーションの効いたパーカッシブなビートパターンが、アフロスウィングのUKアーバン調のトラックのグルーヴの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/Afrobeats",
+"ブリタニカ"
+],
+[
+"https://www.dazeddigital.com/music/article/40165/1/afroswing-african-and-caribbean-s-dominating-british-music",
+"dazeddigital.com「Why African and Caribbean sounds are dom」"
+],
+[
+"https://en.wikipedia.org/wiki/Afroswing",
+"ウィキペディア（英語）「Afroswing」"
+]
+]
+},
+"h": {
+"t": "アフロスウィングは、アフロポップのアフリカ的な曲調をメロディの核として受け継いでいる。",
+"src": [
+[
+"https://www.dazeddigital.com/music/article/40165/1/afroswing-african-and-caribbean-s-dominating-british-music",
+"dazeddigital.com「Why African and Caribbean sounds are dom」"
+]
+]
+},
+"v": {
+"t": "アフロポップのピジン英語を交えて語尾を伸ばして歌い上げる歌唱スタイルが、アフロスウィングのシング・ラップのアドリブ部分に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "アフロポップが英国のホールパーティーやクラブの場に先に根づいていたことが、アフロスウィングの生まれる下地になった。ディアスポラの子どもたちが自然に理解できる音楽言語だった点も、その土壌を支えた。",
+"src": [
+[
+"https://artsandculture.google.com/story/the-rise-of-afrobeats-through-the-lens-of-afroswing-trench/ywUhmuX9ODEiNA?hl=en",
+"artsandculture.google.com"
+],
+[
+"https://www.dazeddigital.com/music/article/40165/1/afroswing-african-and-caribbean-s-dominating-british-music",
+"dazeddigital.com「Why African and Caribbean sounds are dom」"
+]
+]
+}
+},
+"afropop>afro_fusion": {
+"h": {
+"t": "アフロポップの口ずさみやすいメロディと素直なコード進行が、アフロフュージョンの楽曲の歌メロディの骨格になった。",
+"src": []
+},
+"v": {
+"t": "アフロポップの伸びやかに歌い上げる歌唱スタイルが、アフロフュージョンのボーカルパートに受け継がれた。",
+"src": []
+}
+},
+"afro_fusion>afropop": {
+"i": {
+"t": "アフロフュージョンが取り入れたダンスホール由来の重いサブベースや、R&B・ヒップホップ由来の808ベース、打ち込みのハイハットといった音作りが、アフロポップのトラックメイキングに反映されている。",
+"src": []
+}
+},
+"amapiano>afropop": {
+"r": {
+"t": "アマピアノのログドラムと呼ばれる反復する低音ベースのビートパターンを、ナイジェリアのアフロポップの作り手が取り入れ、自国の太鼓の響きに似せた独自の変種を作った。",
+"src": [
+[
+"https://www.pulse.ng/story/top-10-beneficiaries-of-amapiano-in-afrobeats-2024072616083841092",
+"pulse.ng"
+],
+[
+"https://www.grammy.com/news/amapiano-10th-anniversary-road-global-dominance-grammy-win/",
+"grammy.com「Amapiano’s Decade-Long Journey To Global」"
+],
+[
+"https://www.guap.co/p/afropiano-nigerias-new-sound-inspired-by-amapiano",
+"guap.co"
+]
+]
+},
+"i": {
+"t": "アマピアノの合成ログドラムと呼ばれる、太く響くパーカッシブなベース音が、ナイジェリアのアフロポップの作品に取り入れられた。",
+"src": [
+[
+"https://www.grammy.com/news/amapiano-10th-anniversary-road-global-dominance-grammy-win/",
+"grammy.com「Amapiano’s Decade-Long Journey To Global」"
+],
+[
+"https://www.pulse.ng/story/top-10-beneficiaries-of-amapiano-in-afrobeats-2024072616083841092",
+"pulse.ng"
+]
+]
+},
+"c": {
+"t": "アマピアノがナイジェリアのアフロポップの制作者たちに急速に取り入れられたことで、南アフリカとの共演が増え、アフロピアノという融合ジャンルが生まれた。",
+"src": [
+[
+"https://www.guap.co/p/afropiano-nigerias-new-sound-inspired-by-amapiano",
+"guap.co"
+],
+[
+"https://www.grammy.com/news/amapiano-10th-anniversary-road-global-dominance-grammy-win/",
+"grammy.com「Amapiano’s Decade-Long Journey To Global」"
+]
+]
+}
+},
+"afropop>amapiano": {
+"h": {
+"t": "アフロポップの歌ものとしての覚えやすいメロディラインが、もともと器楽主体だったアマピアノの楽曲にボーカルフックとして乗るようになった。",
+"src": []
+},
+"v": {
+"t": "アフロポップの伸びやかに歌い上げる歌唱スタイルが、アマピアノのボーカルフィーチャー曲の歌い回しに取り入れられた。",
+"src": []
+}
+},
+"soukous>afropop": {
+"h": {
+"t": "スークースの「セベン」と呼ばれる、速いテンポで複数のギターが絡み合うアルペジオのパターンが、アフロポップのギターのコード展開やリフ作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "スークースのクリーントーンで高音域を鳴らす明るいエレキギターの音色が、アフロポップのギターサウンドに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "スークースはラジオ・ブラザヴィルの放送を通じてナイジェリアに広まり、ギター主体のハイライフが生まれる動きを後押しした。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Soukous",
+"ウィキペディア（英語）「Soukous」"
+]
+]
+}
+},
+"gnawa>afropop": {
+"r": {
+"t": "グナワのクラカブ(鉄製カスタネット)が刻む、反復しながら微妙にずれるポリリズミックなパターンが、アフロポップのパーカッションアレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "グナワのシンタル(ゲンブリ)が鳴らす低く唸るような弦の音色が、アフロポップの楽器サウンドの要素として取り入れられた。",
+"src": []
+},
+"c": {
+"t": "モロッコのポップグループ、ナス・エル・ギワニとジル・ジラーラは、グナワの神秘的な教団のあり方に着想を得て、独自のモロッコ・ポップを作った。",
+"src": [
+[
+"https://www.afropop.org/articles/feature-gnawa-music-of-morocco",
+"afropop.org「Gnawa Music of Morocco」"
+]
+]
+}
+},
+"marrabenta>afropop": {
+"r": {
+"t": "マラベンタの、ギターが刻む弾むような軽快なダンスビートが、モザンビークのアフロポップのリズムの土台になった。",
+"src": [
+[
+"https://www.cnn.com/2015/01/27/world/marrabenta-music-of-mozambique/index.html",
+"cnn.com"
+],
+[
+"https://www.songlines.co.uk/reviews/marrabenta-music-from-mozambique",
+"songlines.co.uk"
+]
+]
+},
+"h": {
+"t": "マラベンタに取り入れられたポルトガル民謡由来の親しみやすいコード進行が、アフロポップの歌メロディに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "マラベンタの明るく朗らかに歌い上げる歌唱スタイルが、モザンビークのアフロポップの歌唱に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "マラベンタは、ポルトガル植民地時代にポルトガル音楽ばかりを求められる状況の中で、文化的アイデンティティを守る自己表現の手段として育った。この成り立ちは、モザンビークの国民的な音楽として、パンザのような若い世代の新しい音楽様式にも影響している。",
+"src": [
+[
+"https://www.cnn.com/2015/01/27/world/marrabenta-music-of-mozambique/index.html",
+"cnn.com"
+]
+]
+}
+},
+"afropop>coladeira": {
+"i": {
+"t": "西アフリカのポップバンドのエレキギターやホーンセクションを中心とした編成が、コラデイラのバンドサウンドの音作りに取り入れられた。",
+"src": []
+}
+},
+"funana>afropop": {
+"r": {
+"t": "フェロ(金属製のスクレーパー)が刻む、疾走感のある細かい反復スクレーピングのリズムが、アフロポップのパーカッションパターンに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フナナーのアコーディオンの音色は、カーボベルデのバンドによってシンセサイザーなどで電化・ポップ化され、アフロポップの音作りの要素になった。",
+"src": []
+}
+},
+"kwela>afropop": {
+"r": {
+"t": "クウェラの、スキッフルに似た軽く跳ねるような裏打ちのリズム感覚が、南アフリカのポピュラー音楽やアフロポップのビートに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ペニーホイッスルが奏でる明快な長調のメロディラインと素朴なコード進行が、アフロポップの歌メロディ作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ペニーホイッスルの高音域で突き抜けるような明るい音色が、アフロポップの管楽器やシンセのリードサウンドに受け継がれた。",
+"src": []
+}
+},
+"chimurenga>afropop": {
+"h": {
+"t": "チムレンガは、ムビラ曲「Karigamombe」に見られる4フレーズが循環する和声パターンを、ギターのコード進行に置き換えた。この「ムビラ風ギター」の和音の組み方は多くの模倣を生み、ジンバブエでムビラとギターを併用するバンドが次々に現れる流れにつながった。",
+"src": [
+[
+"https://journal.ru.ac.za/index.php/africanmusic/article/download/1227/654/656",
+"journal.ru.ac.za"
+]
+]
+},
+"i": {
+"t": "チムレンガは、ムビラ(親指ピアノ)の反復する金属的なフレーズをエレキギターで模して弾く奏法を確立した。この音作りが、ジンバブエのアフロポップのギターサウンドにも取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/chimurenga",
+"ブリタニカ"
+],
+[
+"https://journal.ru.ac.za/index.php/africanmusic/article/download/1227/654/656",
+"journal.ru.ac.za"
+],
+[
+"https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_in_World_Cultures/03%3A_Identity_and_Politics/3.02%3A_Chimurenga",
+"human.libretexts.org"
+],
+[
+"https://www.furious.com/perfect/thomasmapfumo.html",
+"furious.com"
+]
+]
+},
+"v": {
+"t": "チムレンガは、ショナの歌に特有のヨーデルと、ムビラ歌手を思わせる喉から出す叫ぶような発声を歌唱の特徴とする。この発声法は、ジンバブエのアフロポップの歌い手にも受け継がれている。",
+"src": [
+[
+"https://www.britannica.com/art/chimurenga",
+"ブリタニカ"
+],
+[
+"https://journal.ru.ac.za/index.php/africanmusic/article/download/1227/654/656",
+"journal.ru.ac.za"
+],
+[
+"https://human.libretexts.org/Bookshelves/Music/Ethnomusicology/Music_in_World_Cultures/03%3A_Identity_and_Politics/3.02%3A_Chimurenga",
+"human.libretexts.org"
+],
+[
+"https://www.furious.com/perfect/thomasmapfumo.html",
+"furious.com"
+]
+]
+},
+"c": {
+"t": "チムレンガは、歌詞を英語からショナ語へ切り替えることで、伝統文化への誇りと抵抗の意思を示した。この姿勢はムトゥクジやコムレード・チンクスらジンバブエの歌い手に引き継がれ、ブンドゥ・ボーイズがチムレンガの闘士の活動地「ブッシュ」にちなんでバンド名を名乗るなど、ジンバブエのアフロポップの文化的な土台を形づくった。",
+"src": [
+[
+"https://www.britannica.com/art/chimurenga",
+"ブリタニカ"
+],
+[
+"https://www.furious.com/perfect/thomasmapfumo.html",
+"furious.com"
+]
+]
+}
+},
+"zouglou>afropop": {
+"r": {
+"t": "アルクーという打楽器が刻む、弾むように反復するパーカッションのリズムパターンが、コートジボワールのアフロポップのビートに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "現地語とフランス語(ヌーシ)を混ぜ、語りかけるように歌う社会風刺的な歌唱スタイルが、アフロポップの歌詞の歌い回しに受け継がれた。",
+"src": []
+}
+},
+"taarab>afropop": {
+"h": {
+"t": "タアラブに見られるアラブ音楽由来のマカームの旋律と和声の色合いが、東アフリカのアフロポップ(ボンゴ・フレイヴァ系)のメロディ作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "タアラブの楽器であるウード・カヌーン・バイオリンの音色は、ザンジバルのヒップホップであるアイソン・ミスタリの楽曲に、バイオリン・ソロやカヌーンの音として取り入れられた。",
+"src": [
+[
+"https://soas-repository.worktribe.com/OutputFile/382726",
+"soas-repository.worktribe.com"
+],
+[
+"https://www.aramcoworld.com/articles/2025/the-heart-moving-sound-of-zanzibar",
+"aramcoworld.com「The Soul of Zanzibar's Taarab Music」"
+]
+]
+},
+"v": {
+"t": "アラビア語の歌唱に見られる装飾的に節を回すメリスマ唱法が、東アフリカのアフロポップの歌い回しに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "タアラブは、アラビア語から現地のスワヒリ語へ言葉を置き換えることで広まった。タンザニア・ザンジバルのボンゴ・フレイヴァ系のヒップホップも同じようにスワヒリ語を取り入れて広まる道をたどり、様々な要素を混ぜ合わせてきたタアラブの伝統を現代の若手が受け継いでいる。",
+"src": [
+[
+"https://soas-repository.worktribe.com/OutputFile/382726",
+"soas-repository.worktribe.com"
+]
+]
+}
+},
+"ndombolo>afropop": {
+"r": {
+"t": "ンドンボロの、腰の動きを強調したダンスのための速いテンポのシンコペーションビートが、アフロポップのビートメイキングに取り込まれた。",
+"src": []
+}
 }
 }
