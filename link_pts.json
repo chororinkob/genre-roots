@@ -66450,5 +66450,535 @@
 "t": "ルイジアナのケイジャン(アカディアン系移民)が持つ、湿地帯の暮らしに根ざしたフランス語系クレオールの独特な文化が、スワンプ・ロックが描くルイジアナの土着の世界観の土台の一部になった。",
 "src": []
 }
+},
+"baltimore_club>jersey_club": {
+"r": {
+"t": "ボルチモアクラブは、ハウスの四つ打ちとヒップホップのブレイクビートを混ぜた、テンポ130前後のビートの型を作った。ジャージークラブに特徴的な細かく刻むキックのパターンは、この型の中にあったボルチモア側の曲のドラムパターンがもとになっており、そこにジャージークラブがより硬いキックと細かく刻んだサンプルを加えて独自のパターンに仕上げた。",
+"src": [
+[
+"https://djmag.com/content/rise-jersey-club",
+"djmag.com"
+],
+[
+"https://djmag.com/features/endless-evolution-jersey-club",
+"djmag.com「The endless evolution of Jersey club」"
+],
+[
+"https://en.wikipedia.org/wiki/Baltimore_club",
+"ウィキペディア（英語）「Baltimore club」"
+],
+[
+"https://en.wikipedia.org/wiki/Jersey_club",
+"ウィキペディア（英語）「Jersey club」"
+]
+]
+},
+"i": {
+"t": "ボルチモアクラブは、よく知られたブレイクの音源をサンプリングして繰り返し鳴らす手法を築いた。ジャージークラブは、このサンプルをさらに細かく刻んで加工する音作りへと発展させた。",
+"src": [
+[
+"https://www.vice.com/en/article/part-three-of-our-jersey-club-documentary-delves-into-how-the-genre-went-global/",
+"vice.com"
+],
+[
+"https://djmag.com/features/endless-evolution-jersey-club",
+"djmag.com「The endless evolution of Jersey club」"
+],
+[
+"https://en.wikipedia.org/wiki/Baltimore_club",
+"ウィキペディア（英語）「Baltimore club」"
+],
+[
+"https://en.wikipedia.org/wiki/Jersey_club",
+"ウィキペディア（英語）「Jersey club」"
+]
+]
+},
+"c": {
+"t": "ニュージャージーのDJたちはレコードを買うためにボルチモアへ通い、都市をまたいだDJ同士のつながりと買い出しの習慣を築いた。この行き来が、ジャージークラブが生まれる文化的な土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Baltimore_club",
+"ウィキペディア（英語）「Baltimore club」"
+]
+]
+}
+},
+"mariachi>ranchera": {
+"i": {
+"t": "マリアッチ楽団のバイオリン・トランペット・ギタロン・ビウエラ・ギターによる編成の響きは、録音やラジオを通じて、ランチェラ歌手の代表的な伴奏の形として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/mariachi",
+"ブリタニカ"
+],
+[
+"https://www.tshaonline.org/handbook/entries/mariachi-music",
+"tshaonline.org"
+],
+[
+"https://en.wikipedia.org/wiki/Ranchera",
+"ウィキペディア（英語）「Ranchera」"
+]
+]
+},
+"v": {
+"t": "マリアッチの演奏に合いの手として入る、グリートと呼ばれる甲高い叫び声は、ランチェラの歌唱にも定着した。",
+"src": []
+},
+"c": {
+"t": "チャロ映画では、マリアッチの曲を力強く歌う姿が、強さと男らしさを表す演出として使われた。この演出が、ホルヘ・ネグレテのようなランチェラ歌手の勇ましいスター像を作り上げた。",
+"src": [
+[
+"https://www.britannica.com/art/mariachi",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Mariachi",
+"ウィキペディア（英語）「Mariachi」"
+],
+[
+"https://en.wikipedia.org/wiki/Jorge_Negrete",
+"ウィキペディア（英語）「Jorge Negrete」"
+]
+]
+}
+},
+"ranchera>mariachi": {
+"v": {
+"t": "感情を張り上げて歌うランチェラの歌い方とグリートは、マリアッチの演奏者自身が担うコーラスの歌い方にも定着した。",
+"src": []
+},
+"c": {
+"t": "ランチェラが描く男らしさ、恋と裏切り、死、農村の暮らしといった題材は、マリアッチが歌う歌詞の世界にも重なって取り込まれた。この重なりは、マリアッチがラジオや録音、映画を通じてメキシコらしさの象徴として売り出される土台の一つになった。",
+"src": [
+[
+"https://www.britannica.com/art/mariachi",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Mariachi",
+"ウィキペディア（英語）「Mariachi」"
+],
+[
+"https://en.wikipedia.org/wiki/Ranchera",
+"ウィキペディア（英語）「Ranchera」"
+]
+]
+}
+},
+"sertanejo>latin_pop": {
+"h": {
+"t": "繰り返すサビを核にした、覚えやすく踊れる曲の組み立てというセルタネージョ・ウニベルシタリオの作り方は、「Ai Se Eu Te Pego」のようなラテンポップのヒット曲にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "セルタネージョに特徴的なアコーディオンを思わせるリフは、ラテンポップのクロスオーバー曲でも合いの手として使われるようになった。",
+"src": []
+},
+"v": {
+"t": "二人の歌手が三度の音程を重ねて歌うセルタネージョのデュオ唱法は、ラテンポップのデュエット曲にも見られるようになった。",
+"src": []
+}
+},
+"zydeco>cajun": {
+"r": {
+"t": "ザディコが取り込んだブルースやR&B由来の跳ねるシャッフルのリズムは、現代のケイジャン音楽の演奏にも取り入れられている。",
+"src": []
+}
+},
+"cajun>zydeco": {
+"r": {
+"t": "ケイジャンのダンス音楽が持つツーステップやワルツの拍の取り方が土台になり、そこにクリフトン・シェニエが1946年に考案したフロッタワール(ウォッシュボード)が加わって、より打楽器的でシンコペーションの効いたリズムに作り変えられた。",
+"src": [
+[
+"https://www.arts.gov/honors/heritage/clifton-chenier",
+"arts.gov"
+],
+[
+"https://en.wikipedia.org/wiki/Zydeco",
+"ウィキペディア（英語）「Zydeco」"
+],
+[
+"https://en.wikipedia.org/wiki/Cajun_music",
+"ウィキペディア（英語）「Cajun music」"
+]
+]
+},
+"i": {
+"t": "ケイジャンのダイアトニック・ボタン式アコーディオンとフィドルの響きが土台になり、ザディコではシェニエがピアノ式アコーディオンとフロッタワールを加えた編成に作り変えた。",
+"src": [
+[
+"https://www.britannica.com/art/Cajun-music",
+"ブリタニカ"
+],
+[
+"https://www.arts.gov/honors/heritage/clifton-chenier",
+"arts.gov"
+],
+[
+"https://www.louisianafolklife.org/lt/articles_essays/cajunzydeco.html",
+"louisianafolklife.org"
+],
+[
+"https://en.wikipedia.org/wiki/Zydeco",
+"ウィキペディア（英語）「Zydeco」"
+]
+]
+},
+"v": {
+"t": "ケイジャンとクレオールが共有してきたフランス語の民謡の蓄えに、黒人クレオール特有の叫び(ジュレ)やブルースの節回しが加わり、ザディコのフランス語による歌唱が形作られた。",
+"src": [
+[
+"https://www.louisianafolklife.org/lt/articles_essays/cajunzydeco.html",
+"louisianafolklife.org"
+],
+[
+"https://musicrising.tulane.edu/discover/people/amede-ardoin/",
+"musicrising.tulane.edu"
+]
+]
+}
+},
+"idm>deconstructed_club": {
+"r": {
+"t": "エイフェックス・ツインらIDMが磨いた、ブレイクビーツを細かく切り刻んで変則的に並べ替える編集の手法は、デコンストラクテッド・クラブの不規則なキックやクラップの配置に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "IDMが作り込んだ、硬質でデジタルな質感のシンセサイザー音や、加工の痕跡をあえて残す音作りは、デコンストラクテッド・クラブの攻撃的で人工的な音色に通じている。",
+"src": []
+}
+},
+"spirituals>a_cappella": {
+"h": {
+"t": "黒人霊歌がもともと持っていた、単旋律で歌い出しに他の声が応える掛け合いの構成は、フィスク・ジュビリー・シンガーズのような無伴奏四重唱の掛け合いの形として受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jubilee-quartet",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+},
+"v": {
+"t": "リーダーが即興で節をつけて歌い出し、周りがそれを受けて同じ旋律を繰り返す黒人霊歌の掛け合いの歌い方は、1884年結成のタスキーギ・クァルテットのような無伴奏アカペラ四重唱の歌い方に受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jubilee-quartet",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+},
+"c": {
+"t": "黒人霊歌は、隠れた教会での礼拝を通じて、楽器を伴わずに歌う様式を育てた。この無伴奏で歌う様式が、アカペラの合唱団や四重唱にも受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/genres/jubilee-quartet",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Spirituals",
+"ウィキペディア（英語）「Spirituals」"
+]
+]
+}
+},
+"polka>klezmer": {
+"r": {
+"t": "ポルカの2拍子で弾むダンスのリズムは、マズルカとともにクレズマー楽団のレパートリーに取り込まれた。",
+"src": [
+[
+"https://www.neh.gov/article/mesmerizing-sounds-klezmer",
+"neh.gov"
+],
+[
+"https://en.wikipedia.org/wiki/Klezmer",
+"ウィキペディア（英語）「Klezmer」"
+]
+]
+},
+"i": {
+"t": "ポーランドやチェコの踊りの場で広く使われたアコーディオンの響きは、クレズマー楽団の編成にも取り入れられていった。",
+"src": []
+}
+},
+"electronic_music>idm": {
+"r": {
+"t": "アシッドハウスやデトロイトテクノ、ブレイクビーツといった電子ダンス音楽が持つ、主に2拍子系で反復するビートの型を踏まえながら、IDMはそこにリズムの複雑さを加えて組み替えた。",
+"src": [
+[
+"https://www.masterclass.com/articles/intelligent-dance-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Intelligent_dance_music",
+"ウィキペディア（英語）「Intelligent dance music」"
+]
+]
+},
+"i": {
+"t": "アシッドハウスやデトロイトテクノが作り出したデジタルな音の風景は、1990年代のIDMに引き継がれた。IDMはそこに、アンビエントに通じる質感を重ねて音作りを磨き上げた。",
+"src": [
+[
+"https://www.masterclass.com/articles/intelligent-dance-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Intelligent_dance_music",
+"ウィキペディア（英語）「Intelligent dance music」"
+]
+]
+},
+"c": {
+"t": "クラブで踊るための電子ダンス音楽という文化を踏まえながら、IDMはそれを家で聴くための実験的な音楽として作り変え、エイフェックス・ツインらに代表される新しい受容のされ方を切り開いた。",
+"src": [
+[
+"https://www.masterclass.com/articles/intelligent-dance-music-guide",
+"masterclass.com"
+],
+[
+"https://www.theguardian.com/music/2022/dec/14/warp-records-artificial-intelligence-aphex-twin-autechre",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Intelligent_dance_music",
+"ウィキペディア（英語）「Intelligent dance music」"
+]
+]
+}
+},
+"d_beat>japanese_hardcore": {
+"r": {
+"t": "ディスチャージが確立した、スネアとバスドラムを畳み掛けるように刻む「Dビート」特有の疾走するドラムパターンは、ディスクローズをはじめとする日本のハードコアにそのまま取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/scene-report/japanese-hardcore-list",
+"daily.bandcamp.com"
+],
+[
+"https://www.noecho.net/features/japanese-hardcore-history",
+"noecho.net"
+],
+[
+"https://en.wikipedia.org/wiki/Disclose",
+"ウィキペディア（英語）「Disclose」"
+]
+]
+},
+"i": {
+"t": "ディスチャージの激しく歪んだギターの爆音は、ディスクローズら日本のバンドに受け継がれ、ファズと歪みがさらに強く増幅された。",
+"src": [
+[
+"https://yourlastrites.com/2018/02/19/kawakami-forever-japanese-raw-punk-101-part/",
+"yourlastrites.com「Kawakami Forever! Japanese Raw Punk 101,」"
+],
+[
+"https://www.loudersound.com/features/disciples-of-discharge-10-obscure-but-brilliant-dis-core-albums",
+"loudersound.com"
+],
+[
+"https://en.wikipedia.org/wiki/Disclose",
+"ウィキペディア（英語）「Disclose」"
+]
+]
+},
+"v": {
+"t": "ディスチャージに見られる、怒鳴るように叫ぶシャウト主体のボーカルスタイルは、日本のハードコアバンドの歌い方にも定着した。",
+"src": [
+[
+"https://www.loudersound.com/features/disciples-of-discharge-10-obscure-but-brilliant-dis-core-albums",
+"loudersound.com"
+],
+[
+"https://yourlastrites.com/2018/02/19/kawakami-forever-japanese-raw-punk-101-part/",
+"yourlastrites.com「Kawakami Forever! Japanese Raw Punk 101,」"
+]
+]
+},
+"c": {
+"t": "ディスチャージが掲げる反戦・反体制のメッセージは、核戦争とその惨禍を歌うディスクローズの歌詞の主題として受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Disclose",
+"ウィキペディア（英語）「Disclose」"
+],
+[
+"https://en.wikipedia.org/wiki/D-beat",
+"ウィキペディア（英語）「D-beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Japanese_hardcore",
+"ウィキペディア（英語）「Japanese hardcore」"
+]
+]
+}
+},
+"japanese_hardcore>d_beat": {
+"r": {
+"t": "ディスクローズが示した、原型のDビートよりもさらに速く突き詰めたテンポ感は、世界各地の「Dis-」系バンドのビートの基準の一つになった。",
+"src": []
+},
+"i": {
+"t": "ディスクローズのファジーで生々しいギター音と轟音で塗りつぶすような壁は、のちのDis-core系やローパンク系バンドのギターの音作りの手本になった。",
+"src": [
+[
+"https://diyconspiracy.net/d-beat-raw-punk-2025/",
+"diyconspiracy.net"
+],
+[
+"https://daily.bandcamp.com/lists/d-beat-album-guide",
+"daily.bandcamp.com"
+]
+]
+},
+"v": {
+"t": "ディスクローズの苦悶するように叫ぶボーカルは、のちのローパンク系バンドの歌い方の参照点になった。",
+"src": [
+[
+"https://diyconspiracy.net/d-beat-raw-punk-2025/",
+"diyconspiracy.net"
+],
+[
+"https://yourlastrites.com/2018/02/19/kawakami-forever-japanese-raw-punk-101-part/",
+"yourlastrites.com「Kawakami Forever! Japanese Raw Punk 101,」"
+]
+]
+},
+"c": {
+"t": "ディスクローズのボーカル川上の存在は、のちのDビート系ローパンクのバンドにとって「ノイズこそが音楽だ」という姿勢を象徴する存在になった。",
+"src": [
+[
+"https://www.loudersound.com/features/disciples-of-discharge-10-obscure-but-brilliant-dis-core-albums",
+"loudersound.com"
+],
+[
+"https://diyconspiracy.net/d-beat-raw-punk-2025/",
+"diyconspiracy.net"
+]
+]
+}
+},
+"d_beat>burning_spirits": {
+"r": {
+"t": "スネアとバスドラムを均等に刻み続けるDビートの疾走感は、バーニング・スピリッツのバンドの演奏にも部分的な要素として取り入れられている。ただし全体を貫く基調は、モーターヘッド型の推進力にある。",
+"src": []
+}
+},
+"burning_spirits>d_beat": {
+"r": {
+"t": "疾走を貫くDビートの合間にテンポを落として溜めるという、バーニング・スピリッツのバンドに見られる曲展開の付け方は、トラジェディらアメリカのクラストバンドに取り込まれ、Dビートに緩急をつけるネオクラストの構成の手本になった。",
+"src": []
+},
+"h": {
+"t": "バスタード、インセイン・ユース、ペイントボックスなどバーニング・スピリッツ系のバンドが示した、劇的なコード展開とメタルの影響を受けた高らかなギターリードを持つ速いパンクの作り方は、トラジェディをはじめとするクラストバンドに取り込まれ、ネオクラストの壮大な側面を形作る手本になった。",
+"src": [
+[
+"https://diyconspiracy.net/terms/neo-crust/",
+"diyconspiracy.net「What is Neocrust?」"
+],
+[
+"https://en.wikipedia.org/wiki/Crust_punk",
+"ウィキペディア（英語）「Crust punk」"
+]
+]
+},
+"c": {
+"t": "日本のバーニング・スピリッツのバンドがレコードやツアーを通じて海外に知られたことは、トラジェディのようなアメリカのバンドがその姿勢やスタイルを自分たちのクラスト・Dビートの表現に取り込む接点になった。",
+"src": []
+}
+},
+"two_tone_ska>japanese_ska": {
+"i": {
+"t": "バッド・マナーズに代表される2トーンスカの、速いアップストロークのスカギターとトランペット・トロンボーン・サックスによるホーンセクションを中心にした音作りは、日本のスカバンドにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "黒人と白人のメンバーが共演する2トーンスカの人種融和のメッセージと、モッズ・スキンヘッズの服装に結びついた美学は、日本のスカシーンにも取り込まれ、Oi-SKALL MATESのように複数のシーン出身のメンバーが集まるバンドを生む土壌になった。",
+"src": []
+}
+},
+"jersey_club>deconstructed_club": {
+"r": {
+"t": "ジャージークラブ特有の、キックを3連符寄りに細かく刻むパターンは、グライムのクラップ音やボールルームのサンプル、フットワークの不規則な拍の割り方と組み合わされる形で、デコンストラクテッド・クラブに取り込まれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/deconstructed-music-post-club-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Deconstructed_club",
+"ウィキペディア（英語）「Deconstructed club」"
+],
+[
+"https://en.wikipedia.org/wiki/Jersey_club",
+"ウィキペディア（英語）「Jersey club」"
+]
+]
+},
+"c": {
+"t": "ジャージークラブはニューヨークの地下パーティー「GHE20G0TH1K」に欠かせない音楽になり、そこでボルチモアクラブやフットワーク、パンクなどと混ぜ合わされる場を作った。この場が、デコンストラクテッド・クラブの音が形作られる土台になった。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/deconstructed-music-post-club-list",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/Jersey_club",
+"ウィキペディア（英語）「Jersey club」"
+]
+]
+}
+},
+"spirituals>sea_shanty": {
+"c": {
+"t": "一部のシーシャンティは、黒人の労働歌や宗教歌にその起源をたどれるとされる。「ウィール・ロール・ジ・オールド・チャリオット」はそうした曲の一つに挙げられている。",
+"src": [
+[
+"https://blogs.loc.gov/folklife/2021/01/a-deep-dive-into-sea-shanties/",
+"blogs.loc.gov「A Deep Dive Into Sea Shanties」"
+],
+[
+"https://londonseashantycollective.com/songs/roll-the-old-chariot-along/",
+"londonseashantycollective.com"
+],
+[
+"https://en.wikipedia.org/wiki/A_Drop_of_Nelson's_Blood",
+"ウィキペディア（英語）「A Drop of Nelson's Blood」"
+]
+]
+}
+},
+"zydeco>tejano": {
+"i": {
+"t": "ザディコのクリフトン・シェニエのアコーディオン奏法に影響を受けたフラコ・ヒメネスは、父から受け継いだ中心楽器アコーディオンの奏法に、ザディコ風の要素を取り入れた。",
+"src": [
+[
+"https://www.allmusic.com/artist/flaco-jiménez-mn0000179335",
+"AllMusic"
+],
+[
+"https://variety.com/2025/music/news/flaco-jimenez-tejano-accordionist-dead-1236476610/",
+"variety.com"
+],
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+]
+]
+}
+},
+"contemporary_rnb>japanese_reggae": {
+"v": {
+"t": "コンテンポラリーR&Bに特徴的な、音を細かく崩して装飾するメリスマ(コブシを回すような節回し)の歌い方は、ジャパレゲの歌唱にも取り入れられた。",
+"src": []
+}
 }
 }
