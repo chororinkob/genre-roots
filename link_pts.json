@@ -58800,5 +58800,377 @@
 ]
 ]
 }
+},
+"hardcore_edm>mainstream_hardcore": {
+"r": {
+"t": "初期ハードコア(ガバ)の速いテンポを受け継いだが、そのままではなく、より遅い160から180BPM程度に落ち着いた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"i": {
+"t": "ガバのオーバードライブで歪ませ、クリップさせて方形波に近づけ、ピッチを下げて加工するキック作りを受け継いだが、より低く重く、減衰の長い音へと変化させた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+},
+"c": {
+"t": "ガバのパーティー文化から生まれたダンス「ハッケン」が、新旧2つの様式に分かれて受け継がれている。サンダードームのようなイベント運営も、ガバ衰退後の暗いハードコアを担うDJやプロモーターを取り込んで続いた。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/oct/30/thunderdome-the-dutch-rave-with-the-worlds-fastest-hardest-music",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Mainstream_hardcore",
+"ウィキペディア（英語）「Mainstream hardcore」"
+]
+]
+}
+},
+"vaporwave>hardvapour": {
+"c": {
+"t": "ヴェイパーウェイヴが持っていた、ムザックと消費社会の理想郷を批評的に描く視点を出発点としながら、ハードヴェイパーはその楽観をニヒリスティックな攻撃性へと反転させ、ノスタルジアを否定する暗い世界観を作り上げた。",
+"src": [
+[
+"https://www.vice.com/en/article/what-is-hardvapour-vaporwave-essay-hke-sandtimer/",
+"vice.com「Inside Hardvapour, an Aggressive, Wry Re」"
+],
+[
+"https://www.dazeddigital.com/music/article/30896/1/inside-harvapour-the-internet-s-latest-microgenre",
+"dazeddigital.com「Inside ‘hardvapour’, the internet’s late」"
+]
+]
+}
+},
+"breakcore>mashcore": {
+"r": {
+"t": "ブレイクコアで培われた、ブレイクビートを細かく切り刻んで組み替える手法と速いテンポが、マッシュコアにも引き継がれた。",
+"src": [
+[
+"https://www.scaruffi.com/vol7/shitmat.html",
+"scaruffi.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+},
+"i": {
+"t": "ブレイクコアで行われていたポップスなどからのサンプリングが、マッシュコアではマッシュアップの手法としてさらに前面に押し出された。",
+"src": [
+[
+"https://www.xlr8r.com/features/2006/07/breakcore-live-fast/",
+"xlr8r.com"
+],
+[
+"https://www.scaruffi.com/vol7/shitmat.html",
+"scaruffi.com"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+]
+]
+}
+},
+"digital_hardcore>breakcore": {
+"r": {
+"t": "デジタルハードコアで使われた、ブレイクビートとハードコアの歪んだキックを組み合わせた速いビートの作り方が、ブレイクコアに引き継がれた。",
+"src": [
+[
+"https://www.allmusic.com/artist/alec-empire-mn0000935389",
+"AllMusic"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+},
+"i": {
+"t": "デジタルハードコアで培われた、アシッド系シンセの音作りと、強く歪ませたブレイクビート、ローランド機材を攻撃的に使う音色が、ブレイクコアにも受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/artist/alec-empire-mn0000935389",
+"AllMusic"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/alec-empire-lecture/",
+"redbullmusicacademy.com「Alec Empire」"
+],
+[
+"https://en.wikipedia.org/wiki/Digital_hardcore",
+"ウィキペディア（英語）「Digital hardcore」"
+]
+]
+},
+"c": {
+"t": "アレック・エンパイアらが体現した、パンク由来のDIYの姿勢と、反体制的な政治性が、ブレイクコアのシーンにも受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/breakcore-revival-list",
+"daily.bandcamp.com"
+],
+[
+"https://www.xlr8r.com/features/2006/07/breakcore-live-fast/",
+"xlr8r.com"
+],
+[
+"https://myanaloguelife.files.wordpress.com/2010/12/breakcore.pdf",
+"myanaloguelife.files.wordpress.com"
+]
+]
+}
+},
+"power_pop>jangle_pop": {
+"h": {
+"t": "パワーポップの核となる、メジャーキーを基調にした明快でキャッチーなコード進行が、ジャングル・ポップにも引き継がれた。",
+"src": []
+}
+},
+"chillwave>vaporwave": {
+"i": {
+"t": "チルウェイヴが持っていた、靄がかかったような夢見心地のシンセの響きが、ヴェイパーウェイヴにも引き継がれた。",
+"src": [
+[
+"https://www.perfectcircuit.com/signal/vaporwave-history",
+"perfectcircuit.com"
+],
+[
+"https://dmy.co/news/adam-harper-vaporwave",
+"dmy.co"
+]
+]
+},
+"c": {
+"t": "チルウェイヴが持っていた、1980年代のアナログメディアやポップカルチャーへの郷愁という志向が、ヴェイパーウェイヴの土台になった。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Chillwave",
+"ウィキペディア（英語）「Chillwave」"
+]
+]
+}
+},
+"vaporwave>future_funk": {
+"r": {
+"t": "ヴェイパーウェイヴのサンプルを土台にした作り方を引き継ぎつつ、フューチャーファンクは再生速度を上げて115から130BPM程度の踊れるテンポへと作り替えた。",
+"src": [
+[
+"https://ucsdguardian.org/2022/04/03/essay-dear-future-funk/",
+"ucsdguardian.org「Essay: Dear Future Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+},
+"i": {
+"t": "ディスコやハウスの音源をサンプリングして加工するという制作手法が、ヴェイパーウェイヴからフューチャーファンクへ引き継がれた。",
+"src": [
+[
+"https://ucsdguardian.org/2022/04/03/essay-dear-future-funk/",
+"ucsdguardian.org「Essay: Dear Future Funk」"
+],
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+},
+"c": {
+"t": "ヴェイパーウェイヴが育てた、既存の音源を加工して新しい作品に仕立てるインターネット発の制作文化が、フューチャーファンクにも受け継がれた。",
+"src": [
+[
+"https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+"online.ucpress.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Vaporwave",
+"ウィキペディア（英語）「Vaporwave」"
+]
+]
+}
+},
+"vaporwave>dreamcore": {
+"r": {
+"t": "ヴェイパーウェイヴで使われた、曲の再生速度を落としてゆったりとしたテンポに変える手法が、ドリームコアの浮遊感のあるサウンドにも引き継がれた。",
+"src": []
+},
+"i": {
+"t": "サンプルを加工してこもった・にじんだような質感に仕上げるヴェイパーウェイヴの音作りが、ドリームコアの夢のような音響にも受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ヴェイパーウェイヴが持っていた過去の映像や音源へのノスタルジアという視点が、ドリームコアの懐かしさと不安が入り混じった世界観の土台の一つになった。",
+"src": []
+}
+},
+"breakcore>dreamcore": {
+"r": {
+"t": "ブレイクコアに特徴的な160から220BPM程度の速いテンポと、ブレイクビートを細かく刻んで組み替える手法が、ドリームコアの楽曲にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ブレイクコアで培われた、激しく加工されたブレイクビートのドラムの音作りが、ドリームコアのサウンドの要素になった。",
+"src": []
+},
+"c": {
+"t": "ブレイクコアが持っていた不穏で混沌とした雰囲気が、ドリームコアの懐かしさと不安が同居する世界観に取り入れられた。",
+"src": []
+}
+},
+"merseybeat>jangle_pop": {
+"i": {
+"t": "ビートルズのジョージ・ハリスンが映画『A Hard Day's Night』で弾いた12弦リッケンバッカーの音に触発され、ザ・バーズのロジャー・マッギンが12弦ギターを手に入れた。そこにコンプレッサーを2台直列にかける加工を加えて作られた「ジングル・ジャングル」のギターサウンドが、ジャングル・ポップの持ち味の土台になった。",
+"src": [
+[
+"https://www.guitarplayer.com/guitarists/how-george-harrison-inspired-roger-mcguinn-s-invention-of-folk-rock",
+"guitarplayer.com"
+],
+[
+"https://sandiegotroubadour.com/jingle-jangle-revolution-how-rickenbacker-guitars-changed-music/",
+"sandiegotroubadour.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jangle",
+"ウィキペディア（英語）「Jangle」"
+]
+]
+}
+},
+"nerdcore_techno>breakcore": {
+"i": {
+"t": "ナードコアで培われた、アニメ・ゲーム・コメディの音源をサンプリングする手法は、J-COREを経て一部のブレイクコアのアーティストにも取り入れられた。ドイツのブレイクコアの担い手は、DJ SHARPNELのアニメとガバを組み合わせた作風に触発されたと語っている。",
+"src": [
+[
+"https://note.com/floorarchive/n/n6a6c99fe77be?hl=en",
+"note.com"
+],
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+],
+[
+"https://note.com/floorarchive/n/n57200db06907",
+"note.com"
+]
+]
+}
+},
+"jangle_pop>neo_acoustic": {
+"h": {
+"t": "ジャングル・ポップが好んだ、ギター主体のシンプルで分かりやすいコード進行とメジャーキーの明るい響きが、ネオアコにも受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ジャングル・ポップの12弦ギターやセミアコースティックギターを細かく刻むように弾く奏法が、ネオアコのギターサウンドにも引き継がれた。",
+"src": []
+}
+},
+"neo_acoustic>jangle_pop": {
+"h": {
+"t": "ネオアコが好んだ、きらびやかで素朴な響きのコード進行が、ジャングル・ポップのギターサウンドの基礎になった。",
+"src": []
+}
+},
+"breakcore>crossbreed": {
+"r": {
+"t": "ブレイクコアで確立された、ドラムンベース由来の速いブレイクビートをハードコアの硬いキックと組み合わせる作り方が、クロスブリードにも引き継がれた。",
+"src": []
+}
+},
+"folk_rock>jangle_pop": {
+"h": {
+"t": "フォークロックがディランから受け継いだ、フォークソング由来のシンプルで物語性のあるコード進行や曲作りが、ジャングル・ポップにも引き継がれた。",
+"src": []
+},
+"i": {
+"t": "ザ・バーズがフォークロックの中で確立した、12弦リッケンバッカーによる「ジングル・ジャングル」のきらびやかなギターの音が、ジャングル・ポップの核となる音色として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Byrds",
+"ブリタニカ"
+],
+[
+"https://www.guitarplayer.com/guitarists/how-george-harrison-inspired-roger-mcguinn-s-invention-of-folk-rock",
+"guitarplayer.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jangle_pop",
+"ウィキペディア（英語）「Jangle pop」"
+]
+]
+},
+"c": {
+"t": "フォークロックが培ったバーズの遺産は、1980年代にパンクの虚無感やシンセ主体のポップへの素朴な解毒剤として、ジャングル・ポップ系のバンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Byrds",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/jangle-pop-ma0000012349",
+"AllMusic"
+]
+]
+}
+},
+"hardcore_edm>breakcore": {
+"r": {
+"t": "ハードコア(ガバ)由来の高速で歪んだキックドラムのビートが、ジャングルやドラムンベースのブレイクビートと組み合わさってブレイクコアの基礎になった。",
+"src": [
+[
+"https://dj.dancecult.net/index.php/dancecult/article/download/282/253",
+"dj.dancecult.net"
+],
+[
+"https://en.wikipedia.org/wiki/Breakcore",
+"ウィキペディア（英語）「Breakcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+},
+"i": {
+"t": "ハードコアを特徴づける大きく歪ませたキックドラムの音色が、ブレイクコアのサウンドの核の一つとして受け継がれた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/breakcore-revival-list",
+"daily.bandcamp.com"
+],
+[
+"https://daily.bandcamp.com/lists/new-breakcore-guide",
+"daily.bandcamp.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hardcore_(electronic_dance_music_genre)",
+"ウィキペディア（英語）「Hardcore (electronic dance music genre)」"
+]
+]
+}
 }
 }
