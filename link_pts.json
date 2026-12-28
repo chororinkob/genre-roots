@@ -57787,5 +57787,479 @@
 "t": "グラインドコアの歪んだ低音のギターサウンドが、ジャパニーズ・ハードコアの楽曲の一部に取り入れられた。",
 "src": []
 }
+},
+"avant_garde>art_rock": {
+"h": {
+"t": "前衛音楽の無調・不協和音や、調性の枠を外れた和声進行がアートロックに持ち込まれ、ポピュラー音楽では珍しい複雑な和声構造を生んだ。",
+"src": []
+},
+"i": {
+"t": "前衛音楽が培ったドローンや歪み、無調のフィードバックといった音響実験の手法が、ロックギターの音作りに応用された。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Velvet-Underground",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "既存の娯楽としてのポップ音楽の枠を超え、芸術作品として音楽を作ろうとする前衛芸術の知性を重んじる構えが、アートロックの姿勢そのものになった。",
+"src": [
+[
+"https://www.britannica.com/art/art-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/the-Velvet-Underground",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Art_rock",
+"ウィキペディア（英語）「Art rock」"
+]
+]
+}
+},
+"honky_tonk>outlaw_country": {
+"i": {
+"t": "ホンキートンクで使われてきた楽器編成が、アウトロー・カントリーの音作りに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Waylon-Jennings",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "場末の酒場で飲んだくれの失恋や孤独を歌うホンキートンクの生々しい世界観が、磨き上げられたナッシュビル・サウンドに反発するアウトロー・カントリーの飾らない姿勢に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Waylon-Jennings",
+"ブリタニカ"
+]
+]
+}
+},
+"western_swing>honky_tonk": {
+"r": {
+"t": "ウエスタンスウィングがスウィングジャズから持ち込んだ強いバックビートと、踊るためのドライブ感のあるリズムが、ホンキートンクのバンド演奏に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/honky-tonk-branches-of-country-music",
+"pbs.org"
+],
+[
+"https://en.wikipedia.org/wiki/Western_swing",
+"ウィキペディア（英語）「Western swing」"
+]
+]
+},
+"i": {
+"t": "フィドルやスティールギター、電気楽器を伴うバンド編成の音が、ホンキートンクのサウンドの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/honky-tonk-branches-of-country-music",
+"pbs.org"
+],
+[
+"https://en.wikipedia.org/wiki/Western_swing",
+"ウィキペディア（英語）「Western swing」"
+],
+[
+"https://en.wikipedia.org/wiki/Honky-tonk",
+"ウィキペディア（英語）「Honky-tonk」"
+]
+]
+},
+"c": {
+"t": "ダンスホールで酒を飲みながら踊るための音楽という性格が、ホンキートンクにも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/honky-tonk-music",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/honky-tonk-branches-of-country-music",
+"pbs.org"
+]
+]
+}
+},
+"folk_rock>singer_songwriter": {
+"h": {
+"t": "フォークとロックを結んだボブ・ディランによって、定型にとらわれない自由な曲の構成が生まれ、シンガーソングライターの作曲に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/singer-songwriter",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "フォークロックが切り開いた、アコースティックギターの弾き語りにエレキベースや軽いドラムを控えめに添える音作りが、シンガーソングライターの静かなアレンジに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "訓練されていない、癖のある声で歌うことを可能にしたフォークロックの歌い方が、従来の作法にとらわれないシンガーソングライターの歌唱に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/singer-songwriter",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "政治を歌う姿勢から個人の心情を歌う姿勢へと重心を移していったフォークロックが、シンガーソングライターという個人の内面を歌うジャンルの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/singer-songwriter",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Singer-songwriter",
+"ウィキペディア（英語）「Singer-songwriter」"
+]
+]
+}
+},
+"honky_tonk>bakersfield_sound": {
+"i": {
+"t": "フィドルとスティールギターを組み合わせたホンキートンクの音作りと、電気楽器を多く使う流れが、ベーカーズフィールドサウンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/biography/Buck-Owens",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/bakersfield-sound-branches-of-country-music",
+"pbs.org「Bakersfield Sound」"
+],
+[
+"https://www.britannica.com/art/honky-tonk-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Bakersfield_sound",
+"ウィキペディア（英語）「Bakersfield sound」"
+]
+]
+},
+"c": {
+"t": "飾らない労働者階級の暮らしをそのまま歌うホンキートンクの姿勢が、ナッシュビルの洗練に対抗するベーカーズフィールドサウンドの気質の土台になった。",
+"src": [
+[
+"https://www.britannica.com/biography/Buck-Owens",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/country-music",
+"ブリタニカ"
+],
+[
+"https://www.pbs.org/kenburns/country-music/bakersfield-sound-branches-of-country-music",
+"pbs.org「Bakersfield Sound」"
+],
+[
+"https://en.wikipedia.org/wiki/Honky-tonk",
+"ウィキペディア（英語）「Honky-tonk」"
+]
+]
+}
+},
+"celtic_music>neofolk": {
+"h": {
+"t": "ドローン(持続低音)を伴うケルト音楽特有の旋法による響きが、ネオフォークの楽曲進行に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フィドルやティンホイッスル、ハープといったケルトの伝統楽器の音色が、ネオフォークのアコースティックサウンドに使われている。",
+"src": []
+},
+"c": {
+"t": "ケルトの神話や土着の自然信仰といった世界観が、ネオフォークを支える思想の土台になった。",
+"src": []
+}
+},
+"avant_garde>no_wave": {
+"r": {
+"t": "反復しながら前へ進む推進力のあるリズムという前衛音楽の感覚が、ノー・ウェイブに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+},
+"h": {
+"t": "無調・不協和音を是とし、古くからの和声の規則を壊す前衛の発想が、ノー・ウェイブの楽曲にも表れた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+},
+"i": {
+"t": "ドローンや無調のギター・フィードバックといった前衛音楽の音響実験が、変則チューニングや技巧によらない奏法で出すノー・ウェイブのギターノイズに取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://www.britannica.com/topic/the-Velvet-Underground",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "既存の音楽の規則や商業性に逆らう前衛芸術の姿勢が、ノー・ウェイブの反抗する気質に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"avant_garde>serialism": {
+"h": {
+"t": "調性を解体しようとする前衛の方向性が、シェーンベルクの十二音技法による無調の音列操作に直接結びついた。",
+"src": [
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+],
+[
+"https://en.wikipedia.org/wiki/Avant-garde_music",
+"ウィキペディア（英語）「Avant-garde music」"
+]
+]
+},
+"i": {
+"t": "前衛音楽が試みた楽器の奏法を広げる試みや音響の実験が、セリアリズムの緻密な音色構成の発想に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "調性音楽の古い規則を否定し、新しい論理で作曲を組み立て直そうとする前衛の構えが、理論を体系立てて組み上げるセリアリズムの作曲の土台になった。",
+"src": [
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+]
+]
+}
+},
+"serialism>avant_garde": {
+"r": {
+"t": "十二音の数列の原理を音価にまで広げたトータル・セリアリズムの発想が、ブーレーズやシュトックハウゼンら一部の前衛作曲家にリズムを厳密に統制する手法として広まった。",
+"src": [
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+],
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+},
+"h": {
+"t": "セリアリズムの十二音を体系立てて組織する方法が、戦後の無調音楽の作曲技法として広く取り入れられた。",
+"src": [
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+]
+]
+},
+"i": {
+"t": "数列の原理を音の強さや奏法にまで広げたセリアリズムの発想が、音そのものの性質を厳密に統制する戦後前衛の手法に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/serialism",
+"ブリタニカ"
+],
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+]
+]
+},
+"c": {
+"t": "セリアリズムの徹底した体系化と、理論を厳密に組み立てる姿勢が、ダルムシュタットに集った戦後前衛の作曲家たちの美意識の基盤になった。",
+"src": [
+[
+"https://viva.pressbooks.pub/openmusictheory/chapter/history-and-context-of-serialism/",
+"viva.pressbooks.pub"
+],
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Serialism",
+"ウィキペディア（英語）「Serialism」"
+],
+[
+"https://en.wikipedia.org/wiki/Avant-garde_music",
+"ウィキペディア（英語）「Avant-garde music」"
+]
+]
+}
+},
+"avant_garde>noise": {
+"h": {
+"t": "古くからの和声やメロディを拒み、雑音そのものを音楽の素材として扱う前衛の発想が、ノイズ音楽の出発点になった。",
+"src": [
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+},
+"i": {
+"t": "ルイジ・ルッソロが騒音発生機で生み出した機械音が、ノイズを音楽の素材として扱う音色の起点になった。ミュジーク・コンクレートのモンタージュやサンプリングといった録音加工の技法も、ノイズ音楽の制作に受け継がれた。",
+"src": [
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://www.britannica.com/art/musique-concrete",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+},
+"c": {
+"t": "ダダやフルクサスが持つ、既存の芸術の枠組みを壊す反芸術の態度が、ノイズ音楽の思想の土台になった。",
+"src": [
+[
+"https://monoskop.org/images/7/73/Hegarty_Paul_Noise_Music_A_History_2007.pdf",
+"monoskop.org"
+],
+[
+"https://www.britannica.com/art/Dada",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Noise_music",
+"ウィキペディア（英語）「Noise music」"
+]
+]
+}
+},
+"singer_songwriter>new_music": {
+"h": {
+"t": "ギター1本の弾き語りで完結するシンプルなコード進行や、フォーク由来のメロディアスなコード使いが、ニューミュージックの作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アコースティックギターやピアノを中心に据え、そこにロックのバンドサウンドを加える編成が、ニューミュージックの音作りに取り入れられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+},
+"c": {
+"t": "自分自身の体験や心情を自分の言葉で歌うというシンガーソングライターの個人を重んじる表現が、ニューミュージックという新しいジャンル意識の土台になった。",
+"src": [
+[
+"https://kotobank.jp/word/にゆーみゆーじつく-3215508",
+"コトバンク「にゆーみゆーじつく」"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+}
+},
+"honky_tonk>western_swing": {
+"c": {
+"t": "労働者が集まる酒場やダンスホールで踊り騒ぐための音楽という初期ホンキートンクの性格が、同じダンスホール文化から生まれたウエスタンスウィングを形づくる要素の一つになった。",
+"src": []
+}
+},
+"gospel>dark_country": {
+"h": {
+"t": "ゴスペルの賛美歌に通じるコード進行や、教会の合唱に特有のハーモニーが、ダークカントリーの楽曲に取り入れられた。",
+"src": []
+},
+"v": {
+"t": "魂を込めて叫ぶように歌うゴスペルの熱唱や、コール・アンド・レスポンスの歌い方が、ダークカントリーの歌唱に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ゴスペルの宗教を主題にした歌詞が、世界の終わりを思わせるイメージや死を歌うダークカントリーの陰鬱な世界観の土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Gothic_country",
+"ウィキペディア（英語）「Gothic country」"
+]
+]
+}
 }
 }
