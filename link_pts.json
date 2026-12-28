@@ -64650,5 +64650,559 @@
 "t": "学校教育で教えられた、はっきりした発音と伸びやかな発声で歌う唱歌調の歌い方が、初期歌謡曲の歌唱法の基盤になった。",
 "src": []
 }
+},
+"modal_jazz>spiritual_jazz": {
+"r": {
+"t": "コード進行に縛られず一つの旋法の上に長くとどまる、ゆったりとした時間感覚が受け継がれ、瞑想のように繰り返すビートの土台になった。",
+"src": []
+},
+"h": {
+"t": "複雑なコード変化を避けて一つの旋法にとどまる開放的な和声感覚が受け継がれ、浮遊感のあるドローンのような響きを生んだ。",
+"src": [
+[
+"https://www.britannica.com/biography/John-Coltrane",
+"ブリタニカ"
+],
+[
+"https://www.grammy.com/news/john-coltrane-a-love-supreme-anniversary-spiritual-jazz-revolution/",
+"grammy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Spiritual_jazz",
+"ウィキペディア（英語）「Spiritual jazz」"
+]
+]
+},
+"c": {
+"t": "ジョン・コルトレーンが晩年にインド音楽やアフリカの精神性、宗教を探求した姿勢が受け継がれ、黒人の霊性やアフリカ回帰を志向する世界観の土台になった。",
+"src": [
+[
+"https://www.britannica.com/biography/John-Coltrane",
+"ブリタニカ"
+],
+[
+"https://www.udiscovermusic.com/stories/astral-jazz-music-on-a-higher-plane/",
+"udiscovermusic.com"
+],
+[
+"https://en.wikipedia.org/wiki/Spiritual_jazz",
+"ウィキペディア（英語）「Spiritual jazz」"
+]
+]
+}
+},
+"hard_bop>jazz_funk": {
+"r": {
+"t": "ファンキー・ハードバップで生まれた、踊れるように繰り返すグルーヴ感覚が、ソウル・ジャズを経てジャズ・ファンクのリズムに受け継がれた。",
+"src": [
+[
+"https://jazz.com/dozens/the-dozens-12-classic-blue-note-grooves",
+"jazz.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_bop",
+"ウィキペディア（英語）「Hard bop」"
+],
+[
+"https://en.wikipedia.org/wiki/Soul_jazz",
+"ウィキペディア（英語）「Soul jazz」"
+]
+]
+},
+"h": {
+"t": "ハードバップが取り込んだゴスペルやR&B由来の和声感覚が、ソウル・ジャズで二〜三のコードを繰り返すヴァンプ中心の単純な和声として整理され、そこからジャズ・ファンクの和音感覚が生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/hard-bop",
+"ブリタニカ"
+],
+[
+"https://www.knkx.org/jazz/organs-gospel-music-and-a-steady-groove-established-soul-jazz",
+"knkx.org"
+],
+[
+"https://theshfl.com/collection/Blue-Note-Records-From-Soul-Jazz-to-Jazz-Funk",
+"theshfl.com"
+]
+]
+},
+"i": {
+"t": "ハードバップから分かれたソウル・ジャズで定着したハモンドオルガンの太い音色が、ジャズ・ファンクに引き継がれ、そこにシンセサイザーやクラビネット、エレクトリックピアノなどの音色が加えられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Jimmy-Smith",
+"ブリタニカ"
+],
+[
+"https://www.knkx.org/jazz/organs-gospel-music-and-a-steady-groove-established-soul-jazz",
+"knkx.org"
+],
+[
+"https://theshfl.com/collection/Blue-Note-Records-From-Soul-Jazz-to-Jazz-Funk",
+"theshfl.com"
+]
+]
+},
+"c": {
+"t": "ブルーノート・レーベルで活動したドナルド・バードやルー・ドナルドソンらの演奏家が、そのままジャズ・ファンクの現場へ移っていった。",
+"src": [
+[
+"https://theshfl.com/collection/Blue-Note-Records-From-Soul-Jazz-to-Jazz-Funk",
+"theshfl.com"
+],
+[
+"https://jazz.com/dozens/the-dozens-12-classic-blue-note-grooves",
+"jazz.com"
+],
+[
+"https://en.wikipedia.org/wiki/Hard_bop",
+"ウィキペディア（英語）「Hard bop」"
+]
+]
+}
+},
+"barbershop>vocal_jazz": {
+"r": {
+"t": "全パートが同じリズムで声を合わせるホモリズミックなまとまりが、ジャズコーラスグループの声の合わせ方に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "属七和音を軸にした密集ハーモニー(クロースハーモニー)が、ジャズヴォーカルグループのコーラスワークに受け継がれた。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.britannica.com/topic/the-Mills-Brothers",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "バーバーショップの四声ハーモニーが受け継がれ、最上声が旋律を歌い、他のパートがそれを支えるように重ねる歌い方として、ジャズヴォーカルの四重唱に残った。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.britannica.com/topic/the-Mills-Brothers",
+"ブリタニカ"
+],
+[
+"https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mills-brothers",
+"encyclopedia.com"
+]
+]
+},
+"c": {
+"t": "床屋や街角で素人同士が声を合わせて歌う、庶民のハーモニー文化が、ジャズヴォーカルの合唱文化の土壌になった。",
+"src": [
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://www.barbershop.org/about/history-of-barbershop/roots-of-barbershop-harmony",
+"barbershop.org「Roots of Barbershop Harmony」"
+],
+[
+"https://www.britannica.com/topic/the-Mills-Brothers",
+"ブリタニカ"
+],
+[
+"https://www.udiscovermusic.com/in-depth-features/pitch-perfect-history-vocal-groups/",
+"udiscovermusic.com"
+]
+]
+}
+},
+"vocal_jazz>a_cappella": {
+"h": {
+"t": "ジャズのテンションを含んだ複雑なコードと声部の重ね方(ボイシング)が、テイク・シックスらのアカペラのハーモニーに取り入れられた。",
+"src": [
+[
+"https://take6.com/",
+"take6.com"
+],
+[
+"https://concord.com/artist/take-6/",
+"concord.com"
+],
+[
+"https://en.wikipedia.org/wiki/Take_6",
+"ウィキペディア（英語）「Take 6」"
+]
+]
+}
+},
+"swing_jazz>polka": {
+"i": {
+"t": "ビッグバンドのようにドラムキット・トランペット・サックスを加えた編成が、イースタン・スタイルのポルカバンドに取り入れられた。",
+"src": [
+[
+"https://sk.sagepub.com/ency/edvol/the-sage-international-encyclopedia-of-music-and-culture/chpt/polka",
+"sk.sagepub.com"
+],
+[
+"https://pressblog.uchicago.edu/2019/10/22/get-to-know-the-polka-king-read-an-excerpt-from-american-warsaw.html",
+"pressblog.uchicago.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Polka_in_the_United_States",
+"ウィキペディア（英語）「Polka in the United States」"
+]
+]
+}
+},
+"merseybeat>group_sounds": {
+"r": {
+"t": "ロックンロール由来のバックビートを強調した8ビートが、グループ・サウンズの基本となるリズムとして取り入れられた。",
+"src": []
+},
+"i": {
+"t": "マージービートのエレキギター・エレキベース・ドラムスによるバンド編成が、グループ・サウンズの楽器編成に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/Merseybeat",
+"ブリタニカ"
+],
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://en.wikipedia.org/wiki/Group_sounds",
+"ウィキペディア（英語）「Group sounds」"
+]
+]
+},
+"v": {
+"t": "リードヴォーカルの声に他のメンバーがコーラスで和音を重ねる歌い方が取り入れられた。",
+"src": []
+},
+"c": {
+"t": "イギリスのビートバンドの音楽やファッションを早くから取り入れようとする、あこがれの若者文化が受け継がれた。なかでも長髪は、当時の日本で物議を醸すほど際立った特徴になった。",
+"src": [
+[
+"https://danshi-senka.com/archives/797",
+"danshi-senka.com"
+],
+[
+"https://mikiki.tokyo.jp/articles/-/34157",
+"mikiki.tokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+]
+]
+}
+},
+"swing_jazz>musical_theatre": {
+"r": {
+"t": "跳ねるようなスウィングのダンスビートが、ダンスナンバーの場面の伴奏に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "ブルーノートを含むビッグバンド特有のコード進行が、オーケストラ伴奏の和声に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "サックス・トランペット・トロンボーンを束ねたビッグバンドの管楽器編成が、ピット・オーケストラの音づくりに取り入れられた。",
+"src": []
+}
+},
+"swing_jazz>electro_swing": {
+"h": {
+"t": "ブルーノートを含むビッグバンドのコード進行が、サンプリングを通じて取り入れられた。",
+"src": []
+},
+"i": {
+"t": "スウィング期の録音をサンプリングした音づくりに、トランペットやトロンボーン、クラリネット、サックスといった生演奏の管楽器の音が重ねられ、エレクトロスウィングのサウンドになった。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_swing",
+"ウィキペディア（英語）「Electro swing」"
+]
+]
+},
+"v": {
+"t": "スウィング期から続くスキャットの歌い方が、ザ・コレスポンデンツのライブ・パフォーマンスに取り入れられた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+]
+]
+},
+"c": {
+"t": "1920〜30年代のジャズエイジを思わせるレトロな雰囲気と、リンディホップのようなスウィングダンスの文化が取り入れられた。",
+"src": [
+[
+"https://www.independent.co.uk/arts-entertainment/music/features/electroswing-tonight-we-re-going-to-party-like-its-1929-2276174.html",
+"independent.co.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Swing_music",
+"ウィキペディア（英語）「Swing music」"
+]
+]
+}
+},
+"vocal_jazz>christmas_music": {
+"h": {
+"t": "ジャズトリオで磨かれた洗練されたコード進行が、クリスマスソングの伴奏の和声として取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ピアノ・ギター・ベースのトリオ編成に弦楽器やハープを重ねる音づくりが、クリスマスソングの録音に取り入れられた。",
+"src": [
+[
+"https://www.jazztimes.com/features/columns/nat-king-cole-the-christmas-song/",
+"jazztimes.com"
+],
+[
+"https://swingandbeyond.com/2018/12/15/the-christmas-song-and-nat-king-cole/",
+"swingandbeyond.com"
+]
+]
+},
+"v": {
+"t": "ナット・キング・コールの滑らかで柔らかなクルーナー唱法が、クリスマスソングの歌い方として取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/biography/Nat-King-Cole",
+"ブリタニカ"
+],
+[
+"https://swingandbeyond.com/2018/12/15/the-christmas-song-and-nat-king-cole/",
+"swingandbeyond.com"
+]
+]
+},
+"c": {
+"t": "ジャズが大衆音楽の主流だった時代の録音が、毎年歌い継がれるクリスマス・スタンダードという文化を生み出した。",
+"src": [
+[
+"https://www.jazztimes.com/features/columns/nat-king-cole-the-christmas-song/",
+"jazztimes.com"
+],
+[
+"https://swingandbeyond.com/2018/12/15/the-christmas-song-and-nat-king-cole/",
+"swingandbeyond.com"
+]
+]
+}
+},
+"swing_jazz>christmas_music": {
+"r": {
+"t": "ダンサブルなスウィングのビート感が、アップテンポなクリスマスソングのアレンジのリズムとして取り入れられた。",
+"src": [
+[
+"https://swingandbeyond.com/2016/12/17/jingle-bells-1941-glenn-miller/",
+"swingandbeyond.com"
+],
+[
+"https://syncopatedtimes.com/five-hours-of-christmas-jazz-blues-and-swing/",
+"syncopatedtimes.com"
+]
+]
+},
+"i": {
+"t": "ビッグバンドの管楽器によるホーンセクションの音づくりが、クリスマスソングのアレンジに取り入れられた。",
+"src": [
+[
+"https://swingandbeyond.com/2016/12/17/jingle-bells-1941-glenn-miller/",
+"swingandbeyond.com"
+],
+[
+"https://www.udiscovermusic.com/stories/jazz-christmas-songs/",
+"udiscovermusic.com"
+]
+]
+}
+},
+"group_sounds>new_music": {
+"i": {
+"t": "エレキギター・エレキベース・ドラムスによるバンド編成の音づくりが、ニューミュージックのバンドサウンドに引き継がれた。",
+"src": []
+},
+"c": {
+"t": "グループ・サウンズが培った土壌の上に日本語のロックが根づいていったことが、ニューミュージックが歌謡曲ともフォークとも異なる新しい音楽として立ち上がる下地になった。",
+"src": [
+[
+"https://ddnavi.com/article/d965532/a/",
+"ddnavi.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+],
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+]
+]
+}
+},
+"rhythm_kayo>group_sounds": {
+"r": {
+"t": "橋幸夫が歌謡曲に取り入れたダンスビートが、グループ・サウンズ登場までの過渡期を経て、洋楽のようなビート感覚の下地になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"i": {
+"t": "橋幸夫らが歌謡曲に導入したエレキギターの音色が、グループ・サウンズのバンドサウンドに引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+]
+]
+},
+"c": {
+"t": "歌謡曲の枠組みの中に洋楽の要素を取り入れるという下地が、グループ・サウンズが洋楽志向のバンド文化として登場する土壌になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/リズム歌謡",
+"ウィキペディア（日本語）「リズム歌謡」"
+],
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+]
+]
+}
+},
+"eleki>group_sounds": {
+"r": {
+"t": "ベンチャーズ風のロックンロールやサーフロック由来の軽快なビートが、グループ・サウンズの演奏に引き継がれた。",
+"src": []
+},
+"i": {
+"t": "エレキブームの影響で、グループ・サウンズはエレキギターとエレキベースを中心とする編成の音づくりを引き継いだ。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/グループ・サウンズ",
+"ウィキペディア（日本語）「グループ・サウンズ」"
+],
+[
+"https://ja.wikipedia.org/wiki/サーフ・ロック",
+"ウィキペディア（日本語）「サーフ・ロック」"
+]
+]
+},
+"c": {
+"t": "エレキに夢中になってギターを手にした少年たちの熱狂が、そのままバンドを組んで演奏する文化として引き継がれた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/日本のロック",
+"ウィキペディア（日本語）「日本のロック」"
+],
+[
+"https://ja.wikipedia.org/wiki/エレクトリック・ギター",
+"ウィキペディア（日本語）「エレクトリック・ギター」"
+]
+]
+}
+},
+"group_sounds>shonan_sound": {
+"r": {
+"t": "軽快なエイトビートの、ロックンロールに通じるリズムが引き継がれた。",
+"src": []
+},
+"h": {
+"t": "洋楽ポップスに通じる明るいメジャーコード中心の進行が引き継がれた。",
+"src": []
+},
+"i": {
+"t": "エレキギターとエレキベースを中心としたバンドの音づくりが引き継がれた。",
+"src": []
+},
+"v": {
+"t": "リードヴォーカルの声にコーラスを重ねる歌い方が引き継がれた。",
+"src": []
+},
+"c": {
+"t": "茅ヶ崎在住の加瀬邦彦がグループ・サウンズのバンド、ザ・ワイルドワンズを結成して1966年に「想い出の渚」でデビューした流れが、湘南という地域性と結びついたショウナンサウンドの様式の起点になった。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/湘南サウンド",
+"ウィキペディア（日本語）「湘南サウンド」"
+],
+[
+"https://ja.wikipedia.org/wiki/ザ・ワイルド・ワンズ",
+"ウィキペディア（日本語）「ザ・ワイルド・ワンズ」"
+]
+]
+}
+},
+"swing_jazz>texas_blues": {
+"r": {
+"t": "ストレートなリズムとスウィングするリズムを切り替え、ソロではダブルタイムを使う弾き方が取り入れられ、軽やかにスウィングする律動を生んだ。",
+"src": [
+[
+"https://www.yahoo.com/entertainment/t-bone-walker-changed-course-090212007.html",
+"yahoo.com"
+],
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+]
+]
+},
+"h": {
+"t": "ビッグバンドのジャズならではのナインスコードなど洗練されたコード感覚が、T-ボーン・ウォーカーを通じてブルースのバッキングに取り入れられた。",
+"src": [
+[
+"https://www.yahoo.com/entertainment/t-bone-walker-changed-course-090212007.html",
+"yahoo.com"
+],
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+]
+]
+},
+"i": {
+"t": "サックスの言い回しを借りたようなギターのフレージングと、アーチトップのギブソンとツイード・フェンダーのアンプによる暖かい音色が取り入れられ、バンドの編成でもピアノとホーン・セクションが重視された。",
+"src": [
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+],
+[
+"https://www.yahoo.com/entertainment/t-bone-walker-changed-course-090212007.html",
+"yahoo.com"
+]
+]
+},
+"c": {
+"t": "カウント・ベイシーやデューク・エリントン、キャブ・キャロウェイ、ジミー・ランスフォードらのビッグバンドで磨かれた洗練されたスウィングの感覚が、田舎のブルースを都会の「ジャンプし、スウィングする」音楽へと作り変える力になった。ウォーカー自身、ル・ハイト楽団に在籍した時期(1939〜40年)を持つ。",
+"src": [
+[
+"https://www.guitarworld.com/artists/guitarists/t-bone-walker-and-the-birth-of-electric-blues-guitar",
+"guitarworld.com「How T-Bone Walker invented electric blue」"
+],
+[
+"https://www.britannica.com/biography/T-Bone-Walker",
+"ブリタニカ"
+]
+]
+}
 }
 }
