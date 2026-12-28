@@ -50412,5 +50412,436 @@
 ]
 ]
 }
+},
+"arabic_pop>mahraganat": {
+"h": {
+"t": "アラビックポップは、西洋のコード進行とアラブ音楽のマカーム(旋法)を組み合わせた旋律的な節回しを持つ。この節回しが、マフラガナートの歌の旋律線にも受け継がれた。",
+"src": []
+}
+},
+"old_school_hiphop>golden_age_hiphop": {
+"r": {
+"t": "ブロックパーティーでDJがファンクレコードのブレイク部分(ドラムソロ)だけを2台のターンテーブルで繰り返し再生する、ブレイクビートのループ構造が、ゴールデンエイジヒップホップのビートの土台になった。",
+"src": [
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Which-funk-songs-did-DJ-Kool-Herc-use-for-breakbeats-at-early-hip-hop-parties",
+"ブリタニカ"
+],
+[
+"https://www.furious.com/perfect/koolherc.html",
+"furious.com「Perfect Sound Forever: Kool Herc's histo」"
+],
+[
+"https://www.loudandquiet.com/members-lounge/primer-playlist-the-golden-age-of-hip-hop/",
+"loudandquiet.com"
+]
+]
+},
+"i": {
+"t": "ブレイクを手作業でつなぐDJの技法が、サンプラーでドラムやホーンのフレーズを切り出して組み直す音作りへと発展し、ゴールデンエイジヒップホップのトラックの音色を形作った。",
+"src": [
+[
+"https://www.redbullmusicacademy.com/lectures/marley-marl-tokyo-2014/",
+"redbullmusicacademy.com「Marley Marl」"
+],
+[
+"https://www.loudandquiet.com/members-lounge/primer-playlist-the-golden-age-of-hip-hop/",
+"loudandquiet.com"
+],
+[
+"https://en.wikipedia.org/wiki/Golden_age_hip_hop",
+"ウィキペディア（英語）「Golden age hip hop」"
+]
+]
+},
+"v": {
+"t": "オールドスクールヒップホップでは、音節数の少ない単純なライムが歌い方の中心だった。この単純なライムが、クール・モー・ディーとバスタ・ビー・スターンスキーのバトルを境に複雑な韻を踏むライムへ、また「The Message」を土台にした社会問題を語るコンシャスな語り口へと発展した。",
+"src": [
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+],
+[
+"https://www.loudandquiet.com/members-lounge/primer-playlist-the-golden-age-of-hip-hop/",
+"loudandquiet.com"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+]
+]
+},
+"c": {
+"t": "サウス・ブロンクスのブロックパーティーから生まれたストリート文化が、ゴールデンエイジヒップホップ期にはパブリック・エナミーらによるアフリカ系アメリカ人の社会的自覚やアフロセントリズムを打ち出す文化へと発展した。",
+"src": [
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Golden_age_hip_hop",
+"ウィキペディア（英語）「Golden age hip hop」"
+],
+[
+"https://en.wikipedia.org/wiki/Old-school_hip_hop",
+"ウィキペディア（英語）「Old-school hip hop」"
+]
+]
+}
+},
+"old_school_hiphop>boom_bap": {
+"r": {
+"t": "DJがファンクやソウルのレコードからブレイク部分だけを抜き出して繰り返すブレイクビートの反復構造が、ブームバップの拍の取り方の基礎になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+],
+[
+"https://www.britannica.com/art/hip-hop",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Boom_bap",
+"ウィキペディア（英語）「Boom bap」"
+]
+]
+},
+"i": {
+"t": "ブレイクのドラム音をそのままループさせる手法が、サンプラーでキックとスネアの一音ずつを切り出し、太く硬い音として強調するブームバップのドラムサウンドへと洗練された。",
+"src": [
+[
+"https://www.npr.org/sections/microphonecheck/2013/09/11/221440934/marley-marl-on-the-bridge-wars-ll-cool-j-and-discovering-sampling",
+"npr.org"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/marley-marl-tokyo-2014/",
+"redbullmusicacademy.com「Marley Marl」"
+],
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+]
+]
+},
+"c": {
+"t": "オールドスクールヒップホップは、DJやMCがレコードの切れ端から新しい音楽を生み出す時代だった。ブームバップは、KRS-Oneが1993年の『Return of the Boom Bap』で示したように、この制作のあり方そのものに立ち返ろうとする反骨的な姿勢を受け継いだ。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+]
+]
+}
+},
+"gothic_metal>symphonic_metal": {
+"h": {
+"t": "ゴシックメタルは、暗く重いマイナーコードを主体にした和声と、教会音楽を思わせる荘厳な響きを特徴とする。この和声が、トリスタニアやウィズイン・テンプテーションらによってオーケストラ的な要素と組み合わさり、より劇的な和声構造へと発展した。",
+"src": []
+},
+"i": {
+"t": "ゴシックメタルの系譜にあるパラダイス・ロストやマイ・ダイング・ブライドは、シンフォニックメタルが形になる前から、過激なメタルサウンドにオーケストラ楽器を取り入れていた。この音作りが、雰囲気を重視するキーボードとオーケストラの音色を特徴とするシンフォニックメタルへと受け継がれた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-story-of-nightwish-within-temptation-symphonic-metal",
+"loudersound.com「How symphonic metal started: Within Temp」"
+],
+[
+"https://en.wikipedia.org/wiki/Symphonic_metal",
+"ウィキペディア（英語）「Symphonic metal」"
+]
+]
+},
+"v": {
+"t": "ゴシックメタルは、女性のオペラ的な歌声と男性のグロウルを対比させる「美女と野獣」型の歌唱を特徴とする。この型を持つバンドに影響を受けたナイトウィッシュらを通じて、オペラ的な女性ボーカルがシンフォニックメタルの歌唱の特徴として受け継がれた。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-story-of-nightwish-within-temptation-symphonic-metal",
+"loudersound.com「How symphonic metal started: Within Temp」"
+],
+[
+"https://en.wikipedia.org/wiki/Gothic_metal",
+"ウィキペディア（英語）「Gothic metal」"
+]
+]
+}
+},
+"boom_bap>golden_age_hiphop": {
+"r": {
+"t": "ブームバップで確立された、キックとスネアを強く打ち出すドラムパターンのノリが、ゴールデンエイジヒップホップの定番のビートの刻み方になった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+],
+[
+"https://en.wikipedia.org/wiki/Boom_bap",
+"ウィキペディア（英語）「Boom bap」"
+]
+]
+},
+"i": {
+"t": "サンプラーで切り出したキックとスネアを太く硬い音で鳴らすブームバップの音作りが、ゴールデンエイジヒップホップのトラックのドラムの音色として広まった。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2013/11/in-search-of-boom-bap",
+"daily.redbullmusicacademy.com「In Search of Boom Bap」"
+],
+[
+"https://en.wikipedia.org/wiki/Golden_age_hip_hop",
+"ウィキペディア（英語）「Golden age hip hop」"
+]
+]
+}
+},
+"golden_age_hiphop>boom_bap": {
+"i": {
+"t": "マーリー・マールは、レコードから取り込んだキックとスネアの音をドラムマシンの音に重ねてビートを作った。この、生の音源をサンプリングして組み込む手法が、ブームバップのドラムサウンドを作る基本技術になった。",
+"src": [
+[
+"https://www.npr.org/sections/microphonecheck/2013/09/11/221440934/marley-marl-on-the-bridge-wars-ll-cool-j-and-discovering-sampling",
+"npr.org"
+],
+[
+"https://www.redbullmusicacademy.com/lectures/marley-marl-tokyo-2014/",
+"redbullmusicacademy.com「Marley Marl」"
+],
+[
+"https://en.wikipedia.org/wiki/Marley_Marl",
+"ウィキペディア（英語）「Marley Marl」"
+],
+[
+"https://en.wikipedia.org/wiki/Boom_bap",
+"ウィキペディア（英語）「Boom bap」"
+]
+]
+}
+},
+"mahraganat>arabic_pop": {
+"r": {
+"t": "マフラガナートが持ち込んだ、カイロのストリートで鳴らされる速いテンポの電子ビートと、シャアビ由来の跳ねるリズムが、アラビックポップの楽曲にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "安価なキーボードと簡易なソフトで作られたマフラガナートの打ち込みビートが、アラビックポップの制作にも取り入れられた。",
+"src": []
+}
+},
+"garage_rock>garage_rock_revival": {
+"i": {
+"t": "ガレージロックの歪んだギターの粗い音と、簡素な機材による録音のローファイな質感が、ストロークスやホワイト・ストライプスらのガレージロックリバイバルのギターサウンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Strokes",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock_revival",
+"ウィキペディア（英語）「Garage rock revival」"
+]
+]
+},
+"c": {
+"t": "ガレージロックの、ガレージで練習する素人同然のバンドが飾らない演奏をするというDIYの精神が、リバイバル世代のバンドの姿勢にも受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Strokes",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Garage_rock",
+"ウィキペディア（英語）「Garage rock」"
+]
+]
+}
+},
+"folk_metal>viking_metal": {
+"h": {
+"t": "フォークメタルが取り入れた、民族音楽由来の旋法的で牧歌的な旋律線が、ヴァイキングメタルの荘厳な世界観を描く曲調にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フォークメタルで使われるフィドルやティン・ホイッスルといった民族楽器の音色が、ヴァイキングメタルの編成にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "フォークメタルが題材にする民俗伝承や土着の文化が、ヴァイキングメタルの北欧神話や古代の戦士を描く叙事的な世界観にも取り入れられた。",
+"src": []
+}
+},
+"viking_metal>folk_metal": {
+"r": {
+"t": "バソリーが確立した、速さを追求せず重さを強調するゆったりとしたミッドテンポの展開が、フォークメタルの牧歌的な曲調にも共有された。",
+"src": []
+},
+"h": {
+"t": "バソリーが示した、荘厳で叙事的なマイナーキーの和声と、ドローンのように持続する響きが、フォークメタルの旋律にも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ムーンソローのヘンリ・ソルヴァリは、バソリーのクォーソンが効果音をドラマチックな曲に溶け込ませる手法に影響を受けたと語っている。ムーンソローは、ヴァイキングメタルに典型的な壮大なシンフォニックアレンジに、フィンランドの民俗音楽を組み込んだ。",
+"src": [
+[
+"https://www.metalcrypt.com/index.php/features/100/tribute-to-quorthonbathory",
+"metalcrypt.com"
+],
+[
+"https://en.wikipedia.org/wiki/Folk_metal",
+"ウィキペディア（英語）「Folk metal」"
+]
+]
+},
+"v": {
+"t": "バソリーが導入した、シャウトではなく合唱(クワイア)のように朗々と歌い上げるボーカルスタイルが、フォークメタルの歌唱にも共有された。",
+"src": []
+},
+"c": {
+"t": "バソリーが描いた北欧神話や古代の戦士を題材にする世界観が、フォークメタルの民俗・神話的なテーマ性にも共有された。",
+"src": [
+[
+"https://www.metalcrypt.com/index.php/features/100/tribute-to-quorthonbathory",
+"metalcrypt.com"
+],
+[
+"https://en.wikipedia.org/wiki/Viking_metal",
+"ウィキペディア（英語）「Viking metal」"
+]
+]
+}
+},
+"arabic_pop>rai": {
+"h": {
+"t": "アラビックポップのマカーム(アラブ音楽の旋法)と西洋のコード進行を組み合わせた旋律的な作りが、ライの楽曲の旋律にも取り入れられた。",
+"src": []
+}
+},
+"arabic_pop>turkish_pop": {
+"h": {
+"t": "アラビックポップのマカームに基づく装飾的な旋律と西洋のコード進行を融合させた作曲の手法が、トルコポップの旋律にも取り入れられた。",
+"src": []
+}
+},
+"arabic_pop>shaabi": {
+"h": {
+"t": "アラビックポップのマカームと西洋和声を組み合わせた旋律的な作曲の手法が、シャアビの楽曲の旋律にも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "衛星放送やメディア産業を通じて汎アラブ的に広まったアラビックポップの大衆文化が、エジプトの庶民的な音楽であるシャアビのシーンにも浸透した。",
+"src": []
+}
+},
+"shaabi>mahraganat": {
+"r": {
+"t": "マフラガナートは、シャアビのパーカッションが生むビート(マクスーム・リズム)の上に電子音を重ねて作られている。シャアビのこのビートが、マフラガナートのリズムの土台になった。",
+"src": [
+[
+"https://norient.com/stories/electro-shaabi",
+"norient.com"
+],
+[
+"https://www.afropop.org/articles/mahraganat-the-establishment-of-a-genre",
+"afropop.org「Guest Bloggers Around the World: Mahraga」"
+],
+[
+"https://lareviewofbooks.org/article/egyptian-beats-for-the-global-apocalypse/",
+"lareviewofbooks.org"
+]
+]
+},
+"i": {
+"t": "シャアビのパーカッションやそのサンプルが生むビートに、キーボードやコンピューターの電子音を重ねたのがマフラガナートの音作りである。シンセによる電子ビートに、エジプトの太鼓タブラのサンプルを散りばめた音もその特徴である。",
+"src": [
+[
+"https://norient.com/stories/electro-shaabi",
+"norient.com"
+],
+[
+"https://www.mei.edu/publications/egypts-mahragan-music-masses",
+"mei.edu"
+]
+]
+},
+"v": {
+"t": "シャアビは、庶民の口語であるエジプト方言を使い、率直に語りかけるように歌う歌唱スタイルを持つ。マフラガナートのMCも同じ方言を使い、平易な言葉で語りかけるように歌う歌い方を受け継いだ。",
+"src": [
+[
+"https://lareviewofbooks.org/article/egyptian-beats-for-the-global-apocalypse/",
+"lareviewofbooks.org"
+],
+[
+"https://www.afropop.org/articles/mahraganat-the-establishment-of-a-genre",
+"afropop.org「Guest Bloggers Around the World: Mahraga」"
+],
+[
+"https://www.mei.edu/publications/egypts-mahragan-music-masses",
+"mei.edu"
+]
+]
+},
+"c": {
+"t": "シャアビが体現するエジプトの労働者階級や庶民の音楽文化が、マフラガナートのカイロのストリートで育った若者文化へと受け継がれた。",
+"src": [
+[
+"https://www.mei.edu/publications/egypts-mahragan-music-masses",
+"mei.edu"
+],
+[
+"https://norient.com/stories/electro-shaabi",
+"norient.com"
+]
+]
+}
+},
+"speed_metal>kawaii_metal": {
+"r": {
+"t": "スピードメタルの速いソロや重いリフが持つ超高速感が、カワイイメタルを代表するBABYMETALの疾走感のある演奏にも取り入れられた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+],
+[
+"https://www.loudersound.com/music/the-story-of-babymetal-gimme-chocolate",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "スピードメタルの歪んだギターで速いリフを刻むサウンドが、カワイイメタルのバックバンドの演奏にも取り入れられた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+]
+]
+},
+"v": {
+"t": "スピードメタルの速いテンポに合わせて言葉を詰め込むように歌う歌い方が、BABYMETALの「ギミチョコ!!」のマシンガンのように速いボーカルにも表れた。",
+"src": []
+},
+"c": {
+"t": "スピードメタルは、空想的な題材を好む世界観を特徴とする。この世界観が、カワイイメタルにも引き継がれ、「Awadama Fever」のような曲に甘い味付けを加えた形で表れた。",
+"src": [
+[
+"https://www.kerrang.com/babymetal-kawaii-metal-genre-sakura-gakuin-hyper-japan-band-maid-hanabie-ladybaby-bridear-desurabbits-necronomidol",
+"kerrang.com"
+]
+]
+}
+},
+"grime>mahraganat": {
+"v": {
+"t": "グライムのMCが畳みかけるように言葉を詰め込むラップのフロウが、マフラガナートのラップ調で語りかける歌い方にも取り入れられた。",
+"src": []
+}
 }
 }
