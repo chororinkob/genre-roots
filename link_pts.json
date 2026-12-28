@@ -42382,5 +42382,197 @@
 "t": "ヘヴィメタルの重厚に歪んだギターサウンドが、サイコビリーの演奏に取り入れられた。",
 "src": []
 }
+},
+"southern_rock>americana": {
+"i": {
+"t": "サザンロックの、オープンチューニングでスライドバーを使うスライドギターの奏法と、二本のエレキギターが絡み合うツインリードギターのアレンジが、アメリカーナの土臭いバンドサウンドに受け継がれた。",
+"src": []
+}
+},
+"outlaw_country>americana": {
+"c": {
+"t": "ウェイロン・ジェニングスやウィリー・ネルソンらが体現した、レコード会社主導の商業的なナッシュビルサウンドへ反発し自分たちで音楽を作る姿勢が、アメリカーナの商業主義に迎合しない価値観に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/outlaw-music",
+"ブリタニカ"
+],
+[
+"https://nodepression.org/alt-country-where-did-it-come-from-and-where-is-it-going/",
+"nodepression.org"
+],
+[
+"https://www.allmusic.com/style/americana-ma0000004415",
+"AllMusic"
+]
+]
+}
+},
+"alt_country>americana": {
+"c": {
+"t": "オルタナカントリーが体現した、ポリッシュされたナッシュビルの主流から離れ商業構造の外で音楽を作る独立した姿勢が、アメリカーナの商業主義と距離を置く価値観に受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Alternative_country",
+"ウィキペディア（英語）「Alternative country」"
+],
+[
+"https://en.wikipedia.org/wiki/Americana_music",
+"ウィキペディア（英語）「Americana music」"
+]
+]
+}
+},
+"heartland_rock>americana": {
+"v": {
+"t": "ブルース・スプリングスティーンやジョン・メレンキャンプらに代表される、飾り気のない語りかけるような力強いボーカルスタイルが、アメリカーナの歌い方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ハートランドロックが描いてきた、アメリカ中西部の労働者階級の暮らしや苦悩を題材にする姿勢が、アメリカーナの歌詞世界に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/heartland-rock-ma0000012246",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Heartland_rock",
+"ウィキペディア（英語）「Heartland rock」"
+]
+]
+}
+},
+"roots_rock>americana": {
+"i": {
+"t": "ルーツロックの、エレキギターによるフルバンド編成を使いながらアコースティック楽器も重要な位置を保つという音作りが、アメリカーナの楽器編成に受け継がれた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-country/inside-the-americana-genres-identity-crisis-202818/",
+"rollingstone.com"
+],
+[
+"https://www.udiscovermusic.com/in-depth-features/americana-music-country-roots-history/",
+"udiscovermusic.com「Americana: A Short History Of The Roots 」"
+]
+]
+},
+"c": {
+"t": "ルーツロックの、商業的なポップスから距離を置きブルースやカントリー、フォークといったアメリカの伝統音楽へ立ち返ろうとする姿勢が、アメリカーナの基本姿勢に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/roots-rock-ma0000004457",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/americana-ma0000004415",
+"AllMusic"
+],
+[
+"https://www.rollingstone.com/music/music-country/inside-the-americana-genres-identity-crisis-202818/",
+"rollingstone.com"
+]
+]
+}
+},
+"swamp_rock>americana": {
+"i": {
+"t": "スワンプロックの、ロカビリーやソウル、ファンクを南部の湿った質感のグルーヴで混ぜ合わせる音作りが、アメリカーナに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "スワンプロックが描いてきた、ルイジアナの湿地帯(バイユー)に代表されるアメリカ南部の土着の風土や暮らしを題材にする世界観が、アメリカーナの南部ルーツ志向に受け継がれた。",
+"src": []
+}
+},
+"country_rock>americana": {
+"i": {
+"t": "カントリーロックの、ロックバンドのエレキギター編成にペダルスティールギターやフィドルといったカントリーの楽器を組み込む音作りが、アメリカーナに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://www.txst.edu/ctmh/publications/hartman-series/americana-music.html",
+"txst.edu"
+],
+[
+"https://www.allmusic.com/style/alternative-country-rock-ma0000012294",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Country_rock",
+"ウィキペディア（英語）「Country rock」"
+]
+]
+},
+"c": {
+"t": "カントリーロックが切り開いた、ナッシュビルの主流カントリーの枠にとらわれずロックとカントリーの垣根を越えて音楽を作る姿勢が、アメリカーナに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/country-rock-ma0000002536",
+"AllMusic"
+],
+[
+"https://www.txst.edu/ctmh/publications/hartman-series/americana-music.html",
+"txst.edu"
+],
+[
+"https://www.udiscovermusic.com/in-depth-features/americana-music-country-roots-history/",
+"udiscovermusic.com「Americana: A Short History Of The Roots 」"
+]
+]
+}
+},
+"gospel>americana": {
+"v": {
+"t": "ゴスペルの、コール・アンド・レスポンスや力強いシャウト、節をうねらせるメリスマを多用して感情を込めて歌う歌唱法が、アメリカーナの歌い方に受け継がれた。",
+"src": []
+}
+},
+"rnb>americana": {
+"r": {
+"t": "リズム・アンド・ブルースの、2拍目と4拍目を強く打つバックビートを土台にした踊れるグルーヴ感のあるリズムが、アメリカーナに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "リズム・アンド・ブルースの、節をうねらせるメリスマを多用しソウルフルに感情を込めて歌う歌唱法が、アメリカーナの歌い方に受け継がれた。",
+"src": []
+}
+},
+"cowpunk>americana": {
+"r": {
+"t": "カウパンクの、パンクロック由来の速いテンポと性急に畳みかけるビートをカントリーの曲調に取り入れたリズムが、アメリカーナに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "カウパンクの、パンクの歪んだエレキギターとペダルスティールなどカントリーの伝統楽器を組み合わせる音作りが、アメリカーナに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "カウパンクが持ち込んだ、パンク由来のDIY精神と自主制作で音楽を作るインディペンデントな姿勢が、ノー・ディプレッション世代を通じてアメリカーナの自主制作の文化に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/cowpunk-ma0000012106",
+"AllMusic"
+],
+[
+"https://americansongwriter.com/better-land-uncle-tupelo-legacy-depression/2/",
+"americansongwriter.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cowpunk",
+"ウィキペディア（英語）「Cowpunk」"
+],
+[
+"https://en.wikipedia.org/wiki/Americana_music",
+"ウィキペディア（英語）「Americana music」"
+]
+]
+}
 }
 }
