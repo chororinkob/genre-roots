@@ -36797,5 +36797,581 @@
 ]
 ]
 }
+},
+"psychedelic_rock>prog_rock": {
+"h": {
+"t": "サイケデリックロックの即興演奏による長尺なジャム形式が、プログレッシブロックの長大で大規模な曲の構成につながった。",
+"src": [
+[
+"https://library.rockhall.com/progressive_rock",
+"library.rockhall.com"
+],
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+],
+[
+"https://www.loudersound.com/features/the-story-of-psychedelia-and-progressive-rock",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックで使われ始めたメロトロンなど新しい鍵盤楽器の音と、音の質感を試みる実験精神が、プログレッシブロックに引き継がれた。",
+"src": [
+[
+"https://www.loudersound.com/features/the-story-of-psychedelia-and-progressive-rock",
+"loudersound.com"
+],
+[
+"https://library.rockhall.com/progressive_rock",
+"library.rockhall.com"
+],
+[
+"https://www.britannica.com/art/progressive-rock",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "1960年代後半の意識拡張志向と対抗文化の実験精神が、プログレッシブロックのコンセプトアルバム志向やクラシック音楽への接近という芸術性を重んじる姿勢に引き継がれた。",
+"src": [
+[
+"https://www.loudersound.com/features/the-story-of-psychedelia-and-progressive-rock",
+"loudersound.com"
+],
+[
+"https://library.rockhall.com/progressive_rock",
+"library.rockhall.com"
+],
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"psychedelic_rock>psychedelic_rap": {
+"v": {
+"t": "ジミ・ヘンドリックスの催眠的でけだるい歌い方が、西海岸のラップにおける気怠く余裕のあるフロウを先取りした。",
+"src": [
+[
+"https://tidal.com/magazine/article/psych-rap-history/1-87724",
+"tidal.com"
+]
+]
+}
+},
+"psychedelic_rock>stoner_rock": {
+"h": {
+"t": "サイケデリックロックの長尺で意識を揺さぶるジャム演奏の形式が、ストーナーロックの長く重厚な曲の構成に受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/stoner-metal-ma0000011961",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Stoner_rock",
+"ウィキペディア（英語）「Stoner rock」"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックのファズを効かせた歪んだギターサウンドと反復的なリフが、ドゥームメタルの重い低音と組み合わさり、ストーナーロックの分厚く催眠的なギターサウンドを形づくった。",
+"src": [
+[
+"https://www.allmusic.com/style/stoner-metal-ma0000011961",
+"AllMusic"
+],
+[
+"https://en.wikipedia.org/wiki/Stoner_rock",
+"ウィキペディア（英語）「Stoner rock」"
+]
+]
+}
+},
+"psychedelic_rock>space_rock": {
+"r": {
+"t": "サイケデリックロックの長尺なジャム演奏に見られる反復的なビートの感覚が、スペースロックの単調で催眠的なリズムの繰り返しに受け継がれた。",
+"src": [
+[
+"https://thequietus.com/opinion-and-essays/anniversary/space-ritual-hawkwind-review-anniversary/",
+"thequietus.com"
+],
+[
+"https://www.allmusic.com/style/space-rock-ma0000012255",
+"AllMusic"
+]
+]
+},
+"h": {
+"t": "サイケデリックロックのロンドンのシーンで培われた長いジャム演奏が、スペースロックにおいて通常の曲構成より長く漂うように探求する曲の形として受け継がれた。",
+"src": [
+[
+"https://www.vintageguitar.com/68115/pop-n-hiss-hawkwinds-space-ritual/",
+"vintageguitar.com"
+],
+[
+"https://www.allmusic.com/style/space-rock-ma0000012255",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックのディレイやリバーブを多用した浮遊感のあるギターサウンドが、スペースロックのシンセサイザーを駆使した宇宙的で広がりのある音響処理へと発展した。",
+"src": [
+[
+"https://www.allmusic.com/style/space-rock-ma0000012255",
+"AllMusic"
+],
+[
+"https://www.vintageguitar.com/68115/pop-n-hiss-hawkwinds-space-ritual/",
+"vintageguitar.com"
+]
+]
+},
+"c": {
+"t": "サンフランシスコのサイケデリック運動に触発され、スペースロックのホークウインドはライトショーや仮装のダンサーを伴う感覚体験としてのライブという文化を築いた。",
+"src": [
+[
+"https://www.vintageguitar.com/68115/pop-n-hiss-hawkwinds-space-ritual/",
+"vintageguitar.com"
+]
+]
+}
+},
+"psychedelic_rock>neo_psychedelia": {
+"h": {
+"t": "サイケデリックロックのトリッピーなポップの作風とフリーフォームなジャム演奏の形式が、ネオサイケデリアにおいて更新され、あるいはそのまま受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/neo-psychedelia-ma0000012252",
+"AllMusic"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックのファズギターやフェイザー、テープの逆再生といったスタジオエフェクトの使い方が、ネオサイケデリアにおいて忠実に再現され、または現代の機材で応用される形で受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/neo-psychedelia-ma0000012252",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "1960年代の意識拡張志向と反体制的なサイケデリック文化の世界観が、ネオサイケデリアにおいてノスタルジックな回顧や新しい解釈のもとで受け継がれた。",
+"src": [
+[
+"https://www.allmusic.com/style/neo-psychedelia-ma0000012252",
+"AllMusic"
+]
+]
+}
+},
+"raga>psychedelic_rock": {
+"r": {
+"t": "ラーガのターラと呼ばれる周期的なリズム構造やタブラの複雑な拍子感覚が、サイケデリックロックにおいてドローンに乗った反復的なリズムや変則的な拍子として取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Within_You_Without_You",
+"ウィキペディア（英語）「Within You Without You」"
+],
+[
+"https://en.wikipedia.org/wiki/Love_You_To",
+"ウィキペディア（英語）「Love You To」"
+],
+[
+"https://en.wikipedia.org/wiki/Raga_rock",
+"ウィキペディア（英語）「Raga rock」"
+]
+]
+},
+"h": {
+"t": "西洋の機能和声から離れたラーガの旋法とドローンを土台にした響きが、バーズの「エイト・マイルズ・ハイ」やビートルズの「ラヴ・ユー・トゥ」などの楽曲を通じて、サイケデリックロックの和声に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/the-Byrds",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Love_You_To",
+"ウィキペディア（英語）「Love You To」"
+],
+[
+"https://en.wikipedia.org/wiki/Within_You_Without_You",
+"ウィキペディア（英語）「Within You Without You」"
+]
+]
+},
+"i": {
+"t": "シタールやタンブーラといったインド楽器そのものの音色と、持続低音であるドローンの響きが、サイケデリックロックのギターサウンドや楽器編成に直接取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Ravi-Shankar",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Norwegian-Wood",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "装飾音を多用し一つの音を長く伸ばして滑らかに移行させる、インド古典声楽の自由な節回しが、サイケデリックロックの漂うようなヴォーカル表現に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Raga_rock",
+"ウィキペディア（英語）「Raga rock」"
+]
+]
+},
+"c": {
+"t": "ヒンドゥー教や瞑想に根ざしたインドの精神性への関心が、ジョージ・ハリスンのインド思想への傾倒に象徴されるように、サイケデリックロックの意識拡張志向や東洋への憧れという文化の面に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/topic/Norwegian-Wood",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/biography/Ravi-Shankar",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_rock",
+"ウィキペディア（英語）「Psychedelic rock」"
+]
+]
+}
+},
+"psychedelic_rock>p_funk": {
+"i": {
+"t": "ジミ・ヘンドリックスに代表されるサイケデリックロックの歪んだファズギターサウンドが、Pファンクのエディ・ヘイゼルらによるロウでアグレッシブなファンクギターサウンドに取り入れられた。",
+"src": [
+[
+"https://www.fender.com/articles/fender-performances/one-track-mind-the-passion-of-eddie-hazel-and-funkadelics-maggot-brain",
+"fender.com"
+],
+[
+"https://www.npr.org/2021/07/22/993084954/making-funkadelic-maggot-brain",
+"npr.org"
+],
+[
+"https://www.britannica.com/topic/Parliament-Funkadelic",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "1960年代のサイケデリック文化に触れた経験が、Pファンクの奇抜な衣装や演出といったスタイルに取り入れられた。",
+"src": [
+[
+"https://www.npr.org/2021/07/22/993084954/making-funkadelic-maggot-brain",
+"npr.org"
+],
+[
+"https://www.britannica.com/topic/Parliament-Funkadelic",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/P-Funk",
+"ウィキペディア（英語）「P-Funk」"
+]
+]
+}
+},
+"psychedelic_rock>jam_band": {
+"h": {
+"t": "グレイトフル・デッドが築いた、ロックの楽器編成にジャズの即興を融合させた長いライブ演奏が、ジャムバンドの即興を中心とする曲の形に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Grateful-Dead",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jam_band",
+"ウィキペディア（英語）「Jam band」"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックのエフェクトを駆使した長尺のギターソロや即興演奏における音の実験性が、ジャムバンドの長時間にわたる即興演奏のサウンドに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "グレイトフル・デッドに代表される、ライブでの一体感や即興を重視するサイケデリックロックのツアー文化が、ジャムバンドのファンコミュニティのあり方に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Grateful-Dead",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Jam_band",
+"ウィキペディア（英語）「Jam band」"
+]
+]
+}
+},
+"psychedelic_rock>freak_folk": {
+"i": {
+"t": "サイケデリックロックのエフェクトを使った音の実験の発想が、フリークフォークにおいてギターやバンジョーなどアコースティック楽器を用いた非伝統的なアレンジに応用された。",
+"src": []
+}
+},
+"psychedelic_rock>tropicalia": {
+"i": {
+"t": "ビートルズの『サージェント・ペパーズ』を手がかりに、ジルがエレキギターとベースを導入し、ファズギターやオーケストラ伴奏を伴う音響実験を行って、トロピカリアの音づくりに取り入れた。",
+"src": [
+[
+"https://magazine.waxpoetics.com/article/os-mutantes-mutant-music/",
+"magazine.waxpoetics.com"
+],
+[
+"https://ondarock.com/miscellaneous/tropicalismo/",
+"ondarock.com"
+],
+[
+"https://www.britannica.com/art/Tropicalia",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ビートルズなど欧米のサイケデリック音楽に代表される国際的なポップ文化を積極的に取り込み、ブラジルの伝統文化と混ぜ合わせる姿勢が、トロピカリアの芸術運動を形づくった。",
+"src": [
+[
+"https://magazine.waxpoetics.com/article/os-mutantes-mutant-music/",
+"magazine.waxpoetics.com"
+],
+[
+"https://www.britannica.com/art/Tropicalia",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Tropicália",
+"ウィキペディア（英語）「Tropicália」"
+]
+]
+}
+},
+"psychedelic_rock>anatolian_rock": {
+"i": {
+"t": "ジミ・ヘンドリックスの流れを汲むと評されたエルキン・コライのアンプを通したエレキギターの音が、サズなどトルコの伝統楽器と組み合わされ、アナトリアンロックの音づくりに取り入れられた。",
+"src": [
+[
+"https://www.balcanicaucaso.org/en/cp_article/erkin-koray-the-turkish-jimi-hendrix/",
+"balcanicaucaso.org"
+],
+[
+"https://www.al-monitor.com/originals/2018/12/turkish-psychedelic-music-goes-global.html",
+"al-monitor.com"
+]
+]
+},
+"c": {
+"t": "1960年代後半、欧米のロックとともにサイケデリックロックがイスタンブールの若者の間で流行し、トルコの伝統文化と西洋のロックを融合させる独自の音楽運動が生まれる土壌となった。",
+"src": [
+[
+"https://www.al-monitor.com/originals/2018/12/turkish-psychedelic-music-goes-global.html",
+"al-monitor.com"
+],
+[
+"https://en.wikipedia.org/wiki/Anatolian_rock",
+"ウィキペディア（英語）「Anatolian rock」"
+]
+]
+}
+},
+"psychedelic_rock>psychedelic_soul": {
+"i": {
+"t": "サイケデリックロックの歪んだエレキギターサウンドやワウペダルのエフェクト、力強いベースラインの使い方が、サイケデリックソウルの音づくりに取り入れられた。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2014/may/21/psychedelic-soul-10-of-the-best",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2008/oct/31/temptations-whitfield",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+]
+]
+},
+"c": {
+"t": "1960年代のサイケデリックな対抗文化が、モータウンを中心とする黒人音楽家に広がり、公民権運動の影響のもとで抗議のテーマと結びついたサイケデリックソウルを生んだ。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2014/may/21/psychedelic-soul-10-of-the-best",
+"ガーディアン"
+],
+[
+"https://www.theguardian.com/music/2008/oct/31/temptations-whitfield",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_soul",
+"ウィキペディア（英語）「Psychedelic soul」"
+]
+]
+}
+},
+"psychedelic_rock>swamp_rock": {
+"i": {
+"t": "サイケデリックロックに通じるスタジオでの電子的な音響処理と反響するパーカッションの使い方が、ドクター・ジョンの『グリ・グリ』におけるニューオーリンズのリズム・アンド・ブルースと混ざり合い、スワンプロックの音づくりに取り入れられた。",
+"src": [
+[
+"http://www.richieunterberger.com/drjohn.html",
+"richieunterberger.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gris-Gris",
+"ウィキペディア（英語）「Gris-Gris」"
+],
+[
+"https://en.wikipedia.org/wiki/Swamp_rock",
+"ウィキペディア（英語）「Swamp rock」"
+]
+]
+},
+"c": {
+"t": "サイケデリックロックの呪術的・幻覚的なイメージが、ドクター・ジョンの音楽に見られるニューオーリンズのブードゥー文化を題材にした神秘的な世界観と結びついた。",
+"src": []
+}
+},
+"psychedelic_rock>shoegaze": {
+"i": {
+"t": "ビートルズの「トゥモロー・ネヴァー・ノウズ」に代表されるサイケデリックポップのリバーブやディレイを重ねる音響処理が、シューゲイザーにおいて各楽器の輪郭を溶かす轟音のギターサウンドとして受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Shoegaze",
+"ウィキペディア（英語）「Shoegaze」"
+]
+]
+}
+},
+"psychedelic_rock>heavy_metal": {
+"r": {
+"t": "サイケデリック・アシッドロックとブルースロックを融合させたクリームのツーバス・ドラムによる重厚なリズムと、ヴァニラ・ファッジのテンポを落とした重いアレンジが、ヘビーメタルの重厚なリズムの土台となった。",
+"src": [
+[
+"https://www.britannica.com/art/heavy-metal-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"i": {
+"t": "サイケデリックロックの歪みや増幅されたフィードバック、ファズを効かせたギターサウンドが、ブルースロックの要素と結びついて、ヘビーメタルの重厚に歪んだギターサウンドの土台となった。",
+"src": [
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+},
+"c": {
+"t": "1960年代後半、アーサー・ブラウンに代表されるサイケデリックロックの歌手による風変わりで芝居がかった、しばしば不気味な演出が、多くのヘビーメタルのバンドの舞台表現に影響を与えた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Heavy_metal_music",
+"ウィキペディア（英語）「Heavy metal music」"
+]
+]
+}
+},
+"psychedelic_rock>hard_rock": {
+"i": {
+"t": "サイケデリックロックで試みられたファズギターや歪んだ音色の実験が、ハードロックの力強く歪んだギターサウンドへの移行をつないだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hard_rock",
+"ウィキペディア（英語）「Hard rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Psychedelic_rock",
+"ウィキペディア（英語）「Psychedelic rock」"
+]
+]
+}
+},
+"psychedelic_rock>fusion": {
+"i": {
+"t": "サイケデリックロックのエフェクトを用いたギターサウンドや音の実験性が、マハヴィシュヌ・オーケストラに代表されるジャズフュージョンの電化されたギターサウンドに取り入れられた。",
+"src": [
+[
+"https://www.rollingstone.com/music/music-features/john-mclaughlin-on-his-final-u-s-tour-revisiting-mahavishnu-orchestra-117259/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jazz_fusion",
+"ウィキペディア（英語）「Jazz fusion」"
+]
+]
+}
+},
+"psychedelic_rock>canterbury_scene": {
+"c": {
+"t": "ロンドンのアンダーグラウンドのフリークシーンへの接近をきっかけに、カンタベリーシーンの母体ワイルド・フラワーズは1967年までにサイケデリックロックへ転じ、分裂して生まれたソフト・マシーンはUFOクラブなどサイケデリックのシーンに出演した。",
+"src": [
+[
+"https://www.britannica.com/art/psychedelic-rock",
+"ブリタニカ"
+],
+[
+"https://www.udiscovermusic.com/stories/canterbury-scene-prog/",
+"udiscovermusic.com"
+],
+[
+"https://www.loudersound.com/features/canterbury-scene-history-prog-caravan-soft-machine",
+"loudersound.com"
+]
+]
+}
+},
+"psychedelic_rock>group_sounds": {
+"h": {
+"t": "サイケデリックロックに見られた浮遊感のある転調や機能にとらわれない和声の使い方が、後期のグループサウンズの楽曲における自由なコード進行に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ザ・モップスの『プシケデリック・サウンズ・イン・ジャパン』に見られるファズギターやシタールを取り入れたラーガ・ロック風の音づくりが、グループサウンズの他のバンドの音の試みを刺激した。",
+"src": [
+[
+"https://www.allmusic.com/album/psychedelic-sounds-in-japan-mw0002033144",
+"AllMusic"
+],
+[
+"https://monoskop.org/images/8/8d/Cope_Julian_Japrocksampler_How_the_Post-war_Japanese_Blew_Their_Minds_on_Rock_n_Roll.pdf",
+"monoskop.org"
+]
+]
+},
+"c": {
+"t": "サイケデリックロックに傾倒したザ・モップスが、照明装置や大型のPA、エフェクトペダルを使った過剰な演出で、グループサウンズの他のバンドを刺激した。",
+"src": [
+[
+"https://monoskop.org/images/8/8d/Cope_Julian_Japrocksampler_How_the_Post-war_Japanese_Blew_Their_Minds_on_Rock_n_Roll.pdf",
+"monoskop.org"
+],
+[
+"https://www.allmusic.com/album/psychedelic-sounds-in-japan-mw0002033144",
+"AllMusic"
+]
+]
+}
 }
 }
