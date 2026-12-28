@@ -33594,5 +33594,253 @@
 "t": "レント・ヴィオレントの、重厚で遅いテンポのキックドラムの音作りが、同様に重く遅いキックを使う『lento』系のハードスタイルの楽曲に取り入れられた。",
 "src": []
 }
+},
+"eurodance>hands_up": {
+"r": {
+"t": "ユーロダンスの四つ打ちのビートが、ハンズアップではより速く硬いリズムとして受け継がれた。テンポは120〜150BPM前後から138〜155BPMへ上がり、ハードなキックとオフビートのベースを特徴とするようになった。",
+"src": [
+[
+"https://crackmagazine.net/article/long-reads/eurodance-trance-techno-eiffel-65/",
+"crackmagazine.net「No Limit: How Eurodance shaped modern da」"
+],
+[
+"https://en.wikipedia.org/wiki/Eurodance",
+"ウィキペディア（英語）「Eurodance」"
+],
+[
+"https://en.wikipedia.org/wiki/Hands_up_(music)",
+"ウィキペディア（英語）「Hands up (music)」"
+]
+]
+},
+"v": {
+"t": "ユーロダンスの、男性によるラップのヴァースと女性による伸びやかなサビという掛け合いの歌唱スタイルが、ハンズアップのボーカルにも受け継がれた。",
+"src": []
+}
+},
+"eurodance>partyschlager": {
+"r": {
+"t": "ユーロダンスの四つ打ちのダンスビートのノリが、パーティーシュラーガーに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Partyschlager",
+"ウィキペディア（英語）「Partyschlager」"
+],
+[
+"https://de.wikipedia.org/wiki/Partyschlager",
+"de.wikipedia.org「Partyschlager」"
+]
+]
+},
+"h": {
+"t": "ユーロダンスの明るいメジャー調のシンプルなコード進行が、パーティーシュラーガーに受け継がれた。",
+"src": []
+}
+},
+"future_bass>hardwave": {
+"r": {
+"t": "フューチャーベースのハーフタイム気味のドラムパターンとシンコペーションの効いたグルーヴが、ハードウェーブに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "フューチャーベースの浮遊感のあるメジャー7th・9thコードを多用した進行が、ハードウェーブのアレンジに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "フューチャーベースのピッチベンドを使ったシンセリードやボーカルチョップの音作りが、ハードウェーブに取り入れられた。",
+"src": []
+}
+},
+"eurobeat>eurodance": {
+"r": {
+"t": "ユーロビートの速いテンポの四つ打ちダンスビートが、ユーロダンスに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ユーロビートの派手で艶やかなシンセサウンドが、ユーロダンスの音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ユーロビートの華やかでポップな歌い方が、ユーロダンスの歌唱スタイルに受け継がれた。",
+"src": []
+}
+},
+"eurodance>makina": {
+"r": {
+"t": "ユーロダンスの四つ打ちビートのテンポを150〜180BPMまで一気に引き上げた高速なリズムが、マキナに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ユーロダンスの分かりやすいメジャー調のコード進行が、マキナに受け継がれた。",
+"src": []
+}
+},
+"eurodance>nightcore": {
+"r": {
+"t": "ユーロダンスの四つ打ちビートを素材に、ナイトコアは再生速度を25〜30%ほど上げて160〜180BPM前後に加工した。",
+"src": [
+[
+"https://www.vice.com/en/article/nightcore-history-essay/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Nightcore",
+"ウィキペディア（英語）「Nightcore」"
+]
+]
+},
+"h": {
+"t": "ユーロダンスの曲を加速して使うナイトコアでは、元のコード進行がそのまま高い音域へ移されて受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/nightcore-history-essay/",
+"vice.com"
+],
+[
+"https://crackmagazine.net/article/long-reads/eurodance-trance-techno-eiffel-65/",
+"crackmagazine.net「No Limit: How Eurodance shaped modern da」"
+],
+[
+"https://en.wikipedia.org/wiki/Nightcore",
+"ウィキペディア（英語）「Nightcore」"
+]
+]
+},
+"i": {
+"t": "ユーロダンスの明るいシンセサウンドと圧縮の効いたドラムの音色が、ナイトコアでは再生速度と音高を上げる加工によって、より強調された音として受け継がれた。",
+"src": [
+[
+"https://www.vice.com/en/article/nightcore-history-essay/",
+"vice.com"
+]
+]
+}
+},
+"schlager>eurodance": {
+"h": {
+"t": "シュラーガーの親しみやすいメジャー調のメロディとシンプルなコード進行が、ユーロダンスに受け継がれた。",
+"src": []
+}
+},
+"europop>eurodance": {
+"v": {
+"t": "ユーロポップの明るくポップな歌い方が、ユーロダンスの歌唱スタイルに受け継がれた。",
+"src": []
+}
+},
+"eurodance>chalga": {
+"r": {
+"t": "ユーロダンスの四つ打ちのダンスビートが、チャルガのアップテンポな曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ユーロダンスのシンセサイザーによる打ち込みの音作りが、チャルガに取り入れられた。",
+"src": []
+}
+},
+"eurodance>manele": {
+"r": {
+"t": "ユーロダンスの四つ打ちのダンスビートが、マネレのアップテンポな曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ユーロダンスのシンセサイザーサウンドが、マネレの伴奏に取り入れられた。",
+"src": []
+}
+},
+"eurodance>hyper_techno": {
+"r": {
+"t": "ユーロダンスの速い四つ打ちダンスビートが、ハイパーテクノに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ユーロダンスの派手で安っぽさも併せ持つシンセサウンドが、ハイパーテクノのデジタルで過剰な音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ユーロダンスの甘くポップなダイヴァボーカルの歌い方が、ピッチ加工とともにハイパーテクノに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ユーロダンスの享楽的でキッチュなレイヴの世界観が、それを誇張して踏まえたハイパーテクノの文化背景として受け継がれた。",
+"src": []
+}
+},
+"hard_trance>hands_up": {
+"h": {
+"t": "ハードトランスの壮大で高揚感のあるメジャー調のメロディとコード進行が、ハンズアップに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ハードトランスの硬質なキックとリードシンセの音作りが、ハンズアップに受け継がれた。",
+"src": []
+}
+},
+"hands_up>jumpstyle": {
+"c": {
+"t": "ハンズアップの、客が両手を振り上げて踊るクラブの高揚感ある文化が、より激しく飛び跳ねて踊るジャンプスタイルの文化へと受け継がれた。",
+"src": []
+}
+},
+"jumpstyle>hands_up": {
+"r": {
+"t": "ジャンプスタイルの、強調されたジャンプキックによる跳ねるようなリズムパターンが、ハンズアップに取り入れられた。",
+"src": [
+[
+"https://web.archive.org/web/20160304125504/http://www.hardbase.fm/news/7971-im-visier-elektronische-musik-teil-1-hands-up",
+"web.archive.org"
+],
+[
+"https://de.wikipedia.org/wiki/Hands_up",
+"de.wikipedia.org「Hands up」"
+],
+[
+"https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+"ウィキペディア（英語）「Hands up (music genre)」"
+]
+]
+},
+"i": {
+"t": "ジャンプスタイルの歪んだキックドラムの音色が、ハンズアップに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+"ウィキペディア（英語）「Hands up (music genre)」"
+],
+[
+"https://en.wikipedia.org/wiki/Jumpstyle",
+"ウィキペディア（英語）「Jumpstyle」"
+]
+]
+}
+},
+"hands_up>nightcore": {
+"r": {
+"t": "ハンズアップの四つ打ちの高速ビートが、ナイトコアに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "ハンズアップの代表的な曲に見られる、ピッチを高く加工した声の響きがナイトコアの制作者に影響を与え、元曲の声を高くする加工として受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20160918143535/http://nesthq.com/nightcore",
+"web.archive.org"
+],
+[
+"https://en.wikipedia.org/wiki/Nightcore",
+"ウィキペディア（英語）「Nightcore」"
+],
+[
+"https://de.wikipedia.org/wiki/Hands_up",
+"de.wikipedia.org「Hands up」"
+]
+]
+}
+},
+"hands_up>partyschlager": {
+"r": {
+"t": "ハンズアップの四つ打ちの高揚感あるビートが、パーティーシュラーガーに取り入れられた。",
+"src": []
+}
 }
 }
