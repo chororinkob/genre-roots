@@ -69228,5 +69228,116 @@
 ]
 ]
 }
+},
+"rave>bouncy_techno": {
+"r": {
+"t": "初期レイブに特有の、四つ打ちキックを軸に駆け抜けるような高揚感のあるビートの刻み方が、そのままバウンシーテクノのリズムの土台になった。",
+"src": [
+[
+"https://researchonline.ljmu.ac.uk/id/eprint/5031/1/DX206282.pdf",
+"researchonline.ljmu.ac.uk"
+]
+]
+},
+"i": {
+"t": "レイブで使われていたチープなピアノのリフが、バウンシーテクノにそのまま引き継がれた。また、鋭く耳に刺すシンセの和音を一撃で鳴らす音も取り入れられた。",
+"src": [
+[
+"https://researchonline.ljmu.ac.uk/id/eprint/5031/1/DX206282.pdf",
+"researchonline.ljmu.ac.uk"
+]
+]
+},
+"v": {
+"t": "レイブの甲高いディーヴァ風の女性ボーカルが、バウンシーテクノにも要素の一つとして残った。ただし歌は少なく、インストや短い反復サンプルが中心になった。",
+"src": [
+[
+"https://researchonline.ljmu.ac.uk/id/eprint/5031/1/DX206282.pdf",
+"researchonline.ljmu.ac.uk"
+],
+[
+"https://en.wikipedia.org/wiki/Bouncy_techno",
+"ウィキペディア（英語）「Bouncy techno」"
+]
+]
+},
+"c": {
+"t": "レイブの野外や倉庫でのパーティーから生まれた、高揚感を求めて踊り明かす熱気あるダンス文化が、バウンシーテクノのシーンの基盤になった。",
+"src": [
+[
+"https://researchonline.ljmu.ac.uk/id/eprint/5031/1/DX206282.pdf",
+"researchonline.ljmu.ac.uk"
+]
+]
+}
+},
+"gabber>bouncy_techno": {
+"r": {
+"t": "ガバの畳みかけるような四つ打ちキックの型が、バウンシーテクノではより親しみやすい形に作り替えられて受け継がれた。テンポは160から180BPMの4拍子で保たれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bouncy_techno",
+"ウィキペディア（英語）「Bouncy techno」"
+]
+]
+},
+"i": {
+"t": "ガバの歪んだキックドラムの音色が、わずかな歪みを保ったままバウンシーテクノにも引き継がれた。",
+"src": [
+[
+"https://www.theransomnote.com/music/playlists/gone-to-a-rave-35-high-on-a-happy-vibe-the-rise-and-fall-of-hardcore/",
+"theransomnote.com"
+],
+[
+"https://en.wikipedia.org/wiki/Bouncy_techno",
+"ウィキペディア（英語）「Bouncy techno」"
+]
+]
+},
+"c": {
+"t": "ガバの、労働者階級の若者たちが熱狂するハードコアシーンの気風が、スコットランドでより親しみやすい形のクラブ文化として取り入れられた。",
+"src": []
+}
+},
+"bouncy_techno>happy_hardcore": {
+"i": {
+"t": "バウンシーテクノの軽く弾むピアノのリフや明るいシンセの音色が、ハッピーハードコアのポップで華やかなサウンドに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "バウンシーテクノの陽気で踊りやすいレイブ由来のクラブ文化が、ハッピーハードコアの明るく高揚感のあるシーンの一部になった。",
+"src": []
+}
+},
+"bouncy_techno>uk_hardcore_genre": {
+"r": {
+"t": "バウンシーテクノの弾むようなキックのノリは、2000年代初めにその影響を受けて作られた音楽に受け継がれ、その音楽は後にUKハードコアと総称されるものの一部になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bouncy_techno",
+"ウィキペディア（英語）「Bouncy techno」"
+]
+]
+},
+"c": {
+"t": "バウンシーテクノのレイブから続く、熱気あふれるダンスフロアの文化が、UKハードコアのシーンの土台になった。",
+"src": []
+}
+},
+"bouncy_techno>makina": {
+"r": {
+"t": "バウンシーテクノの四つ打ちで軽快に弾むキックのノリが、マキナのビートを形づくる要素の一つとして取り入れられた。",
+"src": []
+},
+"i": {
+"t": "バウンシーテクノの軽快なシンセやピアノのリフの音色が、マキナの音作りに取り入れられた。",
+"src": []
+}
+},
+"yukar>contemporary_classical": {
+"c": {
+"t": "アイヌに伝わる英雄叙事詩ユーカラの物語世界が、作曲家・早坂文雄の手によって交響的組曲「ユーカラ」（1955年）の題材として取り入れられ、日本の現代音楽にアイヌの世界観が持ち込まれた。",
+"src": []
+}
 }
 }
