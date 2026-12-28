@@ -67910,5 +67910,516 @@
 ]
 ]
 }
+},
+"no_wave>noise": {
+"r": {
+"t": "ノー・ウェイブが持ち込んだ、旋律を立てずに音の塊を反復させて押し進めるリズムの使い方が、ノイズ・ミュージックの演奏に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ノー・ウェイブが伝統的なコード進行を拒んで築いた不協和で無調な響きが、ソニック・ユースやスワンズらノイズ・ロックの和声のあり方に受け継がれた。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/no-wave/",
+"ondarock.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+},
+"i": {
+"t": "ノー・ウェイブでグレン・ブランカが大音量と変則チューニング、倍音列を生かした増幅ギターの大編成で作り出した音響的な質感が、ソニック・ユースやスワンズらノイズ・ロックの音づくりに受け継がれた。",
+"src": [
+[
+"https://www.npr.org/sections/therecord/2018/05/15/611268914/composer-and-leading-avant-garde-guitarist-glenn-branca-has-died-at-69",
+"npr.org"
+],
+[
+"https://www.theguardian.com/music/2018/may/15/glenn-branca-punk-composer-minimalism-maximal-tribute-guitarist-composer",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Glenn_Branca",
+"ウィキペディア（英語）「Glenn Branca」"
+]
+]
+},
+"c": {
+"t": "伝統的なロックの美学を拒むノー・ウェイブの姿勢が、関西ノー・ウェイブを経て日本のジャパノイズの誕生につながり、スワンズやソニック・ユースらノイズ・ロックのバンド結成にも受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://daily.redbullmusicacademy.com/2014/10/birth-of-noise-in-japan-feature/",
+"daily.redbullmusicacademy.com「The Birth of Noise in Japan」"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Kansai_no_wave",
+"ウィキペディア（英語）「Kansai no wave」"
+]
+]
+}
+},
+"noise>no_wave": {
+"r": {
+"t": "拍節を崩して音の塊を反復させるノイズ・ミュージックの演奏のあり方が、ノー・ウェイブの楽曲構成に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "調性にとらわれない不協和な音の重ね方が、ノー・ウェイブの無調的な楽曲づくりに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フィードバックや歪みを生かした非楽音的な音響処理が、ノー・ウェイブのギター・サウンドに取り入れられた。",
+"src": [
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://ondarock.com/miscellaneous/no-wave/",
+"ondarock.com"
+]
+]
+},
+"c": {
+"t": "既存の音楽様式を否定するノイズ・ミュージックの前衛的な態度が、ミニマリズムやパンク・ロックなどと並んでノー・ウェイブの姿勢の土台になった。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/no-wave/",
+"ondarock.com"
+],
+[
+"https://pitchfork.com/features/article/6764-no-the-origins-of-no-wave/",
+"Pitchfork「NO!: The Origins of No Wave」"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"doujin_music>denpa_song": {
+"h": {
+"t": "東方Projectの同人アレンジで広まった、原曲の旋律に大胆な転調や性急なコード進行を重ねる作り方が、2000年代以降の電波ソングの曲作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "同人サークルの歌い手が担った、抑揚を強めたアニメ声寄りの歌い方が、電波ソングの歌唱スタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "作り手と遊び手の間に明確な壁がない同人文化が、電波ソングが同人即売会やインターネットを通じて広がる土台になった。",
+"src": [
+[
+"https://dic.nicovideo.jp/a/電波ソング",
+"dic.nicovideo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+],
+[
+"https://ja.wikipedia.org/wiki/萌えソング",
+"ウィキペディア（日本語）「萌えソング」"
+]
+]
+}
+},
+"gagaku>kagura": {
+"r": {
+"t": "雅楽特有の、間を大きく取ってゆったりと運ぶ拍節のあり方が、御神楽の演奏の拍の取り方に組み込まれた。",
+"src": []
+},
+"h": {
+"t": "雅楽の呂旋にあたる音階が、御神楽で歌われる神楽歌の旋律の基礎になった。神楽歌は、雅楽の朗詠と共通する旋律型を連ねて組み立てられている。",
+"src": [
+[
+"https://gagaku.stanford.edu/jp/voice/",
+"gagaku.stanford.edu「歌もの」"
+],
+[
+"https://ja.wikipedia.org/wiki/神楽歌",
+"ウィキペディア（日本語）「神楽歌」"
+]
+]
+},
+"i": {
+"t": "大陸由来の雅楽の楽器である篳篥が、笏拍子・和琴・神楽笛という日本古来の楽器と並んで御神楽の伴奏に加えられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/gakki/ka4.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/utamai/mi2.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.kunaicho.go.jp/en/learn/culture/gagaku.html",
+"kunaicho.go.jp"
+]
+]
+},
+"v": {
+"t": "雅楽の謡物にみられる、音を長く引き伸ばして節をつける歌い方が、御神楽の採物歌の歌唱に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "雅楽が国風歌舞として楽制を体系化したことで、神楽は宮廷の正式な祭祀芸能として位置づけられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/utamai/na2.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/utamai/mi1.html",
+"www2.ntj.jac.go.jp"
+]
+]
+}
+},
+"kagura>gagaku": {
+"r": {
+"t": "神事で手拍子や採物の動きに合わせて刻まれていた素朴なリズムが、雅楽の御神楽の曲目に取り込まれた。",
+"src": []
+},
+"h": {
+"t": "神楽歌にあった旋律のかたちが、雅楽の国風歌舞の音楽語彙の一部として取り込まれた。",
+"src": []
+},
+"i": {
+"t": "神楽で使われていた和琴が、渡来系の楽器である篳篥と並んで御神楽の編成に加えられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/gakki/ka4.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.kunaicho.go.jp/en/learn/culture/gagaku.html",
+"kunaicho.go.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Tonal-system",
+"ブリタニカ"
+]
+]
+},
+"v": {
+"t": "採物歌の素朴な歌い回しが、雅楽の国風歌舞における歌唱様式の一部として伝わった。",
+"src": []
+},
+"c": {
+"t": "土着の神道儀礼である神楽が、雅楽という大陸由来の宮廷音楽体系の中に日本古来の要素として組み込まれた。",
+"src": [
+[
+"https://www.britannica.com/art/gagaku",
+"ブリタニカ"
+],
+[
+"https://www.kunaicho.go.jp/en/learn/culture/gagaku.html",
+"kunaicho.go.jp"
+],
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/utamai/index.html",
+"www2.ntj.jac.go.jp"
+]
+]
+}
+},
+"gagaku>imayo": {
+"r": {
+"t": "雅楽の越天楽が持つゆるやかな拍の運びが、その旋律に詞を乗せた越天楽今様の歌われ方に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "雅楽の越天楽の旋律(平調)が、今様の詞を乗せる土台としてそのまま使われた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/hirogari/ongaku/index02.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Tonal-system",
+"ブリタニカ"
+]
+]
+},
+"i": {
+"t": "雅楽の楽器を伴奏に使う今様が生まれ、雅楽の謡物の一つとして位置づけられた。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/今様",
+"ウィキペディア（日本語）「今様」"
+]
+]
+},
+"c": {
+"t": "雅楽が宮廷音楽として築いた格式が、もとは庶民の流行歌謡だった今様に取り入れられ、宮廷でも歌われる歌謡になった。",
+"src": []
+}
+},
+"gagaku>noh": {
+"h": {
+"t": "雅楽の呂旋・律旋の音組織が、能の謡の旋法を組み立てる基礎になった。",
+"src": []
+},
+"i": {
+"t": "雅楽の龍笛が、能管をはじめとする能楽の横笛の原型になった。",
+"src": [
+[
+"https://nohgakudou.kosi-kanri.com/about/",
+"nohgakudou.kosi-kanri.com「能楽とは」"
+],
+[
+"https://ja.wikipedia.org/wiki/能管",
+"ウィキペディア（日本語）「能管」"
+],
+[
+"https://ja.wikipedia.org/wiki/小鼓",
+"ウィキペディア（日本語）「小鼓」"
+]
+]
+},
+"c": {
+"t": "雅楽が磨き上げた宮廷芸能の様式美が、能楽が追求する幽玄の美意識の土台になった。",
+"src": []
+}
+},
+"gagaku>heikyoku": {
+"h": {
+"t": "雅楽の音組織が、平曲で平家物語を語る際の旋律づけの基礎になった。",
+"src": []
+},
+"i": {
+"t": "雅楽の楽琵琶が持つ4本の弦を張る構造が、胴を小型にし撥を大型にする改良を加えつつ平家琵琶にほぼそのまま受け継がれた。",
+"src": [
+[
+"https://www.gakkihaku.jp/企画展琵琶第2章/",
+"gakkihaku.jp"
+],
+[
+"https://guignardbiwa.com/biwahistory/",
+"guignardbiwa.com"
+],
+[
+"https://ja.wikipedia.org/wiki/琵琶",
+"ウィキペディア（日本語）「琵琶」"
+]
+]
+},
+"c": {
+"t": "雅楽が持っていた宮廷音楽としての格式が、平曲という語り物芸能に権威を与える土台になった。",
+"src": []
+}
+},
+"gagaku>shomyo": {
+"r": {
+"t": "雅楽の音楽理論に触れた天台宗・真言宗の僧が、その影響のもとで声明のリズムについての理論を作った。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/en/influence/ongaku/index03.html",
+"www2.ntj.jac.go.jp"
+]
+]
+},
+"h": {
+"t": "雅楽が確立した律・呂の音律理論が、声明の音組織を整理する際の枠組みとして取り入れられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/en/influence/ongaku/index03.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Tonal-system",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "声明は雅楽・舞楽とともに法会で営まれる仏教儀礼音楽となり、その法会という場が声明の音楽理論を整えていく動きを促した。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/en/influence/ongaku/index03.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-14710021/",
+"kaken.nii.ac.jp"
+]
+]
+}
+},
+"shomyo>gagaku": {
+"h": {
+"t": "声明が経文に節をつけて歌う抑揚豊かな旋律の付け方が、雅楽の謡物である朗詠などの旋律づくりに影響した。",
+"src": []
+},
+"c": {
+"t": "声明が担っていた仏教儀礼の荘厳さが、雅楽が仏教法会に組み込まれていく中で、その宗教的な性格を強める方向に働いた。",
+"src": []
+}
+},
+"gagaku>sokyoku": {
+"i": {
+"t": "唐から伝わり雅楽の楽箏として使われた箏そのものが、箏曲で弾かれる箏の起源になった。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/sankyoku/soukyoku/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Koto-music",
+"ブリタニカ"
+],
+[
+"https://kotobank.jp/word/筑紫箏-99160",
+"コトバンク「筑紫箏」"
+]
+]
+},
+"c": {
+"t": "雅楽が持つ宮廷音楽としての格式が、箏曲が芸道として発展していくうえでの権威づけになった。",
+"src": []
+}
+},
+"gagaku>jiuta": {
+"i": {
+"t": "雅楽の楽箏に由来する箏が、地歌の合奏で三味線とともに使われる伴奏楽器として受け継がれた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/sankyoku/soukyoku/index.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.britannica.com/art/Japanese-music/Koto-music",
+"ブリタニカ"
+],
+[
+"https://ja.wikipedia.org/wiki/地歌",
+"ウィキペディア（日本語）「地歌」"
+]
+]
+}
+},
+"gigaku>gagaku": {
+"r": {
+"t": "伎楽の仮面劇の所作に合わせて刻まれていた拍の運びが、舞楽の舞の構成に取り込まれた。",
+"src": []
+},
+"i": {
+"t": "伎楽の楽曲部分が、主に笛の曲として雅楽に取り入れられた。",
+"src": [
+[
+"https://kokubunken.repo.nii.ac.jp/records/2732",
+"kokubunken.repo.nii.ac.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/伎楽",
+"ウィキペディア（日本語）「伎楽」"
+]
+]
+},
+"c": {
+"t": "伎楽という大陸渡来の仮面劇の文化が、雅楽の中に舞楽というジャンルを生み出し、東大寺・興福寺の仏生会で明治2年まで続く伎楽笛方の伝統にもつながった。",
+"src": []
+}
+},
+"gendai_hogaku>gagaku": {
+"i": {
+"t": "現代邦楽が切り開いた、伝統楽器に新しい奏法や音響処理を加えて作曲する手法が、雅楽器のための新作を作る現代雅楽の音づくりに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "現代邦楽が広めた、伝統音楽を古典の保存にとどめず新しく作曲していくという姿勢が、雅楽の世界でも新作を生み出そうとする現代雅楽の動きにつながった。",
+"src": []
+}
+},
+"denpa_song>akishibu_kei": {
+"v": {
+"t": "電波ソングに特徴的な、高めの声域で抑揚を強めた萌え声寄りの歌い方が、アキシブ系の歌唱に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "電波ソング(萌えソング)が持つオタク向けの世界観が、渋谷系との融合を経て、アキシブ系(秋葉原系)という音楽文化の様式上の起源の一つになった。",
+"src": [
+[
+"https://www.cdjournal.com/main/cdjpush/-/2000000329",
+"cdjournal.com"
+],
+[
+"https://ja.wikipedia.org/wiki/アキシブ系",
+"ウィキペディア（日本語）「アキシブ系」"
+]
+]
+}
+},
+"denpa_song>a_pop": {
+"r": {
+"t": "電波ソングの高速なテンポで畳みかけるユーロビート・デジロック調のビートが、A-POPと括られるアニメソング系楽曲のアップテンポな作風に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "電波ソングのシンセサイザーを多用した打ち込みサウンドが、A-POPに括られる楽曲群のサウンドメイキングに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "電波ソングの萌え声寄りの高音の歌唱スタイルが、A-POPに括られるアニメソング系の歌唱に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "美少女ゲームや同人文化を背景にした電波ソングのオタク向けの作風が、アニメソングや萌えソングを含むA-POPという呼び名が指す音楽文化の一角を形づくった。",
+"src": [
+[
+"https://ure.pia.co.jp/articles/-/33118?page=5",
+"ure.pia.co.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/A-POP",
+"ウィキペディア（日本語）「A-POP」"
+],
+[
+"https://ja.wikipedia.org/wiki/電波ソング",
+"ウィキペディア（日本語）「電波ソング」"
+]
+]
+}
+},
+"gagaku>shoka": {
+"h": {
+"t": "伊沢修二が雅楽の呂旋を西洋の長音階と結び付け、子ども向けに長音階中心の曲を作ったことから、「ファ」と「シ」を欠くヨナ抜き音階が唱歌の旋律の型として生まれた。",
+"src": [
+[
+"https://www.ne.jp/asahi/sayuri/home/doyobook/doyo00meiji1.htm",
+"ne.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/音楽取調掛",
+"ウィキペディア（日本語）「音楽取調掛」"
+]
+]
+},
+"c": {
+"t": "雅楽局の伶人が雅楽と西洋音楽の要素を融合させて作曲したことで、唱歌や君が代の音楽的な性格が形づくられた。",
+"src": [
+[
+"https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/hirogari/ongaku/index01.html",
+"www2.ntj.jac.go.jp"
+],
+[
+"https://www.jstage.jst.go.jp/article/toyoongakukenkyu/2009/74/2009_25/_pdf/-char/en",
+"jstage.jst.go.jp"
+]
+]
+}
 }
 }
