@@ -48569,5 +48569,343 @@
 ]
 ]
 }
+},
+"city_pop>city_pop_modern": {
+"h": {
+"t": "シティポップで多用されたメジャーセブンスやテンションコードを含む洗練された和音進行を、ネオ・シティ・ポップは受け継いだ。",
+"src": []
+},
+"i": {
+"t": "シティポップの時代に使われたシンセサイザーやリズムマシンの音色を、ネオ・シティ・ポップは意識的に取り入れた。一十三十一『CITY DIVE』は、佐藤博『Awakening』(1982)を参照した音作りをしている。",
+"src": [
+[
+"https://e.usen.com/feature/feature-unext/3050-319982026.html",
+"e.usen.com"
+]
+]
+},
+"c": {
+"t": "シティポップが培った、懐かしさを帯びた都会的な世界観は、1990年代以降も現代的な解釈を通じて受け継がれている。歌詞に80年代初頭特有の空気感を取り入れる作り方は、その表れである。",
+"src": [
+[
+"https://e.usen.com/feature/feature-unext/3050-319982026.html",
+"e.usen.com"
+]
+]
+}
+},
+"city_pop>vaporwave": {
+"h": {
+"t": "シティポップに特徴的なメジャーセブンスを含む浮遊感のあるコード進行は、サンプリングを通じてヴェイパーウェーブの和声の素材になった。",
+"src": []
+},
+"c": {
+"t": "日本のバブル期の消費文化や広告的な洗練さは、ヴェイパーウェーブが描くノスタルジックで皮肉を帯びた世界観の題材になった。",
+"src": [
+[
+"https://pitchfork.com/features/article/the-endless-life-cycle-of-japanese-city-pop/",
+"Pitchfork「The Endless Life Cycle of Japanese City 」"
+],
+[
+"https://blog.iias.asia/pop-pacific/digital-longing-japans-lost-future-how-city-pop-became-internets-false-nostalgia",
+"blog.iias.asia"
+]
+]
+}
+},
+"vaporwave>city_pop_modern": {
+"i": {
+"t": "ヴェイパーウェーブで多用されたリバーブやローファイな質感の音作りを、ネオ・シティ・ポップは受け継いだ。",
+"src": []
+},
+"c": {
+"t": "ヴェイパーウェーブが育てた80年代消費文化へのノスタルジーとレトロフューチャーな美意識を、ネオ・シティ・ポップは引き継いだ。",
+"src": []
+}
+},
+"aor>city_pop": {
+"r": {
+"t": "AORに見られたミッドテンポのシャッフルやファンキーな「メロウ・グルーヴ」は、シティポップにも受け継がれている。安部恭弘『Irene』や伊藤ゆかり『Mariko』は、そうしたAOR色の強いリズムを持つ曲として知られる。",
+"src": [
+[
+"https://magazine.waxpoetics.com/listen/ed-motta-presents-city-pop-mixtape/",
+"magazine.waxpoetics.com"
+],
+[
+"https://www.treblezine.com/various-artists-pacific-breeze-2-japanese-city-pop-review/",
+"treblezine.com"
+]
+]
+},
+"h": {
+"t": "AORで多用されたメジャーセブンスやテンションコードを駆使した洗練された和音進行を、シティポップは手本にした。",
+"src": [
+[
+"https://www.vice.com/en/article/city-pop-guide-history-interview/",
+"vice.com「The Guide to Getting Into City Pop, Toky」"
+],
+[
+"https://magazine.waxpoetics.com/listen/ed-motta-presents-city-pop-mixtape/",
+"magazine.waxpoetics.com"
+]
+]
+},
+"i": {
+"t": "AORやウェストコースト・ロックで磨かれた緻密な録音とスタジオサウンドを、シティポップは手本にした。小林倫博『銀色の雨』や林哲司『Silly Girl』は、その作りを映した例である。",
+"src": [
+[
+"https://magazine.waxpoetics.com/listen/ed-motta-presents-city-pop-mixtape/",
+"magazine.waxpoetics.com"
+]
+]
+},
+"c": {
+"t": "AORが体現した都会的で洗練された大人のライフスタイル志向を、シティポップは日本の都市文化に置き換えて取り入れた。",
+"src": [
+[
+"https://pitchfork.com/reviews/albums/various-artists-pacific-breeze-japanese-city-pop-aor-and-boogie-1976-1986/",
+"Pitchfork"
+],
+[
+"https://www.treblezine.com/various-artists-pacific-breeze-2-japanese-city-pop-review/",
+"treblezine.com"
+],
+[
+"https://ja.wikipedia.org/wiki/シティ・ポップ",
+"ウィキペディア（日本語）「シティ・ポップ」"
+]
+]
+}
+},
+"philly_soul>smooth_soul": {
+"i": {
+"t": "フィラデルフィアソウルで確立されたストリングスやホーンを用いた豪華なオーケストラアレンジを、スムースソウルは滑らかなサウンドの土台として受け継いだ。",
+"src": []
+}
+},
+"smooth_soul>quiet_storm": {
+"r": {
+"t": "スムースソウルのビートにはなおファンクの要素が残っていたが、クワイエットストームはそれをさらに抑え、くつろいだテンポとリズムへと変えた。初期のラジオ番組では、Spinnersのようなメロディアスなミッドテンポ曲が多くかかった。",
+"src": [
+[
+"https://www.allmusic.com/style/smooth-soul-ma0000011955",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/quiet-storm-ma0000004425",
+"AllMusic"
+],
+[
+"https://www.revolt.tv/article/2018-07-12/94873/master-class-from-sade-to-drake-these-are-the-game-changers-of-the-quiet-storm-genre",
+"revolt.tv"
+]
+]
+},
+"i": {
+"t": "スムースソウルの豊かなストリングスアレンジを、クワイエットストームは受け継いだ。Marvin Gaye『Let's Get It On』やAl Greenの楽曲に見られる、なめらかな録音の質感も、その手本になった。",
+"src": [
+[
+"https://www.allmusic.com/style/quiet-storm-ma0000004425",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/underscore/8822-the-quiet-storm/",
+"Pitchfork「The Quiet Storm」"
+]
+]
+},
+"v": {
+"t": "Al Greenに見られる控えめで親密な歌い方は、クワイエットストームが受けた影響の一つになった。もっとも、クワイエットストームの歌い方は幅広く、Luther Vandrossは装飾的なメリスマで歌い、Sadeは抑制した声で歌うなど、一様ではない。",
+"src": [
+[
+"https://www.allmusic.com/style/quiet-storm-ma0000004425",
+"AllMusic"
+],
+[
+"https://pitchfork.com/features/underscore/8822-the-quiet-storm/",
+"Pitchfork「The Quiet Storm」"
+]
+]
+},
+"c": {
+"t": "ロマンティックで官能的な大人のソウルという気分は、スムースソウルからクワイエットストームへ受け継がれた。都会的な洗練とロマンティックな情感を大切にする姿勢は、Marvin GayeやAl Greenの音楽に着想を得ている。",
+"src": [
+[
+"https://www.allmusic.com/style/quiet-storm-ma0000004425",
+"AllMusic"
+],
+[
+"https://www.allmusic.com/style/smooth-soul-ma0000011955",
+"AllMusic"
+]
+]
+}
+},
+"boogie_genre>city_pop": {
+"r": {
+"t": "シティポップのファンキーな楽曲は、2拍・4拍を強調するミッドテンポ(110~116BPM程度)のブギーのビートを下敷きにした。SkyyやBB&Q Bandのようなブギー/ファンクが、その手本になった。",
+"src": [
+[
+"https://www.theguardian.com/music/musicblog/2011/may/03/simon-reynolds-boogie-genre-term",
+"ガーディアン"
+],
+[
+"https://magazine.waxpoetics.com/listen/ed-motta-presents-city-pop-mixtape/",
+"magazine.waxpoetics.com"
+]
+]
+},
+"i": {
+"t": "ブギーの太いシンセベースやスラップベースの音色を、シティポップは都会的なサウンドの一部として取り入れた。",
+"src": [
+[
+"https://www.heichimagazine.org/en/articles/584/plastic-love",
+"heichimagazine.org"
+],
+[
+"https://www.theguardian.com/music/musicblog/2011/may/03/simon-reynolds-boogie-genre-term",
+"ガーディアン"
+],
+[
+"https://www.electronicbeats.net/city-pop-a-guide-to-japans-overlooked-80s-disco-in-10-tracks",
+"electronicbeats.net"
+]
+]
+}
+},
+"city_pop>future_funk": {
+"r": {
+"t": "フューチャーファンクは、シティポップの楽曲を速いテンポに作り替え、踊れるリズムに変えた。Night Tempoは、ニューミュージック系にディスコに近い曲が多いことに着目し、フレンチ・ハウスの手法で扱ったと語っている。",
+"src": [
+[
+"https://kompass.cinra.net/article/202202-nighttempo",
+"kompass.cinra.net"
+],
+[
+"https://www.heichimagazine.org/en/articles/584/plastic-love",
+"heichimagazine.org"
+],
+[
+"https://pitchfork.com/features/article/the-endless-life-cycle-of-japanese-city-pop/",
+"Pitchfork「The Endless Life Cycle of Japanese City 」"
+]
+]
+},
+"h": {
+"t": "シティポップ楽曲に見られるメジャーセブンスや減七を含む洗練されたコード進行は、サンプリングを通じてフューチャーファンクの和声の素材になった。",
+"src": []
+},
+"i": {
+"t": "シティポップの楽曲をそのまま速めて明るくファンキーな音に変える加工が、フューチャーファンクの音色の核になった。Night Tempoは、カセットテープの質感やサイドチェイン、80年代シンセのきらびやかな音色を組み合わせる手法を用いている。",
+"src": [
+[
+"https://pitchfork.com/features/article/the-endless-life-cycle-of-japanese-city-pop/",
+"Pitchfork「The Endless Life Cycle of Japanese City 」"
+],
+[
+"https://www.heichimagazine.org/en/articles/584/plastic-love",
+"heichimagazine.org"
+],
+[
+"https://rollingstonejapan.com/articles/detail/32373",
+"rollingstonejapan.com"
+]
+]
+},
+"c": {
+"t": "1980年代日本のバブル期が持っていた都会的で消費主義的なイメージを、フューチャーファンクは失われた未来への郷愁や、日本を未来として描くテクノ・オリエンタリズムとして作り替えた。映像面では、アニメの断片を多く用いる作り方が広がっている。",
+"src": [
+[
+"https://www.heichimagazine.org/en/articles/584/plastic-love",
+"heichimagazine.org"
+],
+[
+"https://blog.iias.asia/pop-pacific/digital-longing-japans-lost-future-how-city-pop-became-internets-false-nostalgia",
+"blog.iias.asia"
+],
+[
+"https://pitchfork.com/features/article/the-endless-life-cycle-of-japanese-city-pop/",
+"Pitchfork「The Endless Life Cycle of Japanese City 」"
+]
+]
+}
+},
+"christmas_music>city_pop": {
+"h": {
+"t": "欧米のクリスマスソングで定番となったメジャーコード中心の温かみのある和音進行を、シティポップのクリスマスソングは踏襲した。",
+"src": []
+},
+"i": {
+"t": "鈴の音やグロッケンシュピール、豊かなストリングスアレンジといった欧米クリスマス音楽の定番の音色を、シティポップのクリスマス曲は取り入れた。",
+"src": []
+},
+"c": {
+"t": "クリスマスを祝う欧米のロマンチックな冬の情緒を下敷きに、シティポップは日本独自の、恋愛中心で非日常的なクリスマスのイメージ作りへと作り替えた。当時の日本では、クリスマスをカップルで過ごす特別な日とする商戦も、その広まりを後押しした。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/シティ・ポップ",
+"ウィキペディア（日本語）「シティ・ポップ」"
+]
+]
+}
+},
+"new_music>city_pop": {
+"r": {
+"t": "ニューミュージックが取り入れていたボサノヴァやレゲエなど、洋楽由来の軽快なリズムパターンを、シティポップは受け継いだ。",
+"src": []
+},
+"i": {
+"t": "ニューミュージックの都会的で洗練されたスタジオサウンドを、シティポップは踏襲した。",
+"src": []
+},
+"c": {
+"t": "ニューミュージックが持っていた都会的でおしゃれな感覚を、シティポップはより先鋭化させる形で受け継いだ。",
+"src": [
+[
+"https://at-living.press/culture/38569/",
+"at-living.press"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+}
+},
+"city_pop>shonan_sound": {
+"h": {
+"t": "シティポップで培われたメジャーセブンスなど洗練されたコード進行を、湘南サウンドは受け継いだ。",
+"src": []
+},
+"i": {
+"t": "シティポップのAOR由来の都会的なサウンドメイクを、湘南サウンドは踏襲した。",
+"src": []
+}
+},
+"shonan_sound>city_pop": {
+"c": {
+"t": "逗子マリーナや大磯ロングビーチに象徴される湘南エリアのリゾート的で開放的な雰囲気は、シティポップが育つ環境の一つになった。海やリゾートのイメージは、シティポップを形づくる要素の一つに数えられる。",
+"src": [
+[
+"https://mikiki.tokyo.jp/articles/-/39858",
+"mikiki.tokyo.jp"
+],
+[
+"https://ja.wikipedia.org/wiki/シティ・ポップ",
+"ウィキペディア（日本語）「シティ・ポップ」"
+]
+]
+}
+},
+"soft_rock>city_pop": {
+"h": {
+"t": "ソフトロックで多用されたメジャーセブンスや減七を含む洗練された和音進行を、シティポップはそのまま受け継ぎ、和声の直接的なルーツとした。",
+"src": [
+[
+"https://www.vice.com/en/article/city-pop-guide-history-interview/",
+"vice.com「The Guide to Getting Into City Pop, Toky」"
+]
+]
+}
 }
 }
