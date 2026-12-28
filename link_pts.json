@@ -48065,5 +48065,509 @@
 ]
 ]
 }
+},
+"shidaiqu>mandopop": {
+"h": {
+"t": "時代曲は、中国の五音音階にもとづく旋律を、西洋ポピュラー音楽のコード進行に乗せて作曲する手法を確立した。この、五音音階の旋律と西洋式の和声を組み合わせる作曲法が、マンドポップの基本の作曲の型として受け継がれた。",
+"src": [
+[
+"https://www.afropop.org/articles/andrew-jones-on-the-story-of-shanghai-jazz",
+"afropop.org「Andrew Jones on the Story of Shanghai Ja」"
+],
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+]
+]
+},
+"i": {
+"t": "時代曲は、アメリカのジャズオーケストラに似た、サックスやトランペットなど管楽器を揃えたビッグバンド編成を用いた。この編成による華やかな音づくりが、マンドポップ初期の編曲の特徴として受け継がれた。",
+"src": [
+[
+"https://www.afropop.org/articles/andrew-jones-on-the-story-of-shanghai-jazz",
+"afropop.org「Andrew Jones on the Story of Shanghai Ja」"
+],
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+]
+]
+},
+"c": {
+"t": "時代曲は、1950年代の取り締まりのあと、レコード会社や映画会社とともに香港・台湾へ移って活動を続けた。この上海から移った興行の流れのうえに、マンドポップが中国語ポップスの中で最初に産業として成立した。",
+"src": [
+[
+"https://www.afropop.org/articles/andrew-jones-on-the-story-of-shanghai-jazz",
+"afropop.org「Andrew Jones on the Story of Shanghai Ja」"
+],
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+]
+]
+}
+},
+"opera>operatic_pop": {
+"v": {
+"t": "オペラは、声の強さを精密に制御し、敏捷に音を動かし、言葉をはっきり発音するベルカント唱法を確立した。オペラティックポップでは、この発声を土台にしながら、マイクを使う軽い息づかいなど、ポップス向けに調整した歌い方が使われた。",
+"src": [
+[
+"https://www.britannica.com/art/bel-canto",
+"ブリタニカ"
+],
+[
+"https://www.hillpublisher.com/ArticleDetails.aspx?type=PDF&cid=2681",
+"hillpublisher.com"
+],
+[
+"https://en.wikipedia.org/wiki/Operatic_pop",
+"ウィキペディア（英語）「Operatic pop」"
+]
+]
+},
+"c": {
+"t": "オペラ歌手カルーソーらの人気がイタリア系移民の間で高まったことで、オペラはアメリカの大衆文化に浸透した。この人気を土台に、ティン・パン・アレーの作曲家たちは、オペラの持ち歌を風刺や時事ネタの材料として使うようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Operatic_pop",
+"ウィキペディア（英語）「Operatic pop」"
+]
+]
+}
+},
+"opera>operetta": {
+"i": {
+"t": "オペラの管弦楽による伴奏の仕組みを受け継ぎながら、オペレッタではより小編成で軽やかな響きのオーケストラ伴奏が使われるようになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Operetta",
+"ウィキペディア（英語）「Operetta」"
+]
+]
+},
+"v": {
+"t": "オペラの様式を土台にしながら、オペレッタでは曲の合間に台詞を挟み、歌いやすい平易な旋律を歌う歌唱法が広まった。",
+"src": [
+[
+"https://www.britannica.com/art/operetta",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Operetta",
+"ウィキペディア（英語）「Operetta」"
+]
+]
+},
+"c": {
+"t": "19世紀半ばのパリでは、しだいに重々しくなっていたオペラ＝コミックに対し、短く軽い作品を求める声が高まった。この流れを受けてオッフェンバックは1855年に自分の劇場ブッフ・パリジャンを開き、神話を題材にパリの世相を風刺する作品や、イタリア・オペラをもじったパロディ作品を発表し、オペラの劇場文化のうえに大衆向けの娯楽性を帯びたオペレッタの文化を作った。",
+"src": [
+[
+"https://www.britannica.com/biography/Jacques-Offenbach",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/operetta",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/How-did-Jacques-Offenbach-shape-French-operetta",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Operetta",
+"ウィキペディア（英語）「Operetta」"
+]
+]
+}
+},
+"trip_hop>psychedelic_rap": {
+"i": {
+"t": "トリップホップは、映画のサウンドトラックやジャズのレコードからサンプリングした素材と、低く沈み込むようなブレイクビートを組み合わせる音づくりを特徴とした。この音づくりが、サイケデリックラップの幻覚を見ているような音響に取り入れられた。",
+"src": []
+}
+},
+"afroswing>afro_fusion": {
+"r": {
+"t": "アフロスウィングは、ダンスホールの裏打ちのリズムとR&B由来のハイハットの刻みに、アフロビーツのパーカッションパターンを重ねたリズムを特徴とした。このリズムの組み合わせ方が、アフロフュージョンのビートづくりに取り入れられた。",
+"src": []
+}
+},
+"afro_fusion>afroswing": {
+"i": {
+"t": "アフロフュージョンは、アフロビーツ・R&B・ヒップホップ・ダンスホールなど複数のジャンルの音を一曲の中で併存させるプロダクションを特徴とした。この、複数ジャンルの音色を混ぜ合わせる作り方が、アフロスウィングの音づくりにも取り入れられた。",
+"src": []
+}
+},
+"amapiano>afro_fusion": {
+"r": {
+"t": "アマピアノは、低くうねるログドラムのベースラインに、ハウス由来のゆったりとしたキックを組み合わせた、重心の低いグルーヴを特徴とした。このリズムの取り方が、アフロフュージョンのビートに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アマピアノ特有の、ログドラムによる低くうねるベースの音色が、アフロフュージョンのプロダクションに取り入れられた。",
+"src": [
+[
+"https://www.redbull.com/za-en/amapiano-history",
+"redbull.com「Amapiano History: South Africa's Unique 」"
+],
+[
+"https://theconversation.com/setting-the-record-straight-burna-boy-didnt-create-a-music-genre-called-afrofusion-187189",
+"theconversation.com"
+],
+[
+"https://en.wikipedia.org/wiki/Afrobeats",
+"ウィキペディア（英語）「Afrobeats」"
+]
+]
+}
+},
+"afro_fusion>amapiano": {
+"r": {
+"t": "アフロフュージョンは、アフロビーツ由来のシンコペーションを効かせたパーカッションパターンを、他のジャンルの要素と組み合わせて使う。このパーカッションの刻み方が、アマピアノのリズムトラックにも取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アフロフュージョンで使われる、複数ジャンルを横断する明るいシンセサウンドが、アマピアノのプロダクションにも取り入れられた。",
+"src": []
+}
+},
+"mandopop>cantopop": {
+"c": {
+"t": "上海のマンダリン・ポップを手がけていたパテ・レコードは、1952年に拠点を香港へ移した。上海スタイルの楽曲は1960年代半ばまで香港で人気を保ち、初期のカントポップを支えた歌手や作曲家にも上海出身者が多くいた。",
+"src": [
+[
+"https://www.edb.gov.hk/attachment/en/curriculum-development/kla/arts-edu/resources/mus-curri/mus-characteristics-sam-hui-e.pdf",
+"edb.gov.hk"
+],
+[
+"https://hkupress.hku.hk/image/catalog/pdf-preview/9789888390588.pdf",
+"hkupress.hku.hk"
+],
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+],
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+]
+]
+}
+},
+"afrobeats_modern>afro_fusion": {
+"r": {
+"t": "モダン・アフロビーツは、4拍子の中にクラーベ(3-2または2-3)のリズムパターンを組み込んだパーカッションを特徴とした。この拍の割り方が、アフロフュージョンの基本のビートとして取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Afrobeats",
+"ウィキペディア（英語）「Afrobeats」"
+],
+[
+"https://en.wikipedia.org/wiki/Asake",
+"ウィキペディア（英語）「Asake」"
+]
+]
+},
+"i": {
+"t": "モダン・アフロビーツで使われる、トーキングドラムのサンプルや、低く沈んだシンセベースによる、打楽器を思わせる音色が、アフロフュージョンのプロダクションに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "モダン・アフロビーツでは、ラップと歌の中間にあるような語りかける節回しにオートチューンをかける歌唱法が使われた。この歌唱法が、アフロフュージョンのボーカルスタイルに取り入れられた。",
+"src": []
+}
+},
+"schlager>partyschlager": {
+"r": {
+"t": "パーティーシュラーガーは、既存のシュラーガーの楽曲をカバーし、電子ドラムと4つ打ちのビートでアレンジし直す形で作られることが多い。この4つ打ちのビートは、ユーロダンスやEDMに由来する要素である。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Partyschlager",
+"de.wikipedia.org「Partyschlager」"
+]
+]
+},
+"h": {
+"t": "パーティーシュラーガーは、もとのシュラーガーの旋律をそのままカバーしたり、替え歌やパロディの形で使ったりする。この旋律の使い回しに、民謡や童謡、応援歌の旋律も合わせて取り入れられるようになった。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Partyschlager",
+"de.wikipedia.org「Partyschlager」"
+]
+]
+},
+"c": {
+"t": "1998年のギルド・ホルンによるユーロビジョン出演が、パーティー音楽の発展に大きく寄与した。この出来事ののち、シュラーガーは従来のドイツ・シュラーガーの文化と、バラーマンやアプレスキーで楽しまれるパーティーシュラーガーの文化とに分かれ、互いに影響を与え合うようになった。",
+"src": [
+[
+"https://de.wikipedia.org/wiki/Partyschlager",
+"de.wikipedia.org「Partyschlager」"
+],
+[
+"https://en.wikipedia.org/wiki/Partyschlager",
+"ウィキペディア（英語）「Partyschlager」"
+]
+]
+}
+},
+"serialism>opera": {
+"h": {
+"t": "十二音技法は、12の音を均等に扱い特定の調に偏らないように音列を操作する作曲原理であり、この原理が、シェーンベルクの『今日から明日へ』やベルクの『ルル』といったオペラの作曲に取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/12-tone-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/topic/Moses-und-Aron",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Von_heute_auf_morgen",
+"ウィキペディア（英語）「Von heute auf morgen」"
+],
+[
+"https://en.wikipedia.org/wiki/Lulu_(opera)",
+"ウィキペディア（英語）「Lulu (opera)」"
+]
+]
+},
+"v": {
+"t": "十二音技法にもとづき、なめらかに歌う旋律の自然さよりも大きな音程の跳躍を優先する声のラインが、オペラの独唱に取り入れられ、歌いやすさよりも音程の精度を重視する歌い方が求められるようになった。",
+"src": []
+},
+"c": {
+"t": "十二音技法は、従来の調の枠組みを離れる前衛的技法であり、この技法がオペラにも持ち込まれ、20世紀に前衛オペラという潮流を生んだ。",
+"src": []
+}
+},
+"balkan_brass>chalga": {
+"h": {
+"t": "バルカン・ブラスバンドで使われる、ハーモニックマイナーやフリギア旋法にもとづく、装飾音を多く使う旋律の作り方が、チャルガの作曲に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "バルカン半島のロマの音楽家たちが結婚式や祝宴で演奏してきたバルカン・ブラスバンドの文化が、チャルガの背景にある音楽文化として受け継がれた。",
+"src": [
+[
+"https://alexshams.com/2019/01/10/bulgarian-habibi-how-orientalist-stereotypes-in-chalga-music-recover-memories-of-the-balkans-ottoman-past/",
+"alexshams.com"
+],
+[
+"https://www.romarchive.eu/en/music/balkan/romani-brass-bands-southeast-serbia-overview/",
+"romarchive.eu「Romani Brass Bands in Southeast Serbia」"
+],
+[
+"https://mospace.umsystem.edu/bitstreams/0919c11e-4c2a-43ca-ac0d-ea5a7dd55eed/download",
+"mospace.umsystem.edu"
+],
+[
+"https://en.wikipedia.org/wiki/Chalga",
+"ウィキペディア（英語）「Chalga」"
+]
+]
+}
+},
+"balkan_brass>manele": {
+"r": {
+"t": "バルカン・ブラスバンドの代表的な曲種であるチョチェク(キュチェク)は、2/4拍子や4/4拍子をもとにした独特のリズムを特徴とする。このチョチェクのリズムが、マネレの主要なリズムとして取り入れられた。",
+"src": [
+[
+"https://www.romarchive.eu/en/music/balkan/manele/",
+"romarchive.eu「Manele」"
+],
+[
+"https://en.wikipedia.org/wiki/Balkan_brass",
+"ウィキペディア（英語）「Balkan brass」"
+]
+]
+},
+"h": {
+"t": "バルカン・ブラスバンドで使われる、装飾音を多用した東方風の旋法にもとづく旋律の作り方が、マネレの作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "バルカン・ブラスバンドは、マネレの様式の起源の一つに数えられている。マネレの「東洋風」の音づくりは主にシンセサイザーが担うが、バルカン・ブラスバンドでも使われるクラリネットは、マネレの楽器編成にも取り入れられている。",
+"src": [
+[
+"https://www.romarchive.eu/en/music/balkan/manele/",
+"romarchive.eu「Manele」"
+],
+[
+"https://en.wikipedia.org/wiki/Manele",
+"ウィキペディア（英語）「Manele」"
+]
+]
+},
+"c": {
+"t": "バルカンのロマの音楽家たちは、結婚式や祝宴で演奏する文化を長く担ってきた。この担い手であるラウタリが、1989年以降、ロマの伝統的な結婚式でもルーマニア人の結婚式でも欠かせない演目としてマネレを演奏するようになった。",
+"src": [
+[
+"https://www.romarchive.eu/en/music/balkan/manele/",
+"romarchive.eu「Manele」"
+],
+[
+"https://en.wikipedia.org/wiki/Manele",
+"ウィキペディア（英語）「Manele」"
+]
+]
+}
+},
+"opera>musical_theatre": {
+"h": {
+"t": "オッフェンバックの軽歌劇が確立した、独立した楽曲(ナンバー)を台詞の合間に挟み込むという曲の構成形式が、ミュージカルの基本の曲の形として受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/musical",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/operetta",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Musical_theatre",
+"ウィキペディア（英語）「Musical theatre」"
+]
+]
+},
+"i": {
+"t": "オーケストラピットでの生演奏による伴奏という仕組みは、17世紀のイタリアやフランスの歌劇場に起源を持ち、オペラからミュージカルの上演にも受け継がれた。ただし編成はオペラの交響楽団編成とは異なり、数人程度の小編成からロック楽器中心の編成まで、ミュージカルの作品ごとに幅が広い。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Musical_theatre",
+"ウィキペディア（英語）「Musical theatre」"
+],
+[
+"https://en.wikipedia.org/wiki/Orchestra_pit",
+"ウィキペディア（英語）「Orchestra pit」"
+]
+]
+},
+"v": {
+"t": "ブロードウェイのミュージカルでは、オペラの発声訓練を受け継いだ「レジット」と呼ばれる声が長く重視され、「ブロードウェイ・ベルカント」と呼ばれた。ただしオペラほどの声量は求められず、声の弱いコメディアンの歌唱や、のちにはベルティング唱法の歌手も併存する、幅のある歌唱法になった。",
+"src": [
+[
+"https://www.opera.co.uk/features/that-broadway-sound/",
+"opera.co.uk"
+]
+]
+},
+"c": {
+"t": "ミュージカルの先行形態には、コミック・オペラなどがある。欧州出身の作曲家が米国に持ち込んだオペレッタは、ミュージカル・コメディのあらゆる意味での源であり、歌曲を軸に劇を組み立てる伝統を築いた。",
+"src": [
+[
+"https://www.britannica.com/art/musical",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/operetta",
+"ブリタニカ"
+]
+]
+}
+},
+"shidaiqu>ryukoka": {
+"h": {
+"t": "時代曲の歌手周璇が歌った中国のヒット曲は、1939年に渡辺はま子が日本語で歌い、リュウコウカとして発表された。この例のように、時代曲の楽曲の旋律が日本語の歌詞をつけてそのままリュウコウカに取り入れられることがあった。",
+"src": [
+[
+"https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/0/126/files/2008/05/michael-bourdaghs-ethnoise-presentation-5-15.pdf",
+"bpb-us-w2.wpmucdn.com"
+]
+]
+}
+},
+"ryukoka>shidaiqu": {
+"r": {
+"t": "服部良一が得意としたジャズやブギウギ由来のスウィング感のある拍の取り方が、姚敏のような作曲家を通じて時代曲の楽曲に取り入れられた。",
+"src": []
+},
+"h": {
+"t": "服部良一が確立した、西洋ポピュラー音楽式のコード進行に日本風の旋律を組み合わせる作曲法が、姚敏を通じて時代曲の作曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "服部良一の編曲に見られる、サックスやトランペットを活かしたジャズバンド風の音色づかいが、時代曲のオーケストレーションに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "戦時下の上海で活動した服部良一は、日本人や中国人、欧米・アジアの音楽家たちと仕事をともにし、李錦光とも親しくなった。この交流を通じて服部は、1949年に山口淑子(李香蘭)が歌った『夜来香』の編曲とプロデュースを手がけた。",
+"src": [
+[
+"https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/0/126/files/2008/05/michael-bourdaghs-ethnoise-presentation-5-15.pdf",
+"bpb-us-w2.wpmucdn.com"
+],
+[
+"https://en.wikipedia.org/wiki/Shidaiqu",
+"ウィキペディア（英語）「Shidaiqu」"
+]
+]
+}
+},
+"shidaiqu>cantopop": {
+"h": {
+"t": "1950年代に上海から香港へ移った音楽家たちの影響により、広東語の音楽は、より短い形式へと移っていった。",
+"src": [
+[
+"https://www.sixthtone.com/news/1018108",
+"sixthtone.com"
+]
+]
+},
+"v": {
+"t": "上海の時代曲の影響により、広東語の音楽の歌い方は、より自然な歌い方へと向かっていった。",
+"src": [
+[
+"https://www.sixthtone.com/news/1018108",
+"sixthtone.com"
+]
+]
+},
+"c": {
+"t": "1949年の中華人民共和国成立後、ポップスを退廃的とする政府の批判を逃れ、1950年代に上海の人々が大挙して香港へ移った。姚敏ら上海出身の作曲家たちは、上海の音の作り方を香港に持ち込み、初期のカントポップを支える人材になった。",
+"src": [
+[
+"https://www.performing-arts.gov.hk/en/02550000000/0255000000002755.html",
+"performing-arts.gov.hk"
+],
+[
+"https://www.sixthtone.com/news/1018108",
+"sixthtone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+]
+]
+}
+},
+"cantopop>mandopop": {
+"h": {
+"t": "カントポップの楽曲を同じメロディー・コード進行のまま中国語の歌詞に乗せ替えて発売するという使い回し方が広まり、同一の楽曲を広東語版と北京語版の両方で発売する慣行がマンドポップの楽曲制作にも定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+],
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+]
+]
+},
+"c": {
+"t": "同じ歌手が広東語版と北京語版の両方をリリースする慣行が広まり、人気の出たカントポップ歌手は北京語の市場、とくに中国大陸へと活動を広げた。この慣行が、マンドポップの市場にも定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Mandopop",
+"ウィキペディア（英語）「Mandopop」"
+],
+[
+"https://en.wikipedia.org/wiki/Cantopop",
+"ウィキペディア（英語）「Cantopop」"
+]
+]
+}
 }
 }
