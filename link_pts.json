@@ -40018,5 +40018,489 @@
 ]
 ]
 }
+},
+"death_metal>mathcore": {
+"r": {
+"t": "プログレッシブ・テクニカル系デスメタルのDeathやCynicが持つ複雑な拍子と変則的なアクセントは、Dillinger Escape Planなどのマスコアのバンドに、不規則な拍子感覚の源として取り入れられた。",
+"src": [
+[
+"https://daily.bandcamp.com/lists/mathcore-guide",
+"daily.bandcamp.com「Client Challenge」"
+],
+[
+"https://en.wikipedia.org/wiki/The_Dillinger_Escape_Plan",
+"ウィキペディア（英語）「The Dillinger Escape Plan」"
+],
+[
+"https://en.wikipedia.org/wiki/Mathcore",
+"ウィキペディア（英語）「Mathcore」"
+]
+]
+},
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターの音と、技巧的に速弾きされるリフが、マスコアの楽曲に取り入れられた。",
+"src": []
+}
+},
+"death_metal>grindcore": {
+"r": {
+"t": "Napalm Deathは1989年のMentally Murdered以降、デスメタル側の遅いダブルバスドラムのパートを取り入れた。Brutal Truthの楽曲にも、フロリダのデスメタルに特徴的な遅いリズムが見られる。",
+"src": [
+[
+"https://www.vice.com/en/article/the-guide-to-getting-into-napalm-death/",
+"vice.com"
+],
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+],
+[
+"https://ondarock.com/miscellaneous/grindcore/",
+"ondarock.com"
+]
+]
+},
+"i": {
+"t": "Carcassは『Symphonies of Sickness』で、Napalm Deathは1989年のMentally Murdered以降で、デスメタル側の重く歪んだギターの音を取り入れた。",
+"src": [
+[
+"https://ondarock.com/miscellaneous/grindcore/",
+"ondarock.com"
+],
+[
+"https://www.vice.com/en/article/the-guide-to-getting-into-napalm-death/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Grindcore",
+"ウィキペディア（英語）「Grindcore」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、グラインドコアのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/the-guide-to-getting-into-napalm-death/",
+"vice.com"
+],
+[
+"https://ondarock.com/miscellaneous/grindcore/",
+"ondarock.com"
+]
+]
+},
+"c": {
+"t": "グラインドコアは、英国パンク、米国ハードコア、そして勃興期のデスメタルという三つのシーンが混ざり合って生まれたジャンルである。Repulsionのように、デスメタル側のシーンから出てきたバンドもグラインドコアの形成に加わった。",
+"src": [
+[
+"https://www.loudersound.com/bands-artists/the-slipknot-guys-are-totally-aware-of-napalm-death-and-system-of-a-down-opened-for-us-before-they-even-got-signed-the-chaotic-birth-of-grindcore-the-scene-that-changed-metal-forever",
+"loudersound.com"
+]
+]
+}
+},
+"grindcore>death_metal": {
+"r": {
+"t": "ハードコアパンクやグラインドコアで生まれたブラストビート（バスドラム・スネア・シンバルを均等な16分音符で連打する奏法）は、デスメタルにも広まった。Morbid AngelのPete Sandovalは、この奏法を最初に聴いたのはグラインドコアのRepulsionだったと語っている。",
+"src": [
+[
+"https://metalinjection.net/editorials/morbid-angel-and-exhumed-reveal-the-origins-of-the-blastbeat",
+"metalinjection.net"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Deathgrind",
+"ウィキペディア（英語）「Deathgrind」"
+]
+]
+}
+},
+"death_metal>doom_metal": {
+"r": {
+"t": "デスメタルの素早く連打するダブルキックドラムが、ドゥームメタルの極端に遅いテンポと組み合わさり、デスドゥームと呼ばれる重く遅いサブジャンルを生んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death-doom",
+"ウィキペディア（英語）「Death-doom」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+},
+"i": {
+"t": "デスメタルの低くチューニングされた分厚いギタートーンが、ドゥームメタルの音作りにも取り入れられた。",
+"src": []
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、ドゥームメタルのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Death-doom",
+"ウィキペディア（英語）「Death-doom」"
+]
+]
+}
+},
+"doom_metal>death_metal": {
+"r": {
+"t": "ドゥームメタルの極端に遅く引きずるようなテンポが、デスメタルの一部に取り入れられ、デスドゥームと呼ばれる重く遅いサブジャンルを生んだ。",
+"src": [
+[
+"https://www.invisibleoranges.com/autopsy-mental-funeral-30/",
+"invisibleoranges.com"
+],
+[
+"https://en.wikipedia.org/wiki/Death-doom",
+"ウィキペディア（英語）「Death-doom」"
+]
+]
+},
+"i": {
+"t": "ドゥームメタルの分厚く引き伸ばされた重厚なリフの音作りが、デスメタル側のサウンドにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "デスドゥームと呼ばれるジャンルでは、ドゥームメタル特有の悲観的で陰鬱なムードが、デスメタル側の表現に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Death-doom",
+"ウィキペディア（英語）「Death-doom」"
+]
+]
+}
+},
+"death_metal>black_metal": {
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターサウンドが、ギリシャやフィンランドなど一部のブラックメタルのシーンの音作りに取り入れられた。",
+"src": []
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、本来は甲高いシュリークを用いるブラックメタルの一部のバンドにも取り入れられた。",
+"src": [
+[
+"https://www.heavyblogisheavy.com/2015/08/13/starter-kit-war-metalbestial-black-metal/",
+"heavyblogisheavy.com"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+}
+},
+"black_metal>death_metal": {
+"h": {
+"t": "ブラックンドデスメタルと呼ばれるデスメタルの一派は、ブラックメタルに似たコード進行を取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Blackened_death_metal",
+"ウィキペディア（英語）「Blackened death metal」"
+]
+]
+},
+"i": {
+"t": "ブラックンドデスメタルと呼ばれるデスメタルの一派は、ブラックメタルのトレモロピッキングを多用する奏法を取り入れた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Blackened_death_metal",
+"ウィキペディア（英語）「Blackened death metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Black_metal",
+"ウィキペディア（英語）「Black metal」"
+]
+]
+},
+"c": {
+"t": "ブラックメタルの反キリスト教的・サタニズム的な歌詞テーマや世界観が、ブラックンドデスメタルのバンドに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Blackened_death_metal",
+"ウィキペディア（英語）「Blackened death metal」"
+]
+]
+}
+},
+"death_metal>deathcore": {
+"r": {
+"t": "Suffocationが確立した、曲中に重く引き伸ばされたブレイクダウンを挟む構成が、デスコアのメタルコア的な楽曲展開に取り入れられた。",
+"src": [
+[
+"https://www.altpress.com/hardcore-death-metal-deathcore-band/",
+"altpress.com"
+],
+[
+"https://www.loudersound.com/features/a-matter-of-life-and-deathcore-how-metal-s-most-maligned-genre-has-survived",
+"loudersound.com"
+]
+]
+},
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターサウンドが、デスコアの音作りの土台になった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Deathcore",
+"ウィキペディア（英語）「Deathcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、デスコアのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://www.altpress.com/hardcore-death-metal-deathcore-band/",
+"altpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Deathcore",
+"ウィキペディア（英語）「Deathcore」"
+]
+]
+},
+"c": {
+"t": "デスメタルとハードコアのシーンが合流する中で、デスメタルの暴力的でグロテスクな身体的恐怖を描く歌詞世界観の要素が、デスコアの歌詞にも取り入れられた。",
+"src": [
+[
+"https://www.altpress.com/hardcore-death-metal-deathcore-band/",
+"altpress.com"
+],
+[
+"https://en.wikipedia.org/wiki/Deathcore",
+"ウィキペディア（英語）「Deathcore」"
+]
+]
+}
+},
+"death_metal>melodic_death_metal": {
+"r": {
+"t": "デスメタルの速いダブルバスドラムによるリズムが、メロディックデスメタルの楽曲の土台になった。ブラストビートは、メロディックデスメタルでは時折使われる程度である。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_death_metal",
+"ウィキペディア（英語）「Melodic death metal」"
+]
+]
+},
+"i": {
+"t": "デスメタルの強く歪んだギターの音が、メロディックデスメタルのギターサウンドに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_death_metal",
+"ウィキペディア（英語）「Melodic death metal」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、メロディックデスメタルのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Melodic_death_metal",
+"ウィキペディア（英語）「Melodic death metal」"
+]
+]
+}
+},
+"death_metal>war_metal": {
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、ウォーメタルのより不明瞭で荒々しいボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://www.heavyblogisheavy.com/2015/08/13/starter-kit-war-metalbestial-black-metal/",
+"heavyblogisheavy.com"
+],
+[
+"https://en.wikipedia.org/wiki/War_metal",
+"ウィキペディア（英語）「War metal」"
+]
+]
+}
+},
+"death_metal>funeral_doom": {
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターサウンドが、フューネラルドゥームの葬送曲的に引き伸ばされた音作りに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funeral_doom",
+"ウィキペディア（英語）「Funeral doom」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、フューネラルドゥームのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Funeral_doom",
+"ウィキペディア（英語）「Funeral doom」"
+],
+[
+"https://en.wikipedia.org/wiki/Doom_metal",
+"ウィキペディア（英語）「Doom metal」"
+]
+]
+}
+},
+"death_metal>tech_death": {
+"r": {
+"t": "デスメタルのブラストビートやダブルキックによる連射的なドラミングが、テクニカルデスメタルにも引き継がれた。そこに変拍子や不規則なリズムが加わり、より複雑な展開を生んだ。",
+"src": [
+[
+"https://theshfl.com/guide/Technical-Death-Metal",
+"theshfl.com"
+],
+[
+"https://en.wikipedia.org/wiki/Technical_death_metal",
+"ウィキペディア（英語）「Technical death metal」"
+]
+]
+},
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターサウンドが、テクニカルデスメタルのより複雑に展開するリフの下地になった。",
+"src": [
+[
+"https://theshfl.com/guide/Technical-Death-Metal",
+"theshfl.com"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、テクニカルデスメタルのボーカルスタイルに取り入れられた。",
+"src": [
+[
+"https://theshfl.com/guide/Technical-Death-Metal",
+"theshfl.com"
+]
+]
+},
+"c": {
+"t": "テクニカルデスメタルは、1980年代末から90年代初頭にかけてデスメタルの中で起きた技巧的・プログレッシブな試みから生まれた。担い手のDeath、Atheist、Cynic、Nocturnusは、いずれもフロリダのデスメタルのシーンに属していた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Technical_death_metal",
+"ウィキペディア（英語）「Technical death metal」"
+]
+]
+}
+},
+"death_metal>brutal_death": {
+"r": {
+"t": "デスメタルの高速なブラストビートが、ブルータルデスメタルでさらに過激な速さへと極端化された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Brutal_death_metal",
+"ウィキペディア（英語）「Brutal death metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+]
+]
+},
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターリフが、ブルータルデスメタルでさらに低く歪んだ音作りへと極端化された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Brutal_death_metal",
+"ウィキペディア（英語）「Brutal death metal」"
+],
+[
+"https://en.wikipedia.org/wiki/Death_metal",
+"ウィキペディア（英語）「Death metal」"
+]
+]
+},
+"v": {
+"t": "デスメタルの低く唸るグロウルボーカルが、ブルータルデスメタルでさらに低く不明瞭なガテラルボーカルへと極端化された。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Brutal_death_metal",
+"ウィキペディア（英語）「Brutal death metal」"
+]
+]
+},
+"c": {
+"t": "ブルータルデスメタルは、1990年代初頭にSuffocationやCannibal Corpseらによってデスメタルから派生した。Cannibal Corpseの初期作が広めた、漫画的なまでに誇張されたゴア描写の歌詞や世界観が、このジャンルに定着した。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Brutal_death_metal",
+"ウィキペディア（英語）「Brutal death metal」"
+]
+]
+}
+},
+"death_metal>goregrind": {
+"i": {
+"t": "デスメタルの低くチューニングされた重いギターサウンドが、ゴアグラインドの過激な音作りの土台になった。",
+"src": []
+}
+},
+"hardcore_punk>death_metal": {
+"r": {
+"t": "ハードコアパンクとグラインドコアで生まれたブラストビートが、デスメタルにも広まった。スウェーデンのデスメタルには、Discharge型のドラミングであるD-beatなど、ハードコアパンクのリズムの影響が色濃く表れている。",
+"src": [
+[
+"https://www.theguardian.com/music/2009/jan/16/popandrock",
+"ガーディアン"
+],
+[
+"https://www.invisibleoranges.com/entombed-left-hand-path-30-year/",
+"invisibleoranges.com"
+],
+[
+"https://www.britannica.com/art/hardcore-punk",
+"ブリタニカ"
+],
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://en.wikipedia.org/wiki/Blast_beat",
+"ウィキペディア（英語）「Blast beat」"
+],
+[
+"https://en.wikipedia.org/wiki/Swedish_death_metal",
+"ウィキペディア（英語）「Swedish death metal」"
+]
+]
+},
+"c": {
+"t": "エクストリーム・メタルのシーンは、世界的なパンクのシーンの中から育った。スウェーデンのデスメタルは、現地のパンク・ハードコアのシーンとの交流の中で生まれ、ファンジンなどの情報網を介した運営の仕組みもパンクのシーンと重なっていた。",
+"src": [
+[
+"https://kahn-harris.org/wp-content/uploads/2021/05/PhD-full-run.pdf",
+"kahn-harris.org"
+],
+[
+"https://www.hhv-mag.com/feature/the-history-of-death-metal-in-15-records/?lang=en",
+"hhv-mag.com"
+],
+[
+"https://loudwire.com/heavy-metal-101-history-of-death-metal/",
+"loudwire.com"
+]
+]
+}
 }
 }
