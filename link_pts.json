@@ -62287,5 +62287,440 @@
 ]
 ]
 }
+},
+"celtic_music>folk_rock": {
+"r": {
+"t": "ケルト音楽のジグやリールに由来する跳ねる拍子とダンスのテンポが、フォークロックのアレンジに取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Celtic_rock",
+"ウィキペディア（英語）「Celtic rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Folk_rock",
+"ウィキペディア（英語）「Folk rock」"
+]
+]
+},
+"h": {
+"t": "ケルト音楽に特有のドリア旋法やミクソリディア旋法を使った旋律と進行が、フォークロックの楽曲に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "フィドルやティンホイッスル、イリアンパイプスといったケルト音楽の楽器の音が、フォークロックのバンドサウンドに加わった。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Celtic_rock",
+"ウィキペディア（英語）「Celtic rock」"
+]
+]
+},
+"c": {
+"t": "アイルランドやスコットランドの民族の世界観が、フォークロックの題材や衣装、イメージに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Celtic_rock",
+"ウィキペディア（英語）「Celtic rock」"
+]
+]
+}
+},
+"progressive_techno>melodic_techno": {
+"r": {
+"t": "四つ打ちを保ったまま音を少しずつ足し引きして長い時間をかけて盛り上げていくプログレッシブテクノのビートの作り方が、メロディックテクノに受け継がれた。",
+"src": []
+},
+"h": {
+"t": "浮遊感のあるマイナーキーのパッドやアルペジオによるプログレッシブテクノのコード進行が、メロディックテクノの叙情を帯びた響きに受け継がれた。",
+"src": []
+}
+},
+"roots_rock>heartland_rock": {
+"i": {
+"t": "カントリーやR&B、初期ロックンロールを土台にしたルーツロックの素朴でロウなギターサウンドが、ハートランドロックの飾り気のないバンドサウンドに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "作り込まずに語りかけるようなルーツロックの土臭い歌い方が、ハートランドロックのボーカルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "サイケデリックやプログレッシブ・ロックの行き過ぎへの反応として土着の音楽に立ち返ろうとしたルーツロックの姿勢が、労働者階級やアメリカの小さな町の暮らしを歌うハートランドロックの主題に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Roots_rock",
+"ウィキペディア（英語）「Roots rock」"
+],
+[
+"https://en.wikipedia.org/wiki/Heartland_rock",
+"ウィキペディア（英語）「Heartland rock」"
+]
+]
+}
+},
+"folk_rock>roots_rock": {
+"r": {
+"t": "素朴なストラミングをロックのバックビートに乗せるフォークロックの演奏の仕方が、ルーツロックに受け継がれた。",
+"src": []
+},
+"i": {
+"t": "アコースティックギターとエレキ楽器を組み合わせたフォークロックの編成が、ルーツロックのサウンドに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "語るように率直に歌うフォークロックの歌い方が、ルーツロックのボーカルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ボブ・ディランのナッシュビル録音が先導した素朴な原点回帰というフォークロックの流れが、サイケデリックやプログレッシブ・ロックの行き過ぎへの反応として原点に立ち返ろうとするルーツロックの文化に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/country-rock-music",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Roots_rock",
+"ウィキペディア（英語）「Roots rock」"
+]
+]
+}
+},
+"no_wave>dance_punk": {
+"r": {
+"t": "コントーションズやESGといったダンス寄りのノー・ウェイブの反復的で推進力のあるリズムの扱い方が、ファンクやディスコ由来のベースとドラムを前面に出したダンスパンクの一定のダンスビートに受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/dance-punk-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+]
+]
+},
+"i": {
+"t": "不協和なノイズギターと硬質なベースの音というノー・ウェイブのサウンドが、ダンスパンクに受け継がれた。",
+"src": []
+},
+"v": {
+"t": "感情を抑えて叫ぶように歌うノー・ウェイブの歌い方が、ダンスパンクのボーカルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "ニューヨークのアートシーンでパンクとダンスミュージックを結びつけたノー・ウェイブの姿勢が、ダンスパンクのクラブとロックを横断する文化に受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/dance-punk-music-guide",
+"masterclass.com"
+],
+[
+"https://en.wikipedia.org/wiki/Dance-punk",
+"ウィキペディア（英語）「Dance-punk」"
+],
+[
+"https://en.wikipedia.org/wiki/No_wave",
+"ウィキペディア（英語）「No wave」"
+]
+]
+}
+},
+"folk_rock>ccm": {
+"i": {
+"t": "アコースティックギターを中心にした素朴な弾き語りのフォークロックのサウンドが、イエス・ムーブメントのワーシップソングを経てCCMの音作りに取り入れられた。",
+"src": [
+[
+"https://blog.oup.com/2013/07/stars-of-jesus-rock-christian-music/",
+"blog.oup.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jesus_music",
+"ウィキペディア（英語）「Jesus music」"
+],
+[
+"https://en.wikipedia.org/wiki/Contemporary_Christian_music",
+"ウィキペディア（英語）「Contemporary Christian music」"
+]
+]
+},
+"c": {
+"t": "対抗文化の中から生まれたフォークロックの率直さが、1970年代のイエス・ムーブメントの若者伝道やくだけた礼拝のあり方に取り入れられ、CCMの土台になった。",
+"src": [
+[
+"https://blog.oup.com/2013/07/stars-of-jesus-rock-christian-music/",
+"blog.oup.com"
+],
+[
+"https://en.wikipedia.org/wiki/Jesus_music",
+"ウィキペディア（英語）「Jesus music」"
+],
+[
+"https://en.wikipedia.org/wiki/Jesus_movement",
+"ウィキペディア（英語）「Jesus movement」"
+]
+]
+}
+},
+"glam_metal>ccm": {
+"i": {
+"t": "モトリー・クルーやラットと並ぶサンセット・ストリップ出身のグラムメタルの重いギターの技法が、ストライパーによって甘いポップなフックへ転用されたハーモニックなギターラインとして、CCMのクリスチャンメタルの音作りに取り入れられた。",
+"src": [
+[
+"https://www.classicrockrevisited.com/show_interview.php?id=1028",
+"classicrockrevisited.com"
+],
+[
+"https://en.wikipedia.org/wiki/Stryper",
+"ウィキペディア（英語）「Stryper」"
+]
+]
+},
+"v": {
+"t": "高音域を多用するテノールの歌声とビブラートを効かせるグラムメタルの歌い方が、ストライパーの歌唱に取り入れられた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Stryper",
+"ウィキペディア（英語）「Stryper」"
+]
+]
+},
+"c": {
+"t": "派手な衣装やビジュアル重視のイメージ戦略というグラムメタルのあり方が、ストライパーの外見にも及び、1980年代後半にかけてバンドの見た目は当時のグラムメタルに近いものへと変わっていった。",
+"src": [
+[
+"https://www.classicrockrevisited.com/show_interview.php?id=1028",
+"classicrockrevisited.com"
+],
+[
+"https://en.wikipedia.org/wiki/Stryper",
+"ウィキペディア（英語）「Stryper」"
+]
+]
+}
+},
+"folk_rock>japanese_folk": {
+"r": {
+"t": "ロックのバックビートに乗せて演奏するフォークロックの形が、マイク眞木とザ・マイクスら日本のフォークロックのバンドサウンドに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://rollingstonejapan.com/articles/detail/36440/4/1/1",
+"rollingstonejapan.com"
+]
+]
+},
+"i": {
+"t": "エレキギターやベース、ドラムを加えたフォークロックのバンド編成の音が、日本のフォークに取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://courrier.jp/news/archives/103347/",
+"courrier.jp"
+]
+]
+},
+"c": {
+"t": "対抗文化から生まれたフォークロックの若者文化としての姿勢とシンガーソングライターの自己表現のあり方が、日本のフォークに取り入れられた。",
+"src": [
+[
+"https://courrier.jp/news/archives/103347/",
+"courrier.jp"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+]
+]
+}
+},
+"folk_rock>new_music": {
+"r": {
+"t": "ロックバンドとしてのフォークロックのビート感が、ニューミュージックのポップス寄りのアレンジに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "アコースティックとエレキを併用するフォークロックの編成が、ニューミュージックの洗練されたバンドサウンドに受け継がれた。",
+"src": []
+}
+},
+"new_beat>hyper_techno": {
+"i": {
+"t": "低く歪んだ声のサンプルやアナログシンセの重い音色というニュービートのサウンドが、ベルジアン・テクノを経てハイパーテクノの音作りに受け継がれた。",
+"src": []
+}
+},
+"folk_rock>neo_acoustic": {
+"h": {
+"t": "シンプルなダイアトニックコード進行と開放弦を生かした響きというフォークロックの語法が、ネオアコの楽曲に受け継がれた。",
+"src": []
+},
+"i": {
+"t": "バーズの12弦エレキギターが生んだ澄んだ響きというフォークロックのサウンドが、アコースティック楽器を中心にした透明感のあるネオアコのサウンドに受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://ja.wikipedia.org/wiki/ネオアコ",
+"ウィキペディア（日本語）「ネオアコ」"
+]
+]
+},
+"c": {
+"t": "過度な装飾を避けるフォークロックの、内に向かって見つめるような佇まいが、ネオアコの美意識に受け継がれた。",
+"src": []
+}
+},
+"ska_punk>japanese_ska": {
+"r": {
+"t": "スカのオフビートとパンクの速いエイトビートを組み合わせたスカパンクのリズムが、KEMURIやPOTSHOTら日本のスカパンクのバンドサウンドに取り入れられた。",
+"src": [
+[
+"https://onecircle.jp/kemuri20th/relay-interview.html",
+"onecircle.jp"
+],
+[
+"https://rockinon.com/interview/detail/162599",
+"rockinon.com"
+],
+[
+"https://en.wikipedia.org/wiki/Third_wave_ska",
+"ウィキペディア（英語）「Third wave ska」"
+]
+]
+},
+"i": {
+"t": "歪んだエレキギターにホーンセクションを重ねるスカパンクのサウンドが、日本のスカパンクのバンド編成に取り入れられた。",
+"src": [
+[
+"https://rockinon.com/interview/detail/162599",
+"rockinon.com"
+],
+[
+"https://onecircle.jp/kemuri20th/relay-interview.html",
+"onecircle.jp"
+],
+[
+"https://en.wikipedia.org/wiki/Third_wave_ska",
+"ウィキペディア（英語）「Third wave ska」"
+]
+]
+},
+"c": {
+"t": "アメリカのサード・ウェイヴ・スカパンクの陽気でポップなバンド文化が、1995年頃から日本のスカパンクのシーンに取り入れられた。",
+"src": [
+[
+"https://rockinon.com/interview/detail/162599",
+"rockinon.com"
+],
+[
+"https://onecircle.jp/kemuri20th/relay-interview.html",
+"onecircle.jp"
+]
+]
+}
+},
+"folk_rock>heartland_rock": {
+"i": {
+"t": "ロックビートとエレキギターを土台にしたフォークロックの飾り気のない編成が、スリーコードとバックビートを基本にシンセサイザーを避けたハートランドロックのギターロックのサウンドに受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20160305123358/http://www.nytimes.com/1987/08/30/arts/heartland-rock-bruce-s-children.html?pagewanted=1",
+"web.archive.org"
+],
+[
+"https://www.britannica.com/art/folk-rock",
+"ブリタニカ"
+],
+[
+"https://www.allmusic.com/style/heartland-rock-ma0000012246",
+"AllMusic"
+]
+]
+},
+"c": {
+"t": "音楽は何かについてのものであるべきだという、ディランらに由来するフォークロックの態度が、失業や小さな町の衰退、幻滅、限られた機会、苦い郷愁といったハートランドロックの主題に受け継がれた。",
+"src": [
+[
+"https://web.archive.org/web/20160305123358/http://www.nytimes.com/1987/08/30/arts/heartland-rock-bruce-s-children.html?pagewanted=1",
+"web.archive.org"
+],
+[
+"https://www.allmusic.com/style/heartland-rock-ma0000012246",
+"AllMusic"
+],
+[
+"https://www.britannica.com/biography/Which-musicians-influenced-the-sound-of-Bruce-Springsteens-early-albums",
+"ブリタニカ"
+]
+]
+}
+},
+"two_tone_ska>ska_punk": {
+"r": {
+"t": "スカのオフビートにパンクの速さを組み合わせたツートーンスカのビートの扱い方が、アメリカのスカパンクのリズムに受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2021/apr/30/a-blur-of-legs-arms-and-adrenaline-the-astonishing-history-of-two-tone",
+"ガーディアン"
+],
+[
+"https://www.rollingstone.com/music/music-features/operation-ivy-energy-in-defense-of-ska-book-aaron-carnes-1162048/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Third_wave_ska",
+"ウィキペディア（英語）「Third wave ska」"
+]
+]
+},
+"i": {
+"t": "薄くて鋭いリズムギターのカッティングを中心にしたツートーンスカのサウンドとホーンセクションが、ボストンズなど2トーンの流れを守ったアメリカのスカパンクのバンド編成に受け継がれた。",
+"src": [
+[
+"https://www.britannica.com/topic/Two-Tone-Movement-1688309",
+"ブリタニカ"
+],
+[
+"https://www.rollingstone.com/music/music-features/operation-ivy-energy-in-defense-of-ska-book-aaron-carnes-1162048/",
+"rollingstone.com"
+],
+[
+"https://en.wikipedia.org/wiki/Third_wave_ska",
+"ウィキペディア（英語）「Third wave ska」"
+]
+]
+},
+"c": {
+"t": "人種の融合を掲げるツートーンスカの価値観が、1980年代末から90年代のアメリカのスカパンクのシーンに受け継がれた。",
+"src": []
+}
 }
 }
