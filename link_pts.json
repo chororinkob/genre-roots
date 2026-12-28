@@ -34319,5 +34319,181 @@
 ]
 ]
 }
+},
+"post_dubstep>future_bass": {
+"r": {
+"t": "ポストダブステップのハーフタイムに近いゆったりとしたビート感覚と、音数を切り詰めて間を生かすリズムの組み方が、フューチャーベースのドロップ前後に見られる静と動の作り方に受け継がれた。",
+"src": []
+},
+"h": {
+"t": "ポストダブステップで多用されたジャズやR&Bに通じるセブンスコードなど複雑な四和音の響きが、フューチャーベースの暖かく切ないコード進行の土台になった。",
+"src": []
+}
+},
+"uk_bass>post_dubstep": {
+"r": {
+"t": "UKベースに共通する、拍の頭をあえて外してシンコペーションを効かせたスウィング気味のビートパターンが、ポストダブステップのビートの骨格として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "UKベースで培われた、歪みを抑えて深く沈み込むサブベースの鳴らし方が、ポストダブステップの低音の質感として受け継がれた。",
+"src": []
+}
+},
+"post_dubstep>uk_bass": {
+"r": {
+"t": "ポストダブステップが持ち込んだ、音数を減らして空間的な間を強調する実験的なビートの組み方が、UKベースの中の多様なビートメイキングの一つの型として取り入れられた。",
+"src": []
+}
+},
+"fusion>liquid_dnb": {
+"h": {
+"t": "ジャズのハーモニーや浮遊するような雰囲気に通じる複雑なコード感覚が、リキッドDnBの滑らかなコード進行に受け継がれた。",
+"src": [
+[
+"https://www.masterclass.com/articles/liquid-drum-and-bass-guide",
+"masterclass.com"
+]
+]
+},
+"i": {
+"t": "ジャズフュージョンで多用されたローズ・ピアノ(エレクトリックピアノ)やサックスなど生楽器を思わせる柔らかい音色が、リキッドDnBのメロウな質感のサウンドに取り入れられた。",
+"src": []
+}
+},
+"techstep>neurofunk": {
+"r": {
+"t": "テックステップの硬く無機質なリズムの方向性が、キックとスネアを軸にしたシンプルなツーステップへ形を変えながら、ドラムマシンのように硬質なニューロファンクのビートへ受け継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://en.wikipedia.org/wiki/Neurofunk",
+"ウィキペディア（英語）「Neurofunk」"
+]
+]
+},
+"i": {
+"t": "テックステップの歪んだ金属質なベース音が、Ed Rush & Opticalらの手でより精密な制作技術によって磨き上げられ、複雑に音色が変化するシンセベースサウンドへと発展した。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Neurofunk",
+"ウィキペディア（英語）「Neurofunk」"
+]
+]
+},
+"c": {
+"t": "テックステップが持ち込んだダークで無機質な近未来の機械じみた世界観が、ニューロファンクのサイバーパンクを思わせる美学に受け継がれた。",
+"src": [
+[
+"https://www.thewire.co.uk/in-writing/essays/the-wire-300_simon-reynolds-on-the-hardcore-continuum_5_neurofunk-drum_n_bass-versus-speed",
+"thewire.co.uk「The Wire 300: Simon Reynolds on the Hard」"
+],
+[
+"https://www.beatportal.com/articles/4445-beatports-definitive-history-of-drum-bass",
+"beatportal.com"
+],
+[
+"https://en.wikipedia.org/wiki/Techstep",
+"ウィキペディア（英語）「Techstep」"
+]
+]
+}
+},
+"post_dubstep>deconstructed_club": {
+"r": {
+"t": "ポストダブステップで培われた、拍を規則正しく埋めずに間を生かすミニマルなビートの組み方が、デコンストラクテッド・クラブがビートを解体し非対称に組み直す手法の土台の一つになった。",
+"src": []
+},
+"i": {
+"t": "ポストダブステップの深く歪みを抑えたサブベースの処理が、デコンストラクテッド・クラブの低音の作り方に取り入れられた。",
+"src": []
+}
+},
+"brostep>drumstep": {
+"i": {
+"t": "ブロステップで確立した、ミッドレンジを強調し音程を大きく揺らすワブルベースの音作りが、ドラムステップのベースサウンドにも取り入れられた。",
+"src": []
+}
+},
+"darkcore_dnb>darkstep": {
+"r": {
+"t": "ダークコアの速く硬いブレイクビートと、不穏に裏拍を強調するシンコペーションのリズムが、ダークステップのビートの骨格として受け継がれた。",
+"src": []
+},
+"i": {
+"t": "ダークコアで使われたホラー映画を思わせるサンプル音声が、ダークステップの陰鬱な音色づくりに復活する形で受け継がれた。",
+"src": [
+[
+"https://darkstep.org/about/",
+"darkstep.org「About」"
+],
+[
+"https://en.wikipedia.org/wiki/Darkcore",
+"ウィキペディア（英語）「Darkcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Darkstep",
+"ウィキペディア（英語）「Darkstep」"
+]
+]
+},
+"c": {
+"t": "ダークコアが持つホラーやディストピアを連想させる陰鬱な世界観が、ダークステップの美学として受け継がれた。",
+"src": []
+}
+},
+"rnb>post_dubstep": {
+"v": {
+"t": "D'AngeloやStevie Wonderに連なるR&Bのファルセット歌唱が、ポストダブステップを率いたJames Blakeの歌い方に受け継がれた。",
+"src": [
+[
+"https://pitchfork.com/features/rising/8580-rising-james-blake/",
+"Pitchfork"
+],
+[
+"https://xlr8r.com/features/james-blake-the-mount-kimbie-collaborator-and-self-professed-joni-mitchell-fan-ushers-in-dubstep-s-r-b-drenched-sub-strain/",
+"xlr8r.com"
+]
+]
+},
+"c": {
+"t": "若い頃に親しんだ2000年代のR&Bを世代の記憶として敬意を込めて取り入れる姿勢が、James Blakeを通じてポストダブステップの作り方に受け継がれた。",
+"src": [
+[
+"https://www.theguardian.com/music/2010/apr/20/new-band-james-blake",
+"ガーディアン"
+],
+[
+"https://xlr8r.com/features/james-blake-the-mount-kimbie-collaborator-and-self-professed-joni-mitchell-fan-ushers-in-dubstep-s-r-b-drenched-sub-strain/",
+"xlr8r.com"
+]
+]
+}
+},
+"post_dubstep>alternative_rnb": {
+"v": {
+"t": "ポストダブステップで広まった、深いリバーブやエコーをかけて声を空間に溶け込ませる歌い方や、ささやくようなファルセットが、オルタナティブR&Bの歌唱に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "James Blakeの感情を深く掘り下げる表現が、FKA twigsらオルタナティブR&Bの世界観に受け継がれ、悲しみや絶望を扱うポップの流れを後押しした。",
+"src": [
+[
+"https://www.theguardian.com/music/2019/feb/05/james-blake-how-the-producer-became-black-americas-favourite-brit",
+"ガーディアン"
+]
+]
+}
 }
 }
