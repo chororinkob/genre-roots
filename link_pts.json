@@ -66980,5 +66980,427 @@
 "t": "コンテンポラリーR&Bに特徴的な、音を細かく崩して装飾するメリスマ(コブシを回すような節回し)の歌い方は、ジャパレゲの歌唱にも取り入れられた。",
 "src": []
 }
+},
+"chalga>manele": {
+"r": {
+"t": "ロマ音楽に由来するキューチェク系の、弾むようなダンスビートを継いだ。",
+"src": []
+},
+"h": {
+"t": "増二度を含むオリエンタル風の音階と、同じコード進行を繰り返しながら盛り上げていく曲の作りを継いだ。",
+"src": []
+},
+"i": {
+"t": "シンセサイザーの打ち込みにアコーディオンやクラリネットを重ねる音作りを継いだ。",
+"src": []
+},
+"v": {
+"t": "装飾的なメリスマを多用し、感情を強く込めて朗々と歌い上げる歌い方を継いだ。",
+"src": []
+},
+"c": {
+"t": "ロマ系の音楽家が担い手となり、結婚式や祝宴の場で演奏される民衆音楽という位置づけを継いだ。",
+"src": []
+}
+},
+"manele>chalga": {
+"r": {
+"t": "ロマ音楽に由来するキューチェク系の、弾むようなダンスビートを継いだ。",
+"src": []
+},
+"h": {
+"t": "増二度を含むオリエンタル風の音階と、同じコード進行を繰り返しながら盛り上げていく曲の作りを継いだ。",
+"src": []
+},
+"i": {
+"t": "アコーディオンやクラリネットにシンセサイザーの打ち込みを重ねる音作りを継いだ。",
+"src": []
+},
+"v": {
+"t": "装飾的なメリスマを多用し、感情を強く込めて朗々と歌い上げる歌い方を継いだ。",
+"src": []
+},
+"c": {
+"t": "ロマ系の音楽家が担い手となり、結婚式や祝宴の場で演奏される民衆音楽という位置づけを継いだ。",
+"src": []
+}
+},
+"field_recording>noise": {
+"i": {
+"t": "環境音や生活音をそのまま録音し、加工せずに一つの音素材として作品に取り込む発想を継いだ。",
+"src": []
+},
+"c": {
+"t": "日常にあるありのままの音を、芸術の素材としてそのまま提示する姿勢を継いだ。",
+"src": []
+}
+},
+"gregorian_chant>a_cappella": {
+"v": {
+"t": "伴奏の楽器を用いず、声だけで歌う歌い方を継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"c": {
+"t": "教会の典礼という宗教的な場で歌われる、無伴奏の歌という位置づけを継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/What-did-a-cappella-originally-mean-and-why-were-some-Renaissance-a-cappella-works-not-truly-unaccompanied",
+"ブリタニカ"
+],
+[
+"https://www.britannica.com/art/Gregorian-chant",
+"ブリタニカ"
+]
+]
+}
+},
+"barbershop>a_cappella": {
+"h": {
+"t": "属七の和音を基調とする、バーバーショップ・セブンスと呼ばれる密集したハーモニーを、ア・カペラの一つの流れであるバーバーショップの和声として受け継いだ。",
+"src": [
+[
+"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/barbershop-quartets",
+"encyclopedia.com「Barbershop Quartets」"
+],
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+],
+[
+"https://en.wikipedia.org/wiki/Barbershop_music",
+"ウィキペディア（英語）「Barbershop music」"
+],
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"v": {
+"t": "3つの声部が主旋律を歌う第4の声に寄り添って和声を付ける、密なクローズハーモニーの歌い方を継いだ。",
+"src": [
+[
+"https://www.britannica.com/art/barbershop-quartet-singing",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/A_cappella",
+"ウィキペディア（英語）「A cappella」"
+]
+]
+},
+"c": {
+"t": "床屋や路上、酒場など、仲間内で気軽に声を合わせて歌う大衆文化を継いだ。その担い手の中心はアフリカ系アメリカ人だった。",
+"src": [
+[
+"https://www.britannica.com/art/barbershop-quartet-singing",
+"ブリタニカ"
+],
+[
+"https://timeline.carnegiehall.org/stories/african-americans-and-barbershop-harmony",
+"timeline.carnegiehall.org"
+]
+]
+}
+},
+"big_beat>electro_swing": {
+"r": {
+"t": "ブレイクビーツを土台に、短いループを繰り返し重ねて曲を組み立てる刻み方を継いだ。",
+"src": []
+},
+"i": {
+"t": "古いレコードから音を切り出して加工する、何でもありのサンプリング手法を継いだ。素材として使うのは主にスウィング・ジャズ期の録音である。",
+"src": [
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_swing",
+"ウィキペディア（英語）「Electro swing」"
+]
+]
+},
+"c": {
+"t": "過去の録音を新しい文脈で鳴らし直し、クラブで踊らせる音楽として提示する姿勢を継いだ。",
+"src": [
+[
+"https://www.vice.com/en/article/big-beat-history-influence-prodigy-fatboy-slim/",
+"vice.com"
+],
+[
+"https://en.wikipedia.org/wiki/Electro_swing",
+"ウィキペディア（英語）「Electro swing」"
+]
+]
+}
+},
+"a_cappella>christmas_music": {
+"h": {
+"t": "複数の声部を重ねて密な響きを作る、ハーモニーの組み方を継いだ。",
+"src": []
+},
+"v": {
+"t": "無伴奏で声を合わせて歌う、斉唱・合唱の歌い方を継いだ。",
+"src": []
+}
+},
+"christmas_music>a_cappella": {
+"h": {
+"t": "クリスマスキャロルに伝わる素朴な賛美歌調のコード進行を、複数パートに編曲する際の土台として取り込んだ。",
+"src": []
+},
+"v": {
+"t": "キャロルを多声で歌い継ぐ合唱の歌い方を取り込んだ。",
+"src": []
+}
+},
+"musical_theatre>christmas_music": {
+"h": {
+"t": "ii-V-Iを含む、ジャズ・スタンダードに通じる洗練されたコード進行を継いだ。",
+"src": []
+},
+"i": {
+"t": "オーケストラ編成でストリングスを厚く重ねる、劇場的な伴奏の音を継いだ。",
+"src": []
+},
+"v": {
+"t": "物語の感情を込めて歌い上げる、劇中歌としての表現豊かな歌い方を継いだ。",
+"src": []
+},
+"c": {
+"t": "映画のミュージカルで歌われた劇中歌が、その映画を離れて世の中に広く親しまれる定番曲になるという広まり方を継いだ。",
+"src": [
+[
+"https://www.psychologytoday.com/us/blog/your-musical-self/201112/a-brief-history-of-holiday-music-crooners-movies-and-novelty-songs",
+"psychologytoday.com"
+],
+[
+"https://www.kpbs.org/news/2025/12/15/the-hidden-history-of-white-christmas",
+"kpbs.org"
+]
+]
+}
+},
+"merseybeat>japanese_folk": {
+"h": {
+"t": "ポップスらしい明快なコード進行と、サビで転調を仕掛ける曲作りを継いだ。",
+"src": []
+},
+"i": {
+"t": "エレキギター・ベース・ドラムで編成するバンドサウンドを継いだ。",
+"src": []
+},
+"c": {
+"t": "若者が自分たちでバンドを組み、洋楽への憧れから曲作りを始めるという気風を継いだ。",
+"src": []
+}
+},
+"japanese_folk>new_music": {
+"h": {
+"t": "アコースティックギターの弾き語りを基調とする、シンプルなコード進行を継いだ。",
+"src": []
+},
+"v": {
+"t": "自分の心情をありのままに歌にのせる、飾らない歌い方を継いだ。",
+"src": [
+[
+"https://kotobank.jp/word/ニューミュージック-3215508",
+"コトバンク「ニューミュージック」"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+},
+"c": {
+"t": "政治色を薄め、個人の内面を歌う姿勢を継いだ。ただし歌詞の内容は、素朴な生活感から離れ、都会的で洗練された方向に変わった。",
+"src": [
+[
+"https://www.musicfirst.biz/news/newmusic/",
+"musicfirst.biz"
+],
+[
+"https://ja.wikipedia.org/wiki/ニューミュージック",
+"ウィキペディア（日本語）「ニューミュージック」"
+]
+]
+}
+},
+"japanese_folk>shonan_sound": {
+"h": {
+"t": "フォーク由来の、明るく素直なコード進行を継いだ。",
+"src": []
+},
+"i": {
+"t": "アコースティックギターを中心とした、軽やかなサウンドを継いだ。",
+"src": []
+},
+"v": {
+"t": "飾り気のない、語りかけるような親しみやすい歌い方を継いだ。",
+"src": []
+}
+},
+"japanese_hardcore>noise": {
+"i": {
+"t": "過剰に歪ませたギターや機材から出る、暴力的な音の質感を継いだ。",
+"src": []
+},
+"v": {
+"t": "叫び声に近いシャウトの発声を継いだ。",
+"src": []
+}
+},
+"noise>onkyo": {
+"i": {
+"t": "フィードバックや回路雑音、サンプラーのサイン波、ターンテーブルなど、電子機材を直接の音源とする手法を継いだ。ただし音量は、ノイズの大音量とは逆に極小音量へ向けた。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/10/off-site-improvised-music-from-japan/",
+"daily.redbullmusicacademy.com「Off Site: Improvised Music From Japan」"
+],
+[
+"https://www.perfectcircuit.com/signal/history-of-onkyo",
+"perfectcircuit.com「Perspectives on Onkyo: Discovering Sound」"
+]
+]
+},
+"c": {
+"t": "音を『演奏』ではなく『音響』として差し出す姿勢を、ノイズの熱気の強さへの反動を抱えながらも受け継いだ。",
+"src": [
+[
+"https://daily.redbullmusicacademy.com/2014/10/off-site-improvised-music-from-japan/",
+"daily.redbullmusicacademy.com「Off Site: Improvised Music From Japan」"
+],
+[
+"https://www.perfectcircuit.com/signal/history-of-onkyo",
+"perfectcircuit.com「Perspectives on Onkyo: Discovering Sound」"
+],
+[
+"https://en.wikipedia.org/wiki/Onkyokei",
+"ウィキペディア（英語）「Onkyokei」"
+]
+]
+}
+},
+"doujin_music>artcore": {
+"c": {
+"t": "音楽ゲームを中心とする同人音楽シーンの中で曲を作り、頒布するという出自を継いだ。",
+"src": [
+[
+"https://ja.wikipedia.org/wiki/アートコア",
+"ウィキペディア（日本語）「アートコア」"
+]
+]
+}
+},
+"doujin_music>nerdcore_techno": {
+"i": {
+"t": "ゲーム機の音源やアニメの台詞を切り貼りするサンプリングの音作りを継いだ。",
+"src": []
+},
+"c": {
+"t": "CDを自主制作し、同人即売会で頒布するという流通のあり方を継いだ。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+],
+[
+"https://daily.redbullmusicacademy.com/2015/01/j-core-feature",
+"daily.redbullmusicacademy.com「A Kick in the Kawaii: Inside the World o」"
+],
+[
+"https://en.wikipedia.org/wiki/J-core",
+"ウィキペディア（英語）「J-core」"
+]
+]
+}
+},
+"nerdcore_techno>doujin_music": {
+"i": {
+"t": "ゲーム音源やアニメの台詞をサンプリングして貼り合わせる手法が、ネットレーベルやアニソンのブートレグ、J-CORE系のレーベルといった同人音楽の周辺シーンに広がった。",
+"src": [
+[
+"https://avyss-magazine.com/2021/10/31/31420/",
+"avyss-magazine.com「AVYSS magazine » What is “ナードコア” / “J-CO」"
+]
+]
+}
+},
+"doujin_music>a_pop": {
+"i": {
+"t": "既存の曲をアレンジしたカバーを、弾き語りや打ち込みの伴奏で作る『歌ってみた』の音作りを継いだ。",
+"src": []
+},
+"c": {
+"t": "二次創作やアレンジを気軽に発表する文化が、A-POPの曲目の裾野を広げた。",
+"src": []
+}
+},
+"noise>japanoise": {
+"i": {
+"t": "フィードバックや過剰な歪みを用いた、耳をつんざくハーシュな音響を継いだ。",
+"src": [
+[
+"https://mixmag.asia/feature/japanoise-genre-history-japan-noise-metal-rock-electronica",
+"mixmag.asia"
+],
+[
+"https://en.wikipedia.org/wiki/Japanoise",
+"ウィキペディア（英語）「Japanoise」"
+],
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+]
+]
+},
+"c": {
+"t": "欧米のノイズミュージックが持つ音の衝撃を取り込みながら、日本のパンクや関西ノーウェイヴの流れから独自のシーンを作り上げた。",
+"src": [
+[
+"https://mixmag.asia/feature/japanoise-genre-history-japan-noise-metal-rock-electronica",
+"mixmag.asia"
+],
+[
+"https://daily.redbullmusicacademy.com/2014/10/birth-of-noise-in-japan-feature/",
+"daily.redbullmusicacademy.com「The Birth of Noise in Japan」"
+],
+[
+"https://sabukaru.online/articles/distortion-amp-destruction-a-deep-look-into-japanese-noise-music",
+"sabukaru.online"
+]
+]
+}
+},
+"japanoise>noise": {
+"i": {
+"t": "メルツバウらに代表される、音圧を極限まで上げた持続的なハーシュノイズの音響が、ノイズミュージック全体の音の基準の一つになった。",
+"src": [
+[
+"https://theworld.org/stories/2013/08/15/can-noise-be-music",
+"theworld.org"
+],
+[
+"https://en.wikipedia.org/wiki/Harsh_noise",
+"ウィキペディア（英語）「Harsh noise」"
+],
+[
+"https://en.wikipedia.org/wiki/Japanoise",
+"ウィキペディア（英語）「Japanoise」"
+]
+]
+}
 }
 }
