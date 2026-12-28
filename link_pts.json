@@ -66190,5 +66190,265 @@
 ]
 ]
 }
+},
+"morna>coladeira": {
+"r": {
+"t": "モルナの、ゆったりとした遅い2拍子のリズムを土台に、音価を半分にしてテンポを大きく上げたことで、コラデイラの弾むような踊りのリズムが生まれた。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/koladera/",
+"eng.caboverdeamusica.online「Koladera」"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+],
+[
+"https://en.wikipedia.org/wiki/Morna_(music)",
+"ウィキペディア（英語）「Morna (music)」"
+]
+]
+},
+"h": {
+"t": "モルナで使われていた、主和音・下属和音・主和音・属七と巡る五度圏のコード進行が、コラデイラにも受け継がれた。さらにB.レザが取り入れた経過和音も、コラデイラの和声に伝わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+],
+[
+"https://en.wikipedia.org/wiki/Morna_(music)",
+"ウィキペディア（英語）「Morna (music)」"
+]
+]
+},
+"v": {
+"t": "モルナで歌われていた、物語るように抑揚をつけるクレオール語(クリオウロ)の歌唱と、主旋律と合いの手が掛け合う形式が、コラデイラの歌唱にも引き継がれた。",
+"src": []
+},
+"c": {
+"t": "モルナが演奏されていたカーボベルデのダンスホールという社交の場を、コラデイラがそのまま引き継いだ。単調になっていたモルナの哀愁に対し、より陽気で快活な気分を求める聴衆の要望が、同じ場で新しい性格の音楽を育てた。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/koladera/",
+"eng.caboverdeamusica.online「Koladera」"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+}
+},
+"funana>morna": {
+"c": {
+"t": "1975年の独立後、新政府がフナナーをアフリカ系の出自を体現する国の代表音楽として奨励したことで、カーボベルデ音楽全体でアフリカ系のルーツを見直す機運が強まり、その気運はモルナの演奏のあり方にも及んだ。",
+"src": []
+}
+},
+"coladeira>funana": {
+"r": {
+"t": "独立後にブリムンドから分かれて結成されたフィナソンが、コラデイラの軽快な踊りのリズムをフナナーの演奏に取り入れ、両者を組み合わせた『フナコラ』という新しいリズムの音楽を作った。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Music_of_Cape_Verde",
+"ウィキペディア（英語）「Music of Cape Verde」"
+],
+[
+"https://en.wikipedia.org/wiki/Funaná",
+"ウィキペディア（英語）「Funaná」"
+]
+]
+},
+"v": {
+"t": "コラデイラの明るく語りかけるような歌い方が、復興期のフナナーの演奏にも取り入れられ、聞きやすい歌唱表現が加わった。",
+"src": []
+}
+},
+"funana>coladeira": {
+"r": {
+"t": "フナナー特有の、フェルロ(金属製のスクレイパー)で刻む速いシンコペーションのリズムが、コラデイラの伴奏にも取り入れられ、躍動感のあるアレンジを生んだ。",
+"src": []
+},
+"v": {
+"t": "フナナーの、日常生活や社会を題材にした率直で力強い歌い方が、コラデイラの歌詞世界や歌唱表現に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "独立運動のなかでフナナーがカーボベルデを代表する音楽として見直されたことで、コラデイラを含む大衆音楽全体が、アフリカ系のルーツを誇るものとして捉え直された。",
+"src": []
+}
+},
+"roots_rock>swamp_rock": {
+"i": {
+"t": "ザ・バンドらルーツ・ロックが追求した、歪みを抑えたアコースティックな質感とオルガンを交えた渋い音作りが、スワンプ・ロックのバンドにも素朴な音色づくりを促した。",
+"src": []
+},
+"c": {
+"t": "都会のロックから離れ、カントリーやブルースなどアメリカ南部の伝統に回帰するルーツ・ロックの姿勢が、ルイジアナの湿地帯を描くスワンプ・ロックの世界観を後押しした。",
+"src": []
+}
+},
+"swamp_rock>roots_rock": {
+"i": {
+"t": "クリーデンス・クリアウォーター・リバイバルらが作り上げた、リバーブとトレモロを効かせた湿った質感のギターサウンドが、後のルーツ・ロックのバンドが参照する『アメリカ南部らしい音』の基準の一つになった。",
+"src": []
+},
+"c": {
+"t": "スワンプ・ロックが描いたルイジアナの湿地帯の土着の世界観が、都会のロックへの対抗軸として、ルーツ・ロック全体がアメリカの地域文化に根ざす方向を強めた。",
+"src": []
+}
+},
+"flamenco>rebetiko": {
+"r": {
+"t": "ヒオティス以降、フラメンコのリズムの要素が、ルンバやマンボなどラテンアメリカ系の音楽とともにレベティコ(ブズーキ音楽)の演奏に取り入れられ、新しい曲調を生んだ。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Rebetiko",
+"ウィキペディア（英語）「Rebetiko」"
+]
+]
+},
+"h": {
+"t": "フラメンコやルンバで使われる西洋の機能和声の進行が、ヒオティス以降のレベティコのハーモニーに取り入れられ、伝統的なマカーム旋法から離れたポピュラー音楽の響きを生んだ。",
+"src": []
+},
+"c": {
+"t": "ヒオティス以降、フラメンコを含むラテン・ジャズなど複数の外国の音楽文化が取り入れられたことで、レベティコ(ライコ)は幅広い様式を取り込む国際的な大衆音楽へと変わった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Manolis_Chiotis",
+"ウィキペディア（英語）「Manolis Chiotis」"
+]
+]
+}
+},
+"flamenco>nueva_cancion": {
+"v": {
+"t": "フラメンコのカンテ・ホンド(深い歌)で培われた、感情を激しく込めて訴えかけるように歌う表現が、ヌエバ・カンシオンの抵抗歌に切実な訴えの歌唱表現をもたらした。",
+"src": []
+},
+"c": {
+"t": "フラメンコの歌い手だったメネセ、モレンテ、ヘレナらが、カンテ・ホンド(深い歌)を社会告発の手段として用いたことで、フラメンコに込められた抑圧された者の嘆きと抵抗の精神が、スペインのヌエバ・カンシオンの掲げる政治的な抵抗の精神と結びついた。",
+"src": [
+[
+"https://crec-paris3.fr/wp-content/uploads/2022/04/JE-cantautores-2015.pdf",
+"crec-paris3.fr"
+],
+[
+"https://www.britannica.com/art/nueva-cancion",
+"ブリタニカ"
+]
+]
+}
+},
+"noise>deconstructed_club": {
+"r": {
+"t": "ノイズ・ミュージックが持つ、定型のビートを崩し予測のつかないリズムパターンを作る発想が、デコンストラクテッド・クラブの不規則で分解されたビート構造に取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ノイズ・ミュージックのハーシュな歪みやフィードバック、過剰なディストーション処理という音響の荒々しさが、デコンストラクテッド・クラブの金属質で刺々しい音響処理に取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ノイズ・ミュージックが培ってきた、既存の音楽の美意識を壊す前衛の姿勢が、デコンストラクテッド・クラブがクラブ・ミュージックの定型を壊す運動の精神の土台になった。",
+"src": []
+}
+},
+"polka>tejano": {
+"r": {
+"t": "ポルカのリズムは、テハーノの最初の形態であるコンフントの基本リズムの一つとして取り入れられた。ただし、ドイツ系音楽に特徴的な低音のオンパ・オンパはアコーディオンではなくバホ・セストが支え、ポルカの伴奏の型がそのまま用いられたわけではなかった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+],
+[
+"https://www.britannica.com/art/Tejano-music",
+"ブリタニカ"
+],
+[
+"https://historynet.com/conjunto/",
+"historynet.com「Conjunto: The Best Kind of Cultural Coll」"
+]
+]
+},
+"i": {
+"t": "ドイツ系・ポーランド系・チェコ系移民が持ち込んだボタン式アコーディオンの音色が、テハーノの最初の形態であるコンフントの主旋律楽器として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/Tejano-music",
+"ブリタニカ"
+],
+[
+"https://www.npr.org/2011/06/03/136891051/texas-gets-the-accordion-bug-and-never-looks-back",
+"npr.org"
+]
+]
+},
+"c": {
+"t": "欧州系移民の舞踏会の文化と、メヒコ系住民のコリードやマリアッチの伝統が接触し、テキサス国境地帯ならではの混成文化を生んだ。",
+"src": [
+[
+"https://www.britannica.com/art/Tejano-music",
+"ブリタニカ"
+],
+[
+"https://www.npr.org/2011/06/03/136891051/texas-gets-the-accordion-bug-and-never-looks-back",
+"npr.org"
+],
+[
+"https://historynet.com/conjunto/",
+"historynet.com「Conjunto: The Best Kind of Cultural Coll」"
+],
+[
+"https://en.wikipedia.org/wiki/Tejano_music",
+"ウィキペディア（英語）「Tejano music」"
+]
+]
+}
+},
+"instrumental_rock>eleki": {
+"r": {
+"t": "ザ・ベンチャーズのドラムとベースが刻む、ストレートで力強いロックのビートが、日本のエレキ・バンドの基本リズムとして取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ザ・ベンチャーズの、トレモロとリバーブを効かせたテケテケと形容されるエレキギターの音色が、日本のエレキ・サウンドの象徴として定着した。",
+"src": [
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+],
+[
+"https://www.norecessmagazine.com/single-post/2018/10/23/a-loving-glance-at-takeshi-terauchi-japans-king-of-the-electric-guitar",
+"norecessmagazine.com"
+],
+[
+"https://ja.wikipedia.org/wiki/ザ・ベンチャーズ",
+"ウィキペディア（日本語）「ザ・ベンチャーズ」"
+]
+]
+},
+"c": {
+"t": "歌手を立てずギター一本を主役にするインストゥルメンタル・ロックのスタイルが、1965年のベンチャーズ来日を機に、若者文化としてのエレキ・ブームを巻き起こした。",
+"src": [
+[
+"https://daily.bandcamp.com/features/terauchi-takeshi-eleki-bushi-1966-1974-feature",
+"daily.bandcamp.com"
+],
+[
+"https://faroutmagazine.co.uk/how-the-ventures-became-the-biggest-american-band-in-japan/",
+"faroutmagazine.co.uk"
+]
+]
+}
+},
+"cajun>swamp_rock": {
+"c": {
+"t": "ルイジアナのケイジャン(アカディアン系移民)が持つ、湿地帯の暮らしに根ざしたフランス語系クレオールの独特な文化が、スワンプ・ロックが描くルイジアナの土着の世界観の土台の一部になった。",
+"src": []
+}
 }
 }
