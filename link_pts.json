@@ -63910,5 +63910,381 @@
 "t": "パンデイロやクイーカ、スルドといったサンバの打楽器の音色が、ブラジリアン・ジャズの編成に取り入れられた。",
 "src": []
 }
+},
+"norteno>corrido": {
+"r": {
+"t": "ノルテーニョで定着したポルカ由来の2拍子の弾む刻みが、コリードの演奏にも取り入れられた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/corridos",
+"tshaonline.org"
+],
+[
+"https://www.nps.gov/articles/corridos-stories-told-through-song.htm",
+"nps.gov"
+]
+]
+},
+"i": {
+"t": "ノルテーニョの標準編成であるボタン式アコーディオン、バホセクスト、ベース、ドラムの音色が、コリードを演奏する際の主な形のひとつとして取り入れられた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/corridos",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+]
+]
+},
+"v": {
+"t": "ノルテーニョで培われた、二人の歌い手が三度や六度の音程でハモる男声デュエットの歌い方が、コリードの歌唱にも取り入れられた。",
+"src": []
+}
+},
+"mariachi>norteno": {
+"v": {
+"t": "マリアッチで培われた、感情を込めて朗々と歌い上げ、合いの手に叫び声(グリート)を挟む熱のこもった歌い方が、ノルテーニョの歌唱スタイルにも取り入れられた。",
+"src": []
+},
+"c": {
+"t": "マリアッチが築いた、メキシコの国民的アイデンティティを象徴する音楽という位置づけや、愛国心とロマンティックな感傷を重んじる世界観が、ノルテーニョの文化のとらえ方にも影響した。",
+"src": []
+}
+},
+"zouk>kizomba": {
+"r": {
+"t": "ズークが持つゆったりと落ち着いたリズムが、テンポの速いセンバと組み合わさり、キゾンバのゆっくりと体を寄せ合って踊れるグルーヴを生み出した。",
+"src": [
+[
+"https://capaciousjournal.com/media/105",
+"capaciousjournal.com"
+]
+]
+},
+"i": {
+"t": "ズークに触発された低音の強いサウンドが、キゾンバの音色にも取り入れられた。",
+"src": [
+[
+"https://capaciousjournal.com/media/105",
+"capaciousjournal.com"
+]
+]
+},
+"c": {
+"t": "センバの踊りを土台にしつつ、ズークの落ち着いたリズムが加わったことで、キゾンバはより親密で色気のあるパートナーダンスとしての性格を帯びるようになった。",
+"src": [
+[
+"https://capaciousjournal.com/media/105",
+"capaciousjournal.com"
+]
+]
+}
+},
+"norteno>tejano": {
+"r": {
+"t": "ポルカに由来する弾む2拍子の刻みと、3拍子のワルツのグルーヴが、国境を挟んだ両方の演奏スタイルで共有され、互いの曲作りに取り入れられた。",
+"src": [
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+],
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+]
+]
+},
+"i": {
+"t": "ボタン式アコーディオンが奏でる高音のメロディーラインと、バホセクストが支える低音の伴奏という編成が、双方に共通する基本の音色になった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+],
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+]
+]
+},
+"c": {
+"t": "テキサスとメキシコにまたがる国境地帯の移民・労働者コミュニティの暮らしが、双方の音楽が育つ共通の土台になった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+]
+]
+}
+},
+"tejano>norteno": {
+"r": {
+"t": "ポルカに由来する弾む2拍子の刻みと、3拍子のワルツのグルーヴが、国境を挟んだ両方の演奏スタイルで共有され、互いの曲作りに取り入れられた。",
+"src": [
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+]
+]
+},
+"i": {
+"t": "ボタン式アコーディオンが奏でる高音のメロディーラインと、バホセクストが支える低音の伴奏という編成が、双方に共通する基本の音色になった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+]
+]
+},
+"c": {
+"t": "テキサスとメキシコにまたがる国境地帯の移民・労働者コミュニティの暮らしが、双方の音楽が育つ共通の土台になった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://dokumen.pub/between-norteo-and-tejano-conjunto-music-tradition-and-culture-at-the-us-mexico-border-1793638985-9781793638984-b-6811659.html",
+"dokumen.pub"
+]
+]
+}
+},
+"zouk>funana": {
+"r": {
+"t": "ズークなど他のダンスのリズムが混ざり込んだことで、1990年代から2000年代にかけてフナナーのテンポはより速くなった。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/funana/",
+"eng.caboverdeamusica.online「Funaná」"
+]
+]
+},
+"i": {
+"t": "ズークの影響のもとで、フナナーの伝統楽器だったガイタ(ディアトニックアコーディオン)が、一時期シンセサイザーなど鍵盤楽器に置き換えられた。",
+"src": []
+},
+"c": {
+"t": "ズークが広めたカリブ海系のダンスクラブ文化が、フナナーの演奏される場を農村の祭りから都市部のダンスホールへと広げた。",
+"src": []
+}
+},
+"ghazal>taarab": {
+"h": {
+"t": "アラブ音楽のマカームに基づく旋法が、タアラブの旋律やコード進行の骨格として取り入れられた。",
+"src": []
+},
+"v": {
+"t": "ガザルに見られる、言葉を長く伸ばして装飾するメリスマ豊かな朗唱の歌い方が、タアラブの歌唱スタイルに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ガザルが詠う恋愛や離別を叙情豊かに歌い上げる宮廷詩の世界観が、タアラブの歌詞のテーマとして受け継がれた。",
+"src": []
+}
+},
+"polka>norteno": {
+"r": {
+"t": "ヨーロッパ起源のポルカの弾むような2拍子のリズムが、ノルテーニョの演奏スタイルに取り入れられた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+]
+]
+},
+"i": {
+"t": "移民が広めたボタン式(ディアトニック)アコーディオンの音色が、ノルテーニョの主役の楽器として定着した。",
+"src": [
+[
+"https://www.britannica.com/art/norteno",
+"ブリタニカ"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+]
+]
+},
+"c": {
+"t": "中欧系移民コミュニティの社交ダンスの習慣が、メキシコ北部の国境地帯の大衆文化に取り込まれた。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+]
+]
+}
+},
+"ranchera>norteno": {
+"r": {
+"t": "ランチェラの持つ遅いワルツ調や速いポルカ調の楽曲が、ノルテーニョにも取り入れられ、「ヴァルス・ランチェラ」として主要な演奏形のひとつになった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/texas-mexican-conjunto",
+"tshaonline.org"
+],
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://www.britannica.com/art/Tejano-music",
+"ブリタニカ"
+]
+]
+},
+"c": {
+"t": "ランチェラが歌う農村や牧場暮らしへの郷愁という世界観が、ノルテーニョの歌詞のテーマに受け継がれ、労働者階級の牧場の過去と結びついた心情を映す失恋の歌が定番になった。",
+"src": [
+[
+"https://www.tshaonline.org/handbook/entries/musica-nortena",
+"tshaonline.org"
+],
+[
+"https://en.wikipedia.org/wiki/Norteño_(music)",
+"ウィキペディア（英語）「Norteño (music)」"
+]
+]
+}
+},
+"corrido>norteno": {
+"v": {
+"t": "コリードの、実在の事件や人物を淡々と語るように歌う語り口が、ノルテーニョの歌唱スタイルに受け継がれた。",
+"src": []
+},
+"c": {
+"t": "事件や英雄の物語を歌にして語り継ぐ口承の民衆史という伝統が、ノルテーニョの歌詞世界の土台になった。",
+"src": [
+[
+"https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=3021&context=open_etd",
+"scholarworks.utep.edu"
+],
+[
+"https://www.nps.gov/articles/corridos-stories-told-through-song.htm",
+"nps.gov"
+]
+]
+}
+},
+"corrido>tejano": {
+"v": {
+"t": "コリードの、物語を順序立てて語るように歌う叙事詩の語り口が、テハーノの歌い方に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "実話や世の中の出来事を歌にして記録し語り継ぐ民衆文化が、テハーノの歌詞世界の土台になった。",
+"src": [
+[
+"https://www.cowboysindians.com/2020/03/timeline-of-tejano-music/",
+"cowboysindians.com"
+],
+[
+"https://en.wikipedia.org/wiki/Tejano_music",
+"ウィキペディア（英語）「Tejano music」"
+]
+]
+}
+},
+"zouk>coladeira": {
+"r": {
+"t": "ズークの打楽器が刻む繰り返しのアクセントパターンが、コラデイラの曲にもそのまま取り入れられた。",
+"src": [
+[
+"https://www.researchgate.net/publication/237472013_Popular_music_and_cultural_identity_in_the_Cape_Verdean_post-Colonial_diaspora",
+"researchgate.net"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+},
+"h": {
+"t": "ズークの影響が強い変種のコラデイラでは、和声進行の型が多様になり、従来の五度圏に基づく構造はほとんど見られなくなった。曲の構造も、主節とルフランが交替するこれまでの形とは違うものになった。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+},
+"i": {
+"t": "ズークで使われていたシンセサイザーや電子ドラムマシンを中心とする編成が、コラデイラの演奏にも取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/zouk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Coladeira",
+"ウィキペディア（英語）「Coladeira」"
+]
+]
+},
+"c": {
+"t": "ズークの影響のもとで、コラデイラから「コラ・ズーク」という混成ジャンルが生まれた。これは在外カーボベルデ人のディアスポラの若者に向けたクラブ音楽として広まり、新しい世代の音楽文化を形作った。",
+"src": [
+[
+"https://eng.caboverdeamusica.online/koladera/",
+"eng.caboverdeamusica.online「Koladera」"
+],
+[
+"https://www.researchgate.net/publication/237472013_Popular_music_and_cultural_identity_in_the_Cape_Verdean_post-Colonial_diaspora",
+"researchgate.net"
+]
+]
+}
+},
+"kompa>zouk": {
+"r": {
+"t": "コンパなどを含む「ミズィック・ズーク」で共有されていたカリブ海に共通する3-3-2型のリズムパターンが、ズークの土台となるリズムのひとつとして取り入れられた。",
+"src": [
+[
+"https://www.britannica.com/art/zouk",
+"ブリタニカ"
+],
+[
+"https://en.wikipedia.org/wiki/Compas",
+"ウィキペディア（英語）「Compas」"
+]
+]
+}
+},
+"corrido>ranchera": {
+"v": {
+"t": "コリードの、物語を語るように歌う叙事詩の語り口が、物語性のあるランチェラの楽曲に受け継がれた。",
+"src": []
+},
+"c": {
+"t": "実話や伝説を歌にして語り継ぐコリードの民衆文化が、ランチェラの歌詞世界の土台になった。",
+"src": []
+}
 }
 }
