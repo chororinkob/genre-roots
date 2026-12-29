@@ -321,6 +321,11 @@ function nz(s){
     .replace(/×/g, 'x');   // 「DAOKO×米津玄師」と「DAOKO x 米津玄師」を同じにする
 }
 // ① 辞典の曲から探す（曲名が同じ・頭が同じ・含む・1文字違い、または歌手名が含む）
+var THUMB = null;
+function thumbOf(t, a){
+  if (!REP) return ''; if (!THUMB) { THUMB = {}; REP.forEach(function(x){ if (x[3]) { var k = nz(x[0]) + '|' + nz(x[1]); if (!THUMB[k]) THUMB[k] = x[3]; } }); }
+  return THUMB[nz(t) + '|' + nz(a)] || '';
+}
 function localHits(q){
   var k = nz(q); if (k.length < 2) return [];
   var seen = {}, out = [];
@@ -331,7 +336,10 @@ function localHits(q){
       else if (k.length >= 2 && t.indexOf(k) > 0) sc = 50; else if (a === k) sc = 60; else if (k.length >= 2 && a.indexOf(k) >= 0) sc = 40;
       if (!sc) return;
       var key = t + '|' + a; if (seen[key]) return; seen[key] = 1;
-      out.push({t: x[0], a: x[1], g: x[2], sc: sc + (src[1] === 'db' ? 1 : 0)});
+      // 【2026-12-29 チョロさん】動画がある曲は、その動画のサムネイルをジャケットの代わりに出す（rep_index.json の4つ目の欄）。
+      //   song_db.json の曲は、同じ曲名・歌手の代表曲に動画があればそれを使う。動画が無い曲は無地のまま
+      var vid = src[1] === 'rep' ? x[3] : thumbOf(x[0], x[1]);
+      out.push({t: x[0], a: x[1], g: x[2], sc: sc + (src[1] === 'db' ? 1 : 0), img: vid ? 'https://i.ytimg.com/vi/' + vid + '/default.jpg' : ''});
     });
   });
   out.sort(function(p, q2){ return q2.sc - p.sc; });
@@ -511,6 +519,13 @@ function search(q, out, st, onSong){
       if (my !== seq) return;
       tell('cand_' + used);
       var all = r[0], songs = all.slice(0, 15), k = nz(q);
+      // 【2026-12-29 チョロさん】辞典の段で写真が無い曲は、外の音楽データベースから同じ曲（曲名・歌手が同じ）の写真が届いていれば、それを借りて出す
+      var art = {}; all.forEach(function(s){ if (s.img) { var k2 = nz(s.t) + '|' + nz(s.a); if (!art[k2]) art[k2] = s.img; } });
+      loc.forEach(function(s){ if (!s.img) s.img = art[nz(s.t) + '|' + nz(s.a)] || ''; });
+      Array.prototype.forEach.call(out.querySelectorAll('.sec:first-child .row.song'), function(el){
+        var im = art[nz(el.getAttribute('data-t')) + '|' + nz(el.getAttribute('data-a'))], ph = el.querySelector('.noimg');
+        if (im && ph) { var ig = document.createElement('img'); ig.src = im; ig.alt = ''; ig.loading = 'lazy'; ph.replaceWith(ig); }
+      });
       // ウィキペディアの曲の記事から見つけた曲を、配信ストアの候補の後ろに足す（同じ曲・辞典の段にある曲は足さない）
       var have = {}; songs.concat(loc).forEach(function(s){ have[nz(s.t) + '|' + nz(s.a)] = 1; });
       //   曲名がぴったり同じものは、配信ストアの「曲名がぴったり同じ曲」のすぐ後ろに入れる（一番下だと見つけにくい。チョロさんの指摘）
