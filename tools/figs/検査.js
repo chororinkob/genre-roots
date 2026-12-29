@@ -90,6 +90,12 @@ async function 画面の検査(p, 範囲) {
     let 空 = 0;
     for (const el of document.querySelectorAll('.noimg, [class*="noimg" i], [class*="no-img" i], [class*="placeholder" i]')) {
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') continue;
+      // 【2026-12-29 チョロさん】「辞典で判定済みの曲」の段は、辞典にジャケット写真が無いので本番でも無地の四角。作りどおりなので数えない。
+      // 歌手の行の🎤も作りどおり。外のサービスの段（iTunes）で空になったときだけ問題にする
+      const sec = el.closest('.sec');
+      const h3 = sec && sec.querySelector('h3');
+      if (h3 && /判定済み/.test(h3.textContent)) continue;
+      if (el.closest('.row.artist')) continue;
       const b = el.getBoundingClientRect();
       if (中(b) && el.offsetParent !== null) 空++;
     }
