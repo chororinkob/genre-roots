@@ -69339,5 +69339,209 @@
 "t": "アイヌに伝わる英雄叙事詩ユーカラの物語世界が、作曲家・早坂文雄の手によって交響的組曲「ユーカラ」（1955年）の題材として取り入れられ、日本の現代音楽にアイヌの世界観が持ち込まれた。",
 "src": []
 }
+},
+"rave>gabber": {
+"r": {
+"t": "レイブのハウスやテクノ由来の一定した四つ打ちビートが、テンポを150BPM以上へと大きく引き上げられ、より速く硬いキックを連打するガバのリズムへと先鋭化した。",
+"src": [
+[
+"https://www.redbull.com/gb-en/how-gabber-took-root-in-the-uk",
+"redbull.com"
+],
+[
+"https://www.theguardian.com/music/2020/jan/10/gift-of-the-gabber-the-return-of-dance-musics-gloriously-tasteless-subgenre",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+},
+"i": {
+"t": "レイブで鳴らされた、鋭く短く打つスタブ音のシンセサイザーが、テクノやハードハウス、インダストリアルの音と混ざり合いながら、ガバの音作りに取り入れられた。",
+"src": [
+[
+"https://www.redbull.com/gb-en/how-gabber-took-root-in-the-uk",
+"redbull.com"
+]
+]
+},
+"c": {
+"t": "レイブの、倉庫や野外で夜通し踊り明かす違法なパーティーの文化とドラッグの使用が、ガバのシーンに受け継がれた。",
+"src": [
+[
+"https://artsandculture.google.com/story/a-brief-history-of-gabber-the-netherlands-institute-for-sound-and-vision/ugXxcmEzFVvjKQ?hl=en",
+"artsandculture.google.com「A Brief History of Gabber」"
+],
+[
+"https://www.theguardian.com/music/2020/jan/10/gift-of-the-gabber-the-return-of-dance-musics-gloriously-tasteless-subgenre",
+"ガーディアン"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+}
+},
+"breakbeat_hardcore>bouncy_techno": {
+"i": {
+"t": "ブレイクビート・ハードコアで使われた、鋭く短く刻むシンセサイザーの音色が、バウンシーテクノのスタブメロディーの音作りに受け継がれた。",
+"src": [
+[
+"https://en.wikipedia.org/wiki/Bouncy_techno",
+"ウィキペディア（英語）「Bouncy techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+"ウィキペディア（英語）「Breakbeat hardcore」"
+]
+]
+}
+},
+"acid_house>bouncy_techno": {
+"r": {
+"t": "アシッドハウスの一定した四つ打ちのハウスビートが、バウンシーテクノの弾むようなリズムの土台になった。",
+"src": []
+},
+"i": {
+"t": "アシッドハウスを特徴づけたローランドTB-303のつまみ操作によるねじれるようにうねる酸っぱいベース音が、バウンシーテクノの音作りに取り入れられた。",
+"src": []
+}
+},
+"acid_house>gabber": {
+"r": {
+"t": "アシッドハウスの四つ打ちのハウスビートが、テンポを大きく引き上げられてガバの高速な四つ打ちの基礎になった。",
+"src": [
+[
+"https://www.redbull.com/gb-en/how-gabber-took-root-in-the-uk",
+"redbull.com"
+],
+[
+"https://artsandculture.google.com/story/a-brief-history-of-gabber-the-netherlands-institute-for-sound-and-vision/ugXxcmEzFVvjKQ?hl=en",
+"artsandculture.google.com「A Brief History of Gabber」"
+],
+[
+"https://en.wikipedia.org/wiki/Acid_house",
+"ウィキペディア（英語）「Acid house」"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+},
+"i": {
+"t": "TB-303が生み出す歪んだアシッドベースのうねる音色が、ガバの硬く歪んだ音作りに取り入れられた。",
+"src": []
+}
+},
+"techno>gabber": {
+"r": {
+"t": "テクノの機械的に刻まれる四つ打ちのビートが、テンポを150BPM以上へと引き上げられ、ガバの高速で硬いリズムの基礎になった。",
+"src": [
+[
+"https://www.redbull.com/gb-en/how-gabber-took-root-in-the-uk",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+},
+"i": {
+"t": "テクノの打ち込みによる電子的な音作りが、キックドラムを歪ませて潰した、より硬く攻撃的なガバの音色の土台になった。",
+"src": [
+[
+"https://artsandculture.google.com/story/a-brief-history-of-gabber-the-netherlands-institute-for-sound-and-vision/ugXxcmEzFVvjKQ?hl=en",
+"artsandculture.google.com「A Brief History of Gabber」"
+],
+[
+"https://www.redbull.com/gb-en/how-gabber-took-root-in-the-uk",
+"redbull.com"
+],
+[
+"https://en.wikipedia.org/wiki/Gabber",
+"ウィキペディア（英語）「Gabber」"
+]
+]
+},
+"c": {
+"t": "テクノとともにヨーロッパに広まったクラブやレイブで踊り明かす文化が、オランダのロッテルダムに根づき、その中から労働者階級の若者たちが自分たちの音として誇ったガバのシーンが生まれた。",
+"src": [
+[
+"https://www.britannica.com/art/electronic-dance-music",
+"ブリタニカ"
+],
+[
+"https://artsandculture.google.com/story/a-brief-history-of-gabber-the-netherlands-institute-for-sound-and-vision/ugXxcmEzFVvjKQ?hl=en",
+"artsandculture.google.com「A Brief History of Gabber」"
+],
+[
+"https://en.wikipedia.org/wiki/Techno",
+"ウィキペディア（英語）「Techno」"
+]
+]
+}
+},
+"hard_trance>makina": {
+"r": {
+"t": "ハードトランスの速い四つ打ちのビートが、マキナの高速なリズムの基礎になった。",
+"src": []
+},
+"h": {
+"t": "ハードトランスの、短いフレーズを繰り返しながら高揚感を高めていく単純なマイナー調の進行が、マキナの曲作りに取り入れられた。",
+"src": []
+},
+"i": {
+"t": "ハードトランスで多用された、分厚く鋭いリードシンセの音色が、マキナの音作りに取り入れられた。",
+"src": [
+[
+"https://www.vice.com/en/article/makina-the-youth-culture-phenomenon-taking-over-newcastle/",
+"vice.com"
+],
+[
+"https://www.factmag.com/2014/09/04/geordie-shake-this-aint-introducing-makina-the-northeast-scene-keeping-the-hardcore-flame-burning/",
+"factmag.com"
+]
+]
+}
+},
+"happy_hardcore>makina": {
+"r": {
+"t": "ハッピーハードコアの160BPMを超える速い四つ打ちのリズムが、マキナの高速なビートに取り入れられた。",
+"src": [
+[
+"https://www.dancepolicy.com/stream/the-history-of-makina",
+"dancepolicy.com「The History of Makina」"
+],
+[
+"https://www.factmag.com/2014/09/04/geordie-shore-this-aint-introducing-makina-the-northeast-scene-keeping-the-hardcore-flame-burning/",
+"factmag.com"
+],
+[
+"https://en.wikipedia.org/wiki/Happy_hardcore",
+"ウィキペディア（英語）「Happy hardcore」"
+],
+[
+"https://en.wikipedia.org/wiki/Mákina",
+"ウィキペディア（英語）「Mákina」"
+]
+]
+},
+"i": {
+"t": "ハッピーハードコアの、ピッチを高く上げた明るく甲高いシンセメロディーの音色が、マキナの音作りに取り入れられた。",
+"src": []
+},
+"c": {
+"t": "ハッピーハードコアの、明るく前向きな多幸感を分かち合うレイブ文化が、マキナを踊るスペインのクラブシーンの高揚感に受け継がれた。",
+"src": []
+}
 }
 }
