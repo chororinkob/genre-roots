@@ -1623,6 +1623,11 @@ svg { width: 100vw; height: 100vh; }
     box-shadow: 0 3px 12px rgba(var(--al, 96,96,110), 0.42);
     cursor: pointer; -webkit-tap-highlight-color: transparent;
   }
+  /* 【2026-12-29 チョロさん「上げたあと、下に引き下げにくい」】つまみは見た目64×25pxで、指で触れて反応するのもその範囲だけだった。
+     上げきった状態では、つまみから下へ14px・横へ45pxずれただけで後ろの地図をつかんでしまい、説明が下りてこなかった（指の操作のまね で実測）。
+     見た目は変えず、指を受ける範囲だけ目に見えない形で広げる。上は修正更新のボタンに重ならないよう、ふだんは広げない */
+  #sp-grip::before { content: ''; position: absolute; left: -36px; right: -36px; top: 0; bottom: -18px; }
+  #side-panel.sp-peek #sp-grip::before { left: -60px; right: -60px; top: -4px; bottom: -34px; }
   #sp-grip:active { background-image: linear-gradient(rgba(var(--al-lit), 0.34),
                                                       rgba(var(--al), 0.5)); }
   /* つまみの三角。動く向きで「上げる／下げる」が伝わるように、
@@ -1689,6 +1694,9 @@ svg { width: 100vw; height: 100vh; }
      下にある知名度の「？」と重なってしまったため（実測で5px重複）。
      上の空きへ寄せれば、どちらも押せる。 */
   #sp-close { top: 2px; right: 10px; }
+  /* 【2026-12-29】✕は見た目22×22pxで、指では外しやすい。見た目はそのまま、指を受ける範囲だけ左右と上へ広げる。
+     下は知名度の「？」が近いので広げない（重なると「？」が押せなくなる） */
+  #sp-close::after { content: ''; position: absolute; left: -12px; right: -10px; top: -2px; bottom: 0; }
   #sp-tag .sp-name { padding-right: 28px; }
   #sp-tag .sp-alias { margin-top: 4px; }
   #sp-tag .sp-era-cat-row { margin-top: 5px; }
@@ -1719,7 +1727,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v346.1</span>
+  <span id="version-info">v346.2</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -102653,6 +102661,15 @@ if (drawerTab) {
     if (dx < -46 && Math.abs(dx) > Math.abs(dy)) { 引き出し(false); x0 = null; }
   }, { passive: true });
   leftSidebar.addEventListener('touchend', () => { x0 = null; }, { passive: true });
+  // 【2026-12-29】引き出しの外の暗いところを左へはらっても閉じる（前は押したときだけ閉じ、はらっても反応しなかった）
+  let ox = null, oy = null;
+  sidebarOverlay.addEventListener('touchstart', e => { const t = e.touches[0]; if (t) { ox = t.clientX; oy = t.clientY; } }, { passive: true });
+  sidebarOverlay.addEventListener('touchmove', e => {
+    const t = e.touches[0]; if (ox === null || !t) return;
+    const dx = t.clientX - ox, dy = t.clientY - oy;
+    if (dx < -46 && Math.abs(dx) > Math.abs(dy)) { 引き出し(false); ox = null; }
+  }, { passive: true });
+  sidebarOverlay.addEventListener('touchend', () => { ox = null; }, { passive: true });
 })();
 
 // ===== 星のきらめき（JS制御） =====
@@ -104114,6 +104131,8 @@ document.getElementById('gr-name').addEventListener('keydown', e => {
   color: #888; font-size: 20px; cursor: pointer; line-height: 1;
 }
 #mic-panel-close:hover { color: #fff; }
+/* 【2026-12-29】スマホでは✕（16×20px）が指で押しにくいので、見た目はそのまま、指を受ける範囲だけ広げる */
+@media (max-width: 768px) { #mic-panel-close::after { content: ''; position: absolute; inset: -12px -14px -12px -14px; } }
 
 #mic-panel-title { font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 5px; }
 #mic-panel-sub { font-size: 14px; font-weight: 600; color: #e8e8f0; margin-bottom: 10px; line-height: 1.5; }
