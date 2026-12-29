@@ -30,6 +30,20 @@ node tools/figs/all.js
 「エラー 153 動画プレーヤーの設定エラー」が写り込みます**。
 2026-08-30 に実際にこれが起き、図4がエラー画面のまま公開されていました。
 
+## 撮った図の検査（2026-12-29〜）
+
+撮った図は、目で見る前に機械で検査し、**通らなかった図は docs/img に書き出しません**。
+
+1. `all.js` は各道具を `node -r 検査.js 道具.js` で流す。`検査.js` は撮る直前に、写る範囲の中を調べて
+   `<名前>.check.json` に残す：YouTube の枠（再生画面がある・エラー/153 でない・広告中でない・サムネイルか映像が出ている）、
+   壊れた画像、空の画像欄（`.noimg` など）、「読み込み中」「エラー」「再生できません」などの文字、ページのJSエラー。
+2. `画像の検査.py` が check.json と画像そのもの（ほぼ一色・動画の枠が真っ黒や一色）を見て合否を出し、
+   `検査結果.html` を作る。
+3. `jpgにする.py` と `panel_figs_all.py` は、この検査で不合格の図を飛ばし、最後に「見送り○枚」と出す。
+   check.json が無い図（検査なしで撮られた古い図）も不合格。
+
+新しい図の横幅は名前の頭で決まる（`pcmic` 1600・`spmic` 780・`pc_` 1600・`sp` 640・`fig` 1600）。
+
 ## つまずきやすいところ
 
 | 症状 | 原因と直し方 |
@@ -49,10 +63,11 @@ node tools/figs/all.js
 | `fig4_redo.js` | `fig04`（動画が写るので撮り直す。広告を飛ばす） |
 | `fig7_redo.js` | `fig07`（動画が写る） |
 | `pc_figs.js` | パソコンのリクエスト・修正依頼 `pcadd1` `pcfix1` `pcfix2` |
-| `mic_figs.js` | 「これなんて曲？」`pcmic1`〜`4` `spmic1`〜`4` |
+| `mic_figs.js` | 「この曲何？」`pcmic1` `pcmic2` `pcmic_name` `pcmic_why` `pcmic_hist`（スマホは `spmic_`）。外の曲判定サービスは止めて控えで返す（iTunes の画像だけは通す） |
 | `sp_figs.js` / `sp_figs2.js` | スマホ `sp01`〜`sp14` |
 | `kakunin_figs.js` | 申請の確認画面 `kakunin1`〜`4`（承認待ちの登録があるときだけ撮れる。`docs/図の宿題.md` 参照） |
-| `panel_figs_all.js` / `.py` | 説明パネルの図 `pnl1_top`〜`pnl5_correction`（`all.js` とは別に流す：`node tools/figs/panel_figs_all.js && py tools/figs/panel_figs_all.py`） |
+| `検査.js` / `画像の検査.py` | 上の「撮った図の検査」 |
+| `panel_figs_all.js` / `.py` | 説明パネルの図 `pnl1_top`〜`pnl5_correction`・`pnl_meishu_kiso` `pnl_meishu_story` `pnl_source` `pnl_style` `pc_fold`（`all.js` とは別に流す：`node tools/figs/panel_figs_all.js && py tools/figs/panel_figs_all.py`） |
 | `chuu.js` | 図に枠・矢印・札を重ねる道具 |
 | `mic_response.json` | 曲判定の返事の控え。撮り直すたびに外部サービスを叩かないため |
 | `_out/` | 撮れた PNG の置き場（git には入れない） |

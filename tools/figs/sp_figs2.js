@@ -12,10 +12,17 @@ const 動きを止める = `(() => {
     if (an) { an.pause(); an.currentTime = an.effect.getTiming().duration / 2; } });
 })`;
 
+// サーバーへの送信（POST など）は全部止める。アクセスの記録も、申請・修正依頼も送らない。
+// YouTube の枠は本物を読み込む（止めると動画が「読み込まれていない」絵になる）。
+const 送信を止める = p => p.route('**/*', r => {
+  const q = r.request();
+  return (q.method() !== 'GET' && !/youtube|google/.test(q.url())) ? r.abort() : r.continue();
+});
+
 async function 開く(b) {
   const ctx = await b.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
   const p = await ctx.newPage();
-  await p.route('**youtube.com/**', r => r.abort());
+  await 送信を止める(p);
   await p.goto(元, { waitUntil: 'load', timeout: 120000 });
   await p.waitForTimeout(13000);
   await p.evaluate(きらめきを止める + '()');
@@ -63,7 +70,40 @@ const 系統を押す = async p => {
     .find(e => (e.textContent || '').trim() === 'ジャズ系')
     .dispatchEvent(new MouseEvent('click', { bubbles: true })); });
   await p.waitForTimeout(2600);
+  await 点滅を止める(p);
   await 落ち着く(p);
+};
+// 系統や地域を選ぶと丸が順に白く点滅する。撮るときは止めて、系統の色に戻ったところを写す
+const 点滅を止める = p => p.evaluate(() => stopHighlightFlash());
+
+// つまみは押しても動かない。指でつかんで引くのと同じように、押したまま少しずつ動かす。
+const つまみを引く = async (p, 量) => {
+  const g = await 位置(p, '#sp-grip');
+  await p.mouse.move(g.中x, g.中y); await p.mouse.down();
+  const 回 = 20;
+  for (let i = 1; i <= 回; i++) { await p.mouse.move(g.中x, g.中y + 量 * i / 回); await p.waitForTimeout(40); }
+  await p.waitForTimeout(400);          // 止めてから離す（勢いで滑らないように）
+  await p.mouse.move(g.中x, g.中y + 量); await p.mouse.up();
+  await p.waitForTimeout(1200);
+};
+const めくる = async (p, top) => {
+  await p.evaluate(t => { document.getElementById('side-panel').scrollTop = t; }, top);
+  await p.waitForTimeout(900);
+};
+const 上げきる = async p => {
+  // 本文をいちばん下の手前までめくって、▲が見えたら指で上へ引く
+  await めくる(p, 200);
+  await つまみを引く(p, -560);
+  const ok = await p.evaluate(() => document.getElementById('side-panel').classList.contains('sp-peek'));
+  if (!ok) throw new Error('つまみを引いても上げきれなかった');
+  await p.evaluate(動きを止める + '()');
+};
+
+// 引き出しを開いて、閉じている「カテゴリ」を開く
+const カテゴリを開く = async p => {
+  await p.click('#drawer-tab'); await p.waitForTimeout(1200);
+  await p.click('#legend h3.fold-h'); await p.waitForTimeout(1200);
+  await p.evaluate(動きを止める + '()');
 };
 
 const 図 = {};
@@ -101,21 +141,26 @@ const 図 = {};
 // ── 9. 丸の色＝系統 ──
 図['09_color'] = async b => {
   const { ctx, p } = await 開く(b);
-  await p.click('#drawer-tab'); await p.waitForTimeout(1200);
+  await カテゴリを開く(p);
   await 系統を押す(p);
   const 見本 = await 系統の行(p);
-  const 玉 = await 光っている玉(p);
+  // 色が見本どおりに出ている丸を指す（Jazz はきらめきで暗く写ることがあるので、Bebop を指す）
+  const 玉 = await p.evaluate(() => {
+    const r = [...document.querySelectorAll('.node')].find(e => (e.__data__ || {}).id === 'bebop')
+      .querySelector('circle').getBoundingClientRect();
+    return { 中x: Math.round(r.left + r.width / 2), 中y: Math.round(r.top + r.height / 2), 半: Math.round(r.width / 2) };
+  });
   await p.evaluate(([見本, 玉]) => {
     const 注 = window.__注;
-    注.枠({ x: 見本.x - 2, y: 見本.y - 2, w: 132, h: 見本.h + 4 }, 3);
+    注.枠(見本, 3);
     if (玉) {
       注.枠({ x: 玉.中x - 玉.半, y: 玉.中y - 玉.半, w: 玉.半 * 2, h: 玉.半 * 2 }, 5);
       注.札と矢(160, 452, '見本と同じ色の丸が、地図の上で光る',
         { x: 玉.中x, y: 玉.中y + 玉.半 + 5 }, { 出口: '上', 字: 12, 幅: 176 });
     }
-    注.札(186, 150, '色＝ジャンルの系統', { 色: '青', 字: 12.5 });
+    注.札(186, 92, '色＝ジャンルの系統', { 色: '青', 字: 12.5 });
     注.札と矢(160, 566, '系統の名前を押すと、その系統だけが残る',
-      { x: 見本.x + 134, y: 見本.中y }, { 出口: '左', 字: 12, 幅: 176 });
+      { x: 見本.x + 見本.w + 8, y: 見本.中y }, { 出口: '左', 字: 12, 幅: 176 });
   }, [見本, 玉]);
   await p.screenshot({ path: 出先 + 'sp09_color.png' });
   await ctx.close();
@@ -125,7 +170,8 @@ const 図 = {};
 図['10_michi'] = async b => {
   const { ctx, p } = await 開く(b);
   await ジャンルを開く(p);
-  await p.click('#sp-grip'); await p.waitForTimeout(1600);
+  await 上げきる(p);
+  await p.waitForTimeout(1500);
   await p.evaluate(動きを止める + '()');
   const m = await p.evaluate(() => {
     const 玉 = id => [...document.querySelectorAll('.node')].find(e => (e.__data__ || {}).id === id);
@@ -204,25 +250,77 @@ const 図 = {};
 // ── 12. 系統のジャンル一覧 ──
 図['12_catlist'] = async b => {
   const { ctx, p } = await 開く(b);
-  await p.click('#drawer-tab'); await p.waitForTimeout(1200);
+  await カテゴリを開く(p);
   await 系統を押す(p);
-  const 名 = await p.evaluate(() => [...document.querySelectorAll('#left-sidebar *')]
-    .filter(e => e.children.length === 0 &&
-      ['Barbershop', 'Jazz', 'Ragtime'].includes((e.textContent || '').trim()))
+  const 行 = await 系統の行(p);
+  const 名 = await p.evaluate(() => [...document.querySelectorAll('#legend .cat-accordion.open .cat-acc-genre')]
     .map(e => { const r = e.getBoundingClientRect();
-      return { 字: e.textContent.trim(), x: Math.round(r.left), y: Math.round(r.top),
-               w: Math.round(r.width), h: Math.round(r.height) }; }));
-  await p.evaluate(名 => {
+      return { x: r.left, y: r.top, w: r.width, h: r.height }; })
+    .filter(r => r.h > 0 && r.y + r.h < innerHeight));
+  if (名.length < 2) throw new Error('系統の一覧が開いていない');
+  await p.evaluate(([行, 名]) => {
     const 注 = window.__注;
     const 上 = 名[0], 下 = 名[名.length - 1];
-    if (上 && 下) 注.枠({ x: 上.x - 2, y: 上.y - 3, w: 128, h: (下.y + 下.h) - 上.y + 66 }, 4);
-    注.札と矢(166, 232, '生まれた年代の古い順に並ぶ',
-      { x: 上 ? 上.x + 120 : 130, y: 上 ? 上.y + 8 : 240 }, { 出口: '左', 字: 12, 幅: 152 });
-    注.札と矢(166, 470, 'ジャンル名を押すと、その説明が開く',
-      { x: 下 ? 下.x + 110 : 130, y: 下 ? 下.y + 8 : 480 }, { 出口: '左', 字: 12, 幅: 164 });
-    注.札(120, 606, '地図のほうも、その系統だけが残る', { 色: '青', 字: 12 });
-  }, 名);
+    注.枠(行, 3);
+    注.札と矢(166, Math.round(行.y) - 70, '押した系統の名前の下に、一覧が開く',
+      { x: 行.x + 行.w + 8, y: 行.y + 行.h / 2 }, { 出口: '左', 字: 12, 幅: 164 });
+    注.枠({ x: 上.x, y: 上.y, w: 上.w, h: (下.y + 下.h) - 上.y }, 3);
+    注.札と矢(166, Math.round(上.y) - 2, '生まれた年代の古い順に並ぶ',
+      { x: 上.x + 上.w + 6, y: 上.y + 16 }, { 出口: '左', 字: 12, 幅: 164 });
+    注.札と矢(166, Math.round(下.y) + 18, 'ジャンル名を押すと、その説明が開く',
+      { x: 下.x + 下.w + 6, y: 下.y + 12 }, { 出口: '左', 字: 12, 幅: 164 });
+    注.札(166, 596, '地図でも、その系統だけが残る', { 色: '青', 字: 12, 幅: 190 });
+  }, [行, 名]);
   await p.screenshot({ path: 出先 + 'sp12_catlist.png' });
+  await ctx.close();
+};
+
+// ── カテゴリの2つのタブ ──
+図['category_tabs'] = async b => {
+  const { ctx, p } = await 開く(b);
+  await カテゴリを開く(p);
+  const m = { 見出し: await 位置(p, '#legend h3.fold-h'),
+              種類: await 位置(p, '.legend-mode-btn[data-mode="type"]'),
+              地域: await 位置(p, '.legend-mode-btn[data-mode="region"]') };
+  await p.evaluate(m => {
+    const 注 = window.__注;
+    注.枠(m.見出し, 2); 注.枠(m.種類, 2); 注.枠(m.地域, 2);
+    注.札と矢(176, Math.round(m.見出し.中y) - 70, '「カテゴリ」を押すと開く',
+      { x: m.見出し.x + m.見出し.w + 6, y: m.見出し.中y }, { 出口: '左', 字: 12 });
+    注.札と矢(176, Math.round(m.地域.中y) - 14, 'タブで見方を切り替える。\n「音楽の種類」か\n「生まれた地域」',
+      { x: m.地域.x + m.地域.w + 6, y: m.地域.中y }, { 出口: '左', 字: 12, 幅: 180 });
+  }, m);
+  await p.screenshot({ path: 出先 + 'sp_category_tabs.png' });
+  await ctx.close();
+};
+
+// ── 生まれた地域で探す ──
+図['region_tab'] = async b => {
+  const { ctx, p } = await 開く(b);
+  await カテゴリを開く(p);
+  await p.click('.legend-mode-btn[data-mode="region"]'); await p.waitForTimeout(800);
+  await p.click('.legend-item[data-cat="rg:japan"]');
+  await p.waitForTimeout(2600);
+  await 点滅を止める(p);
+  await 落ち着く(p);
+  const m = { タブ: await 位置(p, '.legend-mode-btn[data-mode="region"]'),
+              行: await 位置(p, '.legend-item[data-cat="rg:japan"]') };
+  const 名 = await p.evaluate(() => [...document.querySelectorAll('#legend .cat-accordion.open .cat-acc-genre')]
+    .map(e => { const r = e.getBoundingClientRect();
+      return { x: r.left, y: r.top, w: r.width, h: r.height }; })
+    .filter(r => r.h > 0 && r.y + r.h < innerHeight));
+  if (名.length < 2) throw new Error('地域の一覧が開いていない');
+  await p.evaluate(([m, 名]) => {
+    const 注 = window.__注;
+    const 上 = 名[0], 下 = 名[名.length - 1];
+    注.枠(m.タブ, 2); 注.枠(m.行, 2);
+    注.札と矢(176, Math.round(m.行.中y) - 70, '地域の名前を押す（例：日本）',
+      { x: m.行.x + m.行.w + 8, y: m.行.中y }, { 出口: '左', 字: 12 });
+    注.枠({ x: 上.x, y: 上.y, w: 上.w, h: (下.y + 下.h) - 上.y }, 3);
+    注.札と矢(176, Math.round(上.y) + 60, 'その地域で生まれたジャンルの一覧が出る。\n名前を押すと説明が開く',
+      { x: 上.x + 上.w + 6, y: 上.y + 40 }, { 出口: '左', 字: 12, 幅: 180 });
+  }, [m, 名]);
+  await p.screenshot({ path: 出先 + 'sp_region_tab.png' });
   await ctx.close();
 };
 
@@ -236,10 +334,11 @@ const 図 = {};
     const 注 = window.__注;
     注.枠(m.名, 4); 注.枠(m.申請, 4);
     // 札は入れ物より下の空いているところに置く。中に置くとボタンに重なる
-    注.札と矢(26, 376, '載っていないジャンルの名前を入れる',
-      { x: m.名.x + 60, y: m.名.y + m.名.h + 4 }, { 出口: '上', 字: 12, 幅: 216 });
-    注.札と矢(26, 480, 'キーボードが出ていても、ここはいつも見えている。そのまま押せる',
-      { x: m.申請.中x, y: m.申請.y + m.申請.h + 4 }, { 出口: '上', 字: 12, 幅: 250 });
+    // 矢印は2つのボタンのすき間を通す（ボタンの上を横切らせない）
+    注.札と矢(91, 404, '載っていないジャンルの名前を入れる',
+      { x: 196, y: m.名.y + m.名.h + 4 }, { 出口: '上', 字: 12, 幅: 210 });
+    注.札と矢(130, 492, '「登録する」を押すと、AIが調べ始める。\n最後に確認の画面が出る',
+      { x: m.申請.中x + 30, y: m.申請.y + m.申請.h + 4 }, { 出口: '上', 字: 12, 幅: 240 });
   }, m);
   await p.screenshot({ path: 出先 + 'sp13_request.png' });
   await ctx.close();
@@ -259,9 +358,9 @@ const 図 = {};
     // 札は入力欄より下の空いているところへ。矢印は短く、上へまっすぐ
     注.札と矢(140, 14, 'やめて説明にもどる',
       { x: m.閉.x - 5, y: m.閉.中y }, { 出口: '右', 字: 12 });
-    注.札と矢(26, 300, 'どこが違うと思ったかを書く',
-      { x: m.欄.x + 70, y: m.欄.y + m.欄.h + 4 }, { 出口: '上', 字: 12.5, 幅: 200 });
-    注.札と矢(26, 400, '送ると、AIが調べて、その結果がこの画面に出る',
+    // 書く欄の中の空いているところに置く（矢印がボタンを横切らないように）
+    注.札(m.欄.x + 16, m.欄.y + m.欄.h - 40, 'ここに、どこが違うと思ったかを書く', { 字: 12 });
+    注.札と矢(26, 330, '送ると、AIが調べて、その結果がこの画面に出る',
       { x: m.送信.中x, y: m.送信.y + m.送信.h + 4 }, { 出口: '上', 字: 12.5, 幅: 260 });
   }, m);
   await p.screenshot({ path: 出先 + 'sp14_correction.png' });

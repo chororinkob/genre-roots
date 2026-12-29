@@ -3,6 +3,7 @@ const 設定 = require('./設定');
 // 使い方: node sp_figs.js <図の番号...>   （何も付けなければ全部）
 const { chromium, devices } = require('playwright');
 const { 仕込む } = require('./chuu.js');
+const { 広告を飛ばす } = require('./広告.js');
 const 元 = 設定.地図;
 const 出先 = 設定.出力先 + '/';
 
@@ -18,10 +19,17 @@ const 動きを止める = `(() => {
 })`;
 const 落ち着かせる = 動きを止める;
 
-async function 開く(b, { 動画 = false } = {}) {
+// サーバーへの送信（POST など）は全部止める。アクセスの記録も、申請・修正依頼も送らない。
+// YouTube の枠は本物を読み込む（止めると動画が「読み込まれていない」絵になる）。
+const 送信を止める = p => p.route('**/*', r => {
+  const q = r.request();
+  return (q.method() !== 'GET' && !/youtube|google/.test(q.url())) ? r.abort() : r.continue();
+});
+
+async function 開く(b) {
   const ctx = await b.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
   const p = await ctx.newPage();
-  if (!動画) await p.route('**youtube.com/**', r => r.abort());
+  await 送信を止める(p);
   await p.goto(元, { waitUntil: 'load', timeout: 120000 });
   await p.waitForTimeout(13000);
   await p.evaluate(きらめきを止める + '()');
@@ -44,6 +52,29 @@ const 位置 = (p, sel) => p.evaluate(s => { const e = document.querySelector(s)
   return { x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height),
            中x: Math.round(r.left + r.width/2), 中y: Math.round(r.top + r.height/2) }; }, sel);
 
+// つまみは押しても動かない。指でつかんで引くのと同じように、押したまま少しずつ動かす。
+const つまみを引く = async (p, 量) => {
+  const g = await 位置(p, '#sp-grip');
+  await p.mouse.move(g.中x, g.中y); await p.mouse.down();
+  const 回 = 20;
+  for (let i = 1; i <= 回; i++) { await p.mouse.move(g.中x, g.中y + 量 * i / 回); await p.waitForTimeout(40); }
+  await p.waitForTimeout(400);          // 止めてから離す（勢いで滑らないように）
+  await p.mouse.move(g.中x, g.中y + 量); await p.mouse.up();
+  await p.waitForTimeout(1200);
+};
+const めくる = async (p, top) => {
+  await p.evaluate(t => { document.getElementById('side-panel').scrollTop = t; }, top);
+  await p.waitForTimeout(900);
+};
+const 上げきる = async p => {
+  // 本文をいちばん下の手前までめくって、▲が見えたら指で上へ引く
+  await めくる(p, 200);
+  await つまみを引く(p, -560);
+  const ok = await p.evaluate(() => document.getElementById('side-panel').classList.contains('sp-peek'));
+  if (!ok) throw new Error('つまみを引いても上げきれなかった');
+  await p.evaluate(動きを止める + '()');
+};
+
 const 図 = {};
 
 // ── 1. 画面の見取り図 ──
@@ -58,7 +89,7 @@ const 図 = {};
       { x: m.全体.x + 6, y: m.全体.y + m.全体.h + 6 }, { 出口: '右', 字: 12 });
     注.札(104, 110, 'ここが地図。丸ひとつが1ジャンル', { 色: '青', 字: 12.5 });
     注.枠(m.タブ, 4);
-    注.札と矢(56, 244, 'ここを押すと、ジャンルの一覧・検索・\n「この曲なんてジャンル？」が出てくる',
+    注.札と矢(56, 244, 'ここを押すと、ジャンルの一覧・検索・\n「この曲何？」が出てくる',
       { x: m.タブ.x + m.タブ.w + 8, y: m.タブ.中y },
       { 出口: '左', 字: 12, 幅: 218 });
     注.札(52, 566, '指1本でなぞると地図が動く。\n2本の指でつまむと大きく／小さくなる。',
@@ -91,32 +122,32 @@ const 図 = {};
   await p.waitForTimeout(1200);
   await p.evaluate(動きを止める + '()');
   const m = { タブ: await 位置(p, '#drawer-tab'), マイク: await 位置(p, '#mic-trigger-btn'),
-              検索: await 位置(p, '#search'),
-              系統: await p.evaluate(() => {
-                const 行 = [...document.querySelectorAll('#left-sidebar .legend-item')]
-                  .find(e => (e.textContent||'').trim() === 'ジャズ系');
-                if (!行) return null;
-                const r = 行.getBoundingClientRect();
-                return { x: Math.round(r.left), y: Math.round(r.top),
-                         w: Math.round(r.width), h: Math.round(r.height),
-                         中y: Math.round(r.top + r.height/2) };
+              検索: await 位置(p, '#search'), 分類: await 位置(p, '#legend h3.fold-h'),
+              履歴: await p.evaluate(() => {
+                const e = [...document.querySelectorAll('#left-sidebar button')]
+                  .find(x => /履歴/.test(x.textContent));
+                if (!e) return null;
+                const r = e.getBoundingClientRect();
+                return { x: r.left, y: r.top, w: r.width, h: r.height, 中y: r.top + r.height / 2 };
               }) };
   await p.evaluate(m => {
     const 注 = window.__注;
     // 札はぜんぶ引き出しの右（地図の上）に置き、矢印は短くまっすぐ左へ引く
-    if (m.マイク) { 注.枠(m.マイク, 4);
-      注.札と矢(196, 116, '流れている曲からジャンルを調べる',
-        { x: m.マイク.x + m.マイク.w + 4, y: m.マイク.中y },
-        { 出口: '左', 字: 12, 幅: 160 }); }
-    if (m.検索) { 注.枠(m.検索, 4);
-      注.札と矢(196, 216, 'ジャンル名で探す',
-        { x: m.検索.x + m.検索.w + 4, y: m.検索.中y }, { 出口: '左', 字: 12 }); }
-    if (m.系統) { 注.枠({ x: m.系統.x - 2, y: m.系統.y - 2, w: 132, h: m.系統.h + 4 }, 3);
-      注.札と矢(196, 500, '色ごとの系統。押すとその一覧が出る',
-        { x: m.系統.x + 134, y: m.系統.中y }, { 出口: '左', 字: 12, 幅: 176 }); }
+    注.枠(m.マイク, 2);
+    注.札と矢(196, 70, '流れている曲を聞かせて調べる',
+      { x: m.マイク.x + m.マイク.w + 4, y: m.マイク.中y }, { 出口: '左', 字: 12, 幅: 172 });
+    注.枠(m.履歴, 2);
+    注.札と矢(196, 128, '前に調べた曲を見る',
+      { x: m.履歴.x + m.履歴.w + 4, y: m.履歴.中y }, { 出口: '左', 字: 12 });
+    注.枠(m.検索, 4);
+    注.札と矢(196, 178, 'ジャンル名で探す',
+      { x: m.検索.x + m.検索.w + 4, y: m.検索.中y }, { 出口: '左', 字: 12 });
     注.枠(m.タブ, 4);
-    注.札と矢(196, 322, 'つまみは右へ動く。もう一度押すと閉じる',
+    注.札と矢(196, 320, 'つまみは右へ動く。もう一度押すと閉じる',
       { x: m.タブ.x + m.タブ.w + 5, y: m.タブ.中y }, { 出口: '左', 字: 12, 幅: 176 });
+    注.枠(m.分類, 3);
+    注.札と矢(196, 474, '「カテゴリ」を押すと、\n音楽の種類と生まれた地域の一覧が開く',
+      { x: m.分類.x + m.分類.w + 4, y: m.分類.中y }, { 出口: '左', 字: 12, 幅: 176 });
   }, m);
   await p.screenshot({ path: 出先 + 'sp03_tab_after.png' });
   await ctx.close();
@@ -146,47 +177,79 @@ const 図 = {};
 図['05_panel'] = async b => {
   const { ctx, p } = await 開く(b);
   await ジャンルを開く(p);
-  const m = { つまみ: await 位置(p, '#sp-grip'), 閉: await 位置(p, '#sp-close'),
-              星: await 位置(p, '.sp-fame'), はてな: await 位置(p, '.sp-fame-i'),
-              曲: await 位置(p, '#sp-body .sp-section') };
-  const 曲箱 = await p.evaluate(() => {
-    const h = [...document.querySelectorAll('#sp-body *')]
-      .find(e => /代表曲/.test((e.textContent||'').trim()) && e.children.length <= 1);
-    if (!h) return null;
-    const r = (h.closest('div') || h).getBoundingClientRect();
-    return { x: Math.round(r.left), y: Math.round(r.top), w: Math.round(r.width), h: Math.round(r.height) };
-  });
-  await p.evaluate(([m, 曲]) => {
+  await 広告を飛ばす(p);
+  const m = { 閉: await 位置(p, '#sp-close'), 星: await 位置(p, '.sp-fame'),
+              はてな: await 位置(p, '.sp-fame-i'), 動画: await 位置(p, '#sp-yt-player'),
+              曲: await 位置(p, '#sp-tracks-h'), 末: await 位置(p, '#sp-src-sec h4') };
+  await p.evaluate(m => {
     const 注 = window.__注;
-    注.枠(m.つまみ, 4); 注.枠(m.閉, 4); if (m.星) 注.枠(m.星, 3);
-    if (曲) 注.枠(曲, 4);
-    注.札と矢(256, 178, '閉じる', { x: m.閉.中x, y: m.閉.y + m.閉.h + 4 }, { 出口: '上', 字: 12 });
-    if (m.はてな) 注.札と矢(196, 244, '「？」を押すと、\n★の根拠が出る',
-      { x: m.はてな.中x + 4, y: m.はてな.y + m.はてな.h + 4 }, { 出口: '右', 字: 11.5, 幅: 168 });
-    注.札と矢(16, 178, 'ここを押すと、説明を畳んで\n下のルーツマップが見える',
-      { x: m.つまみ.x + 26, y: m.つまみ.y + m.つまみ.h + 3 }, { 出口: '上', 字: 11.5, 幅: 172 });
-    if (曲) 注.札と矢(16, 246, '代表曲。押すと\nその曲の動画に変わる',
-      { x: 曲.x + 52, y: 曲.y - 4 }, { 出口: '下', 字: 11.5, 幅: 158 });
-    注.札(96, 596, 'パネルは半透明。後ろの地図が透けて見える', { 色: '青', 字: 11.5, 幅: 250 });
-  }, [m, 曲箱]);
+    注.枠(m.閉, 4); 注.枠(m.星, 3);
+    注.札と矢(150, 40, '閉じる', { x: m.閉.x - 5, y: m.閉.中y }, { 出口: '右', 字: 12 });
+    注.札と矢(96, 80, '「？」で★の根拠が出る',
+      { x: m.はてな.x - 5, y: m.はてな.中y }, { 出口: '右', 字: 11.5 });
+    注.札(60, 214, '動画は、押すと再生される', { 字: 11.5 });
+    注.枠({ x: m.曲.x, y: m.曲.y, w: m.曲.w, h: (m.末.y + m.末.h) - m.曲.y }, 4);
+    注.札(150, m.末.y - 1, '見出しを押すと開く', { 字: 11.5 });
+  }, m);
   await p.screenshot({ path: 出先 + 'sp05_panel.png' });
   await ctx.close();
 };
 
-// ── 6. つまみを押して畳む（ルーツマップ） ──
+// ── 欄が閉じた状態の一覧 ──
+図['fold'] = async b => {
+  const { ctx, p } = await 開く(b);
+  await ジャンルを開く(p);
+  await 広告を飛ばす(p);
+  const 曲 = await 位置(p, '#sp-tracks-h');
+  const 帯下 = await p.evaluate(() => document.getElementById('sp-header').getBoundingClientRect().bottom);
+  await めくる(p, Math.round(曲.y - 帯下 - 6));
+  await p.evaluate(動きを止める + '()');
+  const m = { 曲: await 位置(p, '#sp-tracks-h'), 末: await 位置(p, '#sp-src-sec h4'),
+              直: await 位置(p, '#sp-correction-btn') };
+  await p.evaluate(m => {
+    const 注 = window.__注;
+    注.枠({ x: m.曲.x, y: m.曲.y, w: m.曲.w, h: (m.末.y + m.末.h) - m.曲.y }, 4);
+    注.枠(m.直, 3);
+    const y = Math.round(m.直.y + m.直.h + 30);
+    注.札と矢(30, y, '読みたい見出しを押すと開く。もう一度押すと閉じる。\nかっこの中は、曲の数・文字の数など',
+      { x: 46, y: m.末.y + m.末.h + 6 }, { 出口: '上', 字: 12, 幅: 300 });
+  }, m);
+  await p.screenshot({ path: 出先 + 'sp_fold.png' });
+  await ctx.close();
+};
+
+// ── 説明のいちばん下の▲ ──
+図['grip'] = async b => {
+  const { ctx, p } = await 開く(b);
+  await ジャンルを開く(p);
+  await めくる(p, 330);
+  await p.evaluate(動きを止める + '()');
+  const g = await 位置(p, '#sp-grip');
+  await p.evaluate(g => {
+    const 注 = window.__注;
+    注.枠(g, 5);
+    注.矢(g.中x, g.y + g.h + 100, g.中x, g.y + g.h + 8);
+    注.札(45, g.y + g.h + 100, '▲を指でつかんで上へ引くと、地図が出る。\n本文をいちばん下から、さらに上へめくってもよい。\n（押しただけでは動かない）',
+      { 字: 12, 幅: 300 });
+  }, g);
+  await p.screenshot({ path: 出先 + 'sp_grip.png' });
+  await ctx.close();
+};
+
+// ── 6. つまみを引き上げた状態（ルーツマップ） ──
 図['06_peek'] = async b => {
   const { ctx, p } = await 開く(b);
   await ジャンルを開く(p);
-  await p.click('#sp-grip');
-  await p.waitForTimeout(1600);
+  await 上げきる(p);
+  await p.waitForTimeout(1500);
   await p.evaluate(落ち着かせる + '()');
-  const m = { つまみ: await 位置(p, '#sp-grip'), タブ: await 位置(p, '#drawer-tab') };
+  const m = { つまみ: await 位置(p, '#sp-grip') };
   await p.evaluate(m => {
     const 注 = window.__注;
     注.枠(m.つまみ, 4);
-        注.札と矢(34, 210, 'もう一度押すと、説明にもどる',
-      { x: m.つまみ.x + 30, y: m.つまみ.y + m.つまみ.h + 4 }, { 出口: '上', 字: 12, 幅: 180 });
-    注.札(38, 596, '説明が畳まれ、選んだジャンルを中心にしたつながりの地図（ルーツマップ）が出る',
+    注.札と矢(34, 205, '▼を指でつかんで下へ引くと、説明にもどる',
+      { x: m.つまみ.x + 20, y: m.つまみ.y + m.つまみ.h + 5 }, { 出口: '上', 字: 12, 幅: 180 });
+    注.札(38, 604, '説明が上がりきると、選んだジャンルを中心にしたつながりの地図（ルーツマップ）が出る',
       { 色: '青', 字: 12, 幅: 300 });
   }, m);
   await p.screenshot({ path: 出先 + 'sp06_peek.png' });
@@ -211,7 +274,9 @@ const 図 = {};
 (async () => {
   const b = await chromium.launch();
   const 指定 = process.argv.slice(2);
-  const 名前 = 指定.length ? Object.keys(図).filter(k => 指定.some(x => k.startsWith(x))) : Object.keys(図);
+  // 【2026-12-29】細いつまみの不具合を直したので、sp07_slim もふだんから撮る
+  const 名前 = 指定.length ? Object.keys(図).filter(k => 指定.some(x => k.startsWith(x)))
+    : Object.keys(図);
   for (const k of 名前) { await 図[k](b); console.log('  撮った: ' + k); }
   await b.close();
 })();

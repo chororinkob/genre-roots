@@ -44,7 +44,7 @@ async function 注釈(p, items) {
       if (!it) return;
       if (it.type === 'tag') {
         var t = document.createElement('div'); t.className = 'tag' + (it.blue ? ' b' : '');
-        t.textContent = it.text; t.style.left = it.x + 'px'; t.style.top = it.y + 'px';
+        t.textContent = it.text; if (it.w) t.style.width = it.w + 'px'; t.style.left = it.x + 'px'; t.style.top = it.y + 'px';
         L.appendChild(t);
       } else if (it.type === 'arrow') {
         var ln = document.createElementNS(NS, 'path');
@@ -87,80 +87,87 @@ async function 注釈(p, items) {
   await p.waitForTimeout(12000);
   await 広告を飛ばす(p);
 
-  // 「いちばん太い道」を1本選ぶ。相手ジャンルの玉が、地図の見える範囲
-  // （パネルや左の欄の裏ではない）にラベルごと収まっているものだけを候補にする。
-  const 測 = await p.evaluate(function () {
-    var jazzEl = Array.prototype.slice.call(document.querySelectorAll('.node'))
-      .filter(function (e) { return (e.__data__ || {}).id === 'jazz'; })[0];
-    var jazzC = jazzEl.querySelector('circle').getBoundingClientRect();
-    var jazz = { x: jazzC.left + jazzC.width / 2, y: jazzC.top + jazzC.height / 2 };
-
-    var ls = Array.prototype.slice.call(document.querySelectorAll('#graph line.link.focus-highlight'));
-    var 候補 = [];
-    ls.forEach(function (l) {
-      var d = l.__data__ || {};
-      var sc = d.score || {};
-      var lv = (sc.r || 0) + (sc.h || 0) + (sc.i || 0) + (sc.v || 0) + (sc.c || 0);
-      var otherId = (d.source || {}).id === 'jazz' ? (d.target || {}).id : (d.source || {}).id;
-      var otherLabel = (d.source || {}).id === 'jazz' ? (d.target || {}).label : (d.source || {}).label;
-      var otherEl = Array.prototype.slice.call(document.querySelectorAll('.node'))
-        .filter(function (e) { return (e.__data__ || {}).id === otherId; })[0];
-      if (!otherEl) return;
-      var oc = otherEl.querySelector('circle').getBoundingClientRect();
-      var other = { x: oc.left + oc.width / 2, y: oc.top + oc.height / 2, r: oc.width / 2 };
-      // 相手の玉が、地図がはっきり見える範囲に収まっているか
-      // （左の欄の裏・パネルの裏・上下の帯の裏ではない）
-      if (other.x < 460 || other.x > 1000 || other.y < 220 || other.y > 720) return;
-      // ジャズから離れすぎていない・近すぎない道だけを選ぶ。
-      // 近すぎると3か所の説明（起点／中間／相手の玉）が重なって
-      // 読めなくなる（2026-09-05に実際に起きた）。
-      var 距 = Math.hypot(other.x - jazz.x, other.y - jazz.y);
-      if (距 < 230 || 距 > 420) return;
-      候補.push({ lv: lv, other: other, otherLabel: otherLabel, jazz: jazz, 距: 距 });
-    });
-    候補.sort(function (a, b) { return b.lv - a.lv; });
-    // 【2026-11-03】弱い道は、札を置く右側に近い道（ジャズより右）から選ぶ。左下の道を選ぶと、
-    // 右上の札から画面を斜めに横切る長い矢印になり、どの道を指しているか分からなかった。
-    var 右側 = 候補.filter(function (c) { return c.other.x > c.jazz.x + 40; });
-    var 弱い候補 = (右側.length ? 右側 : 候補).slice().sort(function (a, b) { return a.lv - b.lv; });
-    return { 太: 候補[0], 細: 弱い候補[0], 総数: 候補.length };
+  // 【2026-12-29】指す先は、道の上に実際に描かれている「強弱記号」「音符」の位置を測って決める。
+  // 前は道の割合（起点・中間）で決めていて、丸の上や、何も無い所を指すことがあった。
+  // 測っている間に音符が動かないよう、先に動きを止める。
+  await p.evaluate(function () {
+    document.getAnimations().forEach(function (a) { a.pause(); });
+    document.querySelectorAll('svg').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
   });
-  console.log('選んだ道:', JSON.stringify(測));
+  const 測 = await p.evaluate(function () {
+    function 中(e) { var r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 }; }
+    var 玉 = Array.prototype.slice.call(document.querySelectorAll('.node')).map(function (e) {
+      var c = e.querySelector('circle'); var o = 中(c); o.id = (e.__data__ || {}).id; return o;
+    });
+    var jazz = 玉.filter(function (o) { return o.id === 'jazz'; })[0];
+    // 丸に重ならず、地図の見える範囲（左の札を置く列とパネルの裏を除く）にある字だけを候補にする
+    var 字 = Array.prototype.slice.call(document.querySelectorAll('svg text')).filter(function (t) { return !t.closest('.node'); })
+      .map(function (t) { var o = 中(t); o.t = t.textContent.trim(); return o; })
+      .filter(function (o) {
+        return o.x > 495 && o.x < 1040 && o.y > 110 && o.y < 860
+          && 玉.every(function (n) { return Math.hypot(n.x - o.x, n.y - o.y) > n.r + 12; });
+      });
+    // 近くに他の道の字が少ない（まわりが混んでいない）ものほど、指し先が分かりやすい
+    function 混み(o) { return 字.filter(function (q) { return Math.hypot(q.x - o.x, q.y - o.y) < 30; }).length; }
+    function 選ぶ(名, 条件, 点) {
+      var c = 字.filter(条件).sort(function (a, b) { return 点(a) - 点(b); })[0];
+      return c ? { x: c.x, y: c.y, 字: c.t, 名: 名 } : null;
+    }
+    var 左 = function (o) { return o.x < jazz.x - 40; };
+    var 強 = 選ぶ('記号', function (o) { return 左(o) && /^(ff|f|mf)$/.test(o.t); },
+      function (o) { return 混み(o) * 40 + Math.abs(o.y - (jazz.y - 70)); });
+    // 音符は道の上を流れている（絵はキャンバスに描かれていて部品が無い）ので、道の上の点を指す。
+    // 丸に重ならず、ほかの道からなるべく離れた点（どの道を指すか分かる点）を選ぶ。
+    var 道 = Array.prototype.slice.call(document.querySelectorAll('#graph line.link.focus-highlight')).map(function (l, i) {
+      var d = l.__data__ || {}, sc = d.score || {};
+      function 端(n) { return 玉.filter(function (o) { return o.id === (n || {}).id; })[0]; }
+      return { i: i, a: 端(d.source), b: 端(d.target), lv: (sc.r || 0) + (sc.h || 0) + (sc.i || 0) + (sc.v || 0) + (sc.c || 0) };
+    }).filter(function (r) { return r.a && r.b; });
+    function 線まで(pt, r) {
+      var dx = r.b.x - r.a.x, dy = r.b.y - r.a.y;
+      var t = Math.max(0, Math.min(1, ((pt.x - r.a.x) * dx + (pt.y - r.a.y) * dy) / (dx * dx + dy * dy)));
+      return Math.hypot(pt.x - r.a.x - dx * t, pt.y - r.a.y - dy * t);
+    }
+    function 道の点(条件, 範囲, 狙いy) {
+      var best = null;
+      道.filter(条件).forEach(function (r) {
+        for (var t = 0.15; t <= 0.85; t += 0.02) {
+          var q = { x: r.a.x + (r.b.x - r.a.x) * t, y: r.a.y + (r.b.y - r.a.y) * t };
+          if (!範囲(q) || !玉.every(function (n) { return Math.hypot(n.x - q.x, n.y - q.y) > n.r + 14; })) continue;
+          var 離れ = Math.min.apply(null, 道.filter(function (o) { return o.i !== r.i; }).map(function (o) { return 線まで(q, o); }));
+          var 点 = Math.min(離れ, 22) * 6 - Math.abs(q.y - 狙いy) * 0.4;
+          if (!best || 点 > best.点) best = { x: q.x, y: q.y, 点: 点, 離れ: 離れ, lv: r.lv, 相手: r.a.id === 'jazz' ? r.b.id : r.a.id };
+        }
+      });
+      return best;
+    }
+    var 左下 = function (q) { return q.x > 500 && q.x < jazz.x - 30 && q.y > jazz.y + 40 && q.y < 800; };
+    var 音 = 道の点(function (r) { return r.lv >= 2; }, 左下, jazz.y + 110);
+    var 太 = 道の点(function (r) { return r.lv >= 4; }, function (q) { return 左下(q) && (!音 || q.y > 音.y + 90); }, jazz.y + 260);
+    var 細 = 道の点(function (r) { return r.lv <= 2; }, function (q) { return q.x > jazz.x + 50 && q.x < 1040 && q.y > jazz.y + 60; }, jazz.y + 190);
+    return { jazz: jazz, 強: 強, 音: 音, 太: 太, 細: 細, 字数: 字.length };
+  });
+  console.log('指す先:', JSON.stringify(測));
+  if (!測.強 || !測.音 || !測.太 || !測.細) throw new Error('指す先の字が見つからない');
 
-  const it = [{ type: 'tag', text: 'ジャンルをつなぐ線は「五線譜の道」', x: 380, y: 40, blue: true }];
-
-  if (測.太) {
-    const j = 測.太.jazz, o = 測.太.other;
-    // 道に沿った2点：起点（ジャズのすぐそば）／中間
-    const at = (t) => ({ x: j.x + (o.x - j.x) * t, y: j.y + (o.y - j.y) * t });
-    const 起点 = at(0.12), 中間 = at(0.55);
-
-    // 目印の線（起点〜相手の玉のすぐ手前まで、この1本が同じ道だと分かるように）
-    it.push({ type: 'line', pts: [起点.x, 起点.y, o.x - (o.x - j.x) * 0.06, o.y - (o.y - j.y) * 0.06] });
-
-    // 3枚の札は、重ならないよう固定の場所（画面の下のほう・左のほう）に離して置き、
-    // 矢印だけを実測した道の3か所（相手の玉／中間／起点）へ伸ばす。
-    // ① 相手の玉（ラベルが見えている）を指して「影響が強い」
-    it.push({ type: 'tag', text: '線の本数が多いほど\n影響が強い（2〜5本）', x: 700, y: 760 });
-    it.push({ type: 'arrow', pts: [790, 758, o.x - 6, o.y + 6] });
-
-    // ② 中間点で「音符が流れる向き」
-    it.push({ type: 'tag', text: '同じ道の上を流れる音符の\n向き＝影響の向き\n（ルーツ→生まれたジャンル）', x: 340, y: 620 });
-    it.push({ type: 'arrow', pts: [610, 660, 中間.x, 中間.y] });
-
-    // ③ 起点付近で「強弱記号」（ト音記号は「五線譜です」の意味だけ添える）
-    it.push({ type: 'tag', text: '強弱記号（pp〜ff）は、線の\n本数と同じ5段階の影響の強さ\n（ト音記号は「五線譜」の意味）', x: 340, y: 380 });
-    it.push({ type: 'arrow', pts: [610, 420, 起点.x, 起点.y] });
-  }
-
-  if (測.細 && (!測.太 || 測.細.otherLabel !== 測.太.otherLabel)) {
-    // 矢印は、相手の玉ではなく道のまんなかを指す（「道が細い」の説明なので）
-    const o = 測.細.other, j = 測.細.jazz;
-    const 中 = { x: (j.x + o.x) / 2, y: (j.y + o.y) / 2 };
-    const 札x = Math.min(中.x + 40, 860), 札y = Math.max(中.y - 140, 90);
-    it.push({ type: 'tag', text: '影響が弱い道は\n線が少なく、道が細い', x: 札x, y: 札y });
-    it.push({ type: 'arrow', pts: [札x + 20, 札y + 60, 中.x, 中.y] });
-  }
+  const it = [{ type: 'tag', text: 'ジャンルをつなぐ線は「五線譜の道」', x: 420, y: 52, blue: true }];
+  // 左の列に、指す先の高い順に並べる（矢印が交差しないように）
+  const 左の札 = [
+    [測.強, '強弱記号（pp〜ff）は\n5段階の影響の強さ\n（ト音記号は「五線譜」の意味）'],
+    [測.音, '道の上を流れる音符の\n向き＝影響の向き\n（ルーツ→生まれたジャンル）'],
+    [測.太, '線の本数が多いほど\n影響が強い（2〜5本）'],
+  ].sort((a, b) => a[0].y - b[0].y);
+  // 札は指す先とほぼ同じ高さに置く（矢印が短く、どれを指すか分かるように）。重ならないよう130px以上離す
+  let 前 = 220;
+  左の札.forEach(([的, 文]) => {
+    const y = Math.min(790, Math.max(前 + 130, 的.y - 40));
+    前 = y;
+    it.push({ type: 'tag', text: 文, x: 120, y, w: 250 });
+    it.push({ type: 'arrow', pts: [120 + 253, y + 40, 的.x - 9, 的.y] });
+  });
+  const 細x = 850, 細y = 800;
+  it.push({ type: 'tag', text: '影響が弱い道は\n線が少なく、道が細い', x: 細x, y: 細y });
+  it.push({ type: 'arrow', pts: [細x + 60, 細y - 4, 測.細.x + 3, 測.細.y + 8] });
 
   await 注釈(p, it);
   await p.screenshot({ path: path.join(出力, 'fig04_gosenfu.png') });

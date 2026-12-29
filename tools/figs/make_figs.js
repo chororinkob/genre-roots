@@ -84,7 +84,16 @@ async function 新規ページ(b) {
   const p = await b.newPage({ viewport: { width: 幅, height: 高 }, deviceScaleFactor: 2 });
   await p.goto(URL, { waitUntil: 'load', timeout: 120000 });
   await p.waitForTimeout(6000);
+  // 丸がランダムに光る演出は止める（どの丸の説明か紛らわしくなるため）
+  await p.evaluate(() => { twinkleActive = false; });
+  await p.waitForTimeout(6000);
   return p;
+}
+
+// 左の「カテゴリ」は最初は閉じている。見出しを押して開く
+async function カテゴリを開く(p) {
+  await p.click('#legend h3.fold-h');
+  await p.waitForTimeout(1500);
 }
 
 const 撮る = async (p, 名) => {
@@ -116,18 +125,18 @@ const 撮る = async (p, 名) => {
     const 枠 = (o, m = 5) => ({ x: o.x - m, y: o.y - m, w: o.w + m * 2, h: o.h + m * 2 });
     if (測.操作) {
       it.push({ type: 'box', rect: 枠(測.操作) });
-      it.push({ type: 'tag', text: '音を聴かせて曲名を調べる' + String.fromCharCode(10) + 'ジャンル名で探す', x: 測.操作.x + 測.操作.w + 46, y: 測.操作.y + 30 });
+      it.push({ type: 'tag', text: '「この曲何？」と「履歴」' + String.fromCharCode(10) + 'ジャンル名・説明文で探す', x: 測.操作.x + 測.操作.w + 46, y: 測.操作.y + 30 });
       it.push({ type: 'arrow', pts: [測.操作.x + 測.操作.w + 42, 測.操作.y + 52, 測.操作.x + 測.操作.w + 10, 測.操作.y + 52] });
     }
     if (測.凡例) {
       const h2 = Math.min(測.凡例.h, 620);
       it.push({ type: 'box', rect: { x: 測.凡例.x - 5, y: 測.凡例.y - 5, w: 測.凡例.w + 10, h: h2 } });
-      it.push({ type: 'tag', text: 'カテゴリの色の見本。' + String.fromCharCode(10) + 'クリックするとジャンル一覧が開く', x: 測.凡例.x + 測.凡例.w + 46, y: 測.凡例.y + 200 });
-      it.push({ type: 'arrow', pts: [測.凡例.x + 測.凡例.w + 42, 測.凡例.y + 226, 測.凡例.x + 測.凡例.w + 10, 測.凡例.y + 226] });
+      it.push({ type: 'tag', text: '「カテゴリ」は押すと開く' + String.fromCharCode(10) + '（音楽の種類／生まれた地域）', x: 測.凡例.x + 測.凡例.w + 46, y: 測.凡例.y + 14 });
+      it.push({ type: 'arrow', pts: [測.凡例.x + 測.凡例.w + 42, 測.凡例.cy, 測.凡例.x + 測.凡例.w + 10, 測.凡例.cy] });
     }
     if (測.ヘルプ && 測.全体) {
       it.push({ type: 'box', rect: { x: 測.ヘルプ.x - 5, y: 測.ヘルプ.y - 5, w: (1400 - 12) - 測.ヘルプ.x + 5, h: 測.ヘルプ.h + 10 } });
-      it.push({ type: 'tag', text: 'ヘルプ・全体表示', x: 測.ヘルプ.x - 330, y: 測.ヘルプ.y + 46 });
+      it.push({ type: 'tag', text: 'ヘルプ・全体表示', x: 測.ヘルプ.x - 222, y: 測.ヘルプ.y + 46 });
       it.push({ type: 'arrow', pts: [測.ヘルプ.x - 40, 測.ヘルプ.y + 52, 測.ヘルプ.x + 10, 測.ヘルプ.y + 34] });
     }
     it.push({ type: 'tag', text: 'ここが地図。丸ひとつが1ジャンル', x: 760, y: 130, blue: true });
@@ -143,18 +152,16 @@ const 撮る = async (p, 名) => {
     const 大 = await 位置(p, 'jazz');
     const 小 = await 位置(p, 'acid_jazz');
     const it = [];
-    if (大) {
-      it.push({ type: 'ring', rect: { x: 大.x - 10, y: 大.y - 10, w: 大.w + 20, h: 大.h + 20 } });
-      // 【2026-11-03】札は丸の左側に置く。右側に置いていたら、Acid Jazz が Jazz の真上に来たときに
-      // 2枚の札と矢印が入れ違い、★5の札が小さい丸を指して見えた。
-      it.push({ type: 'tag', text: '知名度 ★5\n大きい丸', x: 大.cx - 250, y: 大.cy + 40 });
-      it.push({ type: 'arrow', pts: [大.cx - 116, 大.cy + 70, 大.cx - 30, 大.cy + 22] });
-    }
-    if (小) {
-      it.push({ type: 'ring', rect: { x: 小.x - 10, y: 小.y - 10, w: 小.w + 20, h: 小.h + 20 } });
-      it.push({ type: 'tag', text: '知名度 ★4\n小さい丸', x: 小.cx - 250, y: 小.cy - 130 });
-      it.push({ type: 'arrow', pts: [小.cx - 116, 小.cy - 90, 小.cx - 16, 小.cy - 12] });
-    }
+    // 札は丸の左側に置く。上にある丸の札は上へ、下にある丸の札は下へ（矢印が交差しないように）
+    const 組 = [[大, '知名度 ★5\n大きい丸'], [小, '知名度 ★4\n小さい丸']].filter(x => x[0]).sort((a, b) => a[0].cy - b[0].cy);
+    組.forEach(([玉, 文], i) => {
+      it.push({ type: 'ring', rect: { x: 玉.x - 10, y: 玉.y - 10, w: 玉.w + 20, h: 玉.h + 20 } });
+      const x = Math.min(大.cx, 小.cx) - 250, y = i === 0 ? 玉.cy - 110 : 玉.cy + 50;
+      it.push({ type: 'tag', text: 文, x, y });
+      const 角 = Math.atan2(玉.cy - (y + 30), 玉.cx - (x + 134));
+      const 半 = 玉.w / 2 + 14;
+      it.push({ type: 'arrow', pts: [x + 134, y + 30, 玉.cx - Math.cos(角) * 半, 玉.cy - Math.sin(角) * 半] });
+    });
     it.push({ type: 'tag', text: '丸が大きいほど、世界でよく知られているジャンル', x: 700, y: 830, blue: true });
     await 注釈(p, it);
     await 撮る(p, 'fig02_marunoookisa');
@@ -165,19 +172,29 @@ const 撮る = async (p, 名) => {
   {
     console.log('図3 丸の色');
     const p = await 新規ページ(b);
-    // 凡例の「ジャズ系」と、地図のジャズ系の玉を結ぶ
-    const 凡 = await p.evaluate(() => {
-      const el = [...document.querySelectorAll('.legend-item')].find(e => (e.textContent || '').includes('ジャズ'));
-      if (!el) return null;
-      const r = el.getBoundingClientRect();
-      return { x: r.left, y: r.top, w: r.width, h: r.height, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+    // カテゴリを開き、Jazz を押して色のついた丸を並べた状態で、一覧の色と丸の色を結ぶ
+    await カテゴリを開く(p);
+    await p.evaluate(() => [...document.querySelectorAll('.node')].find(e => (e.__data__ || {}).id === 'jazz')
+      .dispatchEvent(new MouseEvent('click', { bubbles: true })));
+    await p.waitForTimeout(12000);
+    const 組 = await p.evaluate(() => {
+      const box = e => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, cx: r.left + r.width / 2, cy: r.top + r.height / 2 }; };
+      return [['jazz_sub', 'bossa_nova'], ['blues_sub', 'blues'], ['hiphop', 'golden_age_hiphop']].map(([cat, id]) => {
+        const 項 = document.querySelector('.legend-item[data-cat="' + cat + '"]');
+        const n = [...document.querySelectorAll('.node')].find(e => (e.__data__ || {}).id === id);
+        return 項 && n ? { 凡: box(項), 玉: box(n.querySelector('circle')), 名: (n.__data__.label || '').replace('\n', ' ') } : null;
+      }).filter(Boolean);
     });
-    const 玉 = await 位置(p, 'jazz');
+    console.log('  結んだ組:', 組.map(x => x.名).join(', '));
     const it = [];
-    if (凡) it.push({ type: 'box', rect: { x: 凡.x - 6, y: 凡.y - 4, w: 凡.w + 12, h: 凡.h + 8 } });
-    if (玉) it.push({ type: 'ring', rect: { x: 玉.x - 10, y: 玉.y - 10, w: 玉.w + 20, h: 玉.h + 20 } });
-    if (凡 && 玉) it.push({ type: 'arrow', pts: [凡.x + 凡.w + 10, 凡.cy, 玉.x - 16, 玉.cy], curve: -60 });
-    it.push({ type: 'tag', text: '色が同じ＝同じ系統', x: 400, y: 300 });
+    for (const { 凡, 玉 } of 組) {
+      it.push({ type: 'box', rect: { x: 凡.x - 4, y: 凡.y - 2, w: 凡.w + 8, h: 凡.h + 4 } });
+      it.push({ type: 'ring', rect: { x: 玉.x - 7, y: 玉.y - 7, w: 玉.w + 14, h: 玉.h + 14 } });
+      const 角 = Math.atan2(玉.cy - 凡.cy, 玉.cx - (凡.x + 凡.w));
+      const 半 = 玉.w / 2 + 11;
+      it.push({ type: 'arrow', pts: [凡.x + 凡.w + 8, 凡.cy, 玉.cx - Math.cos(角) * 半, 玉.cy - Math.sin(角) * 半] });
+    }
+    it.push({ type: 'tag', text: '一覧の色と丸の色が同じ＝同じ系統', x: 250, y: 70, blue: true });
     await 注釈(p, it);
     await 撮る(p, 'fig03_marunoiro');
     await p.close();
@@ -237,6 +254,7 @@ const 撮る = async (p, 名) => {
   {
     console.log('図6 カテゴリ一覧');
     const p = await 新規ページ(b);
+    await カテゴリを開く(p);
     await p.evaluate(() => {
       const el = [...document.querySelectorAll('.legend-item[data-cat]')].find(e => (e.textContent || '').includes('ジャズ'));
       if (el) el.dispatchEvent(new MouseEvent('click', { bubbles: true }));
@@ -251,10 +269,56 @@ const 撮る = async (p, 名) => {
       { type: 'box', rect: { x: 凡.x - 6, y: 凡.y - 4, w: 凡.w + 12, h: 凡.h + 8 } },
       { type: 'tag', text: 'クリックすると', x: 凡.x + 凡.w + 20, y: 凡.y - 6 },
       { type: 'arrow', pts: [凡.x + 凡.w + 16, 凡.cy, 凡.x + 凡.w + 2, 凡.cy] },
-      { type: 'tag', text: 'そのカテゴリのジャンルが\n生まれた年代の古い順に並ぶ', x: 340, y: 560 },
-      { type: 'arrow', pts: [335, 590, 300, 590] },
+      { type: 'tag', text: 'そのカテゴリのジャンルが\n生まれた年代の古い順に並ぶ', x: 凡.x + 凡.w + 34, y: 560 },
+      { type: 'arrow', pts: [凡.x + 凡.w + 30, 590, 凡.x + 凡.w - 6, 590] },
     ]);
     await 撮る(p, 'fig06_categorylist');
+    await p.close();
+  }
+
+  // ── カテゴリを開いた状態（音楽の種類） ──
+  {
+    console.log('カテゴリのタブ');
+    const p = await 新規ページ(b);
+    await カテゴリを開く(p);
+    const 頭 = await 要素位置(p, '#legend h3.fold-h');
+    const 種 = await 要素位置(p, '.legend-mode-btn[data-mode="type"]');
+    const 地 = await 要素位置(p, '.legend-mode-btn[data-mode="region"]');
+    const 右 = 頭.x + 頭.w;
+    await 注釈(p, [
+      { type: 'box', rect: { x: 頭.x - 4, y: 頭.y - 4, w: 頭.w + 8, h: 頭.h + 8 } },
+      { type: 'tag', text: '「カテゴリ」を押すと開く・閉じる', x: 右 + 46, y: 頭.cy - 20 },
+      { type: 'arrow', pts: [右 + 42, 頭.cy, 右 + 10, 頭.cy] },
+      { type: 'box', rect: { x: 種.x - 3, y: 種.y - 3, w: 地.x + 地.w - 種.x + 6, h: 種.h + 6 } },
+      { type: 'tag', text: '2つのタブで見方を切り替える\n音楽の種類／生まれた地域', x: 右 + 46, y: 種.cy + 4 },
+      { type: 'arrow', pts: [右 + 42, 種.cy + 30, 地.x + 地.w + 8, 地.cy] },
+    ]);
+    await 撮る(p, 'pc_category_tabs');
+    await p.close();
+  }
+
+  // ── 「生まれた地域」のタブで地域を1つ押したところ ──
+  {
+    console.log('生まれた地域');
+    const p = await 新規ページ(b);
+    await カテゴリを開く(p);
+    await p.click('.legend-mode-btn[data-mode="region"]');
+    await p.waitForTimeout(800);
+    await p.click('.legend-item[data-cat="rg:japan"]');
+    await p.waitForTimeout(3000);
+    const 地 = await 要素位置(p, '.legend-mode-btn[data-mode="region"]');
+    const 日 = await 要素位置(p, '.legend-item[data-cat="rg:japan"]');
+    const 右 = 日.x + 日.w;
+    await 注釈(p, [
+      { type: 'box', rect: { x: 地.x - 3, y: 地.y - 3, w: 地.w + 6, h: 地.h + 6 } },
+      { type: 'box', rect: { x: 日.x - 3, y: 日.y - 2, w: 日.w + 6, h: 日.h + 4 } },
+      { type: 'tag', text: '地域を押すと', x: 右 + 46, y: 日.cy - 20 },
+      { type: 'arrow', pts: [右 + 42, 日.cy, 右 + 10, 日.cy] },
+      { type: 'tag', text: 'その地域で生まれた\nジャンルの一覧が出る', x: 右 + 46, y: 520 },
+      { type: 'arrow', pts: [右 + 42, 550, 右 - 8, 550] },
+      { type: 'tag', text: '地図では、その地域のジャンルだけが光る', x: 700, y: 840, blue: true },
+    ]);
+    await 撮る(p, 'pc_region_tab');
     await p.close();
   }
 

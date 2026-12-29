@@ -73,6 +73,9 @@ async function 注釈(p, items) {
   });
   // 動画が出るまで少し長めに待つ
   await p.waitForTimeout(12000);
+  // パネルの欄は最初は閉じているので、代表曲の欄を開く
+  await p.click('#sp-tracks-h');
+  await p.waitForTimeout(1500);
 
   const 測 = await p.evaluate(function () {
     function box(e) {
@@ -100,7 +103,7 @@ async function 注釈(p, items) {
     var 動画 = document.querySelector('#side-panel iframe');
     return {
       パネル: box(document.getElementById('side-panel')),
-      星: box(星), 代表曲: box(代表), 動画: box(動画),
+      星: box(星), 代表曲: box(代表), 動画: box(動画), 次の欄: box(document.querySelector('#sp-desc-sec h4')), 代表の欄: box(document.getElementById('sp-tracks-h')),
       動画の中身: 動画 ? (動画.getAttribute('src') || '').slice(0, 60) : '(iframeが無い)',
       エラー表示: document.body.innerText.indexOf('エラー 153') >= 0,
     };
@@ -115,15 +118,15 @@ async function 注釈(p, items) {
   ];
   if (測.星) {
     it.push({ type: 'box', rect: { x: 測.星.x - 6, y: 測.星.y - 5, w: 測.星.w + 12, h: 測.星.h + 10 } });
-    var fx0 = Math.max(20, 測.星.x - 350), fy0 = Math.max(60, 測.星.y - 4);
+    var fx0 = Math.max(20, 測.パネル.x - 330), fy0 = Math.max(60, 測.星.y - 4);
     it.push({ type: 'tag', text: '知名度（★5段階）' + String.fromCharCode(10) + '「？」を押すと根拠が出る', x: fx0, y: fy0 });
-    it.push({ type: 'arrow', pts: [fx0 + 292, fy0 + 26, 測.星.x - 12, 測.星.cy] });
+    it.push({ type: 'arrow', pts: [fx0 + 234, fy0 + 26, 測.星.x - 12, 測.星.cy] });
   }
-  if (測.代表曲) {
-    it.push({ type: 'box', rect: { x: 測.代表曲.x - 5, y: 測.代表曲.y - 5, w: 測.代表曲.w + 10, h: 測.代表曲.h + 10 } });
-    var cx0 = Math.max(20, 測.代表曲.x - 320), cy0 = Math.max(60, 測.代表曲.y - 6);
-    it.push({ type: 'tag', text: '代表曲。押すと' + String.fromCharCode(10) + 'その曲の動画に変わる', x: cx0, y: cy0 });
-    it.push({ type: 'arrow', pts: [cx0 + 262, cy0 + 28, 測.代表曲.x - 10, 測.代表曲.y + 16] });
+  if (測.代表の欄) {
+    var h = 測.代表の欄, hx = h.x - 400, hy = h.y + 60;
+    it.push({ type: 'box', rect: { x: h.x - 4, y: h.y - 4, w: h.w + 8, h: h.h + 8 } });
+    it.push({ type: 'tag', text: '欄は、見出しを押すと開く・閉じる。' + String.fromCharCode(10) + '曲を押すと、その曲の動画に変わる', x: hx, y: hy });
+    it.push({ type: 'arrow', pts: [hx + 320, hy + 12, h.x - 9, h.y + h.h / 2] });
   }
   // 動画が写る図なので、広告が流れていないか確かめてから撮る
   await 広告を飛ばす(p);

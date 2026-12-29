@@ -13,6 +13,9 @@ async function 開く(b) {
   const ctx = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 2 });
   const p = await ctx.newPage();
   await p.route('**youtube.com/**', r => r.abort());
+  // 入力画面を撮るだけ。サーバーへの送信（POST など）は、どんな操作でも起きないように止める
+  await p.route('**/*', r => ['GET', 'HEAD', 'OPTIONS'].includes(r.request().method()) ? r.fallback()
+    : (console.log('  送信を止めた:', r.request().method(), r.request().url().slice(0, 90)), r.abort()));
   await p.goto(元, { waitUntil: 'load', timeout: 120000 });
   await p.waitForTimeout(13000);
   await p.evaluate(() => { twinkleActive = false; });
@@ -26,7 +29,7 @@ async function 開く(b) {
 
   // ── ジャンル追加申請 ──
   { const { ctx, p } = await 開く(b);
-    await p.evaluate(() => openGenreRequest('Arena Rock'));
+    await p.evaluate(() => openGenreRequest('Zamrock'));
     await p.waitForTimeout(1200);
     const 名 = await 位置(p, '#gr-name');
     const メモ = await 位置(p, '#gr-note');

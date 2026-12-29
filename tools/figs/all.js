@@ -48,7 +48,7 @@ for (const [名, 説明, 言葉] of 手順) {
   console.log('▶ ' + 名 + '  … ' + 説明);
   console.log('═'.repeat(64));
   try {
-    execFileSync('node', [path.join(__dirname, 名)].concat(言葉), { stdio: 'inherit' });
+    execFileSync('node', ['-r', path.join(__dirname, '検査.js'), path.join(__dirname, 名)].concat(言葉), { stdio: 'inherit' });   // 【2026-12-29】撮る直前の検査を必ず通す
   } catch (e) {
     console.log('  ★ ' + 名 + '（' + 説明 + '）が途中で止まりました');
     失敗.push(説明);
