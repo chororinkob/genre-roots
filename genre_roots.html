@@ -1719,7 +1719,7 @@ html.gr-arrive #graph{visibility:hidden}</style>
 <div id="header">
   <button id="mobile-menu-btn">☰</button>
   <h1><span class="m-full">音楽ジャンルルーツ辞典</span><span class="m-short" style="display:none">ジャンル辞典</span></h1>
-  <span id="version-info">v345.9</span>
+  <span id="version-info">v346.0</span>
   <!-- 【2段目をひとかたまりにする】2026-08-31
        件数・日付と著作権を別々に置いていたら、画面の狭い端末でこの2つの
        あいだで折り返し、ヘッダーが3段になっていた（iPhoneで発生。
@@ -99005,11 +99005,13 @@ function 余白を合わせる() {
 function 上げきった状態を合わせる() {
   const 上 = isMobile() && panel.classList.contains('sp-visible') && panel.scrollTop > 0 &&
              panel.scrollTop >= panel.scrollHeight - panel.clientHeight - 2;
+  // 説明を読んでいる間は、左端のつまみを矢印だけの細い形にする（消さない）。上げきってマップを見ているときは元の大きさ。
+  // 【2026-12-29】前は「上げきった／戻した」が変わったときだけ細くしていたので、説明を開いた直後は太いまま残っていた。
+  // 説明が開いている間は、変わったかどうかに関わらず毎回合わせる（スマホだけ）。
+  const dt = document.getElementById('drawer-tab');
+  if (dt && isMobile() && panel.classList.contains('sp-visible')) dt.classList.toggle('slim', !上);
   if (上 === panel.classList.contains('sp-peek')) return;
   panel.classList.toggle('sp-peek', 上);
-  // 説明を読んでいる間は、左端のつまみを矢印だけの細い形にする（消さない）。上げきってマップを見ているときは元の大きさ。
-  const dt = document.getElementById('drawer-tab');
-  if (dt) dt.classList.toggle('slim', !上);
   requestAnimationFrame(つまみの高さを合わせる);
   const 印 = document.querySelector('.sp-grip-mark');
   if (印) 印.textContent = 上 ? '▼' : '▲';
@@ -104610,6 +104612,7 @@ function micGoAnswer(t, a, via) {
     if (!r.ok) { say.textContent = ''; micShowError(r.msg); if (via === 'mic') micSetState('idle'); return; }
     if (via) r.p.via = via;
     closeMicPanel();
+    if (isMobile() && typeof 引き出し === 'function') 引き出し(false);   // 【2026-12-29】スマホは左の引き出しを閉じて、答えが見えるようにする（履歴から開くときと同じ）
     const target = node.filter(n => n.id === r.p.g);
     if (!target.empty()) target.dispatch('click');
     GRBand.put(window, r.p);
